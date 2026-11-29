@@ -3740,6 +3740,293 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico",
+      "pregunta": "¿Soporte circulatorio mecánico en el infarto de miocardio con choque cardiogénico?",
+      "nombre": "Soporte circulatorio mecánico en el infarto de miocardio con choque cardiogénico",
+      "revisado_hasta": 381,
+      "descripcion": "Los ensayos clínicos {ensayos} sobre añadir un dispositivo de soporte circulatorio mecánico al tratamiento habitual, frente a ese tratamiento sin el dispositivo, en adultos con infarto de miocardio complicado por choque cardiogénico: qué preguntó cada uno, su hallazgo principal y sus diferencias de diseño.",
+      "condicion": "Infarto de miocardio con choque cardiogénico",
+      "area": "Medicina Crítica",
+      "fecha_publicacion": "2026-11-29",
+      "fecha_revision": "2026-11-29",
+      "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos con infarto agudo de miocardio complicado por choque cardiogénico, con o sin elevación del segmento ST, cuya comparación principal es AÑADIR un dispositivo de soporte circulatorio mecánico al tratamiento habitual frente a ese mismo tratamiento sin el dispositivo. Cuentan como dispositivo de soporte circulatorio mecánico el balón de contrapulsación intraaórtico, la bomba de flujo microaxial percutánea y el soporte vital extracorpóreo (oxigenación por membrana extracorpórea venoarterial). El «tratamiento habitual» es el que el resumen del ensayo llama tratamiento médico habitual, atención estándar o revascularización temprana con tratamiento médico. En esta pregunta la «intervención» es siempre el dispositivo añadido y el «comparador» el tratamiento habitual sin él, aunque el protocolo permita al grupo de comparación escalar a otro soporte ante el deterioro hemodinámico o una complicación mecánica. No pertenecen al núcleo: los ensayos que comparan dos dispositivos entre sí; los de choque cardiogénico de otra causa o de cualquier causa; los que evalúan el dispositivo fuera del choque cardiogénico por infarto (intervención coronaria percutánea de alto riesgo, paro cardiaco, insuficiencia respiratoria); los de fármacos vasopresores o inotrópicos; los de estrategia de revascularización; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
+      "criterio_relacionados": "Solo ensayos clínicos aleatorizados en adultos con infarto agudo de miocardio complicado por choque cardiogénico cuya comparación principal es entre dos dispositivos de soporte circulatorio mecánico (por ejemplo, una bomba de flujo microaxial percutánea frente al balón de contrapulsación intraaórtico). No se añaden los de fármacos vasopresores o inotrópicos, los de estrategia de revascularización, los que evalúan un dispositivo fuera del choque cardiogénico por infarto (intervención coronaria percutánea de alto riesgo, paro cardiaco, insuficiencia respiratoria), los de reanimación cardiopulmonar extracorpórea, ni los análisis secundarios, los seguimientos o los metaanálisis. Ante la duda, no se añade.",
+      "creacion": {
+        "fecha": "2026-11-29",
+        "marco": "VERDE",
+        "barrido": "coincide",
+        "nota": "Tres rondas de revisión. Tras la primera se corrigieron el comparador, la separación y los pacientes de DanGer-Shock (con un «no informa») y los pacientes y la separación de IABP-SHOCK II; tras la segunda, su limitación. Texto final con el VERDE de tres revisores por ensayo y del marco."
+      },
+      "ejes": [
+        {
+          "clave": "intervencion",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "El dispositivo no es el mismo en estos ensayos.",
+          "guia": "El dispositivo con el nombre que le da el resumen (soporte vital extracorpóreo, bomba de flujo microaxial, contrapulsación con balón intraaórtico), cuándo debía colocarse y cuánto debía mantenerse, si el resumen lo da, y a qué tratamiento se añadía, con el nombre que el resumen da a ese tratamiento: «SIGLA añadió a … el/la …». Reglas del protocolo, nunca lo que ocurrió en la práctica. Una oración breve."
+        },
+        {
+          "clave": "comparador",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "Lo que el protocolo permitía al grupo de comparación tampoco es igual.",
+          "guia": "El grupo sin el dispositivo, con el nombre que el resumen da a su tratamiento (tratamiento médico habitual solo, atención estándar sola, no usar balón) y lo que el protocolo le permitía o le prohibía (el cruce al dispositivo, la escalada a otro soporte): «SIGLA comparó con …». Reglas del protocolo, nunca cuántos pacientes cruzaron o recibieron otro soporte (eso va en `separacion`). Una oración breve."
+        },
+        {
+          "clave": "poblacion",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "Los criterios de entrada son distintos.",
+          "guia": "Criterios de inclusión tal como los da el apartado de población del resumen (no las características de la muestra reclutada): la edad si era criterio, el tipo de infarto (con o sin elevación del segmento ST) y si se exigía una revascularización temprana planeada. Cómo se definió el choque y a quién se excluyó va en `pacientes`: «SIGLA incluyó … con infarto … y choque cardiogénico …». Una oración breve."
+        },
+        {
+          "clave": "desenlace",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "El plazo del desenlace primario no es el mismo en todos.",
+          "guia": "El desenlace o los desenlaces primarios, con la palabra del resumen («primario» o «principal») y el plazo solo si la cita lo da; sin resultado: «SIGLA midió como desenlace primario …[, a los N días].» Si hay coprimarios, se nombran todos. Una oración breve."
+        },
+        {
+          "clave": "tamano",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "",
+          "guia": "Pacientes aleatorizados y, si el resumen los da, los analizados, con el mismo verbo que la cita, y el número de centros y el país o países, con sus mismas palabras: «SIGLA aleatorizó N pacientes en M centros de <país>[; se analizaron K].» El tamaño previsto va solo si el resumen dice que no se alcanzó o que el ensayo terminó antes de tiempo; el motivo, solo si el resumen lo da, copiado como hecho y con sus palabras. Nunca su consecuencia ni su interpretación: ni «poco poder», ni a qué grupo afectaba, ni a qué lo atribuyen los autores. Una oración breve."
+        },
+        {
+          "clave": "pacientes",
+          "tipo": "contexto",
+          "lugar": "ficha",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "Para interpretarlo.",
+          "guia": "A quién se incluyó de verdad, en lo decisivo: lo que el ensayo exigía para definir el choque o a quién excluyó, cuando el resumen lo destaca (lactato, fracción de eyección, coma tras un paro cardiaco, reanimación prolongada, horas en choque), y uno o dos rasgos de la muestra reclutada que condicionen a qué pacientes se parece (reanimación antes de la aleatorización, catecolaminas), con sus cifras. «SIGLA exigía … ; …». No se enumeran todas las características basales. Sin resultados de subgrupo, con una sola excepción: si el resumen destaca una señal de seguridad (posible daño) en un subgrupo, se nombra al final, con su proporción si el resumen la da, la intervención con la que se observó y la cautela que el resumen le pone, atribuida y sin las cifras de cada grupo. Un subgrupo de eficacia no se nombra, aunque su interacción sea significativa."
+        },
+        {
+          "clave": "separacion",
+          "tipo": "contexto",
+          "lugar": "ficha",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "Para interpretarlo.",
+          "guia": "Cómo se aplicó la comparación en la práctica, en lo esencial: en cuántos pacientes del grupo del dispositivo se colocó o no se colocó, y cuántos del grupo de comparación recibieron ese dispositivo u otro soporte circulatorio mecánico, como lo dé el resumen. Una oración con las cifras clave y cada cifra en su grupo, tal como las da la cita."
+        },
+        {
+          "clave": "limitacion",
+          "tipo": "contexto",
+          "lugar": "ficha",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "Para interpretarlo.",
+          "guia": "La limitación o las dos limitaciones principales que señala la evaluación crítica del resumen (estudio abierto, cruces entre grupos, falta de poder, criterios de inclusión estrictos, validez externa) y, si el resumen la destaca, la financiación por el fabricante del dispositivo, en una oración y atribuyendo lo que sea valoración («según su resumen», «sus autores advierten»). La cita son las oraciones del resumen que las enuncian."
+        },
+        {
+          "clave": "no_informa",
+          "tipo": "ausencia",
+          "lugar": "ficha",
+          "obligatorio": false,
+          "max": 500,
+          "entrada": "Para interpretarlo.",
+          "guia": "Solo si falta el dato central de la separación (o de otro eje) y el resumen dice algo sobre él sin dar las cifras: lo que el resumen no informa, como {\"sin_dato\": \"…\"}, que completa «El resumen de SIGLA no informa …». Si no hace falta, no se escribe."
+        }
+      ],
+      "nucleo": [
+        {
+          "id": 77,
+          "diseno": {
+            "intervencion": {
+              "frase": "ECLS-SHOCK añadió al tratamiento médico habitual el soporte vital extracorpóreo (oxigenación por membrana extracorpórea venoarterial) temprano y no selectivo, iniciado en el cateterismo índice, preferentemente antes de la intervención coronaria percutánea.",
+              "cita": "Implantación temprana y no selectiva de soporte vital extracorpóreo (ECLS, oxigenación por membrana extracorpórea venoarterial), iniciada durante el cateterismo índice, preferentemente antes de la intervención coronaria percutánea, más el tratamiento médico habitual."
+            },
+            "comparador": {
+              "frase": "ECLS-SHOCK comparó con el tratamiento médico habitual solo: el cruce al soporte vital extracorpóreo debía evitarse, pero ante criterios predefinidos de deterioro hemodinámico se permitía escalar a otros dispositivos de soporte circulatorio mecánico.",
+              "cita": "Tratamiento médico habitual solo; el cruce a ECLS debía evitarse, pero ante criterios predefinidos de deterioro hemodinámico se permitía escalar a otros dispositivos de soporte circulatorio mecánico."
+            },
+            "poblacion": {
+              "frase": "ECLS-SHOCK incluyó adultos de 18 a 80 años con infarto agudo de miocardio complicado por choque cardiogénico y con revascularización temprana planeada.",
+              "cita": "Adultos de 18 a 80 años con infarto agudo de miocardio complicado por shock cardiogénico (definido por presión sistólica menor de 90 mmHg por más de 30 minutos o necesidad de catecolaminas para mantenerla por encima de ese umbral, lactato arterial mayor de 3 mmol/l, y signos de hipoperfusión orgánica) con revascularización temprana planeada, reclutados en 44 centros de Alemania y Eslovenia."
+            },
+            "desenlace": {
+              "frase": "ECLS-SHOCK midió como desenlace primario la muerte por cualquier causa a los 30 días.",
+              "cita": "El desenlace primario fue la muerte por cualquier causa a los 30 días"
+            },
+            "tamano": {
+              "frase": "ECLS-SHOCK aleatorizó 420 pacientes en 44 centros de Alemania y Eslovenia; tras excluir a tres que no otorgaron su consentimiento, se analizaron 417.",
+              "cita": [
+                "Se aleatorizaron 420 pacientes de 877 evaluados en 44 centros; tras excluir a tres que no otorgaron su consentimiento, se analizaron 417 pacientes, 209 en el grupo ECLS y 208 en el grupo control.",
+                "El estudio se realizó en Alemania y Eslovenia."
+              ]
+            },
+            "pacientes": {
+              "frase": "ECLS-SHOCK exigía presión sistólica menor de 90 mmHg por más de 30 minutos o necesidad de catecolaminas, lactato arterial mayor de 3 mmol/l y signos de hipoperfusión orgánica; el 77.7% había recibido reanimación cardiopulmonar antes de la aleatorización.",
+              "cita": [
+                "shock cardiogénico (definido por presión sistólica menor de 90 mmHg por más de 30 minutos o necesidad de catecolaminas para mantenerla por encima de ese umbral, lactato arterial mayor de 3 mmol/l, y signos de hipoperfusión orgánica)",
+                "El 77.7% de los pacientes había recibido reanimación cardiopulmonar antes de la aleatorización, un dato relevante porque refleja la gravedad extrema de la población incluida."
+              ]
+            },
+            "separacion": {
+              "frase": "ECLS-SHOCK registró que, en el grupo control, 28 pacientes (15.4%) recibieron otro soporte circulatorio mecánico, sobre todo un dispositivo microaxial transvalvular, y en 26 (12.5%) se inició el soporte vital extracorpóreo.",
+              "cita": "En el grupo control, 28 pacientes (15.4%) recibieron otro soporte circulatorio mecánico, sobre todo un dispositivo microaxial transvalvular, y en 26 (12.5%) se inició ECLS."
+            },
+            "limitacion": {
+              "frase": "ECLS-SHOCK fue abierto y se realizó en dos países europeos, en centros con volumen medio y alto de uso del dispositivo, lo que según su resumen podría limitar la extrapolación a otros entornos.",
+              "cita": [
+                "La primera es el diseño abierto, inevitable dada la naturaleza invasiva del ECLS, que pudo influir en desenlaces secundarios dependientes de decisiones clínicas como la duración de la ventilación.",
+                "La segunda es que el ensayo se realizó en solo dos países europeos, en centros con volumen medio y alto de uso de ECLS, lo que podría limitar la extrapolación a otros entornos"
+              ]
+            }
+          },
+          "revision": {
+            "fecha": "2026-11-29",
+            "cotejo": "VERDE",
+            "fiscal": "VERDE",
+            "omisiones": "VERDE",
+            "nota": "Veredictos de la ronda 1, sobre el texto final (no cambió después)."
+          }
+        },
+        {
+          "id": 137,
+          "diseno": {
+            "intervencion": {
+              "frase": "DanGer-Shock añadió a la atención estándar la bomba de flujo microaxial Impella CP, que se colocaba inmediatamente tras la aleatorización y se mantenía al máximo rendimiento posible durante al menos 48 horas, salvo que surgieran complicaciones.",
+              "cita": "La intervención fue la bomba de flujo microaxial Impella CP, un dispositivo percutáneo que se introduce por vía arterial, drena sangre desde el ventrículo izquierdo a través de un catéter y la expulsa directamente en la aorta ascendente, descargando así el trabajo del ventrículo izquierdo; se colocaba inmediatamente tras la aleatorización y se mantenía al máximo rendimiento posible durante al menos 48 horas, salvo que surgieran complicaciones, siempre añadida a la atención estándar."
+            },
+            "comparador": {
+              "frase": "DanGer-Shock comparó con la atención estándar sola; ambos grupos podían escalar a otro soporte circulatorio mecánico por inestabilidad hemodinámica, y en el grupo control usar un Impella CP por ese motivo se consideraba un cruce y una violación del protocolo.",
+              "cita": "El comparador fue la atención estándar sola, con revascularización y soporte vasopresor según indicación; en caso de inestabilidad hemodinámica, ambos grupos podían escalar a otro soporte circulatorio mecánico; en el grupo control se recomendaba la oxigenación por membrana extracorpórea, aunque se permitía colocar un Impella 5.0, y el uso de un Impella CP por inestabilidad hemodinámica se consideraba un cruce y una violación del protocolo."
+            },
+            "poblacion": {
+              "frase": "DanGer-Shock incluyó adultos de 18 años o más con infarto de miocardio con elevación del segmento ST y choque cardiogénico.",
+              "cita": "La población fueron adultos de 18 años o más con infarto de miocardio con elevación del segmento ST y shock cardiogénico"
+            },
+            "desenlace": {
+              "frase": "DanGer-Shock midió como desenlace principal la muerte por cualquier causa a los 180 días.",
+              "cita": "El desenlace principal fue la muerte por cualquier causa a los 180 días."
+            },
+            "tamano": {
+              "frase": "DanGer-Shock aleatorizó a 360 pacientes en 14 centros de Dinamarca, Alemania y Reino Unido, y el análisis final incluyó a 355.",
+              "cita": [
+                "se aleatorizó a 360 en los 14 centros participantes, cuatro en Dinamarca con 215 pacientes, nueve en Alemania con 135 y uno en Reino Unido con 10",
+                "de modo que el análisis final incluyó a 355 pacientes: 179 con bomba de flujo microaxial y 176 con atención estándar"
+              ]
+            },
+            "pacientes": {
+              "frase": "DanGer-Shock exigía hipotensión, lactato arterial de 2.5 mmol por litro o mayor y fracción de eyección del ventrículo izquierdo menor del 45%, y excluyó el coma tras un paro cardiaco extrahospitalario y la insuficiencia ventricular derecha grave.",
+              "cita": [
+                "shock cardiogénico, definido este último por hipotensión, con presión arterial sistólica menor de 100 mmHg o necesidad continua de vasopresor, hipoperfusión de órganos con un nivel de lactato arterial de 2.5 mmol por litro o mayor, y una fracción de eyección del ventrículo izquierdo menor del 45%",
+                "se excluyó, entre otros, a los pacientes reanimados de un paro cardiaco extrahospitalario que permanecían en coma (escala de coma de Glasgow menor de 8), y a quienes tenían insuficiencia ventricular derecha grave"
+              ]
+            },
+            "separacion": {
+              "frase": "DanGer-Shock colocó la bomba con éxito en 170 de 179 pacientes asignados a recibirla (95.0%); en el grupo estándar 7 recibieron un Impella CP, 3 por inestabilidad hemodinámica y 4 como estrategia de descarga durante la oxigenación por membrana extracorpórea.",
+              "cita": [
+                "El dispositivo se colocó con éxito en 170 de 179 pacientes asignados a recibirlo (95.0%)",
+                "En total, 7 pacientes del grupo estándar recibieron un Impella CP, 3 por inestabilidad hemodinámica y 4 como estrategia de descarga durante la oxigenación por membrana extracorpórea."
+              ]
+            },
+            "limitacion": {
+              "frase": "DanGer-Shock fue abierto, lo que según sus autores pudo influir en las decisiones terapéuticas; lo financiaron la Fundación Danesa del Corazón y Abiomed, fabricante del dispositivo, y según su resumen sus criterios estrictos limitan la validez externa.",
+              "cita": [
+                "el diseño abierto, sin cegamiento, que, según los autores, pudo influir en las decisiones terapéuticas",
+                "Lo financiaron la Fundación Danesa del Corazón y Abiomed; según el protocolo, Abiomed se sumó en 2018 con una subvención no restringida para ampliar el estudio a Alemania. Aquí hay un matiz importante: Abiomed fabrica el dispositivo Impella CP, la bomba de flujo microaxial evaluada, de modo que el financiador comercial es también el fabricante del producto estudiado",
+                "la validez externa está limitada por los criterios estrictos de inclusión"
+              ]
+            },
+            "no_informa": {
+              "sin_dato": "cuántos pacientes de cada grupo escalaron a otro soporte circulatorio mecánico",
+              "huella": "abcf670170af80de"
+            }
+          },
+          "revision": {
+            "fecha": "2026-11-29",
+            "cotejo": "VERDE",
+            "fiscal": "VERDE",
+            "omisiones": "VERDE",
+            "nota": "Veredictos de la ronda 2 (revisores nuevos), sobre el texto final."
+          }
+        },
+        {
+          "id": 184,
+          "diseno": {
+            "intervencion": {
+              "frase": "IABP-SHOCK II añadió a la revascularización temprana y al tratamiento médico la contrapulsación con balón intraaórtico, insertado antes o inmediatamente después de la intervención coronaria percutánea y mantenido hasta la estabilización hemodinámica sostenida.",
+              "cita": [
+                "La intervención fue la contrapulsación con balón intraaórtico, añadida a la revascularización temprana y al mejor tratamiento médico disponible.",
+                "Se insertaba antes o inmediatamente después de la ICP, a criterio del investigador",
+                "El soporte se mantenía hasta la estabilización hemodinámica sostenida"
+              ]
+            },
+            "comparador": {
+              "frase": "IABP-SHOCK II comparó con no usar balón, con la misma revascularización temprana y el mismo tratamiento médico; en el grupo control, el cruce al balón solo se permitía si aparecía una complicación mecánica tras la aleatorización.",
+              "cita": "El comparador fue no usar balón, con la misma revascularización temprana y el mismo tratamiento médico. En el grupo control, el cruce al balón solo se permitía si aparecía una complicación mecánica tras la aleatorización, como la comunicación interventricular o la rotura del músculo papilar."
+            },
+            "poblacion": {
+              "frase": "IABP-SHOCK II incluyó pacientes con infarto agudo de miocardio, con o sin elevación del segmento ST, complicado con choque cardiogénico y en quienes se planeaba una revascularización temprana.",
+              "cita": "La población fueron pacientes con infarto agudo de miocardio, con o sin elevación del segmento ST, complicado con shock cardiogénico y en quienes se planeaba una revascularización temprana, por intervención coronaria percutánea (ICP) o cirugía de revascularización."
+            },
+            "desenlace": {
+              "frase": "IABP-SHOCK II midió como desenlace primario la mortalidad por cualquier causa a los 30 días.",
+              "cita": "El desenlace primario fue la mortalidad por cualquier causa a los 30 días."
+            },
+            "tamano": {
+              "frase": "IABP-SHOCK II aleatorizó 600 pacientes en 37 centros alemanes; se analizaron 300 pacientes con balón y 298 en el control, tras una pérdida de seguimiento y una retirada del consentimiento.",
+              "cita": [
+                "se evaluaron 790 pacientes con shock cardiogénico en 37 centros alemanes, y se aleatorizaron 600 (75.9%): 301 al grupo con balón y 299 al grupo control",
+                "Se analizaron 300 pacientes con balón y 298 en el control, tras una pérdida de seguimiento y una retirada del consentimiento."
+              ]
+            },
+            "pacientes": {
+              "frase": "IABP-SHOCK II excluyó la reanimación durante más de 30 minutos, la causa mecánica del choque y más de 12 horas en choque; el 42.2% del grupo con balón y el 47.8% del control habían requerido reanimación antes de la aleatorización.",
+              "cita": [
+                "Se excluyó a quienes habían recibido reanimación durante más de 30 minutos, no tenían actividad cardiaca intrínseca o estaban en coma con midriasis fija no inducida por fármacos; a quienes tenían una causa mecánica del shock, como la comunicación interventricular o la rotura de músculo papilar; a quienes llevaban más de 12 horas en shock al momento del cribado",
+                "el 42.2% del grupo con balón y el 47.8% del control habían requerido reanimación antes de la aleatorización"
+              ]
+            },
+            "separacion": {
+              "frase": "IABP-SHOCK II registró que, en el control, 30 pacientes (10.0%) recibieron el balón y 26 de esos cruces violaron el protocolo, que 13 (4.3%) del grupo con balón no lo recibieron y que hubo asistencia ventricular en 22 (7.4%) del control frente a 11 (3.7%).",
+              "cita": [
+                "En el control, 30 pacientes (10.0%) recibieron el balón, la mayoría en las primeras 24 horas, y 26 de esos cruces violaron el protocolo",
+                "En el grupo con balón, 13 pacientes (4.3%) no lo recibieron, sobre todo porque murieron antes de la inserción.",
+                "Hubo una tendencia a usar más asistencia ventricular en el control, 22 pacientes (7.4%) frente a 11 (3.7%) (p = 0.053)."
+              ]
+            },
+            "limitacion": {
+              "frase": "IABP-SHOCK II fue abierto y con cruces que, según su resumen, tienden a diluir cualquier efecto, aunque el análisis por protocolo no cambió la conclusión; según su resumen, no puede descartar por completo un beneficio no detectado.",
+              "cita": [
+                "La primera es el diseño abierto con cruces, un 10.0% del control recibió el balón, la mayoría fuera de protocolo, lo que acerca a los grupos y tiende a diluir cualquier efecto, aunque el análisis por protocolo no cambió la conclusión.",
+                "La segunda es el poder: la diferencia buscada, de 12 puntos, era ambiciosa, y ante un resultado negativo el estudio no puede descartar por completo un error de tipo II, es decir, un beneficio no detectado, que el IC 95% no descarta"
+              ]
+            }
+          },
+          "revision": {
+            "fecha": "2026-11-29",
+            "cotejo": "VERDE",
+            "fiscal": "VERDE",
+            "omisiones": "VERDE",
+            "nota": "Veredictos de la ronda 3 (revisores nuevos), sobre el texto final."
+          }
+        }
+      ],
+      "relacionados": [
+        {
+          "motivo": "Comparación entre dos dispositivos de soporte circulatorio mecánico",
+          "ids": [
+            202
+          ]
+        }
+      ]
     }
   ]
 }
