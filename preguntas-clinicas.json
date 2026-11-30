@@ -1521,6 +1521,45 @@
           "frase": "Evaluar si la tirzepatida subcutánea semanal reduce, frente a placebo, el índice de apnea-hipopnea a la semana 52 en adu"
         }
       }
+    },
+    {
+      "id": 382,
+      "fecha": "2026-11-30",
+      "huella": "e3224a085554f66e",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
+        }
+      }
     }
   ],
   "preguntas": [
@@ -1533,7 +1572,7 @@
       "condicion": "Lesión renal aguda",
       "area": "Medicina Crítica",
       "fecha_publicacion": "2026-11-15",
-      "fecha_revision": "2026-11-23",
+      "fecha_revision": "2026-11-30",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos en estado crítico con lesión renal aguda cuya comparación principal es el MOMENTO de inicio de la terapia de reemplazo renal (una estrategia de inicio más temprano frente a una de inicio más tardío o diferido). En esta pregunta la «intervención» es siempre la estrategia de inicio más temprano y el «comparador» la más tardía, sea cual sea la hipótesis del ensayo. No pertenecen al núcleo: los ensayos sobre la modalidad, la intensidad o la dosis de la terapia, la ultrafiltración, la anticoagulación del circuito o la retirada de la terapia; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados en adultos en estado crítico sobre CÓMO dar la terapia de reemplazo renal en la lesión renal aguda, en uno de estos aspectos y solo estos: modalidad, intensidad o dosis, ultrafiltración o balance de líquidos durante la terapia, anticoagulación del circuito o retirada de la terapia. No se añaden los de catéteres o accesos vasculares, los de configuración o conexión del circuito, los de diálisis crónica ni los de prevención de la lesión renal. Ante la duda, no se añade.",
       "ejes": [
@@ -1813,10 +1852,11 @@
               ]
             },
             "comparador": {
-              "frase": "STARRT-AKI, en su estrategia estándar, esperaba a las indicaciones convencionales o a que la lesión persistiera más de 72 horas.",
+              "frase": "STARRT-AKI, en su estrategia estándar, desalentaba el inicio de la terapia salvo que aparecieran indicaciones convencionales o persistiera la lesión renal aguda, aunque el clínico tratante conservaba la discreción de iniciarla.",
               "cita": [
-                "a iniciar la terapia de reemplazo renal dentro de las 12 horas de cumplir elegibilidad, o a diferirla hasta que aparecieran indicaciones convencionales o la lesión persistiera más de 72 horas.",
-                "una estrategia estándar que difiere el inicio hasta que aparezcan indicaciones convencionales o la lesión persista más de 72 horas"
+                "El comparador fue una estrategia estándar en la que se desalentaba el inicio de la terapia salvo que aparecieran indicaciones convencionales",
+                "persistencia de la lesión renal aguda",
+                "el clínico tratante conservaba la discreción de iniciar la terapia"
               ]
             },
             "poblacion": {
@@ -1841,8 +1881,10 @@
               ]
             },
             "separacion": {
-              "sin_dato": "cuánto tardó cada grupo en iniciar la terapia ni qué proporción del grupo de estrategia estándar llegó a recibirla",
-              "huella": "5ef11a8bd72d8ecb"
+              "frase": "STARRT-AKI registró el inicio de la terapia en 1418 de 1465 pacientes (96.8%) del grupo acelerado y en 903 de 1462 (61.8%) del grupo estándar.",
+              "cita": [
+                "Finalmente, la terapia se inició en 1418 de 1465 pacientes (96.8%) del grupo acelerado y en 903 de 1462 (61.8%) del grupo estándar."
+              ]
             },
             "limitacion": {
               "frase": "STARRT-AKI fue un ensayo abierto, que según su resumen pudo introducir sesgo de desempeño en la decisión de iniciar la terapia en el grupo estándar, y usó para la elegibilidad un criterio de incertidumbre clínica que su resumen califica de subjetivo.",
@@ -1852,7 +1894,7 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-23",
+            "fecha": "2026-11-30",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"
