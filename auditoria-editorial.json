@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-11-29",
   "estandar": "noviembre de 2026",
   "archivo": {
     "total": 380,
-    "auditados": 349,
-    "sin_auditar": 31
+    "auditados": 357,
+    "sin_auditar": 23
   },
   "en_revision": [
     28,
@@ -51,22 +51,11 @@
     70,
     71,
     72,
-    145,
-    146,
     148,
-    155,
     158,
     374
   ],
   "sin_auditar": [
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
     50,
     51,
     52,
@@ -104,17 +93,22 @@
     39,
     40,
     41,
-    145,
-    146,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
     148,
-    155,
     158,
     374
   ],
   "errores_abiertos": {
-    "CRÍTICO": 14,
-    "MAYOR": 45,
-    "MENOR": 813
+    "CRÍTICO": 21,
+    "MAYOR": 62,
+    "MENOR": 851
   },
   "correcciones": [
     {
