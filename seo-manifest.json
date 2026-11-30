@@ -3458,8 +3458,8 @@
     "url": "https://resumenestrials.com/trials/step-1-semaglutida-semanal-adultos-sobrepeso-u-obesidad/",
     "title": "STEP 1: semaglutida semanal en adultos con sobrepeso u obesidad",
     "relacionados": [
-      121,
       270,
+      121,
       288
     ],
     "seo_title": "STEP 1 trial: semaglutida semanal en adultos con sobrepeso u obesidad | Resúmenes Trials",
@@ -5303,7 +5303,8 @@
     "title": "OBERON y TITANIA: tozorakimab para prevenir las exacerbaciones de la EPOC",
     "relacionados": [
       336,
-      338
+      338,
+      386
     ],
     "seo_title": "OBERON y TITANIA trial: tozorakimab para prevenir las exacerbaciones de la EPOC | Resúmenes Trials",
     "description": "OBERON y TITANIA: Menos exacerbaciones con tozorakimab en ambos ensayos ( razón de tasas 0.71 y 0.66 ; p=0.002 y p<0.001), sin beneficio significativo en la…",
@@ -10319,7 +10320,7 @@
     "relacionados": [
       298,
       51,
-      284
+      303
     ],
     "seo_title": "IMPACTS-BP trial: estrategias multifacéticas para el control de la hipertensión en pacientes de bajos ingresos | Resúmenes Trials",
     "description": "IMPACTS-BP: A los 18 meses, la presión sistólica bajó en promedio 15.5 mm Hg con la estrategia multifacética frente a 9.1 mm Hg con la atención habitual…",
@@ -10625,7 +10626,7 @@
     "relacionados": [
       165,
       338,
-      356
+      386
     ],
     "seo_title": "MATINEE trial: mepolizumab para prevenir las exacerbaciones de la EPOC con fenotipo eosinofílico | Resúmenes Trials",
     "description": "MATINEE: En pacientes con EPOC, exacerbaciones frecuentes y al menos 300 eosinófilos por microlitro que recibían triple terapia inhalada, la tasa anualizada…",
@@ -12114,6 +12115,36 @@
       "question": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos con diabetes tipo 2 y enfermedad renal crónica de alto riesgo.",
       "answer": "La semaglutida semanal redujo el compuesto de insuficiencia renal, descenso del filtrado glomerular de 50% o más o muerte renal o cardiovascular: 18.7% con semaglutida frente a 23.2% con placebo ( HR 0.76; IC 95% 0.66 a 0.88; P=0.0003 ).",
       "population": "Se incluyó a adultos con diabetes tipo 2, hemoglobina glucosilada (HbA1c) de 10% o menos y enfermedad renal crónica (ERC) de alto riesgo, definida por el filtrado glomerular estimado (FGe, con la ecuación CKD-EPI de 2009, de la Chronic Kidney Disease Epidemiology Collaboration) y el cociente albúmina/creatinina en orina (CACu, en mg/g): FGe de 50 a 75 ml/min/1.73 m2 con CACu mayor de 300 y menor de 5000, o FGe de 25 a menos de…"
+    },
+    "datePublished": "2026-11-30"
+  },
+  "386": {
+    "slug": "ucap-diagnostico-tratamiento-tempranos-epoc-asma",
+    "path": "/trials/ucap-diagnostico-tratamiento-tempranos-epoc-asma/",
+    "url": "https://resumenestrials.com/trials/ucap-diagnostico-tratamiento-tempranos-epoc-asma/",
+    "title": "UCAP: diagnóstico y tratamiento tempranos de la EPOC y el asma",
+    "relacionados": [
+      336,
+      165
+    ],
+    "seo_title": "UCAP trial: diagnóstico y tratamiento tempranos de la EPOC y el asma | Resúmenes Trials",
+    "description": "UCAP: El uso de atención sanitaria por enfermedad respiratoria iniciado por el participante fue de 0.53 eventos por persona-año con intervención frente a 1.12…",
+    "clusters": [
+      {
+        "name": "Neumología",
+        "path": "/medicina-interna/neumologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neumologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/ucap-diagnostico-tratamiento-tempranos-epoc-asma-16x9.jpg",
+      "https://resumenestrials.com/images/trials/ucap-diagnostico-tratamiento-tempranos-epoc-asma-4x3.jpg",
+      "https://resumenestrials.com/images/trials/ucap-diagnostico-tratamiento-tempranos-epoc-asma-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención habitual, reduce el uso de atención sanitaria por enfermedad respiratoria en adultos con asma o EPOC no diagnosticados hallados por búsqueda activa.",
+      "answer": "El uso de atención sanitaria por enfermedad respiratoria iniciado por el participante fue de 0.53 eventos por persona-año con intervención frente a 1.12 con atención habitual (razón de tasas de incidencia 0.48; IC 95% 0.36 a 0.63; P<0.001).",
+      "population": "La población fueron adultos de la comunidad, en Canadá, con síntomas respiratorios, en quienes una espirometría reveló asma o enfermedad pulmonar obstructiva crónica (EPOC) no diagnosticada. La raza o etnia por grupo no se reporta; solo que un 3% de los aleatorizados eran personas negras."
     },
     "datePublished": "2026-11-30"
   }
