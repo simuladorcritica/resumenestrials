@@ -7792,8 +7792,8 @@
     "url": "https://resumenestrials.com/trials/anh-ensayo-aleatorizado-hemodilucion-normovolemica-aguda-cirugia-cardiaca/",
     "title": "ANH: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca",
     "relacionados": [
-      211,
       159,
+      211,
       224
     ],
     "seo_title": "ANH trial: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca | Resúmenes Trials",
@@ -8889,7 +8889,8 @@
     "url": "https://resumenestrials.com/trials/maple-hcm-aficamten-metoprolol-monoterapia-miocardiopatia-hipertrofica-obstructiva/",
     "title": "MAPLE-HCM: aficamten o metoprolol en monoterapia para la miocardiopatía hipertrófica obstructiva",
     "relacionados": [
-      315
+      315,
+      387
     ],
     "seo_title": "MAPLE-HCM trial: aficamten o metoprolol en monoterapia para la miocardiopatía hipertrófica obstructiva | Resúmenes Trials",
     "description": "MAPLE-HCM: A las 24 semanas, la media del cambio del consumo pico de oxígeno fue de 1.1 ml por kilogramo por minuto con aficamten y de −1.2 con metoprolol…",
@@ -9744,7 +9745,7 @@
     "relacionados": [
       371,
       120,
-      352
+      124
     ],
     "seo_title": "PROGRESS trial: TAVR en pacientes con estenosis aórtica moderada con rasgos de riesgo | Resúmenes Trials",
     "description": "PROGRESS: La muerte por cualquier causa o el evento de insuficiencia cardiaca a 2 años ocurrió en el 16.7% con TAVR frente al 23.9% con vigilancia clínica…",
@@ -10001,9 +10002,9 @@
     "url": "https://resumenestrials.com/trials/acacia-hcm-aficamten-miocardiopatia-hipertrofica-no-obstructiva-sintomatica/",
     "title": "ACACIA-HCM: aficamten para la miocardiopatía hipertrófica no obstructiva sintomática",
     "relacionados": [
+      387,
       278,
-      369,
-      372
+      369
     ],
     "seo_title": "ACACIA-HCM trial: aficamten para la miocardiopatía hipertrófica no obstructiva sintomática | Resúmenes Trials",
     "description": "ACACIA-HCM: A las 36 semanas, el KCCQ-CSS mejoró 11.4 puntos con aficamten y 8.4 con placebo (diferencia 3.0 puntos ; IC 95% 0.5 a 5.5; P=0.02), y el consumo…",
@@ -12145,6 +12146,36 @@
       "question": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención habitual, reduce el uso de atención sanitaria por enfermedad respiratoria en adultos con asma o EPOC no diagnosticados hallados por búsqueda activa.",
       "answer": "El uso de atención sanitaria por enfermedad respiratoria iniciado por el participante fue de 0.53 eventos por persona-año con intervención frente a 1.12 con atención habitual (razón de tasas de incidencia 0.48; IC 95% 0.36 a 0.63; P<0.001).",
       "population": "La población fueron adultos de la comunidad, en Canadá, con síntomas respiratorios, en quienes una espirometría reveló asma o enfermedad pulmonar obstructiva crónica (EPOC) no diagnosticada. La raza o etnia por grupo no se reporta; solo que un 3% de los aleatorizados eran personas negras."
+    },
+    "datePublished": "2026-11-30"
+  },
+  "387": {
+    "slug": "sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica",
+    "path": "/trials/sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica/",
+    "url": "https://resumenestrials.com/trials/sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica/",
+    "title": "SEQUOIA-HCM: aficamten en la miocardiopatía hipertrófica obstructiva sintomática",
+    "relacionados": [
+      315,
+      278
+    ],
+    "seo_title": "SEQUOIA-HCM trial: aficamten en la miocardiopatía hipertrófica obstructiva sintomática | Resúmenes Trials",
+    "description": "SEQUOIA-HCM: A las 24 semanas, el consumo pico de oxígeno cambió en media 1.8 ml/kg/min con aficamten y 0.0 con placebo (diferencia de medias de mínimos…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica-16x9.jpg",
+      "https://resumenestrials.com/images/trials/sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica-4x3.jpg",
+      "https://resumenestrials.com/images/trials/sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si el aficamten, frente a placebo, mejora el consumo pico de oxígeno a las 24 semanas en adultos con miocardiopatía hipertrófica obstructiva sintomática.",
+      "answer": "A las 24 semanas, el consumo pico de oxígeno cambió en media 1.8 ml/kg/min con aficamten y 0.0 con placebo (diferencia de medias de mínimos cuadrados 1.7 ml/kg/min ; IC 95% 1.0 a 2.4; P<0.001).",
+      "population": "La población fueron adultos de 18 a 85 años con miocardiopatía hipertrófica obstructiva sintomática: grosor de la pared del ventrículo izquierdo de al menos 15 mm sin otra causa, fracción de eyección del ventrículo izquierdo (FEVI) de al menos el 60%, gradiente del tracto de salida del ventrículo izquierdo de al menos 30 mm Hg en reposo y 50 mm Hg tras la maniobra de Valsalva, clase funcional II o III de la New York Heart…"
     },
     "datePublished": "2026-11-30"
   }
