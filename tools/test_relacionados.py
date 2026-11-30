@@ -32,13 +32,19 @@ GRUPOS = {
     "SGLT2 en enfermedad renal": [96, 100, 74],
     "SGLT2 en insuficiencia cardiaca": [101, 59, 73],
 }
+# También cuenta como acierto un ensayo que comparte con el resumen el núcleo de una pregunta clínica: esa pertenencia
+# la validó el equipo editorial al añadirlo (decisión del editor, 2026-11-30). Sin esto, un resumen nuevo de la misma
+# pregunta que fuera más afín que uno del grupo fijo bajaba la cifra y frenaba su propia publicación: le pasó a
+# PITSTOP-Fluids con ARISE FLUIDS (PR #400). El mínimo NO cambia: sigue en 0.75.
+nucleos = [{int(n["id"]) for n in q.get("nucleo", [])} for q in json.loads((ROOT / "preguntas-clinicas.json").read_text(encoding="utf-8"))["preguntas"]]
 aciertos = posibles = 0
 for nombre, ids in GRUPOS.items():
     for i in ids:
         cupo = min(rel.RELATED_MAX, len(ids) - 1)
-        aciertos += len(set(libres[str(i)][:cupo]) & set(ids))
+        afines = set(ids).union(*(n for n in nucleos if i in n))
+        aciertos += len(set(libres[str(i)][:cupo]) & afines)
         posibles += cupo
-assert aciertos / posibles >= 0.75, f"solo {aciertos} de {posibles} relacionados pertenecen al grupo validado"
+assert aciertos / posibles >= 0.75, f"solo {aciertos} de {posibles} relacionados pertenecen al grupo validado o al núcleo de su pregunta clínica"
 assert libres["2"][0] == 69 and set(libres["53"]) == {54, 55, 253} and libres["96"][0] == 100 and libres["118"][0] == 119, "ejemplos conocidos"
 
 # 3. No repite lo que la página ya enlaza: a un ensayo del núcleo de una pregunta no se le proponen los del mismo núcleo.
