@@ -1755,6 +1755,45 @@
           "frase": "Evaluar si el aficamten, frente a placebo, mejora el consumo pico de oxígeno a las 24 semanas en adultos con"
         }
       }
+    },
+    {
+      "id": 388,
+      "fecha": "2026-11-30",
+      "huella": "5e7f916c9a8d4178",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la trombectomía endovascular al tratamiento médico reduce la discapacidad a los 90 días,"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la trombectomía endovascular al tratamiento médico reduce la discapacidad a los 90 días,"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la trombectomía endovascular al tratamiento médico reduce la discapacidad a los 90 días,"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la trombectomía endovascular al tratamiento médico reduce la discapacidad a los 90 días,"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la trombectomía endovascular al tratamiento médico reduce la discapacidad a los 90 días,"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la trombectomía endovascular al tratamiento médico reduce la discapacidad a los 90 días,"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la trombectomía endovascular al tratamiento médico reduce la discapacidad a los 90 días,"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "aleatorización en las 6.5 horas desde la última vez que se les vio bien"
+        }
+      }
     }
   ],
   "preguntas": [
