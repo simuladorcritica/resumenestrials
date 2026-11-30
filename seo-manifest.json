@@ -6768,9 +6768,9 @@
     "url": "https://resumenestrials.com/trials/asset-it-infusion-temprana-tirofiban-despues-trombolisis-intravenosa-ictus/",
     "title": "ASSET-IT: infusión temprana de tirofibán después de la trombólisis intravenosa en el ictus",
     "relacionados": [
+      382,
       265,
-      293,
-      345
+      293
     ],
     "seo_title": "ASSET-IT trial: infusión temprana de tirofibán después de la trombólisis intravenosa en el ictus | Resúmenes Trials",
     "description": "ASSET-IT: El resultado funcional excelente a los 90 días (Rankin modificado de 0 o 1) fue del 65.9% con tirofibán frente al 54.9% con placebo (razón de riesgo…",
@@ -8466,8 +8466,8 @@
     "title": "MOST: argatrobán o eptifibatida intravenosos adyuvantes en el ictus isquémico",
     "relacionados": [
       216,
-      345,
-      293
+      382,
+      345
     ],
     "seo_title": "MOST trial: argatrobán o eptifibatida intravenosos adyuvantes en el ictus isquémico | Resúmenes Trials",
     "description": "MOST: Ningún fármaco alcanzó el umbral de eficacia de 0.985: la probabilidad posterior de superioridad frente a placebo fue de 0.002 con argatrobán…",
@@ -9742,7 +9742,7 @@
     "relacionados": [
       371,
       120,
-      124
+      352
     ],
     "seo_title": "PROGRESS trial: TAVR en pacientes con estenosis aórtica moderada con rasgos de riesgo | Resúmenes Trials",
     "description": "PROGRESS: La muerte por cualquier causa o el evento de insuficiencia cardiaca a 2 años ocurrió en el 16.7% con TAVR frente al 23.9% con vigilancia clínica…",
@@ -10881,9 +10881,9 @@
     "url": "https://resumenestrials.com/trials/expects-alteplasa-ictus-isquemico-circulacion-posterior-4-5-24-horas/",
     "title": "EXPECTS: alteplasa para el ictus isquémico de la circulación posterior entre las 4.5 y las 24 horas",
     "relacionados": [
+      382,
       293,
-      216,
-      19
+      216
     ],
     "seo_title": "EXPECTS trial: alteplasa para el ictus isquémico de la circulación posterior entre las 4.5 y las 24 horas | Resúmenes Trials",
     "description": "EXPECTS: La independencia funcional a 90 días (Rankin de 0 a 2) se logró en el 89.6% con alteplasa frente al 72.6% con tratamiento estándar (riesgo relativo…",
@@ -11348,7 +11348,7 @@
     "relacionados": [
       359,
       19,
-      236
+      382
     ],
     "seo_title": "ESCAPE-MeVO trial: tratamiento endovascular del ictus debido a oclusión de un vaso mediano | Resúmenes Trials",
     "description": "ESCAPE-MeVO: El resultado funcional excelente (Rankin 0 o 1) a 90 días fue del 41.6% con trombectomía frente al 43.1% con atención habitual (razón de tasas…",
@@ -11986,5 +11986,36 @@
       "population": "Se incluyó a adultos con apnea obstructiva del sueño moderada a grave, con un índice de apnea-hipopnea (IAH) de 15 o más en la polisomnografía del ensayo, y obesidad, con un índice de masa corporal (IMC) de 30 o más (27 o más en Japón), sin diabetes. En los ensayos 1 y 2 eran blancos el 65.8% y el 73.1%, asiáticos el 20.1% y el 14.1%, negros el 5.6% y el 4.7%, e hispanos o latinos el 41.9% y el 32.3%. De los nueve países…"
     },
     "datePublished": "2026-11-27"
+  },
+  "382": {
+    "slug": "raise-reteplasa-alteplasa-ictus-isquemico-agudo",
+    "path": "/trials/raise-reteplasa-alteplasa-ictus-isquemico-agudo/",
+    "url": "https://resumenestrials.com/trials/raise-reteplasa-alteplasa-ictus-isquemico-agudo/",
+    "title": "RAISE: reteplasa frente a alteplasa en el ictus isquémico agudo",
+    "relacionados": [
+      216,
+      345,
+      360
+    ],
+    "seo_title": "RAISE trial: reteplasa frente a alteplasa en el ictus isquémico agudo | Resúmenes Trials",
+    "description": "RAISE: El Rankin modificado de 0 o 1 a los 90 días se alcanzó en el 79.5% con reteplasa frente al 70.4% con alteplasa (RR 1.13; IC 95% 1.05 a 1.21; P<0.001…",
+    "clusters": [
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/raise-reteplasa-alteplasa-ictus-isquemico-agudo-16x9.jpg",
+      "https://resumenestrials.com/images/trials/raise-reteplasa-alteplasa-ictus-isquemico-agudo-4x3.jpg",
+      "https://resumenestrials.com/images/trials/raise-reteplasa-alteplasa-ictus-isquemico-agudo-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado funcional excelente a los 90 días en el ictus isquémico agudo tratado en las primeras 4.5 horas.",
+      "answer": "El Rankin modificado de 0 o 1 a los 90 días se alcanzó en el 79.5% con reteplasa frente al 70.4% con alteplasa (RR 1.13; IC 95% 1.05 a 1.21; P<0.001 para no inferioridad y P=0.002 para superioridad) ; la hemorragia intracraneal sintomática fue del 2.4% con reteplasa frente al 2.0% con alteplasa, sin diferencia significativa (RR…",
+      "population": "La población fueron adultos de 18 a 80 años con un ictus isquémico agudo discapacitante, con 4 a 25 puntos en la escala de ictus de los Institutos Nacionales de Salud (NIHSS), que va de 0 a 42 y aumenta con la gravedad, tratables con trombólisis intravenosa en las 4.5 horas siguientes a la última vez que se les vio bien y con una puntuación previa de 1 o menos en la escala de Rankin modificada, que va de 0 (sin síntomas) a 6…"
+    },
+    "datePublished": "2026-11-30"
   }
 }
