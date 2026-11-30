@@ -4342,6 +4342,338 @@
           ]
         }
       ]
+    },
+    {
+      "slug": "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca",
+      "pregunta": "¿Inhibidores del cotransportador de sodio-glucosa en la insuficiencia cardiaca?",
+      "nombre": "Inhibidores del cotransportador de sodio-glucosa en la insuficiencia cardiaca",
+      "revisado_hasta": 389,
+      "descripcion": "Los ensayos clínicos {ensayos} sobre un inhibidor del cotransportador de sodio-glucosa (dapagliflozina o empagliflozina) frente a placebo en adultos con insuficiencia cardiaca y fracción de eyección reducida, levemente reducida o preservada, con o sin diabetes: qué preguntó cada uno, su hallazgo principal y sus diferencias de diseño.",
+      "condicion": "Insuficiencia cardiaca",
+      "area": "Medicina Interna",
+      "fecha_publicacion": "2026-11-30",
+      "fecha_revision": "2026-11-30",
+      "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos con insuficiencia cardiaca, con fracción de eyección reducida, levemente reducida o preservada y con diabetes o sin ella, cuya comparación principal es un inhibidor del cotransportador de sodio-glucosa tipo 2 (inhibidor de SGLT2: dapagliflozina, empagliflozina u otro fármaco que su resumen presente como de esa clase) frente a placebo, y cuyo desenlace primario es un compuesto clínico de muerte cardiovascular y de hospitalización por insuficiencia cardiaca o empeoramiento de la insuficiencia cardiaca (hospitalización o visita urgente por insuficiencia cardiaca). «Con insuficiencia cardiaca» quiere decir que la población del ensayo se define por ella: el resumen la presenta como de pacientes con insuficiencia cardiaca y los criterios de inclusión exigen insuficiencia cardiaca en clase funcional II a IV de la New York Heart Association, una fracción de eyección del ventrículo izquierdo por debajo o por encima de un límite y un péptido natriurético elevado. En esta pregunta la «intervención» es siempre el inhibidor de SGLT2 y el «comparador» el placebo, añadidos al tratamiento habitual de la insuficiencia cardiaca. No pertenecen al núcleo: los ensayos cuya población se define por un infarto agudo de miocardio, aunque exijan riesgo de insuficiencia cardiaca; los de pacientes sometidos a un implante transcatéter de válvula aórtica u otra intervención valvular, aunque exijan insuficiencia cardiaca previa; los de diabetes tipo 2 con riesgo cardiovascular alto o enfermedad cardiovascular y los de enfermedad renal crónica, aunque informen la hospitalización por insuficiencia cardiaca o admitan a pacientes con insuficiencia cardiaca; los que comparan un inhibidor de SGLT2 con el tratamiento estándar sin placebo o con otro fármaco activo; los de otros fármacos en la insuficiencia cardiaca (sacubitrilo-valsartán, finerenona, tirzepatida, digitoxina), solos o combinados con un inhibidor de SGLT2; los que tienen como desenlace primario una medida de síntomas, de capacidad de ejercicio, de laboratorio o de imagen y no un compuesto clínico; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
+      "criterio_relacionados": "Solo ensayos clínicos aleatorizados que comparan un inhibidor de SGLT2 con placebo, o con el tratamiento estándar sin placebo, en adultos cuya población no se define por la insuficiencia cardiaca como la define el criterio del núcleo, pero cuyo desenlace primario es un compuesto clínico que incluye la hospitalización por insuficiencia cardiaca o el empeoramiento de la insuficiencia cardiaca, y solo estos: los de pacientes hospitalizados por un infarto agudo de miocardio con riesgo de insuficiencia cardiaca, y los de pacientes con estenosis aórtica e insuficiencia cardiaca previa sometidos a un implante transcatéter de válvula aórtica. No se añaden los ensayos en la diabetes tipo 2 con riesgo cardiovascular alto o enfermedad cardiovascular, los de enfermedad renal crónica, los de otros fármacos en la insuficiencia cardiaca (sacubitrilo-valsartán, finerenona, tirzepatida, digitoxina), solos o combinados con un inhibidor de SGLT2, ni los análisis secundarios, los seguimientos o los metaanálisis. Ante la duda, no se añade.",
+      "creacion": {
+        "fecha": "2026-11-30",
+        "marco": "VERDE",
+        "barrido": "coincide",
+        "nota": "Dos rondas de revisión independiente, sin ningún ROJO ni GRAVE. Tras la primera se aplicó una sugerencia con texto exacto en el tamaño de EMPEROR-Preserved; los demás ensayos no cambiaron. Texto final con el VERDE de tres revisores por ensayo y del revisor de la pregunta, reanudado."
+      },
+      "ejes": [
+        {
+          "clave": "intervencion",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "El fármaco no es el mismo en estos ensayos.",
+          "guia": "El fármaco con el nombre, la dosis y la vía que da el resumen, y contra qué se comparó, con lo que el resumen diga del tratamiento al que se añadían: «SIGLA comparó <fármaco> oral, N mg una vez al día, frente a placebo[, añadidos a …].» Ese tratamiento se nombra con las palabras del resumen («terapia», «tratamiento habitual», «tratamiento estándar»), sin el calificativo «recomendada», que la página no usa. Lo que establecía el protocolo, nunca lo que ocurrió en la práctica. Una oración breve."
+        },
+        {
+          "clave": "poblacion",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "La fracción de eyección exigida no es la misma en todos.",
+          "guia": "Criterios de inclusión tal como los da el resumen en su pregunta de investigación o en sus criterios de inclusión (no las características de la muestra reclutada): la clase funcional, el límite de la fracción de eyección con su cifra, lo que se exigía del péptido natriurético y, si el resumen los da ahí, la edad mínima, otros requisitos (cardiopatía estructural, tratamiento de base), si se admitía a pacientes con o sin diabetes y si podían estar hospitalizados, con las palabras del resumen: «SIGLA incluyó adultos con insuficiencia cardiaca en clase funcional …, fracción de eyección … y …». Una oración breve."
+        },
+        {
+          "clave": "desenlace",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "El componente de insuficiencia cardiaca del desenlace primario no se define igual en todos.",
+          "guia": "El desenlace primario, con la palabra del resumen («primario»), y sus componentes; el componente de insuficiencia cardiaca se describe por los eventos que lo definen en el resumen (hospitalización, o hospitalización o visita urgente, con el requisito que el resumen dé), no por su rótulo; sin resultado: «SIGLA midió como desenlace primario un compuesto de …». Una oración breve."
+        },
+        {
+          "clave": "tamano",
+          "tipo": "diseno",
+          "lugar": "juntos",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "",
+          "guia": "Pacientes aleatorizados, con el mismo verbo que la cita, y, si el resumen los da, el número de centros y de países, con sus mismas palabras: «SIGLA aleatorizó N pacientes en M centros de P países.» Si el resumen dice que el reclutamiento planeado se amplió durante el ensayo, se dice, con sus cifras y con las condiciones que da el resumen, copiadas con sus palabras. Nunca su consecuencia ni su interpretación. Una oración breve."
+        },
+        {
+          "clave": "pacientes",
+          "tipo": "contexto",
+          "lugar": "ficha",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "Para interpretarlo.",
+          "guia": "A quién se incluyó de verdad, en lo decisivo: la edad media y la fracción de eyección media de la muestra reclutada y qué proporción tenía diabetes, con sus cifras, y lo que el resumen destaque de la clase funcional, del tratamiento de base o de a quién se incluyó de forma deliberada. «SIGLA incluyó pacientes con …». No se enumeran todas las características basales. Sin resultados de subgrupo, con una sola excepción: si el resumen destaca una señal de seguridad (posible daño) en un subgrupo, se nombra al final, con su proporción si el resumen la da, la intervención con la que se observó y la cautela que el resumen le pone, atribuida y sin las cifras de cada grupo. Un subgrupo de eficacia no se nombra, aunque su interacción sea significativa."
+        },
+        {
+          "clave": "separacion",
+          "tipo": "contexto",
+          "lugar": "ficha",
+          "obligatorio": true,
+          "max": 260,
+          "rotulo": "Cómo se aplicó la comparación",
+          "entrada": "Para interpretarlo.",
+          "guia": "Cómo se aplicó la comparación en la práctica, en lo esencial: cuánto duró el seguimiento y cuántos pacientes dejaron de tomar el tratamiento asignado por razones distintas a la muerte, con las cifras del resumen. Una oración con las cifras clave, tal como las da la cita. Si el resumen no da cuántos dejaron el tratamiento asignado, se anota en `no_informa`."
+        },
+        {
+          "clave": "limitacion",
+          "tipo": "contexto",
+          "lugar": "ficha",
+          "obligatorio": true,
+          "max": 260,
+          "entrada": "Para interpretarlo.",
+          "guia": "La limitación o las dos limitaciones principales que señala la evaluación crítica del resumen (un desenlace primario impulsado por las hospitalizaciones, una secuencia jerárquica de pruebas que se detuvo, la discontinuación del tratamiento, a quién no se generalizan los hallazgos), en una oración y atribuyendo lo que sea valoración («según su resumen», «según sus autores»). Si el resumen acota a quién se aplica el resultado con una lista de condiciones, se nombran todas o ninguna. La cita son las oraciones del resumen que las enuncian."
+        },
+        {
+          "clave": "no_informa",
+          "tipo": "ausencia",
+          "lugar": "ficha",
+          "obligatorio": false,
+          "max": 500,
+          "entrada": "Para interpretarlo.",
+          "guia": "Solo si falta el dato central de la separación (cuántos pacientes dejaron de tomar el tratamiento asignado) o de otro eje: lo que el resumen no informa, como {\"sin_dato\": \"…\"}, que completa «El resumen de SIGLA no informa …». Si no hace falta, no se escribe."
+        }
+      ],
+      "nucleo": [
+        {
+          "id": 101,
+          "diseno": {
+            "intervencion": {
+              "frase": "DAPA-HF comparó dapagliflozina por vía oral, 10 mg una vez al día, frente a placebo equivalente, sumados a la misma terapia para la insuficiencia cardiaca.",
+              "cita": [
+                "Dapagliflozina, un inhibidor del cotransportador de sodio-glucosa tipo 2, administrada por vía oral a dosis de 10 mg una vez al día, sumada a la terapia recomendada.",
+                "Placebo equivalente, sumado a la misma terapia recomendada para la insuficiencia cardiaca."
+              ]
+            },
+            "poblacion": {
+              "frase": "DAPA-HF incluyó adultos con insuficiencia cardiaca en clase funcional II, III o IV, fracción de eyección del 40% o menos y un nivel elevado de péptido natriurético N-terminal pro-BNP, tratados con terapia estándar, con o sin diabetes tipo 2.",
+              "cita": [
+                "Adultos de al menos 18 años con insuficiencia cardiaca en clase funcional II, III o IV de la New York Heart Association, fracción de eyección del 40% o menos, y un nivel elevado de péptido natriurético N-terminal pro-BNP, tratados con terapia estándar recomendada",
+                "y péptido natriurético elevado, tratados con terapia estándar.",
+                "en pacientes con insuficiencia cardiaca y fracción de eyección reducida, con o sin diabetes tipo 2."
+              ]
+            },
+            "desenlace": {
+              "frase": "DAPA-HF midió como desenlace primario un compuesto de hospitalización o visita urgente por insuficiencia cardiaca que requiriera tratamiento intravenoso, o muerte de causa cardiovascular, en un análisis de tiempo hasta el evento.",
+              "cita": "El desenlace primario fue un compuesto de empeoramiento de la insuficiencia cardiaca (hospitalización o visita urgente que requiriera tratamiento intravenoso) o muerte de causa cardiovascular, en un análisis de tiempo hasta el evento."
+            },
+            "tamano": {
+              "frase": "DAPA-HF aleatorizó 4744 pacientes en 410 centros de 20 países.",
+              "cita": "Se aleatorizaron 4744 pacientes en 410 centros de 20 países"
+            },
+            "pacientes": {
+              "frase": "DAPA-HF incluyó pacientes con una edad media de 66.2 y 66.5 años, una fracción de eyección media de 31.2% y 30.9% y un 67.7% y un 67.4% en clase funcional II en los dos grupos; el 41.8% tenía diagnóstico de diabetes tipo 2.",
+              "cita": [
+                "la edad media fue de 66.2 y 66.5 años, el 23.8% y el 23.0% eran mujeres, y la fracción de eyección media fue de 31.2% y 30.9%. El 67.7% y el 67.4% estaba en clase funcional II",
+                "El 41.8% tenía diagnóstico de diabetes tipo 2"
+              ]
+            },
+            "separacion": {
+              "frase": "DAPA-HF siguió a los pacientes una mediana de 18.2 meses (rango, 0 a 27.8), con el cegamiento doble mantenido durante todo el ensayo.",
+              "cita": [
+                "El seguimiento tuvo una mediana de 18.2 meses (rango, 0 a 27.8).",
+                "El cegamiento doble, mantenido durante todo el ensayo"
+              ]
+            },
+            "limitacion": {
+              "frase": "DAPA-HF detuvo su secuencia jerárquica de pruebas en el compuesto de función renal, lo que según su resumen deja la muerte por cualquier causa sin prueba de significancia formal; sus autores reconocen como limitación el bajo uso basal de sacubitrilo-valsartán.",
+              "cita": [
+                "La primera es que la secuencia jerárquica de pruebas se detuvo en el compuesto de función renal, dejando la muerte por cualquier causa formalmente sin confirmar pese a su intervalo de confianza favorable",
+                "este desenlace no cuenta con una prueba de significancia formal dentro del procedimiento jerárquico preespecificado",
+                "La segunda es el bajo uso basal de sacubitrilo-valsartán (alrededor del 10%), que los propios autores reconocen como una limitación"
+              ]
+            },
+            "no_informa": {
+              "sin_dato": "cuántos pacientes dejaron de tomar el tratamiento asignado ni el cumplimiento del tratamiento durante el seguimiento",
+              "huella": "1e40ec5e2d06df3e"
+            }
+          },
+          "revision": {
+            "fecha": "2026-11-30",
+            "cotejo": "VERDE",
+            "fiscal": "VERDE",
+            "omisiones": "VERDE"
+          }
+        },
+        {
+          "id": 59,
+          "diseno": {
+            "intervencion": {
+              "frase": "EMPEROR-Reduced comparó empagliflozina oral, 10 mg una vez al día, añadida al tratamiento habitual para insuficiencia cardiaca, frente a placebo con el mismo esquema posológico, sumado también al tratamiento estándar.",
+              "cita": [
+                "La intervención fue empagliflozina oral, 10 mg una vez al día, añadida al tratamiento habitual para insuficiencia cardíaca",
+                "El comparador fue placebo con el mismo esquema posológico, sumado también al tratamiento estándar."
+              ]
+            },
+            "poblacion": {
+              "frase": "EMPEROR-Reduced incluyó adultos con insuficiencia cardiaca crónica en clase funcional II a IV, fracción de eyección de 40% o menos y niveles elevados de NT-proBNP escalonados según esa fracción y la presencia de fibrilación auricular, con o sin diabetes.",
+              "cita": [
+                "Los criterios de inclusión exigían edad de 18 años o más, insuficiencia cardíaca crónica de al menos tres meses de evolución en clase funcional II a IV, fracción de eyección de 40% o menos confirmada por imagen, niveles elevados de NT-proBNP escalonados según la fracción de eyección y la presencia de fibrilación auricular",
+                "fracción de eyección del ventrículo izquierdo del 40% o menos, con o sin diabetes"
+              ]
+            },
+            "desenlace": {
+              "frase": "EMPEROR-Reduced midió como desenlace primario el compuesto de muerte de causa cardiovascular u hospitalización por insuficiencia cardiaca, analizado como tiempo hasta el primer evento.",
+              "cita": "El desenlace primario fue el compuesto de muerte de causa cardiovascular u hospitalización por insuficiencia cardíaca, analizado como tiempo hasta el primer evento adjudicado de forma centralizada y ciega por un comité clínico."
+            },
+            "tamano": {
+              "frase": "EMPEROR-Reduced aleatorizó 3730 pacientes en 520 centros de 20 países; la inscripción planificada de 2850 pacientes se amplió a 3600 sin conocer los datos no cegados.",
+              "cita": [
+                "Se aleatorizaron 3730 pacientes, 1863 a empagliflozina y 1867 a placebo.",
+                "El estudio se realizó en 520 centros de 20 países",
+                "La inscripción planificada de 2850 pacientes se amplió a 3600 sin conocer los datos no cegados, y finalmente se aleatorizaron 3730"
+              ]
+            },
+            "pacientes": {
+              "frase": "EMPEROR-Reduced incluyó pacientes con una edad media que rondaba los 67 años y una fracción de eyección media del 27%, casi tres cuartas partes con 30% o menos; cerca de la mitad tenía diabetes y alrededor del 95% ya recibía betabloqueantes.",
+              "cita": [
+                "la edad media rondaba los 67 años y la fracción de eyección media era del 27%, con casi tres cuartas partes de los pacientes con una fracción de eyección de 30% o menos",
+                "Cerca de la mitad de los pacientes tenía diabetes",
+                "Alrededor del 95% de los pacientes en ambos grupos ya recibía betabloqueantes"
+              ]
+            },
+            "separacion": {
+              "frase": "EMPEROR-Reduced siguió a los pacientes una mediana de 16 meses durante el tratamiento doble ciego; suspendieron de forma prematura el fármaco, por razones distintas a la muerte, 303 pacientes con empagliflozina y 335 con placebo.",
+              "cita": [
+                "El seguimiento tuvo una duración mediana de 16 meses durante el tratamiento doble ciego",
+                "la suspensión prematura del fármaco en 303 pacientes con empagliflozina y 335 con placebo por razones distintas a la muerte"
+              ]
+            },
+            "limitacion": {
+              "frase": "EMPEROR-Reduced presenta, según su resumen, un resultado combinado primario impulsado mayoritariamente por las hospitalizaciones, un componente potencialmente más influido por decisiones clínicas subjetivas que la muerte cardiovascular.",
+              "cita": "que el resultado combinado primario estuvo impulsado mayoritariamente por las hospitalizaciones, un componente potencialmente más influido por decisiones clínicas subjetivas que la muerte cardiovascular"
+            }
+          },
+          "revision": {
+            "fecha": "2026-11-30",
+            "cotejo": "VERDE",
+            "fiscal": "VERDE",
+            "omisiones": "VERDE"
+          }
+        },
+        {
+          "id": 73,
+          "diseno": {
+            "intervencion": {
+              "frase": "EMPEROR-Preserved comparó empagliflozina, 10 mg por vía oral una vez al día, frente a placebo, añadidos al tratamiento habitual de la insuficiencia cardiaca, que podía iniciarse o modificarse a criterio del médico tratante tras la aleatorización.",
+              "cita": [
+                "Empagliflozina, 10 mg por vía oral una vez al día, añadida al tratamiento habitual de la insuficiencia cardiaca.",
+                "Placebo añadido al tratamiento habitual, que podía iniciarse o modificarse a criterio del médico tratante tras la aleatorización."
+              ]
+            },
+            "poblacion": {
+              "frase": "EMPEROR-Preserved incluyó adultos con insuficiencia cardiaca crónica en clase funcional II a IV, fracción de eyección del ventrículo izquierdo mayor del 40% y NT-proBNP mayor de 300 pg/ml, o mayor de 900 pg/ml si tenían fibrilación auricular basal.",
+              "cita": "Adultos de 18 años o más con insuficiencia cardiaca crónica en clase funcional II a IV de la New York Heart Association y una fracción de eyección del ventrículo izquierdo mayor del 40%, con un nivel de NT-proBNP mayor de 300 pg/ml (o mayor de 900 pg/ml si tenían fibrilación auricular basal)."
+            },
+            "desenlace": {
+              "frase": "EMPEROR-Preserved midió como desenlace primario el compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca, analizado como tiempo al primer evento.",
+              "cita": "El desenlace primario fue el compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca, analizado como tiempo al primer evento."
+            },
+            "tamano": {
+              "frase": "EMPEROR-Preserved aleatorizó 5988 pacientes en 622 centros de 23 países; el reclutamiento planeado de 4126 pacientes se amplió a al menos 5750, sin conocer los datos no cegados, opción prevista si la acumulación de eventos era más lenta de lo esperado.",
+              "cita": [
+                "Se aleatorizaron 5988 pacientes de 11 583 evaluados: 2997 a empagliflozina y 2991 a placebo, en 622 centros de 23 países.",
+                "Se planeó un reclutamiento de 4126 pacientes, con la opción de ampliar hasta 6000 si la acumulación de eventos era más lenta de lo esperado; así ocurrió, y la aleatorización se amplió a al menos 5750 pacientes sin conocer los datos no cegados, hasta alcanzar los 5988 finalmente incluidos."
+              ]
+            },
+            "pacientes": {
+              "frase": "EMPEROR-Preserved incluyó pacientes con una edad media que rondó los 72 años y una fracción de eyección media del 54%, dos tercios con una fracción de 50% o más; casi la mitad (49%) tenía diabetes y aproximadamente 51% fibrilación auricular.",
+              "cita": [
+                "La edad media rondó los 72 años",
+                "Casi la mitad de los pacientes (49%) tenía diabetes",
+                "La fracción de eyección media fue del 54%, y dos tercios de los pacientes tenían una fracción de 50% o más. Cerca de la mitad tenía un eGFR menor de 60 ml/min/1.73 m2, y aproximadamente 51% tenía fibrilación auricular."
+              ]
+            },
+            "separacion": {
+              "frase": "EMPEROR-Preserved siguió a los pacientes una mediana de 26.2 meses; el 23% de los pacientes en ambos grupos discontinuó el tratamiento por razones distintas a la muerte.",
+              "cita": [
+                "El seguimiento tuvo una mediana de 26.2 meses",
+                "El 23% de los pacientes en ambos grupos discontinuó el tratamiento por razones distintas a la muerte"
+              ]
+            },
+            "limitacion": {
+              "frase": "EMPEROR-Preserved, según su resumen, concentró el beneficio en las hospitalizaciones, un desenlace que puede verse influido por decisiones clínicas, y su alta tasa de discontinuación del tratamiento (23% en ambos grupos) pudo diluir el efecto real del fármaco.",
+              "cita": [
+                "La primera es que el beneficio se concentró en las hospitalizaciones, un desenlace que puede verse influido por decisiones clínicas, mientras que la mortalidad cardiovascular y total no mejoró, lo que limita el alcance del beneficio demostrado.",
+                "La segunda es la alta tasa de discontinuación del tratamiento (23% en ambos grupos), que pudo diluir el efecto real del fármaco."
+              ]
+            }
+          },
+          "revision": {
+            "fecha": "2026-11-30",
+            "cotejo": "VERDE",
+            "fiscal": "VERDE",
+            "omisiones": "VERDE"
+          }
+        },
+        {
+          "id": 62,
+          "diseno": {
+            "intervencion": {
+              "frase": "DELIVER comparó dapagliflozina oral, 10 mg una vez al día, frente a un placebo de apariencia idéntica, añadidos al tratamiento habitual de la insuficiencia cardiaca.",
+              "cita": "La intervención fue dapagliflozina oral, 10 mg una vez al día, añadida al tratamiento habitual de la insuficiencia cardiaca. El comparador fue un placebo de apariencia idéntica, también añadido al tratamiento habitual."
+            },
+            "poblacion": {
+              "frase": "DELIVER incluyó adultos de 40 años o más con insuficiencia cardiaca crónica sintomática en clase funcional II a IV, fracción de eyección mayor del 40%, evidencia de cardiopatía estructural y péptido natriurético elevado, con o sin diabetes tipo 2.",
+              "cita": "La población fueron adultos de 40 años o más con insuficiencia cardiaca crónica sintomática, en clase funcional II a IV de la New York Heart Association, con una fracción de eyección del ventrículo izquierdo mayor del 40%, evidencia de cardiopatía estructural y péptido natriurético elevado, con o sin diabetes tipo 2 asociada."
+            },
+            "desenlace": {
+              "frase": "DELIVER midió como desenlace primario un compuesto de hospitalización no planificada o visita urgente por insuficiencia cardiaca, o muerte cardiovascular.",
+              "cita": "El desenlace primario fue un compuesto de empeoramiento de la insuficiencia cardiaca, hospitalización no planificada o visita urgente por insuficiencia cardiaca, o muerte cardiovascular."
+            },
+            "tamano": {
+              "frase": "DELIVER aleatorizó 6263 pacientes en 353 centros de 20 países.",
+              "cita": [
+                "Se aleatorizaron 6263 pacientes, 3131 al grupo de dapagliflozina y 3132 al de placebo, de un total de 10,418 personas evaluadas.",
+                "El ensayo se llevó a cabo en 353 centros de los 20 países mencionados"
+              ]
+            },
+            "pacientes": {
+              "frase": "DELIVER incluyó pacientes con edad media de 71.7 años, fracción de eyección media del 54% y 44.8% con diabetes tipo 2, con inclusión deliberada de hospitalizados o recién hospitalizados y de aquellos con fracción de eyección mejorada desde valores más bajos.",
+              "cita": [
+                "edad media de 71.7 años, una población claramente mayor que la de otros ensayos con este fármaco, 44% mujeres, fracción de eyección media del 54%, tres cuartas partes en clase funcional II, 44.8% con diabetes tipo 2",
+                "la inclusión deliberada de pacientes hospitalizados o recién hospitalizados y de aquellos con una fracción de eyección que había mejorado desde valores más bajos"
+              ]
+            },
+            "separacion": {
+              "frase": "DELIVER siguió a los pacientes una mediana de 2.3 años, con un rango intercuartílico de 1.7 a 2.8 años; abandonaron el tratamiento por causas distintas a la muerte 444 pacientes (14.2%) con dapagliflozina y 442 (14.1%) con placebo.",
+              "cita": [
+                "El seguimiento tuvo una mediana de 2.3 años, con un rango intercuartílico de 1.7 a 2.8 años",
+                "Los abandonos del tratamiento por causas distintas a la muerte fueron prácticamente idénticos entre los grupos, 444 pacientes (14.2%) con dapagliflozina y 442 (14.1%) con placebo"
+              ]
+            },
+            "limitacion": {
+              "frase": "DELIVER, según su resumen, restringe la generalización a poblaciones más heterogéneas por numerosos criterios de inclusión y exclusión; no tuvo potencia suficiente para conclusiones firmes sobre mortalidad cardiovascular o por cualquier causa de forma aislada.",
+              "cita": [
+                "los numerosos criterios de inclusión y exclusión restringen la generalización de los hallazgos a poblaciones más heterogéneas",
+                "el ensayo no tuvo potencia suficiente para conclusiones firmes sobre mortalidad cardiovascular o por cualquier causa consideradas de forma aislada"
+              ]
+            }
+          },
+          "revision": {
+            "fecha": "2026-11-30",
+            "cotejo": "VERDE",
+            "fiscal": "VERDE",
+            "omisiones": "VERDE"
+          }
+        }
+      ],
+      "relacionados": [
+        {
+          "motivo": "Tras un infarto agudo de miocardio",
+          "ids": [
+            72
+          ]
+        },
+        {
+          "motivo": "Implante transcatéter de válvula aórtica",
+          "ids": [
+            352
+          ]
+        }
+      ]
     }
   ]
 }
