@@ -1599,6 +1599,45 @@
           "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
         }
       }
+    },
+    {
+      "id": 384,
+      "fecha": "2026-11-30",
+      "huella": "6cea9036913165b9",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
+        }
+      }
     }
   ],
   "preguntas": [
