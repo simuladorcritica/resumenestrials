@@ -1638,6 +1638,45 @@
           "frase": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la"
         }
       }
+    },
+    {
+      "id": 385,
+      "fecha": "2026-11-30",
+      "huella": "77178d85121c5b68",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
+        }
+      }
     }
   ],
   "preguntas": [

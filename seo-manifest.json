@@ -1970,7 +1970,7 @@
     "relacionados": [
       71,
       62,
-      353
+      76
     ],
     "seo_title": "DECLARE-TIMI 58 trial: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
     "description": "DECLARE-TIMI 58: Dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores ( 8.8% frente a 9.4% ; HR 0.93; IC 95%, 0.84-1.03; P=0.17), pero…",
@@ -3458,8 +3458,8 @@
     "url": "https://resumenestrials.com/trials/step-1-semaglutida-semanal-adultos-sobrepeso-u-obesidad/",
     "title": "STEP 1: semaglutida semanal en adultos con sobrepeso u obesidad",
     "relacionados": [
-      270,
       121,
+      270,
       288
     ],
     "seo_title": "STEP 1 trial: semaglutida semanal en adultos con sobrepeso u obesidad | Resúmenes Trials",
@@ -8376,8 +8376,8 @@
     "title": "STEP 9: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla",
     "relacionados": [
       296,
-      106,
-      311
+      311,
+      106
     ],
     "seo_title": "STEP 9 trial: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla | Resúmenes Trials",
     "description": "STEP 9: A las 68 semanas, el peso cambió −13.7% con semaglutida frente a −3.2% con placebo (diferencia −10.5 puntos porcentuales; IC 95% −12.3 a −8.6…",
@@ -9207,7 +9207,7 @@
     "relacionados": [
       272,
       314,
-      310
+      288
     ],
     "seo_title": "ACHIEVE-1 trial: orforglipron, agonista oral de molécula pequeña del receptor de GLP-1, en la diabetes tipo 2 temprana | Resúmenes Trials",
     "description": "ACHIEVE-1: Con orforglipron a 3, 12 y 36 mg, la HbA1c bajó a las 40 semanas 0.83, 1.06 y 1.07 puntos más que con placebo (IC 95% −1.10 a −0.56, −1.33 a −0.79…",
@@ -9267,9 +9267,9 @@
     "url": "https://resumenestrials.com/trials/confidence-finerenona-empagliflozina-enfermedad-renal-cronica-diabetes-tipo-2/",
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
+      385,
       157,
-      58,
-      35
+      58
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -11134,9 +11134,9 @@
     "url": "https://resumenestrials.com/trials/soul-semaglutida-oral-desenlaces-cardiovasculares-diabetes-tipo-2-alto-riesgo/",
     "title": "SOUL: semaglutida oral y desenlaces cardiovasculares en la diabetes tipo 2 de alto riesgo",
     "relacionados": [
+      385,
       125,
-      270,
-      71
+      270
     ],
     "seo_title": "SOUL trial: semaglutida oral y desenlaces cardiovasculares en la diabetes tipo 2 de alto riesgo | Resúmenes Trials",
     "description": "SOUL: El MACE de tres puntos ocurrió en el 12.0% con semaglutida oral frente al 13.8% con placebo (HR 0.86; IC 95% 0.77-0.96; P=0.006) en una mediana de…",
@@ -12058,7 +12058,7 @@
     "relacionados": [
       337,
       381,
-      335
+      369
     ],
     "seo_title": "SYNERGY-NASH trial: tirzepatida para la esteatohepatitis asociada a disfunción metabólica con fibrosis hepática | Resúmenes Trials",
     "description": "SYNERGY-NASH: A las 52 semanas, la resolución de la esteatohepatitis asociada a disfunción metabólica (MASH) sin empeoramiento de la fibrosis se dio en el 44%…",
@@ -12083,6 +12083,37 @@
       "question": "Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la resolución de la esteatohepatitis asociada a disfunción metabólica sin empeoramiento de la fibrosis en pacientes con fibrosis moderada o grave confirmada por biopsia.",
       "answer": "A las 52 semanas, la resolución de la esteatohepatitis asociada a disfunción metabólica (MASH) sin empeoramiento de la fibrosis se dio en el 44% con 5 mg, el 56% con 10 mg y el 62% con 15 mg de tirzepatida, frente al 10% con placebo (diferencias de 34 , 46 y 53 puntos porcentuales ; IC 95% 17 a 50, 29 a 62 y 37 a 69; P<0.001 en…",
       "population": "La población fueron adultos de 18 a 80 años con índice de masa corporal (IMC) de 27 a 50 y esteatohepatitis asociada a disfunción metabólica (MASH, antes NASH) confirmada en una biopsia del tamizaje o de hasta 6 meses antes, con fibrosis F2 (moderada) o F3 (grave). La puntuación de actividad de hígado graso no alcohólico (NAS) debía ser de al menos 4, con al menos 1 punto en cada componente: esteatosis, inflamación lobulillar…"
+    },
+    "datePublished": "2026-11-30"
+  },
+  "385": {
+    "slug": "flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2",
+    "path": "/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
+    "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
+    "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
+    "relacionados": [
+      353,
+      291,
+      35
+    ],
+    "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
+    "description": "FLOW: La semaglutida semanal redujo el compuesto de insuficiencia renal, descenso del filtrado glomerular de 50% o más o muerte renal o cardiovascular: 18.7%…",
+    "clusters": [
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2-16x9.jpg",
+      "https://resumenestrials.com/images/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2-4x3.jpg",
+      "https://resumenestrials.com/images/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos con diabetes tipo 2 y enfermedad renal crónica de alto riesgo.",
+      "answer": "La semaglutida semanal redujo el compuesto de insuficiencia renal, descenso del filtrado glomerular de 50% o más o muerte renal o cardiovascular: 18.7% con semaglutida frente a 23.2% con placebo ( HR 0.76; IC 95% 0.66 a 0.88; P=0.0003 ).",
+      "population": "Se incluyó a adultos con diabetes tipo 2, hemoglobina glucosilada (HbA1c) de 10% o menos y enfermedad renal crónica (ERC) de alto riesgo, definida por el filtrado glomerular estimado (FGe, con la ecuación CKD-EPI de 2009, de la Chronic Kidney Disease Epidemiology Collaboration) y el cociente albúmina/creatinina en orina (CACu, en mg/g): FGe de 50 a 75 ml/min/1.73 m2 con CACu mayor de 300 y menor de 5000, o FGe de 25 a menos de…"
     },
     "datePublished": "2026-11-30"
   }
