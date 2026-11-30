@@ -270,7 +270,7 @@
     "relacionados": [
       20,
       181,
-      333
+      195
     ],
     "seo_title": "CLEANSE trial: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina: ensayo multicéntrico aleatorizado y controlado | Resúmenes Trials",
     "description": "CLEANSE: La mortalidad a 28 días fue del 44% con hemoadsorción frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR]…",
@@ -371,7 +371,7 @@
     "relacionados": [
       21,
       135,
-      225
+      234
     ],
     "seo_title": "RELIEVE-AKI trial: estrategias alternativas de tasa de ultrafiltración neta en la lesión renal aguda: ensayo clínico aleatorizado de factibilidad | Resúmenes Trials",
     "description": "RELIEVE-AKI: La separación en la tasa media de ultrafiltración administrada fue mínima, de 2.05 frente a 1.81 mL/kg/h (diferencia 0.26; IC 95%, −0.61 a 0.09…",
@@ -3376,7 +3376,7 @@
     "relacionados": [
       30,
       107,
-      18
+      276
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
@@ -9585,8 +9585,8 @@
     "title": "Lp(a)HORIZON: pelacarsén y desenlaces cardiovasculares en pacientes con lipoproteína(a) elevada",
     "relacionados": [
       302,
-      353,
-      18
+      18,
+      353
     ],
     "seo_title": "Lp(a)HORIZON trial: pelacarsén y desenlaces cardiovasculares en pacientes con lipoproteína(a) elevada | Resúmenes Trials",
     "description": "Lp(a)HORIZON: Con una mediana de 4.7 años y una reducción de la lipoproteína(a) del 78.4% al año, el evento cardiovascular adverso mayor ocurrió en el 12.3%…",
@@ -10321,7 +10321,7 @@
     "relacionados": [
       298,
       51,
-      303
+      284
     ],
     "seo_title": "IMPACTS-BP trial: estrategias multifacéticas para el control de la hipertensión en pacientes de bajos ingresos | Resúmenes Trials",
     "description": "IMPACTS-BP: A los 18 meses, la presión sistólica bajó en promedio 15.5 mm Hg con la estrategia multifacética frente a 9.1 mm Hg con la atención habitual…",
@@ -11259,6 +11259,7 @@
     "title": "CLEAR: colchicina en el infarto agudo de miocardio",
     "relacionados": [
       115,
+      389,
       277
     ],
     "seo_title": "CLEAR trial: colchicina en el infarto agudo de miocardio | Resúmenes Trials",
@@ -12212,6 +12213,37 @@
       "question": "Evaluar si añadir la trombectomía endovascular al tratamiento médico reduce la discapacidad a los 90 días, frente al tratamiento médico solo, en adultos con ictus isquémico por oclusión proximal de la circulación anterior y un infarto extenso sin límite de tamaño, aleatorizados en las 6.5 horas desde la última vez que se les vio bien.",
       "answer": "A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios generalizada 1.63; IC 95% 1.29 a 2.06; P<0.001 ).",
       "population": "La población fueron adultos con ictus isquémico agudo por oclusión de la carótida interna intracraneal o del primer segmento de la arteria cerebral media (M1) y un infarto extenso sin límite superior de tamaño. El tamaño se midió con la ASPECTS (Alberta Stroke Program Early Computed Tomography Score), de 0 a 10, más baja cuanto mayor el infarto; se exigió 5 o menos en tomografía computarizada (TC) o resonancia magnética (RM)…"
+    },
+    "datePublished": "2026-11-30"
+  },
+  "389": {
+    "slug": "aegis-ii-infusiones-apolipoproteina-a1-desenlaces-cardiovasculares-despues-infarto-agudo",
+    "path": "/trials/aegis-ii-infusiones-apolipoproteina-a1-desenlaces-cardiovasculares-despues-infarto-agudo/",
+    "url": "https://resumenestrials.com/trials/aegis-ii-infusiones-apolipoproteina-a1-desenlaces-cardiovasculares-despues-infarto-agudo/",
+    "title": "AEGIS-II: infusiones de apolipoproteína A1 y desenlaces cardiovasculares después de un infarto agudo de miocardio",
+    "relacionados": [
+      357,
+      115,
+      279
+    ],
+    "seo_title": "AEGIS-II trial: infusiones de apolipoproteína A1 y desenlaces cardiovasculares después de un infarto agudo de miocardio | Resúmenes Trials",
+    "description": "AEGIS-II: Entre 18,219 pacientes del análisis por intención de tratar (de 18,226 aleatorizados), el compuesto de infarto, ictus o muerte cardiovascular a 90…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/aegis-ii-infusiones-apolipoproteina-a1-desenlaces-cardiovasculares-despues-infarto-agudo-16x9.jpg",
+      "https://resumenestrials.com/images/trials/aegis-ii-infusiones-apolipoproteina-a1-desenlaces-cardiovasculares-despues-infarto-agudo-4x3.jpg",
+      "https://resumenestrials.com/images/trials/aegis-ii-infusiones-apolipoproteina-a1-desenlaces-cardiovasculares-despues-infarto-agudo-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si cuatro infusiones semanales de CSL112, apolipoproteína A1 humana derivada del plasma, reducen el infarto, el ictus o la muerte cardiovascular a 90 días en pacientes con infarto agudo de miocardio, enfermedad multivaso y factores de riesgo adicionales.",
+      "answer": "Entre 18,219 pacientes del análisis por intención de tratar (de 18,226 aleatorizados), el compuesto de infarto, ictus o muerte cardiovascular a 90 días ocurrió en el 4.8% con CSL112 frente al 5.2% con placebo (hazard ratio [HR] 0.93; IC 95% 0.81 a 1.05; P=0.24), sin diferencia significativa.",
+      "population": "La población fueron adultos con un infarto agudo de miocardio tipo 1 (espontáneo), enfermedad coronaria multivaso y factores de riesgo cardiovascular adicionales, atendidos en 886 centros de 49 países. El 85.3% del grupo de CSL112 y el 84.5% del de placebo se declararon blancos."
     },
     "datePublished": "2026-11-30"
   }
