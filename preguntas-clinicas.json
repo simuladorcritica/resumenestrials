@@ -1560,6 +1560,45 @@
           "frase": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado"
         }
       }
+    },
+    {
+      "id": 383,
+      "fecha": "2026-11-30",
+      "huella": "6bbab6999fba3c9e",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento"
+        }
+      }
     }
   ],
   "preguntas": [
