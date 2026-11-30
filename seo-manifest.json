@@ -890,10 +890,10 @@
     "relacionados": [
       29,
       367,
-      114
+      167
     ],
     "seo_title": "CLOSURE-AF trial: cierre de la orejuela auricular izquierda o tratamiento médico en la fibrilación auricular | Resúmenes Trials",
-    "description": "CLOSURE-AF: El cierre de la orejuela no demostró no inferioridad: 16.8 frente a 13.3 eventos por 100 pacientes-año (diferencia en supervivencia media…",
+    "description": "CLOSURE-AF: El cierre de la orejuela no demostró no inferioridad: 16.8 eventos por 100 pacientes-año con el cierre de la orejuela frente a 13.3 con el…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -908,11 +908,11 @@
     ],
     "intent": {
       "question": "Determinar si el cierre percutáneo de la orejuela izquierda es no inferior al mejor tratamiento médico para un compuesto de ictus, embolia sistémica, hemorragia mayor o muerte cardiovascular o inexplicada en la fibrilación auricular con alto riesgo de ictus y de sangrado.",
-      "answer": "El cierre de la orejuela no demostró no inferioridad: 16.8 frente a 13.3 eventos por 100 pacientes-año (diferencia en supervivencia media restringida -0.36 años; IC 95%, -0.70 a -0.01; p=0.44) , con más eventos y sin reducir la hemorragia.",
+      "answer": "El cierre de la orejuela no demostró no inferioridad: 16.8 eventos por 100 pacientes-año con el cierre de la orejuela frente a 13.3 con el tratamiento médico (diferencia en supervivencia media restringida -0.36 años; IC 95%, -0.70 a -0.01; p=0.44) , con más eventos y sin una reducción aparente de la hemorragia mayor (componente…",
       "population": "La población fueron adultos con fibrilación auricular y alto riesgo simultáneo de ictus y de sangrado, o con contraindicaciones para la anticoagulación a largo plazo. El alto riesgo de ictus se definió por una puntuación CHA2DS2-VASc de 2 o más, una escala de 0 a 9 en la que un valor mayor indica más riesgo embólico; el alto riesgo de sangrado, por una HAS-BLED de 3 o más, escala de 0 a 9 en la que un valor mayor indica más…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-11-29"
   },
   "29": {
     "slug": "champion-af-cierre-percutaneo-orejuela-izquierda-anticoagulantes-orales-directos-fibrilacion",
@@ -957,7 +957,7 @@
       153
     ],
     "seo_title": "Ez-PAVE trial: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica | Resúmenes Trials",
-    "description": "Ez-PAVE: El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (razón de riesgos 0.67; IC 95%…",
+    "description": "Ez-PAVE: El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (hazard ratio [HR] 0.67; IC 95%…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -972,11 +972,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo de colesterol LDL menor de 55 mg/dl es superior a uno menor de 70 mg/dl para prevenir eventos cardiovasculares a 3 años en pacientes con enfermedad cardiovascular aterosclerótica.",
-      "answer": "El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (razón de riesgos 0.67; IC 95%, 0.52 a 0.86; p=0.002) , a expensas sobre todo de la revascularización.",
+      "answer": "El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (hazard ratio [HR] 0.67; IC 95%, 0.52 a 0.86; p=0.002) , a expensas sobre todo de la revascularización.",
       "population": "La población fueron adultos de 19 a 80 años con enfermedad cardiovascular aterosclerótica documentada, definida por antecedente de síndrome coronario agudo, angina estable con estudios de imagen o funcionales, revascularización coronaria o arterial, ictus o accidente isquémico transitorio, o enfermedad arterial periférica. Un criterio de exclusión clave fue tener un colesterol LDL menor de 70 mg/dl sin estatina."
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-11-29"
   },
   "31": {
     "slug": "snap-cefazolina-penicilinas-antiestafilococicas-bacteriemia-staphylococcus-aureus-sensible",
@@ -1307,11 +1307,11 @@
     ],
     "intent": {
       "question": "Comparar el efecto de la posición en sillón fuera de la cama frente a la posición semiincorporada en la cama sobre la oxigenación, medida por la relación PaO2/FiO2, en pacientes de cuidados intensivos con respiración espontánea bajo soporte respiratorio.",
-      "answer": "La relación PaO2/FiO2 aumentó 13 mmHg con la posición en sillón y disminuyó 13 mmHg con la posición en cama (interacción grupo-tiempo, p = 0.002), sin eventos adversos graves en ningún grupo, aunque los eventos leves que obligaron a interrumpir la sesión fueron más frecuentes con el sillón.",
+      "answer": "La relación entre la presión parcial arterial de oxígeno y la fracción inspirada de oxígeno (PaO2/FiO2) aumentó 13 mmHg con la posición en sillón (intervalo de confianza del 95% [IC 95%], 1 a 24) y disminuyó 13 mmHg con la posición en cama (IC 95%, −25 a −1) (interacción grupo-tiempo, p = 0.002), sin eventos adversos graves en…",
       "population": "La población fueron adultos con respiración espontánea ingresados en la unidad de cuidados intensivos, bajo ventilación mecánica invasiva en modalidad de presión soporte, ventilación no invasiva más de 12 horas al día, u oxígeno de alto flujo continuo, durante más de 24 horas. Se excluyeron los pacientes traqueostomizados y aquellos con contraindicación absoluta para sentarse en un sillón, como trombosis venosa profunda no…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-11-29"
   },
   "42": {
     "slug": "horizon-ic-realidad-virtual-especifica-uci-salud-mental-tras-enfermedad-critica",
@@ -4497,8 +4497,8 @@
     "url": "https://resumenestrials.com/trials/librexia-acs-milvexian-anadido-terapia-antiplaquetaria-tras-sindrome-coronario-agudo/",
     "title": "LIBREXIA ACS: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo",
     "relacionados": [
-      274,
       107,
+      274,
       325
     ],
     "seo_title": "LIBREXIA ACS trial: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo | Resúmenes Trials",
@@ -4733,8 +4733,8 @@
     "title": "STARRT-AKI: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda",
     "relacionados": [
       193,
-      228,
-      234
+      234,
+      228
     ],
     "seo_title": "STARRT-AKI trial: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda | Resúmenes Trials",
     "description": "STARRT-AKI: El inicio acelerado de la terapia de reemplazo renal, frente a una estrategia estándar, se asoció a una mortalidad a 90 días sin diferencia…",
@@ -4753,10 +4753,10 @@
     "intent": {
       "question": "Determinar si, en pacientes críticamente enfermos con lesión renal aguda grave, una estrategia acelerada de inicio de la terapia de reemplazo renal reduce la mortalidad por cualquier causa a los 90 días, en comparación con una estrategia estándar que difiere el inicio hasta que aparezcan indicaciones convencionales o la lesión persista más de 72 horas.",
       "answer": "El inicio acelerado de la terapia de reemplazo renal, frente a una estrategia estándar, se asoció a una mortalidad a 90 días sin diferencia significativa: 43.9% frente a 43.7% de muertes (razón de riesgo, 1.00; IC 95%, 0.93 a 1.09; p=0.92) , y se asoció con más eventos adversos y con una dependencia de diálisis entre los…",
-      "population": "La población fueron adultos de 18 años o más ingresados a una unidad de cuidados intensivos con disfunción renal (creatinina sérica de al menos 1.13 mg/dl en mujeres o 1.47 mg/dl en hombres) y lesión renal aguda grave, clasificada en los estadios 2 o 3 de la escala KDIGO, que va de 1 a 3 con estadios más altos indicando mayor gravedad; esta clasificación se determinó por duplicación de la creatinina basal, una creatinina de 4…"
+      "population": "La población fueron adultos de 18 años o más ingresados a una unidad de cuidados intensivos con disfunción renal (creatinina sérica de al menos 1.13 mg/dl en mujeres o 1.47 mg/dl en hombres) y lesión renal aguda grave, clasificada en los estadios 2 o 3 de la escala KDIGO (Kidney Disease: Improving Global Outcomes), que va de 1 a 3 con estadios más altos indicando mayor gravedad; esta clasificación se determinó por duplicación…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-11-29"
   },
   "147": {
     "slug": "ideal-icu-inicio-temprano-diferido-depuracion-renal-choque-septico",
@@ -4820,7 +4820,7 @@
       "population": "La población fueron pacientes de 10 a 65 años con traumatismo craneoencefálico y un monitor de presión intracraneal ya colocado, con presión intracraneal elevada por encima de 25 mmHg durante 1 a 12 horas pese a las medidas médicas de primera y segunda línea; la raza o el grupo étnico no se reportó. El estudio se realizó en 52 centros de 20 países, con un 71.1% de los pacientes reclutados en el Reino Unido."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-11-29"
   },
   "149": {
     "slug": "promise-reanimacion-temprana-dirigida-objetivos-shock-septico",
@@ -5112,7 +5112,7 @@
     "title": "PISCES: suplementación con aceite de pescado y eventos cardiovasculares en pacientes en hemodiálisis",
     "relacionados": [],
     "seo_title": "PISCES trial: suplementación con aceite de pescado y eventos cardiovasculares en pacientes en hemodiálisis | Resúmenes Trials",
-    "description": "PISCES: La tasa de eventos cardiovasculares graves fue 0.31 frente a 0.61 por 1000 días-paciente (razón de riesgo 0.57; IC 95%, 0.47-0.70; P<0.001) con aceite…",
+    "description": "PISCES: La tasa de eventos cardiovasculares graves fue 0.31 frente a 0.61 por 1000 días-paciente (hazard ratio [HR] 0.57; IC 95%, 0.47-0.70; P<0.001) con…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5127,11 +5127,11 @@
     ],
     "intent": {
       "question": "Determinar si la suplementación oral diaria con aceite de pescado reduce la tasa de eventos cardiovasculares graves frente a placebo en pacientes con enfermedad renal terminal en hemodiálisis de mantenimiento.",
-      "answer": "La tasa de eventos cardiovasculares graves fue 0.31 frente a 0.61 por 1000 días-paciente (razón de riesgo 0.57; IC 95%, 0.47-0.70; P<0.001) con aceite de pescado frente a placebo.",
-      "population": "El estudio incluyó a adultos de 18 años o más con enfermedad renal terminal en hemodiálisis de mantenimiento, tres o cuatro veces por semana, clínicamente estables al momento de la inclusión, reclutados en 16 centros principales y 10 satélites de Canadá y Australia. La composición racial y étnica, declarada por los propios participantes, fue mayoritariamente blanca (40.0% en el grupo de aceite de pescado y 39.5% en el de…"
+      "answer": "La tasa de eventos cardiovasculares graves fue 0.31 frente a 0.61 por 1000 días-paciente (hazard ratio [HR] 0.57; IC 95%, 0.47-0.70; P<0.001) con aceite de pescado frente a placebo.",
+      "population": "El estudio incluyó a adultos de 18 años o más con enfermedad renal terminal en hemodiálisis de mantenimiento, tres o cuatro veces por semana, clínicamente estables al momento de la inclusión, reclutados en 16 centros principales y 10 satélites de Canadá y Australia. La composición racial y étnica, declarada por los propios participantes, tuvo como grupo más numeroso a las personas blancas (40.0% en el grupo de aceite de…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-11-29"
   },
   "159": {
     "slug": "traction-politica-hospitalaria-acido-tranexamico-reducir-transfusion-cirugia-mayor-no",
@@ -6303,7 +6303,6 @@
     "url": "https://resumenestrials.com/trials/save-o2-ai-titulacion-autonoma-oxigeno-titulacion-manual-adultos-hospitalizados/",
     "title": "SAVE-O2 AI: titulación autónoma del oxígeno para mantener la normoxemia en adultos con enfermedad aguda",
     "relacionados": [
-      79,
       1,
       263
     ],
@@ -9687,7 +9686,7 @@
     "relacionados": [
       303,
       86,
-      51
+      30
     ],
     "seo_title": "OPTIMAL-STROKE trial: control intensivo de la presión arterial en pacientes con ictus isquémico previo | Resúmenes Trials",
     "description": "OPTIMAL-STROKE: Con una mediana de 3.9 años, el desenlace cardiovascular primario ocurrió en el 10.9% con el objetivo sistólico menor de 120 mm Hg y en el…",
@@ -10319,7 +10318,7 @@
     "relacionados": [
       298,
       51,
-      303
+      284
     ],
     "seo_title": "IMPACTS-BP trial: estrategias multifacéticas para el control de la hipertensión en pacientes de bajos ingresos | Resúmenes Trials",
     "description": "IMPACTS-BP: A los 18 meses, la presión sistólica bajó en promedio 15.5 mm Hg con la estrategia multifacética frente a 9.1 mm Hg con la atención habitual…",
@@ -11799,7 +11798,8 @@
       "answer": "Con una mediana de seguimiento de 4.1 años, la muerte cardiovascular o el infarto no mortal ocurrió en el 25.6% con la estrategia invasiva frente al 26.3% con la conservadora (HR 0.94 ; IC 95% 0.77 a 1.14; P = 0.53), sin diferencia significativa, entre 1518 pacientes aleatorizados de 75 años o más.",
       "population": "La población fueron pacientes de 75 años o más, de hospitales del Servicio Nacional de Salud británico (NHS, por sus siglas en inglés) de Inglaterra y Escocia, con un infarto agudo de miocardio sin elevación del segmento ST (IAMSEST) de tipo 1, sin excluir a los frágiles, con muchas enfermedades o con deterioro cognitivo. Raza o etnia: No reportado; según los autores, la mayoría era de población caucásica."
     },
-    "datePublished": "2026-11-26"
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-29"
   },
   "375": {
     "slug": "oceanic-af-asundexian-apixaban-pacientes-fibrilacion-auricular",
