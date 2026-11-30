@@ -1677,6 +1677,45 @@
           "frase": "Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos"
         }
       }
+    },
+    {
+      "id": 386,
+      "fecha": "2026-11-30",
+      "huella": "13526c97f6c6e050",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si el tratamiento guiado por un neumólogo y un educador en asma y EPOC, frente a la atención"
+        }
+      }
     }
   ],
   "preguntas": [
