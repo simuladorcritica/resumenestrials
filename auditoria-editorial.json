@@ -4,8 +4,8 @@
   "estandar": "noviembre de 2026",
   "archivo": {
     "total": 388,
-    "auditados": 366,
-    "sin_auditar": 22
+    "auditados": 374,
+    "sin_auditar": 14
   },
   "en_revision": [
     31,
@@ -17,7 +17,6 @@
     38,
     39,
     40,
-    41,
     42,
     43,
     44,
@@ -52,14 +51,6 @@
     370
   ],
   "sin_auditar": [
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
     59,
     60,
     61,
@@ -85,7 +76,6 @@
     38,
     39,
     40,
-    41,
     42,
     43,
     44,
@@ -95,12 +85,20 @@
     48,
     49,
     50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
     370
   ],
   "errores_abiertos": {
-    "CRÍTICO": 21,
-    "MAYOR": 53,
-    "MENOR": 822
+    "CRÍTICO": 47,
+    "MAYOR": 78,
+    "MENOR": 966
   },
   "correcciones": [
     {
