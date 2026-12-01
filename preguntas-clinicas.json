@@ -1876,6 +1876,49 @@
           "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
         }
       }
+    },
+    {
+      "id": 391,
+      "fecha": "2026-12-01",
+      "huella": "3f63b02c02a967a0",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
+        }
+      }
     }
   ],
   "preguntas": [
