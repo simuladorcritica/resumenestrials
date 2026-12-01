@@ -1962,6 +1962,49 @@
           "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
         }
       }
+    },
+    {
+      "id": 393,
+      "fecha": "2026-12-01",
+      "huella": "692dcd7fa330fcdb",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
+        }
+      }
     }
   ],
   "preguntas": [
