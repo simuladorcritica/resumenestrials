@@ -32,19 +32,46 @@ GRUPOS = {
     "SGLT2 en enfermedad renal": [96, 100, 74],
     "SGLT2 en insuficiencia cardiaca": [101, 59, 73],
 }
+# Afines aceptados por el editor (2026-11-30): ensayos que no son de la misma pregunta que el grupo pero que es correcto
+# proponer a su lector: el mismo fármaco o dispositivo en una indicación vecina, o la misma enfermedad con otra intervención.
+# Salieron de revisar una por una las 15 sugerencias que quedaban fuera de los grupos: 14 eran pertinentes y están aquí; la
+# otra (ProMISe → ATHOS-3) es un vínculo débil y se sigue contando como fallo. La lista es fija: solo la amplía el editor.
+AFINES = {
+    "líquidos en la sepsis": [333],
+    "cristaloides balanceados": [82],
+    "soporte circulatorio mecánico": [34, 200],
+    "trombectomía tardía": [236],
+    "SGLT2 en enfermedad renal": [95, 75, 101],
+    "SGLT2 en insuficiencia cardiaca": [100, 62, 66],
+}
 # También cuenta como acierto un ensayo que comparte con el resumen el núcleo de una pregunta clínica: esa pertenencia
-# la validó el equipo editorial al añadirlo (decisión del editor, 2026-11-30). Sin esto, un resumen nuevo de la misma
-# pregunta que fuera más afín que uno del grupo fijo bajaba la cifra y frenaba su propia publicación: le pasó a
-# PITSTOP-Fluids con ARISE FLUIDS (PR #400). El mínimo NO cambia: sigue en 0.75.
+# la validó el equipo editorial al añadirlo. Sin esto, un resumen nuevo de la misma pregunta que fuera más afín que uno
+# del grupo fijo bajaba la cifra y frenaba su propia publicación: le pasó a PITSTOP-Fluids con ARISE FLUIDS (PR #400).
+#
+# Dos niveles, medidos el 2026-11-30 y no elegidos a ojo (decisión del editor):
+# - La cifra fue 59 de 60 en los 80 estados del sitio de 288 a 388 resúmenes: crecer no la mueve.
+# - Estropeando el cálculo a propósito: quitar un campo secundario deja 58 (sin pérdida real); no ponderar por rareza o
+#   igualar los pesos, 57 (primeras pérdidas reales: sale un ensayo de la misma pregunta o la lista se acorta); quitar los
+#   pares de palabras, 56; quitar los temas del cálculo o dejar el cuerpo vacío, 54 y 53; de ahí para abajo, averías graves.
+# - MINIMO = 55 frena la publicación: por debajo hay 5 o más pérdidas, y eso es una avería del cálculo o de los datos.
+# - Entre MINIMO y AVISO - 1 la prueba PASA pero imprime «RELACIONADOS AVISO»: pérdida pequeña o desgaste normal por
+#   ensayos afines nuevos (unos 3 puntos por cada 100 resúmenes). Lo corrige el editor ampliando AFINES, no bajando MINIMO.
+MINIMO, AVISO = 55, 58
 nucleos = [{int(n["id"]) for n in q.get("nucleo", [])} for q in json.loads((ROOT / "preguntas-clinicas.json").read_text(encoding="utf-8"))["preguntas"]]
 aciertos = posibles = 0
+fuera = []
 for nombre, ids in GRUPOS.items():
     for i in ids:
         cupo = min(rel.RELATED_MAX, len(ids) - 1)
-        afines = set(ids).union(*(n for n in nucleos if i in n))
-        aciertos += len(set(libres[str(i)][:cupo]) & afines)
+        afines = set(ids).union(AFINES[nombre], *(n for n in nucleos if i in n))
+        propuestos = libres[str(i)][:cupo]
+        aciertos += len(set(propuestos) & afines)
         posibles += cupo
-assert aciertos / posibles >= 0.75, f"solo {aciertos} de {posibles} relacionados pertenecen al grupo validado o al núcleo de su pregunta clínica"
+        fuera += [f"{i}→{x}" for x in propuestos if x not in afines] + [f"{i}: lista corta"] * (cupo - len(propuestos))
+assert posibles == 60, "cambiaron los grupos: MINIMO y AVISO están medidos sobre 60 y hay que volver a medirlos"
+assert aciertos >= MINIMO, f"solo {aciertos} de {posibles} relacionados pertenecen al grupo validado, a sus afines o al núcleo de su pregunta clínica (mínimo {MINIMO}); fuera: {', '.join(fuera)}"
+if aciertos < AVISO:
+    print(f"RELACIONADOS AVISO: {aciertos} de {posibles} (se frena por debajo de {MINIMO}); fuera de los grupos: {', '.join(fuera)}")
 assert libres["2"][0] == 69 and set(libres["53"]) == {54, 55, 253} and libres["96"][0] == 100 and libres["118"][0] == 119, "ejemplos conocidos"
 
 # 3. No repite lo que la página ya enlaza: a un ensayo del núcleo de una pregunta no se le proponen los del mismo núcleo.
