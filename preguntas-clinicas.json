@@ -2165,6 +2165,49 @@
           "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
         }
       }
+    },
+    {
+      "id": 397,
+      "fecha": "2026-12-01",
+      "huella": "dfe60c44d12c22d5",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
+        }
+      }
     }
   ],
   "preguntas": [

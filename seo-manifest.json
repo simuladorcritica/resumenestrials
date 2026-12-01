@@ -371,7 +371,7 @@
     "relacionados": [
       21,
       135,
-      225
+      234
     ],
     "seo_title": "RELIEVE-AKI trial: estrategias alternativas de tasa de ultrafiltración neta en la lesión renal aguda: ensayo clínico aleatorizado de factibilidad | Resúmenes Trials",
     "description": "RELIEVE-AKI: La separación en la tasa media de ultrafiltración administrada fue mínima, de 2.05 frente a 1.81 mL/kg/h (diferencia 0.26; IC 95%, −0.61 a 0.09…",
@@ -984,9 +984,9 @@
     "url": "https://resumenestrials.com/trials/snap-cefazolina-penicilinas-antiestafilococicas-bacteriemia-staphylococcus-aureus-sensible/",
     "title": "SNAP: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina",
     "relacionados": [
+      397,
       32,
-      366,
-      240
+      366
     ],
     "seo_title": "SNAP trial: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina | Resúmenes Trials",
     "description": "SNAP: La cefazolina fue no inferior a la flucloxacilina o la cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada…",
@@ -7683,8 +7683,7 @@
     "url": "https://resumenestrials.com/trials/poet-tratamiento-antibiotico-oral-parcial-intravenoso-endocarditis/",
     "title": "POET: tratamiento antibiótico oral parcial frente a intravenoso en la endocarditis",
     "relacionados": [
-      240,
-      31
+      240
     ],
     "seo_title": "POET trial: tratamiento antibiótico oral parcial frente a intravenoso en la endocarditis | Resúmenes Trials",
     "description": "POET: El compuesto de muerte, cirugía no planeada, embolia o recaída ocurrió en el 12.1% con la vía intravenosa frente al 9.0% con la oral (diferencia 3.1…",
@@ -8190,7 +8189,8 @@
     "url": "https://resumenestrials.com/trials/mercy-administracion-continua-intermitente-meropenem-pacientes-estado-critico-sepsis/",
     "title": "MERCY: administración continua frente a intermitente de meropenem en pacientes en estado crítico con sepsis",
     "relacionados": [
-      255
+      255,
+      397
     ],
     "seo_title": "MERCY trial: administración continua frente a intermitente de meropenem en pacientes en estado crítico con sepsis | Resúmenes Trials",
     "description": "MERCY: El compuesto de muerte o aparición de bacterias panresistentes o extensamente resistentes a los 28 días ocurrió en el 47% con infusión continua frente…",
@@ -12492,6 +12492,36 @@
       "question": "Evaluar si la lixisenatida subcutánea diaria durante 12 meses, añadida al tratamiento dopaminérgico, frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana.",
       "answer": "A los 12 meses, la puntuación motora de la MDS-UPDRS cambió -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86 a 5.30; P=0.007).",
       "population": "La población fueron personas de 40 a 75 años con enfermedad de Parkinson diagnosticada en los 3 años previos, sin fluctuaciones motoras ni discinesias, con al menos un mes de tratamiento dopaminérgico estable (levodopa, agonista dopaminérgico, inhibidor de la monoaminooxidasa B o una combinación). Raza o etnia: No reportado por normativa, porque la ley francesa prohíbe recoger ese dato sin una justificación específica."
+    },
+    "datePublished": "2026-12-01"
+  },
+  "397": {
+    "slug": "certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario",
+    "path": "/trials/certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario/",
+    "url": "https://resumenestrials.com/trials/certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario/",
+    "title": "CERTAIN-1: cefepima-taniborbactam en la infección complicada del tracto urinario",
+    "relacionados": [
+      31,
+      256
+    ],
+    "seo_title": "CERTAIN-1 trial: cefepima-taniborbactam en la infección complicada del tracto urinario | Resúmenes Trials",
+    "description": "CERTAIN-1: En el análisis principal, una intención de tratar modificada con 436 de los 661 aleatorizados, el éxito compuesto clínico y microbiológico a los…",
+    "clusters": [
+      {
+        "name": "Enfermedades infecciosas",
+        "path": "/medicina-interna/infecciosas/",
+        "url": "https://resumenestrials.com/medicina-interna/infecciosas/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario-16x9.jpg",
+      "https://resumenestrials.com/images/trials/certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario-4x3.jpg",
+      "https://resumenestrials.com/images/trials/certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem en el éxito clínico y microbiológico combinado en adultos hospitalizados con infección urinaria complicada o pielonefritis aguda.",
+      "answer": "En el análisis principal, una intención de tratar modificada con 436 de los 661 aleatorizados, el éxito compuesto clínico y microbiológico a los días 19 a 23 fue del 70.6% con cefepima-taniborbactam frente al 58.0% con meropenem (diferencia 12.6 puntos porcentuales; IC 95% 3.1 a 22.2 ; P=0.009): se cumplió la no inferioridad…",
+      "population": "La población fueron adultos hospitalizados con infección complicada del tracto urinario (IU complicada) o pielonefritis aguda que requerían antibiótico intravenoso. En la población del análisis principal, el 87.7% del grupo de cefepima-taniborbactam y el 91.6% del de meropenem eran blancos, según su propia declaración, y el 80.5% y el 84.6% procedían de Europa del Este."
     },
     "datePublished": "2026-12-01"
   }
