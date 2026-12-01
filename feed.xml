@@ -4,8 +4,15 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>ENRICH: extracción temprana y mínimamente invasiva de la hemorragia intracerebral</title>
+    <id>https://resumenestrials.com/trials/enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral/</id>
+    <link href="https://resumenestrials.com/trials/enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral/"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según guías, mejora la escala de Rankin modificada ponderada por utilidad a 180 días frente al manejo médico solo en la hemorragia intracerebral supratentorial lobar o de ganglios basales…</summary>
+  </entry>
   <entry>
     <title>SNAP: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina</title>
     <id>https://resumenestrials.com/trials/snap-cefazolina-penicilinas-antiestafilococicas-bacteriemia-staphylococcus-aureus-sensible/</id>
@@ -348,12 +355,5 @@
     <link href="https://resumenestrials.com/trials/pitstop-antibiotics-antibioticos-prehospitalarios-pacientes-sospecha-sepsis/"/>
     <updated>2026-11-25T00:00:00Z</updated>
     <summary>Determinar si una dosis de 1 g de ceftriaxona intramuscular administrada por paramédicos en la ambulancia reduce la mortalidad hospitalaria hasta el día 90 frente a placebo y la atención habitual en urgencias, en adultos con sospecha de sepsis, fiebre e hipotensión.</summary>
-  </entry>
-  <entry>
-    <title>Prevención de fracturas con administración poco frecuente de ácido zoledrónico en mujeres de 50 a 60 años de edad</title>
-    <id>https://resumenestrials.com/trials/prevencion-de-fracturas-con-administracion-poco-frecuente-de-acido-zoledronico-en/</id>
-    <link href="https://resumenestrials.com/trials/prevencion-de-fracturas-con-administracion-poco-frecuente-de-acido-zoledronico-en/"/>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <summary>Determinar si el ácido zoledrónico 5 mg intravenoso, administrado al inicio y a los 5 años o solo al inicio, reduce frente a placebo la fractura vertebral morfométrica a 10 años en mujeres posmenopáusicas de 50 a 60 años sin osteoporosis.</summary>
   </entry>
 </feed>
