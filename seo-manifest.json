@@ -270,7 +270,7 @@
     "relacionados": [
       20,
       181,
-      195
+      333
     ],
     "seo_title": "CLEANSE trial: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina: ensayo multicéntrico aleatorizado y controlado | Resúmenes Trials",
     "description": "CLEANSE: La mortalidad a 28 días fue del 44% con hemoadsorción frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR]…",
@@ -986,10 +986,10 @@
     "relacionados": [
       32,
       366,
-      182
+      240
     ],
     "seo_title": "SNAP trial: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina | Resúmenes Trials",
-    "description": "SNAP: La cefazolina fue no inferior en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada 0.81; intervalo de credibilidad del 95%…",
+    "description": "SNAP: La cefazolina fue no inferior a la flucloxacilina o la cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada…",
     "clusters": [
       {
         "name": "Infecciones y antibióticos",
@@ -1009,11 +1009,11 @@
     ],
     "intent": {
       "question": "Determinar si la cefazolina es no inferior a las penicilinas antiestafilocócicas (flucloxacilina o cloxacilina) para la mortalidad por cualquier causa a 90 días en la bacteriemia por Staphylococcus aureus sensible a meticilina.",
-      "answer": "La cefazolina fue no inferior en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada 0.81; intervalo de credibilidad del 95%, 0.59 a 1.12; probabilidad de no inferioridad 99.2% ) y produjo menos daño renal agudo (13.9% frente a 19.6%).",
-      "population": "La población fueron adultos hospitalizados con bacteriemia por Staphylococcus aureus sensible a meticilina y resistente a penicilina, incluidos en las 72 horas siguientes al primer hemocultivo positivo. Se restringió a las cepas resistentes a penicilina, productoras de penicilinasa, precisamente para no favorecer de forma artificial la no inferioridad de la cefazolina a través del llamado efecto inóculo. Se excluyeron la…"
+      "answer": "La cefazolina fue no inferior a la flucloxacilina o la cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada 0.81; intervalo de credibilidad del 95%, 0.59 a 1.12; probabilidad de no inferioridad 99.2% , respectivamente) y produjo menos daño renal agudo (13.9% frente a 19.6%…",
+      "population": "La población fueron adultos hospitalizados con bacteriemia por Staphylococcus aureus sensible a meticilina y resistente a penicilina, incluidos en las 72 horas siguientes al primer hemocultivo positivo. Se restringió a las cepas resistentes a penicilina, productoras de penicilinasa, precisamente para no favorecer de forma artificial la no inferioridad de la cefazolina a través del llamado efecto inóculo. Se excluyeron, entre…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-11-30"
   },
   "32": {
     "slug": "panoramic-y-cantreatcovid-nirmatrelvir-ritonavir-oral-pacientes-ambulatorios-vacunados-mayor",
@@ -1072,11 +1072,11 @@
     ],
     "intent": {
       "question": "Determinar si guiar la revascularización de lesiones coronarias intermedias con el vFFR, derivado solo de la angiografía, no es inferior a hacerlo con el FFR medido con guía de presión, en cuanto a muerte, infarto o revascularización a un año.",
-      "answer": "El vFFR fue no inferior: el desenlace primario ocurrió en el 7.5% con vFFR frente al 7.5% con FFR (diferencia de riesgo -0.02 puntos porcentuales; IC 95%, -2.25 a 2.21; p=0.004 para no inferioridad) , con procedimientos algo más cortos.",
+      "answer": "El vFFR fue no inferior: el desenlace primario ocurrió en el 7.5% con vFFR frente al 7.5% con FFR (diferencia de riesgo -0.02 puntos porcentuales; IC 95%, -2.25 a 2.21; p=0.004 para no inferioridad) , y, en quienes recibieron intervención coronaria percutánea, el tiempo de procedimiento pareció algo menor (IC no ajustado por…",
       "population": "La población fueron adultos con lesiones coronarias intermedias, definidas por una estenosis del 30 al 80%, en un vaso nativo de al menos 2.5 mm, que se presentaban con síndrome coronario crónico, angina inestable o síndrome coronario agudo sin elevación del segmento ST. No se reportó la distribución por raza o etnia."
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-11-30"
   },
   "34": {
     "slug": "chip-bcis3-descarga-ventriculo-izquierdo-bomba-flujo-microaxial-cuidado-estandar-intervencion",
@@ -1089,7 +1089,7 @@
       169
     ],
     "seo_title": "CHIP-BCIS3 trial: descarga del ventrículo izquierdo en la intervención coronaria percutánea de alto riesgo | Resúmenes Trials",
-    "description": "CHIP-BCIS3: No hubo beneficio: la razón de victorias del compuesto jerárquico fue de 0.85 a favor del cuidado estándar (IC 95%, 0.63 a 1.15; p=0.30) , con más…",
+    "description": "CHIP-BCIS3: Sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) , y una muerte…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1104,11 +1104,11 @@
     ],
     "intent": {
       "question": "Determinar si la descarga electiva del ventrículo izquierdo con una bomba de flujo microaxial reduce la muerte y las complicaciones mayores, frente al cuidado estándar, en pacientes con disfunción ventricular grave sometidos a intervención coronaria percutánea compleja.",
-      "answer": "No hubo beneficio: la razón de victorias del compuesto jerárquico fue de 0.85 a favor del cuidado estándar (IC 95%, 0.63 a 1.15; p=0.30) , con más muerte cardiovascular en la rama de la bomba (razón de riesgos 1.91; IC 95%, 1.11 a 3.30).",
-      "population": "La población fueron pacientes con disfunción sistólica grave del ventrículo izquierdo, definida por una fracción de eyección del 35% o menos, o del 45% o menos si había insuficiencia mitral grave, y enfermedad coronaria extensa, que iban a someterse a una intervención coronaria percutánea compleja. La raza o etnia se reportó por el propio paciente, y en torno al 84% eran blancos, el 12% asiáticos y menos del 2% negros."
+      "answer": "Sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) , y una muerte cardiovascular que pareció mayor con la bomba (hazard ratio [HR] 1.91; IC 95%, 1.11 a 3.30; no ajustado por multiplicidad).",
+      "population": "La población fueron pacientes con disfunción sistólica grave del ventrículo izquierdo, definida por una fracción de eyección del 35% o menos, o del 45% o menos si había insuficiencia mitral grave, y enfermedad coronaria extensa, que iban a someterse a una intervención coronaria percutánea compleja. Entre los criterios de exclusión estaban el shock cardiogénico o el infarto agudo con elevación del ST en el momento de la…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-11-30"
   },
   "35": {
     "slug": "find-ckd-finerenona-placebo-enfermedad-renal-cronica-diabetes",
@@ -1137,10 +1137,10 @@
     "intent": {
       "question": "Determinar si la finerenona, frente a placebo, frena la caída del filtrado glomerular a lo largo de 32 meses en adultos con enfermedad renal crónica sin diabetes.",
       "answer": "La finerenona frenó la caída: la pendiente total del filtrado fue de -3.3 frente a -4.0 ml/min/1.73 m2 al año con placebo (diferencia 0.7; IC 95%, 0.3 a 1.1; p<0.001) , con más hiperpotasemia.",
-      "population": "La población fueron adultos sin diabetes con enfermedad renal crónica, definida por un filtrado glomerular estimado de 25 a menos de 90 ml/min/1.73 m2 y albuminuria, con un cociente albúmina-creatinina de 200 a 3500, que ya recibían un inhibidor del sistema renina-angiotensina. Según raza o etnia declarada, en torno al 55% eran asiáticos, el 40% blancos y menos del 3% negros."
+      "population": "La población fueron adultos sin diabetes con enfermedad renal crónica, definida por un filtrado glomerular estimado de 25 a menos de 60 ml/min/1.73 m2 con un cociente albúmina-creatinina de 200 a 500, o de 25 a menos de 90 con un cociente de 500 a 3500, que ya recibían un inhibidor del sistema renina-angiotensina. Según raza o etnia declarada, en torno al 55% eran asiáticos, el 41% blancos y menos del 3% negros."
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-11-30"
   },
   "36": {
     "slug": "adapt-af-des-monoterapia-anticoagulante-anticoagulante-mas-clopidogrel-fibrilacion-auricular",
@@ -1153,7 +1153,7 @@
       373
     ],
     "seo_title": "ADAPT AF-DES trial: tratamiento de la fibrilación auricular en pacientes con stents liberadores de fármaco | Resúmenes Trials",
-    "description": "ADAPT AF-DES: La monoterapia fue no inferior y superior: los eventos adversos netos ocurrieron en el 9.6% frente al 17.2% con la combinación (razón de riesgos…",
+    "description": "ADAPT AF-DES: La monoterapia fue no inferior y superior: los eventos adversos netos ocurrieron en el 9.6% frente al 17.2% con la combinación (hazard ratio…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1168,11 +1168,11 @@
     ],
     "intent": {
       "question": "Determinar si, más de un año después de implantar un stent liberador de fármaco, la monoterapia con un anticoagulante oral directo no es inferior a la combinación de ese anticoagulante con clopidogrel para los eventos adversos clínicos netos a un año, en pacientes con fibrilación auricular.",
-      "answer": "La monoterapia fue no inferior y superior: los eventos adversos netos ocurrieron en el 9.6% frente al 17.2% con la combinación (razón de riesgos 0.54; IC 95.2%, 0.37 a 0.77; p<0.001 para superioridad) , a expensas sobre todo de menos hemorragias.",
+      "answer": "La monoterapia fue no inferior y superior: los eventos adversos netos ocurrieron en el 9.6% frente al 17.2% con la combinación (hazard ratio [HR] 0.54; IC 95.2%, 0.37 a 0.77; p<0.001 para superioridad) , una diferencia que pareció deberse sobre todo a menos hemorragias.",
       "population": "La población fueron pacientes con fibrilación auricular a quienes se había implantado un stent liberador de fármaco de segunda o tercera generación al menos un año antes, con enfermedad coronaria estable y alto riesgo tromboembólico, definido por una puntuación CHA2DS2-VASc de 2 o más. La CHA2DS2-VASc estima el riesgo de ictus en la fibrilación auricular en una escala de 0 a 9, donde las puntuaciones altas indican mayor…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-11-30"
   },
   "37": {
     "slug": "ocean-rivaroxaban-aspirina-tras-ablacion-exitosa-fibrilacion-auricular",
@@ -1311,7 +1311,7 @@
       "population": "La población fueron adultos con respiración espontánea ingresados en la unidad de cuidados intensivos, bajo ventilación mecánica invasiva en modalidad de presión soporte, ventilación no invasiva más de 12 horas al día, u oxígeno de alto flujo continuo, durante más de 24 horas. Se excluyeron los pacientes traqueostomizados y aquellos con contraindicación absoluta para sentarse en un sillón, como trombosis venosa profunda no…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-11-29"
+    "dateModified": "2026-11-30"
   },
   "42": {
     "slug": "horizon-ic-realidad-virtual-especifica-uci-salud-mental-tras-enfermedad-critica",
@@ -1582,7 +1582,7 @@
       133
     ],
     "seo_title": "PlasmAr trial: ensayo aleatorizado de plasma de convalecientes en la neumonía grave por Covid-19 | Resúmenes Trials",
-    "description": "PlasmAr: El plasma convalesciente no mostró diferencia significativa frente al placebo en el estado clínico a los 30 días (razón de momios 0,83 ; IC 95%, 0,52…",
+    "description": "PlasmAr: El plasma convaleciente no mostró diferencia significativa frente al placebo en el estado clínico a los 30 días (razón de momios 0,83 ; IC 95%, 0,52…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -1601,12 +1601,12 @@
       "https://resumenestrials.com/images/trials/plasmar-plasma-convalesciente-no-mejora-estado-clinico-ni-reduce-mortalidad-1x1.jpg"
     ],
     "intent": {
-      "question": "Evaluar si una infusión de plasma convalesciente, añadida al tratamiento estándar, mejora el estado clínico a los 30 días en adultos hospitalizados con neumonía grave por Covid-19, en comparación con placebo.",
-      "answer": "El plasma convalesciente no mostró diferencia significativa frente al placebo en el estado clínico a los 30 días (razón de momios 0,83 ; IC 95%, 0,52 a 1,35 ; P= 0,46 ), y la mortalidad fue prácticamente idéntica entre grupos ( 10,96% con plasma frente a 11,43% con placebo).",
+      "question": "Evaluar si una infusión de plasma convaleciente, añadida al tratamiento estándar, mejora el estado clínico a los 30 días en adultos hospitalizados con neumonía grave por Covid-19, en comparación con placebo.",
+      "answer": "El plasma convaleciente no mostró diferencia significativa frente al placebo en el estado clínico a los 30 días (razón de momios 0,83 ; IC 95%, 0,52 a 1,35 ; P= 0,46 ), y la mortalidad fue similar, sin diferencia significativa ( 10,96% con plasma frente a 11,43% con placebo).",
       "population": "El estudio se preguntó si, en adultos hospitalizados con neumonía grave por SARS-CoV-2, transfundir una dosis de plasma de pacientes recuperados de Covid-19 mejoraba el estado clínico a los 30 días frente a una infusión de solución salina. La población eran pacientes de 18 años o más, internados, con reacción en cadena de la polimerasa positiva para SARS-CoV-2, neumonía confirmada por imágenes y al menos un criterio de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-11-30"
   },
   "51": {
     "slug": "sprint-control-intensivo-versus-estandar-presion-arterial-sistolica",
@@ -2849,8 +2849,7 @@
     "url": "https://resumenestrials.com/trials/lovit-vitamina-c-intravenosa-adultos-sepsis-unidad-cuidados-intensivos/",
     "title": "LOVIT: vitamina C intravenosa en adultos con sepsis en la unidad de cuidados intensivos",
     "relacionados": [
-      257,
-      23
+      257
     ],
     "seo_title": "LOVIT trial: vitamina C intravenosa en adultos con sepsis en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "LOVIT: La vitamina C intravenosa en dosis alta aumentó, en vez de reducir, el riesgo de muerte o disfunción orgánica persistente a los 28 días frente a…",
@@ -3617,7 +3616,8 @@
     "title": "PADN-HF-PH: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca",
     "relacionados": [
       66,
-      347
+      347,
+      370
     ],
     "seo_title": "PADN-HF-PH trial: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca | Resúmenes Trials",
     "description": "PADN-HF-PH: El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (25.7% a 2 años) frente a 42 de 130…",
@@ -4465,8 +4465,8 @@
     "url": "https://resumenestrials.com/trials/danger-shock-bomba-flujo-microaxial-atencion-estandar-shock-cardiogenico-infarto/",
     "title": "DanGer-Shock: bomba de flujo microaxial o atención estándar en el shock cardiogénico relacionado con infarto",
     "relacionados": [
-      202,
       34,
+      202,
       141
     ],
     "seo_title": "DanGer-Shock trial: bomba de flujo microaxial o atención estándar en el shock cardiogénico relacionado con infarto | Resúmenes Trials",
@@ -4676,7 +4676,7 @@
     "relacionados": [
       83,
       134,
-      23
+      90
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
     "description": "HYPERION: La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos…",
@@ -5671,8 +5671,8 @@
     "title": "DOREMI: milrinona en comparación con dobutamina en el tratamiento del shock cardiogénico",
     "relacionados": [
       141,
-      202,
-      200
+      200,
+      202
     ],
     "seo_title": "DOREMI trial: milrinona en comparación con dobutamina en el tratamiento del shock cardiogénico | Resúmenes Trials",
     "description": "DOREMI: El compuesto de muerte y complicaciones mayores durante el ingreso ocurrió en el 49% con milrinona frente al 54% con dobutamina , con un riesgo…",
@@ -7248,7 +7248,7 @@
     "relacionados": [
       184,
       137,
-      200
+      34
     ],
     "seo_title": "IMPRESS in Severe Shock trial: soporte circulatorio mecánico percutáneo frente a balón de contrapulsación intraaórtico en el shock cardiogénico tras un infarto agudo de miocardio | Resúmenes Trials",
     "description": "IMPRESS in Severe Shock: La mortalidad a 30 días fue similar con el Impella CP y con el balón de contrapulsación, 46% frente a 50% (HR 0.96; IC 95%, 0.42 a…",
@@ -7653,8 +7653,8 @@
     "title": "POET II: tratamiento antibiótico adaptado a la respuesta o de duración estándar para la endocarditis infecciosa",
     "relacionados": [
       241,
-      366,
-      31
+      31,
+      366
     ],
     "seo_title": "POET II trial: tratamiento antibiótico adaptado a la respuesta o de duración estándar para la endocarditis infecciosa | Resúmenes Trials",
     "description": "POET II: La estrategia adaptada dio una mediana de 183 frente a 169 días vivos y sin antibiótico en 6 meses (diferencia de 13 días; IC 95%, 12 a 13; p<0.001)…",
@@ -7683,7 +7683,8 @@
     "url": "https://resumenestrials.com/trials/poet-tratamiento-antibiotico-oral-parcial-intravenoso-endocarditis/",
     "title": "POET: tratamiento antibiótico oral parcial frente a intravenoso en la endocarditis",
     "relacionados": [
-      240
+      240,
+      31
     ],
     "seo_title": "POET trial: tratamiento antibiótico oral parcial frente a intravenoso en la endocarditis | Resúmenes Trials",
     "description": "POET: El compuesto de muerte, cirugía no planeada, embolia o recaída ocurrió en el 12.1% con la vía intravenosa frente al 9.0% con la oral (diferencia 3.1…",
@@ -8265,7 +8266,7 @@
     "relacionados": [
       374,
       328,
-      26
+      33
     ],
     "seo_title": "ISCHEMIA trial: estrategia inicial invasiva o conservadora en la enfermedad coronaria estable | Resúmenes Trials",
     "description": "ISCHEMIA: No hubo diferencia significativa en el desenlace primario entre la estrategia invasiva y la conservadora: razón de riesgos 0.93 (IC 95%, 0.80 a…",
@@ -9689,7 +9690,7 @@
     "relacionados": [
       303,
       86,
-      30
+      51
     ],
     "seo_title": "OPTIMAL-STROKE trial: control intensivo de la presión arterial en pacientes con ictus isquémico previo | Resúmenes Trials",
     "description": "OPTIMAL-STROKE: Con una mediana de 3.9 años, el desenlace cardiovascular primario ocurrió en el 10.9% con el objetivo sistólico menor de 120 mm Hg y en el…",
@@ -9745,7 +9746,7 @@
     "relacionados": [
       371,
       120,
-      124
+      352
     ],
     "seo_title": "PROGRESS trial: TAVR en pacientes con estenosis aórtica moderada con rasgos de riesgo | Resúmenes Trials",
     "description": "PROGRESS: La muerte por cualquier causa o el evento de insuficiencia cardiaca a 2 años ocurrió en el 16.7% con TAVR frente al 23.9% con vigilancia clínica…",
@@ -11680,11 +11681,12 @@
       "https://resumenestrials.com/images/trials/triscend-ii-reemplazo-valvular-transcateter-insuficiencia-tricuspidea-grave-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si el reemplazo valvular tricuspídeo transcatéter con el sistema EVOQUE, sumado al tratamiento médico, es superior al tratamiento médico solo en un desenlace jerárquico a 1 año que ordena muerte, asistencia ventricular o trasplante, cirugía o intervención tricuspídea posterior, hospitalización por insuficiencia cardiaca y mejoría de la calidad de vida, la clase funcional y la caminata, en la insuficiencia tricuspídea grave y sintomática.",
-      "answer": "El reemplazo valvular ganó en el desenlace jerárquico a 1 año, con un win ratio de 2.02 (IC 95% 1.56 a 2.62; P<0.001), sobre todo por los síntomas y la calidad de vida: por el cuestionario de Kansas City, la válvula ganó el 23.1% de los pares y el control, el 6.0%; la muerte bruta, sin 4 muertes de asignados a la válvula antes…",
+      "question": "Determinar si el reemplazo valvular tricuspídeo transcatéter con el sistema EVOQUE, sumado al tratamiento médico, es superior al tratamiento médico solo en un desenlace jerárquico a 1 año que ordena muerte, asistencia ventricular o trasplante, cirugía o intervención tricuspídea posterior, hospitalización por insuficiencia cardiaca y mejoría de la calidad de vida, la clase funcional y la distancia en la prueba de marcha de 6 minutos, en la insuficiencia tricuspídea grave y sintomática.",
+      "answer": "El reemplazo valvular ganó en el desenlace jerárquico a 1 año, con un win ratio de 2.02 (IC 95% 1.56 a 2.62; P<0.001), sobre todo por los síntomas y la calidad de vida: por el cuestionario de Kansas City, la válvula ganó el 23.1% de los pares y el control, el 6.0%; la mortalidad bruta acumulada, sin contar 4 muertes de asignados…",
       "population": "La población fueron adultos con insuficiencia tricuspídea grave, masiva o torrencial (grados 3 a 5 de una escala de 0 a 5 graduada por un laboratorio central), sintomática o con hospitalización por insuficiencia cardiaca pese al tratamiento médico, y candidatos al reemplazo según el equipo cardiaco. Entre otras exclusiones figuraron: disfunción sistólica grave del ventrículo derecho, fracción de eyección del ventrículo…"
     },
-    "datePublished": "2026-11-26"
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-11-30"
   },
   "371": {
     "slug": "early-tavr-reemplazo-valvular-aortico-transcateter-estenosis-aortica-grave-asintomatica",
@@ -11749,8 +11751,8 @@
     "title": "EPIC-CAD: tratamiento antitrombótico con edoxabán en la fibrilación auricular y la enfermedad coronaria estable",
     "relacionados": [
       275,
-      99,
-      36
+      36,
+      99
     ],
     "seo_title": "EPIC-CAD trial: tratamiento antitrombótico con edoxabán en la fibrilación auricular y la enfermedad coronaria estable | Resúmenes Trials",
     "description": "EPIC-CAD: El desenlace clínico neto a 12 meses ocurrió en el 6.8% con edoxabán solo frente al 16.2% con edoxabán más un antiagregante (hazard ratio 0.44; IC…",
@@ -12224,7 +12226,7 @@
     "relacionados": [
       357,
       115,
-      279
+      301
     ],
     "seo_title": "AEGIS-II trial: infusiones de apolipoproteína A1 y desenlaces cardiovasculares después de un infarto agudo de miocardio | Resúmenes Trials",
     "description": "AEGIS-II: Entre 18,219 pacientes del análisis por intención de tratar (de 18,226 aleatorizados), el compuesto de infarto, ictus o muerte cardiovascular a 90…",
