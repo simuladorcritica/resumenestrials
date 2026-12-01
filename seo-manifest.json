@@ -2849,8 +2849,7 @@
     "url": "https://resumenestrials.com/trials/lovit-vitamina-c-intravenosa-adultos-sepsis-unidad-cuidados-intensivos/",
     "title": "LOVIT: vitamina C intravenosa en adultos con sepsis en la unidad de cuidados intensivos",
     "relacionados": [
-      257,
-      23
+      257
     ],
     "seo_title": "LOVIT trial: vitamina C intravenosa en adultos con sepsis en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "LOVIT: La vitamina C intravenosa en dosis alta aumentó, en vez de reducir, el riesgo de muerte o disfunción orgánica persistente a los 28 días frente a…",
@@ -8922,8 +8921,8 @@
     "title": "REBOOT: betabloqueadores tras un infarto de miocardio sin fracción de eyección reducida",
     "relacionados": [
       280,
-      155,
-      378
+      393,
+      155
     ],
     "seo_title": "REBOOT trial: betabloqueadores tras un infarto de miocardio sin fracción de eyección reducida | Resúmenes Trials",
     "description": "REBOOT: El compuesto de muerte por cualquier causa, reinfarto u hospitalización por insuficiencia cardiaca ocurrió en 316 frente a 307 pacientes (22.5 frente…",
@@ -8954,7 +8953,7 @@
     "relacionados": [
       279,
       155,
-      378
+      393
     ],
     "seo_title": "BETAMI–DANBLOCK trial: betabloqueadores tras un infarto de miocardio en pacientes sin insuficiencia cardiaca | Resúmenes Trials",
     "description": "BETAMI–DANBLOCK: Tras una mediana de 3.5 años, el compuesto de muerte o eventos cardiovasculares mayores ocurrió en el 14.2% con betabloqueador frente al…",
@@ -12226,8 +12225,8 @@
     "title": "AEGIS-II: infusiones de apolipoproteína A1 y desenlaces cardiovasculares después de un infarto agudo de miocardio",
     "relacionados": [
       357,
-      391,
-      115
+      393,
+      391
     ],
     "seo_title": "AEGIS-II trial: infusiones de apolipoproteína A1 y desenlaces cardiovasculares después de un infarto agudo de miocardio | Resúmenes Trials",
     "description": "AEGIS-II: Entre 18,219 pacientes del análisis por intención de tratar (de 18,226 aleatorizados), el compuesto de infarto, ictus o muerte cardiovascular a 90…",
@@ -12334,6 +12333,37 @@
       "question": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en muerte por cualquier causa o ictus al año en pacientes de 65 años o más con estenosis aórtica grave sintomática y riesgo quirúrgico bajo o intermedio.",
       "answer": "La muerte por cualquier causa o el ictus al año ocurrió en el 5.4% con TAVI frente al 10.0% con cirugía (hazard ratio 0.53; IC 95% 0.35 a 0.79; P<0.001 para no inferioridad) , con un margen de no inferioridad de 1.14; la superioridad no se contrastó.",
       "population": "La población fueron pacientes de 65 años o más con estenosis aórtica grave y sintomática, riesgo quirúrgico bajo o intermedio por evaluación clínica y aptos para el implante transcatéter de válvula aórtica (TAVI) y para el reemplazo valvular aórtico quirúrgico (SAVR) a juicio del equipo cardiológico multidisciplinario (heart team), en 38 centros de Alemania. La raza y la etnia no se recogieron (No reportado); según los…"
+    },
+    "datePublished": "2026-12-01"
+  },
+  "393": {
+    "slug": "reduce-ami-betabloqueantes-despues-infarto-miocardio-fraccion-eyeccion-conservada",
+    "path": "/trials/reduce-ami-betabloqueantes-despues-infarto-miocardio-fraccion-eyeccion-conservada/",
+    "url": "https://resumenestrials.com/trials/reduce-ami-betabloqueantes-despues-infarto-miocardio-fraccion-eyeccion-conservada/",
+    "title": "REDUCE-AMI: betabloqueantes después de un infarto de miocardio con fracción de eyección conservada",
+    "relacionados": [
+      280,
+      279,
+      155
+    ],
+    "seo_title": "REDUCE-AMI trial: betabloqueantes después de un infarto de miocardio con fracción de eyección conservada | Resúmenes Trials",
+    "description": "REDUCE-AMI: La muerte por cualquier causa o el nuevo infarto ocurrieron en el 7.9% con betabloqueante frente al 8.3% sin betabloqueante (hazard ratio 0.96; IC…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/reduce-ami-betabloqueantes-despues-infarto-miocardio-fraccion-eyeccion-conservada-16x9.jpg",
+      "https://resumenestrials.com/images/trials/reduce-ami-betabloqueantes-despues-infarto-miocardio-fraccion-eyeccion-conservada-4x3.jpg",
+      "https://resumenestrials.com/images/trials/reduce-ami-betabloqueantes-despues-infarto-miocardio-fraccion-eyeccion-conservada-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte por cualquier causa o nuevo infarto en pacientes con infarto agudo de miocardio, coronariografía temprana y fracción de eyección del ventrículo izquierdo de 50% o más.",
+      "answer": "La muerte por cualquier causa o el nuevo infarto ocurrieron en el 7.9% con betabloqueante frente al 8.3% sin betabloqueante (hazard ratio 0.96; IC 95% 0.79 a 1.16; P = 0.64) , sin diferencia significativa.",
+      "population": "Se incluyó a adultos de 1 a 7 días después de un infarto de miocardio tipo 1, con o sin elevación del ST, con coronariografía durante el ingreso, enfermedad coronaria obstructiva (estenosis de 50% o más, reserva fraccional de flujo de 0.80 o menos o cociente instantáneo sin ondas de 0.89 o menos) y fracción de eyección del ventrículo izquierdo (FEVI) de 50% o más en la ecocardiografía, reclutados en Suecia, Estonia y Nueva…"
     },
     "datePublished": "2026-12-01"
   }
