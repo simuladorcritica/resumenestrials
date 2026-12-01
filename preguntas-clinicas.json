@@ -2036,6 +2036,49 @@
           "frase": "Determinar si el tratamiento oral a largo plazo con betabloqueante, frente a no darlo, reduce el compuesto de muerte"
         }
       }
+    },
+    {
+      "id": 394,
+      "fecha": "2026-12-01",
+      "huella": "0dec3441398fca78",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
+        }
+      }
     }
   ],
   "preguntas": [
