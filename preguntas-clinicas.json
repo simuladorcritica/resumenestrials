@@ -2079,6 +2079,49 @@
           "frase": "Evaluar si el olezarsén, frente a placebo, reduce los triglicéridos a los 6 meses"
         }
       }
+    },
+    {
+      "id": 395,
+      "fecha": "2026-12-01",
+      "huella": "86d42c5c323be1d4",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
+        }
+      }
     }
   ],
   "preguntas": [
