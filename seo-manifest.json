@@ -2849,7 +2849,8 @@
     "url": "https://resumenestrials.com/trials/lovit-vitamina-c-intravenosa-adultos-sepsis-unidad-cuidados-intensivos/",
     "title": "LOVIT: vitamina C intravenosa en adultos con sepsis en la unidad de cuidados intensivos",
     "relacionados": [
-      257
+      257,
+      23
     ],
     "seo_title": "LOVIT trial: vitamina C intravenosa en adultos con sepsis en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "LOVIT: La vitamina C intravenosa en dosis alta aumentó, en vez de reducir, el riesgo de muerte o disfunción orgánica persistente a los 28 días frente a…",
@@ -2982,8 +2983,8 @@
     "title": "MR CLEAN: ensayo aleatorizado de tratamiento intraarterial en el ictus isquémico agudo",
     "relacionados": [
       118,
-      237,
-      236
+      236,
+      237
     ],
     "seo_title": "MR CLEAN trial: ensayo aleatorizado de tratamiento intraarterial en el ictus isquémico agudo | Resúmenes Trials",
     "description": "MR CLEAN: El tratamiento intraarterial dentro de las 6 horas desplazó la escala de Rankin a los 90 días hacia mejores desenlaces (razón de momios común…",
@@ -4676,7 +4677,7 @@
     "relacionados": [
       83,
       134,
-      90
+      23
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
     "description": "HYPERION: La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos…",
@@ -5645,8 +5646,8 @@
     "title": "PATCH-Trauma: ácido tranexámico prehospitalario en el traumatismo grave",
     "relacionados": [
       214,
-      222,
-      239
+      239,
+      222
     ],
     "seo_title": "PATCH-Trauma trial: ácido tranexámico prehospitalario en el traumatismo grave | Resúmenes Trials",
     "description": "PATCH-Trauma: La supervivencia con buena función a los 6 meses fue prácticamente idéntica: 53.7% frente a 53.5% , con un riesgo relativo de 1.00 (IC 95%, 0.90…",
@@ -8470,7 +8471,7 @@
     "relacionados": [
       216,
       382,
-      345
+      390
     ],
     "seo_title": "MOST trial: argatrobán o eptifibatida intravenosos adyuvantes en el ictus isquémico | Resúmenes Trials",
     "description": "MOST: Ningún fármaco alcanzó el umbral de eficacia de 0.985: la probabilidad posterior de superioridad frente a placebo fue de 0.002 con argatrobán…",
@@ -9746,7 +9747,7 @@
     "relacionados": [
       371,
       120,
-      352
+      124
     ],
     "seo_title": "PROGRESS trial: TAVR en pacientes con estenosis aórtica moderada con rasgos de riesgo | Resúmenes Trials",
     "description": "PROGRESS: La muerte por cualquier causa o el evento de insuficiencia cardiaca a 2 años ocurrió en el 16.7% con TAVR frente al 23.9% con vigilancia clínica…",
@@ -12189,8 +12190,8 @@
     "title": "LASTE: trombectomía para el ictus con un infarto extenso de tamaño no restringido",
     "relacionados": [
       236,
-      359,
-      237
+      237,
+      359
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
     "description": "LASTE: A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios…",
@@ -12248,5 +12249,36 @@
       "population": "La población fueron adultos con un infarto agudo de miocardio tipo 1 (espontáneo), enfermedad coronaria multivaso y factores de riesgo cardiovascular adicionales, atendidos en 886 centros de 49 países. El 85.3% del grupo de CSL112 y el 84.5% del de placebo se declararon blancos."
     },
     "datePublished": "2026-11-30"
+  },
+  "390": {
+    "slug": "enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral",
+    "path": "/trials/enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral/",
+    "url": "https://resumenestrials.com/trials/enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral/",
+    "title": "ENRICH: extracción temprana y mínimamente invasiva de la hemorragia intracerebral",
+    "relacionados": [
+      239,
+      265,
+      388
+    ],
+    "seo_title": "ENRICH trial: extracción temprana y mínimamente invasiva de la hemorragia intracerebral | Resúmenes Trials",
+    "description": "ENRICH: La escala de Rankin modificada ponderada por utilidad a 180 días tuvo una media de 0.458 con cirugía frente a 0.374 con manejo médico solo (diferencia…",
+    "clusters": [
+      {
+        "name": "Neurocríticos",
+        "path": "/medicina-critica/neurocriticos/",
+        "url": "https://resumenestrials.com/medicina-critica/neurocriticos/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral-16x9.jpg",
+      "https://resumenestrials.com/images/trials/enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral-4x3.jpg",
+      "https://resumenestrials.com/images/trials/enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según guías, mejora la escala de Rankin modificada ponderada por utilidad a 180 días frente al manejo médico solo en la hemorragia intracerebral supratentorial lobar o de ganglios basales anteriores de 30 a 80 ml.",
+      "answer": "La escala de Rankin modificada ponderada por utilidad a 180 días tuvo una media de 0.458 con cirugía frente a 0.374 con manejo médico solo (diferencia 0.084 ; IC 95% de credibilidad bayesiana 0.005 a 0.163; probabilidad posterior de superioridad 0.981, sin valor p por ser un análisis bayesiano).",
+      "population": "Se incluyó a adultos de 18 a 80 años, todos en Estados Unidos, con una hemorragia intracerebral espontánea y supratentorial, lobar o de los ganglios basales anteriores, de 30 a 80 ml, operables en las 24 horas siguientes a la última vez que se les vio bien. Debían tener una escala de coma de Glasgow (GCS) de 5 a 14 (de 3 a 15, más es mejor); más de 5 puntos en la escala de ictus de los Institutos Nacionales de Salud (NIHSS, de…"
+    },
+    "datePublished": "2026-12-01"
   }
 }

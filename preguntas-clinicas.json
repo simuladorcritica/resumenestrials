@@ -1833,6 +1833,49 @@
           "frase": "Determinar si cuatro infusiones semanales de CSL112, apolipoproteína A1 humana derivada del plasma, reducen"
         }
       }
+    },
+    {
+      "id": 390,
+      "fecha": "2026-12-01",
+      "huella": "3ddd6e86a114cb3a",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la evacuación mínimamente invasiva del hematoma en las primeras 24 horas, sumada al manejo médico según"
+        }
+      }
     }
   ],
   "preguntas": [
@@ -1845,7 +1888,7 @@
       "condicion": "Lesión renal aguda",
       "area": "Medicina Crítica",
       "fecha_publicacion": "2026-11-15",
-      "fecha_revision": "2026-11-30",
+      "fecha_revision": "2026-12-01",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos en estado crítico con lesión renal aguda cuya comparación principal es el MOMENTO de inicio de la terapia de reemplazo renal (una estrategia de inicio más temprano frente a una de inicio más tardío o diferido). En esta pregunta la «intervención» es siempre la estrategia de inicio más temprano y el «comparador» la más tardía, sea cual sea la hipótesis del ensayo. No pertenecen al núcleo: los ensayos sobre la modalidad, la intensidad o la dosis de la terapia, la ultrafiltración, la anticoagulación del circuito o la retirada de la terapia; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados en adultos en estado crítico sobre CÓMO dar la terapia de reemplazo renal en la lesión renal aguda, en uno de estos aspectos y solo estos: modalidad, intensidad o dosis, ultrafiltración o balance de líquidos durante la terapia, anticoagulación del circuito o retirada de la terapia. No se añaden los de catéteres o accesos vasculares, los de configuración o conexión del circuito, los de diálisis crónica ni los de prevención de la lesión renal. Ante la duda, no se añade.",
       "ejes": [
@@ -2148,9 +2191,11 @@
               "cita": "Población estudiada De 3019 pacientes aleatorizados (1512 a la estrategia acelerada y 1507 a la estándar), se incluyeron 2927 (1465 y 1462, respectivamente) en el análisis de intención de tratar modificada, tras excluir a quienes resultaron no elegibles, retiraron el consentimiento o se perdieron durante el seguimiento."
             },
             "pacientes": {
-              "frase": "STARRT-AKI incluyó pacientes con sepsis en 58% y 57% y enfermedad renal crónica previa en 45% y 43% en los dos grupos, con puntajes medios de SOFA de 11.6 y 11.8.",
+              "frase": "STARRT-AKI incluyó pacientes cuyo equipo tratante estaba en genuina incertidumbre clínica sobre el momento de iniciar la terapia, con sepsis en 58.4% y 57.0% en los grupos acelerado y estándar.",
               "cita": [
-                "Las características basales fueron similares entre los grupos: edad media de 64.6 y 64.7 años, cerca de un tercio de mujeres, enfermedad renal crónica previa en 45% y 43%, sepsis en 58% y 57%, y puntajes medios de SAPS II de 58.1 y 59.4 (escala de 0 a 163, con valores más altos indicando mayor gravedad) y de SOFA de 11.6 y 11.8"
+                "se exigía que el equipo tratante confirmara estar en genuina incertidumbre clínica sobre el momento de iniciar la terapia",
+                "Las características basales fueron similares en los grupos acelerado y estándar, respectivamente",
+                "sepsis en 58.4% y 57.0%"
               ]
             },
             "separacion": {
@@ -2167,7 +2212,7 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-30",
+            "fecha": "2026-12-01",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"
