@@ -1919,6 +1919,49 @@
           "frase": "Determinar si la revascularización completa de las lesiones no culpables guiada por reserva fraccional de flujo durante"
         }
       }
+    },
+    {
+      "id": 392,
+      "fecha": "2026-12-01",
+      "huella": "37c3c0915334222f",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si el implante transcatéter de válvula aórtica no es inferior al reemplazo valvular aórtico quirúrgico en"
+        }
+      }
     }
   ],
   "preguntas": [
