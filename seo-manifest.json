@@ -9210,7 +9210,7 @@
     "relacionados": [
       272,
       314,
-      288
+      310
     ],
     "seo_title": "ACHIEVE-1 trial: orforglipron, agonista oral de molécula pequeña del receptor de GLP-1, en la diabetes tipo 2 temprana | Resúmenes Trials",
     "description": "ACHIEVE-1: Con orforglipron a 3, 12 y 36 mg, la HbA1c bajó a las 40 semanas 0.83, 1.06 y 1.07 puntos más que con placebo (IC 95% −1.10 a −0.56, −1.33 a −0.79…",
@@ -11175,8 +11175,7 @@
     "title": "2IQP: ensayo aleatorizado de administración automatizada de insulina en la diabetes tipo 2",
     "relacionados": [
       175,
-      264,
-      289
+      264
     ],
     "seo_title": "2IQP trial: ensayo aleatorizado de administración automatizada de insulina en la diabetes tipo 2 | Resúmenes Trials",
     "description": "2IQP: La hemoglobina glucada a las 13 semanas bajó de 8.2% a 7.3% con administración automatizada de insulina y de 8.1% a 7.7% en el grupo control, que…",
@@ -12098,8 +12097,8 @@
     "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
     "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
     "relacionados": [
-      353,
       291,
+      353,
       395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
@@ -12468,6 +12467,31 @@
       "question": "Evaluar el efecto de la semaglutida subcutánea de 2.4 mg una vez a la semana frente a placebo sobre los síntomas, la limitación física y el peso en pacientes con insuficiencia cardiaca con fracción de eyección preservada, obesidad y diabetes tipo 2.",
       "answer": "A la semana 52, el KCCQ-CSS mejoró en promedio 13.7 puntos con semaglutida frente a 6.4 con placebo (diferencia 7.3; IC 95% 4.1 a 10.4; P<0.001) y el peso cambió en promedio -9.8% con semaglutida frente a -3.4% con placebo (diferencia -6.4 puntos porcentuales; IC 95% -7.6 a -5.2; P<0.001), en 616 participantes aleatorizados y…",
       "population": "La población fueron adultos con insuficiencia cardiaca con fracción de eyección del ventrículo izquierdo (FEVI) de al menos 45%, un índice de masa corporal (IMC) de 30 o más y diabetes tipo 2 diagnosticada al menos 90 días antes, atendidos en 108 centros de 16 países. Según el investigador, con semaglutida y placebo eran blancos el 81.0% y el 87.6%, asiáticos el 14.5% y el 10.1% y negros el 4.2% y el 1.6%."
+    },
+    "datePublished": "2026-12-01"
+  },
+  "396": {
+    "slug": "lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana",
+    "path": "/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana/",
+    "url": "https://resumenestrials.com/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana/",
+    "title": "LIXIPARK: ensayo de lixisenatida en la enfermedad de Parkinson temprana",
+    "relacionados": [
+      317,
+      395,
+      353
+    ],
+    "seo_title": "LIXIPARK trial: ensayo de lixisenatida en la enfermedad de Parkinson temprana | Resúmenes Trials",
+    "description": "LIXIPARK: A los 12 meses, la puntuación motora de la MDS-UPDRS cambió -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86 a…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana-16x9.jpg",
+      "https://resumenestrials.com/images/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana-4x3.jpg",
+      "https://resumenestrials.com/images/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la lixisenatida subcutánea diaria durante 12 meses, añadida al tratamiento dopaminérgico, frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana.",
+      "answer": "A los 12 meses, la puntuación motora de la MDS-UPDRS cambió -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86 a 5.30; P=0.007).",
+      "population": "La población fueron personas de 40 a 75 años con enfermedad de Parkinson diagnosticada en los 3 años previos, sin fluctuaciones motoras ni discinesias, con al menos un mes de tratamiento dopaminérgico estable (levodopa, agonista dopaminérgico, inhibidor de la monoaminooxidasa B o una combinación). Raza o etnia: No reportado por normativa, porque la ley francesa prohíbe recoger ese dato sin una justificación específica."
     },
     "datePublished": "2026-12-01"
   }
