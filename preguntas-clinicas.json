@@ -2122,6 +2122,49 @@
           "frase": "La intervención fue semaglutida, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1)"
         }
       }
+    },
+    {
+      "id": 396,
+      "fecha": "2026-12-01",
+      "huella": "b8d6b94fbdb397dd",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana"
+        }
+      }
     }
   ],
   "preguntas": [
