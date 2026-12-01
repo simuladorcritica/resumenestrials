@@ -5056,7 +5056,7 @@
     "title": "CORE-TIMI 72a y CORE2-TIMI 72b: olezarsén para el manejo de la hipertrigliceridemia grave y del riesgo de pancreatitis",
     "relacionados": [
       305,
-      97
+      394
     ],
     "seo_title": "CORE-TIMI 72a y CORE2-TIMI 72b trial: olezarsén para el manejo de la hipertrigliceridemia grave y del riesgo de pancreatitis | Resúmenes Trials",
     "description": "CORE-TIMI 72a y CORE2-TIMI 72b: El olezarsén redujo los triglicéridos a los 6 meses 72.2 puntos porcentuales más que el placebo (IC 95%, -81.4 a -63.1…",
@@ -8378,8 +8378,8 @@
     "title": "STEP 9: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla",
     "relacionados": [
       296,
-      311,
-      106
+      106,
+      311
     ],
     "seo_title": "STEP 9 trial: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla | Resúmenes Trials",
     "description": "STEP 9: A las 68 semanas, el peso cambió −13.7% con semaglutida frente a −3.2% con placebo (diferencia −10.5 puntos porcentuales; IC 95% −12.3 a −8.6…",
@@ -9586,8 +9586,8 @@
     "title": "Lp(a)HORIZON: pelacarsén y desenlaces cardiovasculares en pacientes con lipoproteína(a) elevada",
     "relacionados": [
       302,
-      18,
-      353
+      394,
+      18
     ],
     "seo_title": "Lp(a)HORIZON trial: pelacarsén y desenlaces cardiovasculares en pacientes con lipoproteína(a) elevada | Resúmenes Trials",
     "description": "Lp(a)HORIZON: Con una mediana de 4.7 años y una reducción de la lipoproteína(a) del 78.4% al año, el evento cardiovascular adverso mayor ocurrió en el 12.3%…",
@@ -9720,8 +9720,8 @@
     "title": "SHASTA-3 y SHASTA-4: plozasirán para la hipertrigliceridemia grave y el riesgo de pancreatitis",
     "relacionados": [
       156,
-      350,
-      379
+      394,
+      350
     ],
     "seo_title": "SHASTA-3 y SHASTA-4 trial: plozasirán para la hipertrigliceridemia grave y el riesgo de pancreatitis | Resúmenes Trials",
     "description": "SHASTA-3 y SHASTA-4: Al mes 12, el plozasirán redujo los triglicéridos frente a placebo con una diferencia de medianas de −45 puntos porcentuales (IC 95% −51…",
@@ -10151,6 +10151,7 @@
     "url": "https://resumenestrials.com/trials/b-well-1-and-b-well-2-resultados-fase-3-tratamiento-bepirovirsen-infeccion-cronica-virus/",
     "title": "B-Well 1 and B-Well 2: resultados de fase 3 del tratamiento con bepirovirsén en la infección crónica por el virus de la hepatitis B",
     "relacionados": [
+      394,
       301
     ],
     "seo_title": "B-Well 1 and B-Well 2 trial: resultados de fase 3 del tratamiento con bepirovirsén en la infección crónica por el virus de la hepatitis B | Resúmenes Trials",
@@ -10322,7 +10323,7 @@
     "relacionados": [
       298,
       51,
-      284
+      303
     ],
     "seo_title": "IMPACTS-BP trial: estrategias multifacéticas para el control de la hipertensión en pacientes de bajos ingresos | Resúmenes Trials",
     "description": "IMPACTS-BP: A los 18 meses, la presión sistólica bajó en promedio 15.5 mm Hg con la estrategia multifacética frente a 9.1 mm Hg con la atención habitual…",
@@ -11041,7 +11042,7 @@
     "relacionados": [
       305,
       301,
-      379
+      394
     ],
     "seo_title": "ALPACA trial: lepodisiran, un ARN pequeño de interferencia de larga duración dirigido contra la lipoproteína(a) | Resúmenes Trials",
     "description": "ALPACA: Entre los días 60 y 180, el cambio porcentual de la lipoproteína(a) promediado en el tiempo frente a placebo fue de −93.9 puntos porcentuales con 400…",
@@ -12400,6 +12401,37 @@
       "question": "Determinar si una estrategia liberal de líquidos intravenosos en la ambulancia, frente a un cuidado habitual más restrictivo, reduce la mortalidad hospitalaria en adultos con sospecha de sepsis, fiebre e hipotensión.",
       "answer": "La mortalidad hospitalaria fue del 18.0% con la estrategia liberal frente al 18.3% con la habitual (149/830 frente a 149/816; riesgo relativo 0.98; IC 95%, 0.80 a 1.20; p=0.82), sin diferencia significativa, aunque el grupo liberal recibió una mediana de 1500 mL frente a 500 mL hasta la transferencia en urgencias.",
       "population": "La población fueron adultos atendidos por paramédicos en Ontario, Canadá, con sospecha de sepsis, definida por tres elementos a la vez: infección sospechada por el paramédico, fiebre de 38.0 °C o más medida o registrada en las 24 horas previas, y presión arterial sistólica menor de 100 mm Hg; para entrar en esta aleatorización, además, el paramédico tenía que haber canalizado una vía intravenosa. Raza u origen étnico: No…"
+    },
+    "datePublished": "2026-12-01"
+  },
+  "394": {
+    "slug": "bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular",
+    "path": "/trials/bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular/",
+    "url": "https://resumenestrials.com/trials/bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular/",
+    "title": "Bridge–TIMI 73a: olezarsén para la hipertrigliceridemia en pacientes con alto riesgo cardiovascular",
+    "relacionados": [
+      156,
+      305,
+      301
+    ],
+    "seo_title": "Bridge–TIMI 73a trial: olezarsén para la hipertrigliceridemia en pacientes con alto riesgo cardiovascular | Resúmenes Trials",
+    "description": "Bridge–TIMI 73a: A los 6 meses, los triglicéridos bajaron de media un 57.1% con olezarsén 50 mg, un 60.9% con 80 mg y un 7.8% con placebo: diferencia de 49.3…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular-16x9.jpg",
+      "https://resumenestrials.com/images/trials/bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular-4x3.jpg",
+      "https://resumenestrials.com/images/trials/bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si el olezarsén subcutáneo mensual a 50 u 80 mg, frente a placebo, reduce el porcentaje de cambio de los triglicéridos a los 6 meses en adultos con hipertrigliceridemia moderada y riesgo cardiovascular elevado o con hipertrigliceridemia grave.",
+      "answer": "A los 6 meses, los triglicéridos bajaron de media un 57.1% con olezarsén 50 mg, un 60.9% con 80 mg y un 7.8% con placebo: diferencia de 49.3 puntos porcentuales (IC 95% 39.5 a 59.0; P<0.001) con 50 mg y de 53.1 puntos (IC 95% 43.4 a 62.9; P<0.001) con 80 mg.",
+      "population": "La población fueron adultos de Estados Unidos y Canadá con hipertrigliceridemia moderada, de 150 a 499 mg/dl en ayunas, más enfermedad cardiovascular aterosclerótica o riesgo aumentado de tenerla, o con hipertrigliceridemia grave, de al menos 500 mg/dl, que debían recibir hipolipemiantes estables. El 92% eran blancos (el 38% de ellos hispanos o latinos) y el 8%, negros."
     },
     "datePublished": "2026-12-01"
   }
