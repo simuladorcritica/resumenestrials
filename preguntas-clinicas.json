@@ -2294,6 +2294,49 @@
           "frase": "La intervención fue tenecteplasa a 0.25 mg por kilogramo, con un máximo de 25 mg, en bolo intravenoso de 5 segundos"
         }
       }
+    },
+    {
+      "id": 400,
+      "fecha": "2026-12-02",
+      "huella": "d10b9b5c6ca3241d",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
+        }
+      }
     }
   ],
   "preguntas": [
