@@ -4,8 +4,15 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>MAESTRO-NASH: ensayo de fase 3, aleatorizado y controlado, del resmetirom en la esteatohepatitis no alcohólica con fibrosis hepática</title>
+    <id>https://resumenestrials.com/trials/maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica/</id>
+    <link href="https://resumenestrials.com/trials/maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica/"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Evaluar si el resmetirom a 80 o 100 mg una vez al día, frente a placebo, logra la resolución de la esteatohepatitis no alcohólica y la mejoría de la fibrosis a las 52 semanas en adultos con fibrosis F1B a F3 confirmada por biopsia.</summary>
+  </entry>
   <entry>
     <title>OCEAN: tratamiento antitrombótico tras una ablación con catéter exitosa de la fibrilación auricular</title>
     <id>https://resumenestrials.com/trials/ocean-rivaroxaban-aspirina-tras-ablacion-exitosa-fibrilacion-auricular/</id>
@@ -348,12 +355,5 @@
     <link href="https://resumenestrials.com/trials/cobrra-apixaban-rivaroxaban-riesgo-hemorragia-enfermedad-tromboembolica-venosa-aguda/"/>
     <updated>2026-11-26T00:00:00Z</updated>
     <summary>Determinar si apixabán es superior a rivaroxabán en seguridad, medida como hemorragia clínicamente relevante, durante 3 meses de tratamiento de la enfermedad tromboembólica venosa aguda.</summary>
-  </entry>
-  <entry>
-    <title>PANORAMIC y CanTreatCOVID: nirmatrelvir-ritonavir oral para la Covid-19 en pacientes ambulatorios de mayor riesgo</title>
-    <id>https://resumenestrials.com/trials/panoramic-y-cantreatcovid-nirmatrelvir-ritonavir-oral-pacientes-ambulatorios-vacunados-mayor/</id>
-    <link href="https://resumenestrials.com/trials/panoramic-y-cantreatcovid-nirmatrelvir-ritonavir-oral-pacientes-ambulatorios-vacunados-mayor/"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Determinar si el nirmatrelvir-ritonavir precoz reduce la hospitalización o la muerte por cualquier causa a 28 días en adultos comunitarios, mayoritariamente vacunados, con mayor riesgo de Covid-19 grave.</summary>
   </entry>
 </feed>
