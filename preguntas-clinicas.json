@@ -2251,6 +2251,49 @@
           "frase": "La población fueron adultos con esteatohepatitis no alcohólica (EHNA) confirmada por biopsia y fibrosis F1B, F2 o F3"
         }
       }
+    },
+    {
+      "id": 399,
+      "fecha": "2026-12-02",
+      "huella": "4e2950792b4fb9bc",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "La intervención fue tenecteplasa a 0.25 mg por kilogramo, con un máximo de 25 mg, en bolo intravenoso de 5 segundos"
+        }
+      }
     }
   ],
   "preguntas": [
