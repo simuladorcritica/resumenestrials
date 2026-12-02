@@ -3868,7 +3868,7 @@
     "title": "DEFUSE 3: trombectomía en el ictus de 6 a 16 horas con selección por imagen de perfusión",
     "relacionados": [
       236,
-      383,
+      399,
       91
     ],
     "seo_title": "DEFUSE 3 trial: trombectomía en el ictus de 6 a 16 horas con selección por imagen de perfusión | Resúmenes Trials",
@@ -4932,7 +4932,8 @@
     "title": "TenCRAOS: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina",
     "relacionados": [
       293,
-      383
+      383,
+      399
     ],
     "seo_title": "TenCRAOS trial: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina | Resúmenes Trials",
     "description": "TenCRAOS: A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y aspirina, respectivamente (diferencia de…",
@@ -7525,8 +7526,8 @@
     "title": "MILD-MT: ensayo de terapia endovascular en el ictus leve por oclusión de un gran vaso",
     "relacionados": [
       237,
-      383,
-      388
+      388,
+      383
     ],
     "seo_title": "MILD-MT trial: ensayo de terapia endovascular en el ictus leve por oclusión de un gran vaso | Resúmenes Trials",
     "description": "MILD-MT: Una escala de Rankin de 0 o 1 a los 90 días se alcanzó en el 69.4% con trombectomía frente al 50.0% con tratamiento médico solo (razón de momios…",
@@ -12000,7 +12001,7 @@
     "relacionados": [
       216,
       345,
-      383
+      360
     ],
     "seo_title": "RAISE trial: reteplasa frente a alteplasa en el ictus isquémico agudo | Resúmenes Trials",
     "description": "RAISE: El Rankin modificado de 0 o 1 a los 90 días se alcanzó en el 79.5% con reteplasa frente al 70.4% con alteplasa (RR 1.13; IC 95% 1.05 a 1.21; P<0.001…",
@@ -12029,9 +12030,9 @@
     "url": "https://resumenestrials.com/trials/trace-iii-tenecteplasa-ictus-isquemico-4-5-24-horas-trombectomia/",
     "title": "TRACE-III: tenecteplasa para el ictus isquémico entre 4.5 y 24 horas sin trombectomía",
     "relacionados": [
+      399,
       237,
-      236,
-      345
+      236
     ],
     "seo_title": "TRACE-III trial: tenecteplasa para el ictus isquémico entre 4.5 y 24 horas sin trombectomía | Resúmenes Trials",
     "description": "TRACE-III: La ausencia de discapacidad (Rankin modificado de 0 o 1) a los 90 días fue del 33.0% con tenecteplasa frente al 24.2% con tratamiento médico…",
@@ -12556,6 +12557,37 @@
       "question": "Evaluar si el resmetirom a 80 o 100 mg una vez al día, frente a placebo, logra la resolución de la esteatohepatitis no alcohólica y la mejoría de la fibrosis a las 52 semanas en adultos con fibrosis F1B a F3 confirmada por biopsia.",
       "answer": "A las 52 semanas, la esteatohepatitis se resolvió sin empeorar la fibrosis en el 25.9% con 80 mg y el 29.9% con 100 mg, frente al 9.7% con placebo (diferencias de 16.4 puntos ; IC 95% 11.0 a 21.8; P<0.001, y de 20.7 puntos ; IC 95% 15.3 a 26.2; P<0.001).",
       "population": "La población fueron adultos con esteatohepatitis no alcohólica (EHNA) confirmada por biopsia y fibrosis F1B, F2 o F3 (F1B es fibrosis moderada solo pericentral). Se exigía una puntuación de actividad de la enfermedad por hígado graso no alcohólico (NAS) de al menos 4, con al menos 1 punto en cada componente; la NAS va de 0 a 8 y suma esteatosis, inflamación lobulillar y balonización. Debían tener al menos tres de cinco…"
+    },
+    "datePublished": "2026-12-02"
+  },
+  "399": {
+    "slug": "timeless-tenecteplasa-ictus-4-5-24-horas-seleccion-mediante-imagen",
+    "path": "/trials/timeless-tenecteplasa-ictus-4-5-24-horas-seleccion-mediante-imagen/",
+    "url": "https://resumenestrials.com/trials/timeless-tenecteplasa-ictus-4-5-24-horas-seleccion-mediante-imagen/",
+    "title": "TIMELESS: tenecteplasa para el ictus entre 4.5 y 24 horas con selección mediante imagen de perfusión",
+    "relacionados": [
+      383,
+      119,
+      388
+    ],
+    "seo_title": "TIMELESS trial: tenecteplasa para el ictus entre 4.5 y 24 horas con selección mediante imagen de perfusión | Resúmenes Trials",
+    "description": "TIMELESS: Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45)…",
+    "clusters": [
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/timeless-tenecteplasa-ictus-4-5-24-horas-seleccion-mediante-imagen-16x9.jpg",
+      "https://resumenestrials.com/images/trials/timeless-tenecteplasa-ictus-4-5-24-horas-seleccion-mediante-imagen-4x3.jpg",
+      "https://resumenestrials.com/images/trials/timeless-tenecteplasa-ictus-4-5-24-horas-seleccion-mediante-imagen-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo en adultos con oclusión de la carótida interna o de la arteria cerebral media y tejido rescatable en la imagen de perfusión.",
+      "answer": "Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45) , con mediana de 3 en ambos grupos.",
+      "population": "La población fueron adultos independientes antes del ictus (escala de Rankin modificada de 0 a 2) con un ictus isquémico tratable entre 4.5 y 24 horas desde la última vez que se les vio bien y una puntuación de al menos 5 en la escala de ictus de los Institutos Nacionales de Salud (NIHSS), que va de 0 a 42 y donde más es peor, por oclusión de la carótida interna o de los segmentos M1 o M2 de la arteria cerebral media en la…"
     },
     "datePublished": "2026-12-02"
   }
