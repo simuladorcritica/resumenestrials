@@ -3371,8 +3371,8 @@
     "title": "IMPROVE-IT: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos",
     "relacionados": [
       30,
-      276,
-      107
+      18,
+      276
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
@@ -3454,8 +3454,8 @@
     "url": "https://resumenestrials.com/trials/step-1-semaglutida-semanal-adultos-sobrepeso-u-obesidad/",
     "title": "STEP 1: semaglutida semanal en adultos con sobrepeso u obesidad",
     "relacionados": [
-      270,
       121,
+      270,
       288
     ],
     "seo_title": "STEP 1 trial: semaglutida semanal en adultos con sobrepeso u obesidad | Resúmenes Trials",
@@ -3867,8 +3867,8 @@
     "url": "https://resumenestrials.com/trials/defuse-3-trombectomia-6-16-horas-tras-ictus-seleccion-imagen-perfusion/",
     "title": "DEFUSE 3: trombectomía en el ictus de 6 a 16 horas con selección por imagen de perfusión",
     "relacionados": [
-      236,
       399,
+      236,
       91
     ],
     "seo_title": "DEFUSE 3 trial: trombectomía en el ictus de 6 a 16 horas con selección por imagen de perfusión | Resúmenes Trials",
@@ -10288,9 +10288,9 @@
     "url": "https://resumenestrials.com/trials/oceanic-stroke-asundexian-prevencion-secundaria-ictus/",
     "title": "OCEANIC-STROKE: asundexián para la prevención secundaria del ictus",
     "relacionados": [
+      400,
       375,
-      138,
-      304
+      138
     ],
     "seo_title": "OCEANIC-STROKE trial: asundexián para la prevención secundaria del ictus | Resúmenes Trials",
     "description": "OCEANIC-STROKE: Añadir asundexián a la antiagregación redujo el ictus isquémico: 6.2% con asundexián frente a 8.4% con placebo (hazard ratio por causa…",
@@ -12588,6 +12588,42 @@
       "question": "Determinar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas desde la última vez que el paciente fue visto bien mejora la discapacidad a los 90 días frente a placebo en adultos con oclusión de la carótida interna o de la arteria cerebral media y tejido rescatable en la imagen de perfusión.",
       "answer": "Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45) , con mediana de 3 en ambos grupos.",
       "population": "La población fueron adultos independientes antes del ictus (escala de Rankin modificada de 0 a 2) con un ictus isquémico tratable entre 4.5 y 24 horas desde la última vez que se les vio bien y una puntuación de al menos 5 en la escala de ictus de los Institutos Nacionales de Salud (NIHSS), que va de 0 a 42 y donde más es peor, por oclusión de la carótida interna o de los segmentos M1 o M2 de la arteria cerebral media en la…"
+    },
+    "datePublished": "2026-12-02"
+  },
+  "400": {
+    "slug": "inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico",
+    "path": "/trials/inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico/",
+    "url": "https://resumenestrials.com/trials/inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico/",
+    "title": "INSPIRES: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico",
+    "relacionados": [
+      325,
+      274,
+      345
+    ],
+    "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
+    "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008). El…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico-16x9.jpg",
+      "https://resumenestrials.com/images/trials/inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico-4x3.jpg",
+      "https://resumenestrials.com/images/trials/inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola en pacientes con ictus isquémico leve o ataque isquémico transitorio de alto riesgo de presunto origen aterosclerótico.",
+      "answer": "El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008).",
+      "population": "La población fueron adultos de 35 a 80 años de 222 hospitales de China, el 98.5% de etnia Han, con un ictus isquémico leve o un ataque isquémico transitorio (AIT) de alto riesgo de presunto origen aterosclerótico, sin trombólisis ni trombectomía. La NIHSS (escala de ictus de los Institutos Nacionales de Salud, de 0 a 42) mide la gravedad y la ABCD2 (edad, presión arterial, rasgos clínicos, duración y diabetes; de 0 a 7) el…"
     },
     "datePublished": "2026-12-02"
   }
