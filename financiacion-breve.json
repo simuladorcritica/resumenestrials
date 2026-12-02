@@ -218,22 +218,22 @@
    "conflictos": "Sí: uno de los autores correspondientes y un coautor refirieron becas de Samjin Pharmaceutical, el financiador; la mayoría de los autores no refirió conflictos."
   },
   "37": {
-   "de": "d870ac70d4f4",
-   "pago": "Bayer, fabricante del rivaroxabán evaluado, junto con Abbott, Biotronik y varios organismos públicos y fundaciones canadienses.",
-   "papel": "Los financiadores no participaron en el análisis de los datos ni en la preparación del manuscrito; ensayo de iniciativa académica.",
-   "conflictos": "Sí: el autor correspondiente refirió becas de Abbott y consultorías; otro autor, becas institucionales de Bayer, Abbott y Biotronik, y varios coautores, consultorías u honorarios de Bayer."
+   "de": "85c83e004685",
+   "pago": "Bayer, fabricante del rivaroxabán evaluado, junto con Abbott, Biotronik y varios organismos públicos y fundaciones canadienses, entre ellos el Canadian Institutes of Health Research.",
+   "papel": "Los financiadores no participaron en el análisis de los datos ni en la preparación del manuscrito, aunque, según el protocolo, la dosis de 15 mg de rivaroxabán se eligió en estrecha consulta con Bayer.",
+   "conflictos": "Sí: varios autores declararon vínculos con Bayer, Abbott o Biotronik, entre ellos el autor correspondiente (becas de Abbott)."
   },
   "38": {
-   "de": "c9b08ab4d16b",
-   "pago": "U.S. Agency for International Development y los departamentos de salud provinciales de Eastern Cape y KwaZulu-Natal (Sudáfrica), que aportaron los medicamentos.",
-   "papel": "No hubo financiación de la industria para el ensayo.",
-   "conflictos": "Sí, menores: un coautor integra un comité de monitorización de Otsuka Pharmaceutical, fabricante del delamanid; el último autor declaró financiación institucional de LegoChem Biosciences. La mayoría, ninguno."
+   "de": "979bbc4a9626",
+   "pago": "Un acuerdo cooperativo de la U.S. Agency for International Development y los departamentos de salud nacional y provinciales de Eastern Cape y KwaZulu-Natal, en Sudáfrica, con apoyo en especie.",
+   "papel": "Ninguna empresa figura entre los financiadores.",
+   "conflictos": "Sí: cuatro autores declararon vínculos, entre ellos un coautor en un comité de Otsuka Pharmaceutical, fabricante del delamanid incluido en la pauta; la mayoría no refirió conflictos."
   },
   "39": {
-   "de": "530bc97ff03b",
-   "pago": "Instituto Nacional de Alergias y Enfermedades Infecciosas de los NIH, un organismo público, con apoyo adicional de otros institutos nacionales de salud.",
-   "papel": "ViiV Healthcare y Johnson & Johnson donaron el producto estudiado, contribuyeron al diseño y revisaron una versión previa del manuscrito; no participaron en el análisis de los datos.",
-   "conflictos": "Sí: varios coautores son empleados de los fabricantes (ViiV y Johnson & Johnson) y el autor senior declaró consultorías para ViiV y Merck; la primera autora y las bioestadísticas, ninguno."
+   "de": "e73bf2a8ab05",
+   "pago": "El Instituto Nacional de Alergias y Enfermedades Infecciosas de los NIH, un organismo público, con apoyo de otros institutos de los NIH; ViiV Healthcare y Johnson & Johnson donaron el producto estudiado.",
+   "papel": "ViiV Healthcare y Johnson & Johnson contribuyeron al diseño del ensayo y revisaron una versión previa del manuscrito, pero no participaron en el análisis de los datos.",
+   "conflictos": "Sí: varios coautores son empleados de los fabricantes y otros declararon consultorías o financiación de ViiV; la primera autora no refirió conflictos."
   },
   "40": {
    "de": "96eeed7e43c3",
@@ -248,9 +248,9 @@
    "conflictos": "No consta en el resumen."
   },
   "42": {
-   "de": "b141211ec5b0",
+   "de": "549026c48a00",
    "pago": "BeterKeten y DSW, con becas de Stichting Theia y Stichting SGS.",
-   "papel": "Los financiadores no participaron en el diseño, el análisis ni la redacción.",
+   "papel": "Los financiadores no participaron en el diseño del estudio, la recogida, el análisis ni la interpretación de los datos, ni en la redacción del manuscrito.",
    "conflictos": "No consta en el resumen."
   },
   "43": {
@@ -350,10 +350,10 @@
    "conflictos": "Sí: cuatro de los diez autores eran empleados de Bayer, uno de ellos coinventor de la finerenona, y el primer autor es consultor remunerado de Bayer para ese fármaco."
   },
   "59": {
-   "de": "7f73e07efa9a",
+   "de": "529e9aaf9119",
    "pago": "Boehringer Ingelheim y Eli Lilly, fabricantes del producto estudiado.",
-   "papel": "Su propio personal ejecutó los análisis estadísticos, bajo supervisión de un comité ejecutivo con miembros académicos y con verificación independiente de un bioestadístico externo.",
-   "conflictos": "Sí: el primer autor declaró honorarios personales de Boehringer Ingelheim y de otras compañías farmacéuticas, y varios coautores son empleados de Boehringer Ingelheim."
+   "papel": "Ejecutaron los análisis estadísticos con su propio personal, bajo supervisión de un comité ejecutivo con miembros académicos y con verificación independiente por un bioestadístico externo.",
+   "conflictos": "Sí: el primer autor y 12 autores académicos declararon pagos de Boehringer Ingelheim durante el estudio, y varios coautores son empleados de Boehringer Ingelheim."
   },
   "60": {
    "de": "8d64d8e146c9",
@@ -2222,9 +2222,9 @@
    "conflictos": "No consta en el resumen."
   },
   "371": {
-   "de": "ddeb3546f7f6",
+   "de": "a2294657c549",
    "pago": "Edwards Lifesciences, fabricante de las válvulas SAPIEN 3 y SAPIEN 3 Ultra empleadas en el grupo de intervención.",
-   "papel": "Según el artículo, el patrocinador participó en el protocolo y en la selección de centros, financió todas las actividades del ensayo, supervisó la recogida y la monitorización de los datos e hizo los análisis.",
+   "papel": "El patrocinador participó en el protocolo y en la selección de centros, supervisó la recogida y la monitorización de los datos e hizo los análisis; publicar requería su aprobación previa por escrito.",
    "conflictos": "Sí: dos coautores son empleados de Edwards."
   },
   "372": {

@@ -1181,8 +1181,8 @@
     "title": "OCEAN: tratamiento antitrombótico tras una ablación con catéter exitosa de la fibrilación auricular",
     "relacionados": [
       36,
-      114,
-      167
+      167,
+      114
     ],
     "seo_title": "OCEAN trial: tratamiento antitrombótico tras una ablación con catéter exitosa de la fibrilación auricular | Resúmenes Trials",
     "description": "OCEAN: No hubo diferencia significativa: el desenlace primario ocurrió en el 0.8% con rivaroxabán frente al 1.4% con aspirina (riesgo relativo 0.56; IC 95%…",
@@ -1204,7 +1204,7 @@
       "population": "La población fueron pacientes que habían recibido una ablación con catéter exitosa de fibrilación auricular no valvular al menos un año antes, sin arritmia auricular documentada, con factores de riesgo de ictus definidos por una puntuación CHA2DS2-VASc de 1 o más, o de 2 o más en mujeres y en quienes la enfermedad vascular era el factor de riesgo. La CHA2DS2-VASc estima el riesgo de ictus en la fibrilación auricular en una…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-01"
   },
   "38": {
     "slug": "beat-tuberculosis-estrategia-seis-meses-tratamiento-estandar-tuberculosis-resistente-rifampicina",
@@ -1231,11 +1231,11 @@
     ],
     "intent": {
       "question": "Determinar si, en la tuberculosis pulmonar resistente a rifampicina, una estrategia de tratamiento de seis meses no es inferior al tratamiento estándar de nueve meses en cuanto a la proporción de pacientes con un desenlace exitoso a las 76 semanas.",
-      "answer": "La estrategia de seis meses fue no inferior: el desenlace exitoso ocurrió en el 86.1% con la estrategia de seis meses frente al 86.0% con el estándar (diferencia de riesgo ajustada -0.2 puntos porcentuales; IC 95%, -6.9 a 6.5; p=0.001 para no inferioridad) , con una seguridad similar.",
+      "answer": "La estrategia de seis meses fue no inferior: el desenlace exitoso ocurrió en el 86.1% con la estrategia de seis meses frente al 86.0% con el estándar (diferencia de riesgo ajustada en el desenlace no exitoso -0.2 puntos porcentuales; IC 95%, -6.9 a 6.5; p=0.001 para no inferioridad) , con una seguridad similar.",
       "population": "La población fueron personas de 6 años o más con tuberculosis pulmonar resistente a rifampicina, con o sin resistencia añadida a isoniacida o a fluoroquinolonas, incluidas mujeres embarazadas o en lactancia, un grupo habitualmente excluido de los ensayos. La raza, declarada por los participantes, fue negra en el 76.9%, mixta en el 22.3% y blanca en el 0.7%."
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-01"
   },
   "39": {
     "slug": "latitude-cabotegravir-rilpivirina-inyectable-mensual-tratamiento-oral-personas-vih-dificultades",
@@ -1255,11 +1255,11 @@
     ],
     "intent": {
       "question": "Determinar si cambiar a cabotegravir-rilpivirina inyectable mensual reduce el fracaso del régimen frente a continuar el tratamiento antirretroviral oral, en personas con VIH y dificultades de adherencia que ya habían logrado la supresión viral.",
-      "answer": "El inyectable mensual fue superior: el fracaso del régimen a la semana 48 fue del 22.8% frente al 41.2% con el tratamiento oral (diferencia -18.4 puntos porcentuales; IC 98.4%, -32.4 a -4.3; p=0.002) , a expensas sobre todo de menos fracaso virológico.",
+      "answer": "El inyectable mensual fue superior: el fracaso del régimen a la semana 48 fue del 22.8% frente al 41.2% con el tratamiento oral (diferencia -18.4 puntos porcentuales; IC 98.4%, -32.4 a -4.3; p=0.002) (primer evento: fracaso virológico en 5 con el inyectable frente a 32 con el oral, e interrupción permanente en 24 frente a 23).",
       "population": "La población fueron adultos con VIH y antecedente de dificultades de adherencia, definidas por una respuesta virológica pobre o pérdida del seguimiento clínico durante al menos 6 meses consecutivos en los 18 meses previos, sin coinfección por hepatitis B y sin mutaciones de resistencia clínicamente relevantes a rilpivirina ni a inhibidores de la integrasa. No se excluyó a nadie por su recuento de CD4, por consumo de alcohol o…"
     },
     "datePublished": "2026-08-20",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-01"
   },
   "40": {
     "slug": "alimentacion-oro-esofagica-intermitente-frente-a-sonda-nasogastrica-para-acelerar-la",
@@ -1285,11 +1285,11 @@
     ],
     "intent": {
       "question": "Determinar si la alimentación intermitente por sonda oroesofágica, frente a la sonda nasogástrica, acorta el tiempo hasta la decanulación en pacientes traqueostomizados con disfagia neurogénica manejados bajo un protocolo estandarizado de decanulación.",
-      "answer": "El tiempo hasta la decanulación fue significativamente más corto con la sonda oroesofágica intermitente que con la nasogástrica ( 22.16 frente a 26.33 días ; diferencia 4.17 días, p menor de 0.001), y más pacientes lograron la decanulación a los 30 días (65.71% frente a 47.14%).",
+      "answer": "El tiempo hasta la decanulación fue significativamente más corto con la sonda oroesofágica intermitente que con la nasogástrica ( 22.16 frente a 26.33 días ; diferencia 4.17 días; IC 95%, 1.90 a 6.44; p menor de 0.001), y la decanulación a los 30 días, desenlace secundario sin ajuste por multiplicidad, pareció más frecuente…",
       "population": "La población fueron adultos traqueostomizados con disfagia neurogénica confirmada por videoendoscopia de la deglución con una puntuación en la escala de penetración-aspiración mayor de 3; además debían estar clínicamente estables, con capacidad cognitiva conservada para cooperar, con motilidad gastrointestinal adecuada, definida como tolerancia a nutrición enteral a 150 mL por hora o más, y con el objetivo clínico de lograr la…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-01"
   },
   "41": {
     "slug": "posicion-en-sillon-fuera-de-la-cama-frente-a-posicion-semiincorporada-en-la-cama-para",
@@ -1320,7 +1320,7 @@
     "title": "HORIZON-IC: realidad virtual específica de la UCI para la salud mental tras una enfermedad crítica: ensayo clínico aleatorizado internacional de tres brazos",
     "relacionados": [],
     "seo_title": "HORIZON-IC trial: realidad virtual específica de la UCI para la salud mental tras una enfermedad crítica: ensayo clínico aleatorizado internacional de tres brazos | Resúmenes Trials",
-    "description": "HORIZON-IC: La realidad virtual específica para UCI, aplicada de forma temprana o tardía, no redujo los síntomas de estrés postraumático ni mejoró la…",
+    "description": "HORIZON-IC: La realidad virtual específica para la unidad de cuidados intensivos (UCI), aplicada de forma temprana o tardía, no mostró diferencias…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/horizon-ic-realidad-virtual-especifica-uci-salud-mental-tras-enfermedad-critica-16x9.jpg",
@@ -1328,21 +1328,19 @@
       "https://resumenestrials.com/images/trials/horizon-ic-realidad-virtual-especifica-uci-salud-mental-tras-enfermedad-critica-1x1.jpg"
     ],
     "intent": {
-      "question": "Evaluar si una intervención de realidad virtual diseñada específicamente para pacientes críticos, administrada durante el ingreso en UCI (brazo temprano) o después del alta (brazo tardío), reduce los síntomas de estrés postraumático a los 6 meses en comparación con la atención habitual, y explorar su efecto sobre la ansiedad, la depresión y la calidad de vida relacionada con la salud.",
-      "answer": "La realidad virtual específica para UCI, aplicada de forma temprana o tardía, no redujo los síntomas de estrés postraumático ni mejoró la ansiedad, la depresión o la calidad de vida a los 6 meses frente a la atención habitual, a pesar de una satisfacción alta de los pacientes con la experiencia.",
-      "population": "La población fueron adultos de 18 años o más, ingresados en la unidad de cuidados intensivos durante 72 horas o más, con ventilación mecánica de 24 horas o más, con dominio del neerlandés o del francés. Se excluyó a quienes tenían enfermedad psiquiátrica activa, aunque un antecedente de enfermedad mental no era motivo de exclusión, a quienes tenían un daño neurológico primario que motivó el ingreso a la unidad, deterioro…"
+      "question": "Evaluar si una intervención de realidad virtual diseñada específicamente para pacientes críticos, administrada entre 7 y 15 días tras el alta de la unidad de cuidados intensivos (UCI), todavía en la planta (brazo temprano), o hacia los 3 meses, en la consulta de seguimiento (brazo tardío), reduce los síntomas de estrés postraumático a los 6 meses en comparación con la atención habitual, y explorar su efecto sobre la ansiedad, la depresión y la calidad de vida relacionada con la salud.",
+      "answer": "La realidad virtual específica para la unidad de cuidados intensivos (UCI), aplicada de forma temprana o tardía, no mostró diferencias significativas en los síntomas de estrés postraumático (IC 95%, -3.38 a 4.02 con la temprana y -4.62 a 2.97 con la tardía) ni en la ansiedad, la depresión o la calidad de vida a los 6 meses…",
+      "population": "La población fueron adultos de 18 años o más, ingresados en la unidad de cuidados intensivos durante 72 horas o más, con ventilación mecánica de 24 horas o más, con dominio del neerlandés o del francés. Se excluyó a quienes tenían enfermedad psiquiátrica activa, aunque un antecedente de enfermedad mental no era motivo de exclusión, a quienes tenían antecedente de daño neurológico o un daño neurológico primario que motivó el…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-01"
   },
   "43": {
     "slug": "penetracion-intrapulmonar-de-ceftolozano-tazobactam-y-ceftazidima-avibactam-en-infusion",
     "path": "/trials/penetracion-intrapulmonar-de-ceftolozano-tazobactam-y-ceftazidima-avibactam-en-infusion/",
     "url": "https://resumenestrials.com/trials/penetracion-intrapulmonar-de-ceftolozano-tazobactam-y-ceftazidima-avibactam-en-infusion/",
     "title": "Penetración intrapulmonar de ceftolozano/tazobactam y ceftazidima/avibactam administrados en infusión continua en pacientes en estado crítico con neumonía nosocomial: ensayo farmacocinético aleatorizado",
-    "relacionados": [
-      44
-    ],
+    "relacionados": [],
     "seo_title": "Penetración intrapulmonar de ceftolozano/tazobactam y ceftazidima/avibactam administrados en infusión continua en pacientes en estado crítico con neumonía nosocomial trial: ensayo farmacocinético aleatorizado | Resúmenes Trials",
     "description": "Penetración intrapulmonar de ceftolozano/tazobactam y ceftazidima/avibactam administrados en infusión continua en pacientes en estado crítico con neumonía…",
     "clusters": [
@@ -1374,11 +1372,11 @@
     ],
     "intent": {
       "question": "Comparar la penetración en el líquido de revestimiento epitelial (ELF) y la probabilidad de alcanzar los objetivos farmacocinéticos/farmacodinámicos de ceftolozano/tazobactam frente a ceftazidima/avibactam, ambos administrados en infusión continua, en pacientes críticos con neumonía nosocomial.",
-      "answer": "Con infusión continua, la penetración pulmonar fue significativamente mayor para ceftolozano (66%) que para ceftazidima (41%) (p = 0.011), y las dosis estándar de ambas combinaciones alcanzaron los objetivos farmacocinéticos/farmacodinámicos pulmonares, aunque con una probabilidad relevante de sobreexposición plasmática, sobre…",
+      "answer": "Con infusión continua, la penetración pulmonar fue significativamente mayor para ceftolozano (66%) que para ceftazidima (41%) (p = 0.011), y las dosis estándar de ambas combinaciones alcanzaron los objetivos farmacocinéticos/farmacodinámicos pulmonares predefinidos con umbrales conservadores del inhibidor (2 mg/L para tazobactam…",
       "population": "En pacientes adultos críticos con neumonía nosocomial (adquirida en el hospital o asociada a ventilación mecánica), ¿cómo se comparan la penetración pulmonar (líquido de revestimiento epitelial, ELF) y la probabilidad de alcanzar los objetivos farmacocinéticos/farmacodinámicos (PK/PD) de ceftolozano/tazobactam frente a ceftazidima/avibactam, ambos administrados en infusión continua?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-01"
   },
   "44": {
     "slug": "microinhalo-gestion-automatizada-presion-neumotaponamiento-drenaje-secreciones-subgloticas",
@@ -1386,8 +1384,7 @@
     "url": "https://resumenestrials.com/trials/microinhalo-gestion-automatizada-presion-neumotaponamiento-drenaje-secreciones-subgloticas/",
     "title": "MICROINHALO: manejo automático personalizado de la presión del neumotaponamiento traqueal y del drenaje de secreciones subglóticas para prevenir la neumonía en pacientes intubados en estado crítico",
     "relacionados": [
-      212,
-      43
+      212
     ],
     "seo_title": "MICROINHALO trial: manejo automático personalizado de la presión del neumotaponamiento traqueal y del drenaje de secreciones subglóticas para prevenir la neumonía en pacientes intubados en estado crítico | Resúmenes Trials",
     "description": "MICROINHALO: El manejo automático de la presión del neumotaponamiento y el drenaje subglótico no redujo la colonización traqueal bacteriana al día 3 (37%…",
@@ -1929,7 +1926,7 @@
       "population": "La población reclutada fueron adultos con insuficiencia cardíaca crónica en clase funcional II, III o IV de la New York Heart Association y fracción de eyección del ventrículo izquierdo del 40% o menos, con o sin diabetes, procedentes de centros de Norteamérica, Latinoamérica, Europa y Asia; en cuanto a la raza, siete de cada diez pacientes se identificaron como blancos, cerca de uno de cada seis como asiáticos y una minoría…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-01"
   },
   "60": {
     "slug": "icu-rox-oxigenoterapia-conservadora-no-mejora-dias-libres-ventilador",
@@ -2345,8 +2342,8 @@
     "url": "https://resumenestrials.com/trials/empact-mi-empagliflozina-tras-infarto-agudo-no-reduce-insuficiencia-cardiaca-ni/",
     "title": "EMPACT-MI: empagliflozina tras un infarto agudo de miocardio",
     "relacionados": [
-      59,
       73,
+      59,
       71
     ],
     "seo_title": "EMPACT-MI trial: empagliflozina tras un infarto agudo de miocardio | Resúmenes Trials",
@@ -5366,9 +5363,9 @@
     "url": "https://resumenestrials.com/trials/single-af-anticoagulacion-oral-directa-fibrilacion-auricular-riesgo-intermedio-accidente/",
     "title": "SINGLE-AF: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus",
     "relacionados": [
+      37,
       36,
-      375,
-      37
+      375
     ],
     "seo_title": "SINGLE-AF trial: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus | Resúmenes Trials",
     "description": "SINGLE-AF: El desenlace primario ocurrió en 0.5% de los pacientes con anticoagulación frente a 1.5% sin anticoagulación (hazard ratio de subdistribución, HR…",
@@ -8500,8 +8497,8 @@
     "url": "https://resumenestrials.com/trials/harvest-ensayo-rifampicina-oral-dosis-alta-adultos-meningitis-tuberculosa/",
     "title": "HARVEST: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa",
     "relacionados": [
-      38,
       361,
+      38,
       273
     ],
     "seo_title": "HARVEST trial: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa | Resúmenes Trials",
@@ -11708,10 +11705,11 @@
     ],
     "intent": {
       "question": "Determinar si el reemplazo valvular aórtico transcatéter temprano es superior a la vigilancia clínica para reducir un compuesto de muerte por cualquier causa, ictus u hospitalización no planificada por causa cardiovascular en pacientes de 65 años o más con estenosis aórtica grave asintomática.",
-      "answer": "El compuesto de muerte, ictus u hospitalización cardiovascular no planificada, contado desde la aleatorización, ocurrió en el 26.8% con TAVR temprano frente al 45.3% con vigilancia clínica (HR 0.50; IC 95% 0.40-0.63; P<0.001) en una mediana de 3.8 años.",
+      "answer": "El compuesto de muerte, ictus u hospitalización cardiovascular no planificada, contado desde la aleatorización, ocurrió en el 26.8% con TAVR temprano frente al 45.3% con vigilancia clínica (HR 0.50; IC 95% 0.40-0.63; P<0.001) con una mediana de seguimiento de 3.8 años.",
       "population": "La población fueron adultos de 65 años o más con estenosis aórtica grave asintomática, fracción de eyección del ventrículo izquierdo (FEVI) conservada y anatomía apta para un reemplazo valvular aórtico transcatéter (TAVR, por sus siglas en inglés) por vía transfemoral, en 75 centros de Estados Unidos y Canadá; se identificaron como blancos el 95.8% del grupo TAVR y el 94.6% del de vigilancia."
     },
-    "datePublished": "2026-11-26"
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-12-01"
   },
   "372": {
     "slug": "finearts-hf-finerenona-insuficiencia-cardiaca-fraccion-eyeccion-levemente-reducida-conservada",
