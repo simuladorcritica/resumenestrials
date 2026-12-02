@@ -3371,8 +3371,8 @@
     "title": "IMPROVE-IT: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos",
     "relacionados": [
       30,
-      18,
-      276
+      276,
+      107
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
@@ -4528,7 +4528,7 @@
     "relacionados": [
       180,
       150,
-      3
+      79
     ],
     "seo_title": "PREOXI trial: ventilación no invasiva para la preoxigenación durante la intubación de urgencia | Resúmenes Trials",
     "description": "PREOXI: La hipoxemia durante la intubación fue menos frecuente con ventilación no invasiva que con mascarilla de oxígeno: 9.1% frente a 18.5% (diferencia de…",
@@ -10320,7 +10320,7 @@
     "relacionados": [
       298,
       51,
-      284
+      303
     ],
     "seo_title": "IMPACTS-BP trial: estrategias multifacéticas para el control de la hipertensión en pacientes de bajos ingresos | Resúmenes Trials",
     "description": "IMPACTS-BP: A los 18 meses, la presión sistólica bajó en promedio 15.5 mm Hg con la estrategia multifacética frente a 9.1 mm Hg con la atención habitual…",
@@ -10656,8 +10656,8 @@
     "title": "ESSENCE: ensayo de fase 3 de semaglutida en la esteatohepatitis asociada a disfunción metabólica",
     "relacionados": [
       384,
-      395,
-      270
+      398,
+      395
     ],
     "seo_title": "ESSENCE trial: ensayo de fase 3 de semaglutida en la esteatohepatitis asociada a disfunción metabólica | Resúmenes Trials",
     "description": "ESSENCE: A la semana 72, en los primeros 800 aleatorizados del análisis principal por intención de tratar, la resolución de la esteatohepatitis sin…",
@@ -11172,7 +11172,8 @@
     "title": "2IQP: ensayo aleatorizado de administración automatizada de insulina en la diabetes tipo 2",
     "relacionados": [
       175,
-      264
+      264,
+      289
     ],
     "seo_title": "2IQP trial: ensayo aleatorizado de administración automatizada de insulina en la diabetes tipo 2 | Resúmenes Trials",
     "description": "2IQP: La hemoglobina glucada a las 13 semanas bajó de 8.2% a 7.3% con administración automatizada de insulina y de 8.1% a 7.7% en el grupo control, que…",
@@ -12060,8 +12061,8 @@
     "title": "SYNERGY-NASH: tirzepatida para la esteatohepatitis asociada a disfunción metabólica con fibrosis hepática",
     "relacionados": [
       337,
-      381,
-      319
+      398,
+      381
     ],
     "seo_title": "SYNERGY-NASH trial: tirzepatida para la esteatohepatitis asociada a disfunción metabólica con fibrosis hepática | Resúmenes Trials",
     "description": "SYNERGY-NASH: A las 52 semanas, la resolución de la esteatohepatitis asociada a disfunción metabólica (MASH) sin empeoramiento de la fibrosis se dio en el 44%…",
@@ -12522,5 +12523,40 @@
       "population": "La población fueron adultos hospitalizados con infección complicada del tracto urinario (IU complicada) o pielonefritis aguda que requerían antibiótico intravenoso. En la población del análisis principal, el 87.7% del grupo de cefepima-taniborbactam y el 91.6% del de meropenem eran blancos, según su propia declaración, y el 80.5% y el 84.6% procedían de Europa del Este."
     },
     "datePublished": "2026-12-01"
+  },
+  "398": {
+    "slug": "maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica",
+    "path": "/trials/maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica/",
+    "url": "https://resumenestrials.com/trials/maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica/",
+    "title": "MAESTRO-NASH: ensayo de fase 3, aleatorizado y controlado, del resmetirom en la esteatohepatitis no alcohólica con fibrosis hepática",
+    "relacionados": [
+      337,
+      384
+    ],
+    "seo_title": "MAESTRO-NASH trial: ensayo de fase 3, aleatorizado y controlado, del resmetirom en la esteatohepatitis no alcohólica con fibrosis hepática | Resúmenes Trials",
+    "description": "MAESTRO-NASH: A las 52 semanas, la esteatohepatitis se resolvió sin empeorar la fibrosis en el 25.9% con 80 mg y el 29.9% con 100 mg, frente al 9.7% con…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Neumología",
+        "path": "/medicina-interna/neumologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neumologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica-16x9.jpg",
+      "https://resumenestrials.com/images/trials/maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica-4x3.jpg",
+      "https://resumenestrials.com/images/trials/maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si el resmetirom a 80 o 100 mg una vez al día, frente a placebo, logra la resolución de la esteatohepatitis no alcohólica y la mejoría de la fibrosis a las 52 semanas en adultos con fibrosis F1B a F3 confirmada por biopsia.",
+      "answer": "A las 52 semanas, la esteatohepatitis se resolvió sin empeorar la fibrosis en el 25.9% con 80 mg y el 29.9% con 100 mg, frente al 9.7% con placebo (diferencias de 16.4 puntos ; IC 95% 11.0 a 21.8; P<0.001, y de 20.7 puntos ; IC 95% 15.3 a 26.2; P<0.001).",
+      "population": "La población fueron adultos con esteatohepatitis no alcohólica (EHNA) confirmada por biopsia y fibrosis F1B, F2 o F3 (F1B es fibrosis moderada solo pericentral). Se exigía una puntuación de actividad de la enfermedad por hígado graso no alcohólico (NAS) de al menos 4, con al menos 1 punto en cada componente; la NAS va de 0 a 8 y suma esteatosis, inflamación lobulillar y balonización. Debían tener al menos tres de cinco…"
+    },
+    "datePublished": "2026-12-02"
   }
 }

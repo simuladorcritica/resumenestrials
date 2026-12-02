@@ -1,19 +1,13 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "estandar": "noviembre de 2026",
   "archivo": {
-    "total": 397,
-    "auditados": 392,
-    "sin_auditar": 5
+    "total": 398,
+    "auditados": 394,
+    "sin_auditar": 4
   },
   "en_revision": [
-    37,
-    38,
-    39,
-    40,
-    42,
-    43,
     44,
     45,
     46,
@@ -28,7 +22,6 @@
     56,
     57,
     58,
-    59,
     60,
     61,
     62,
@@ -42,22 +35,15 @@
     70,
     71,
     72,
-    371
+    377
   ],
   "sin_auditar": [
-    68,
     69,
     70,
     71,
     72
   ],
   "con_errores_abiertos": [
-    37,
-    38,
-    39,
-    40,
-    42,
-    43,
     44,
     45,
     46,
@@ -72,7 +58,6 @@
     56,
     57,
     58,
-    59,
     60,
     61,
     62,
@@ -81,12 +66,13 @@
     65,
     66,
     67,
-    371
+    68,
+    377
   ],
   "errores_abiertos": {
-    "CRÍTICO": 64,
-    "MAYOR": 116,
-    "MENOR": 1029
+    "CRÍTICO": 58,
+    "MAYOR": 93,
+    "MENOR": 970
   },
   "correcciones": [
     {

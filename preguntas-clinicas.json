@@ -2208,6 +2208,49 @@
           "frase": "Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem"
         }
       }
+    },
+    {
+      "id": 398,
+      "fecha": "2026-12-02",
+      "huella": "72544efa66645711",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "La intervención fue el resmetirom, agonista oral, de acción hepática y selectivo del receptor beta de la hormona tiroidea, a 80 o 100 mg una vez al día."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "La intervención fue el resmetirom, agonista oral, de acción hepática y selectivo del receptor beta de la hormona tiroidea, a 80 o 100 mg una vez al día."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "La población fueron adultos con esteatohepatitis no alcohólica (EHNA) confirmada por biopsia y fibrosis F1B, F2 o F3"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "La intervención fue el resmetirom, agonista oral, de acción hepática y selectivo del receptor beta de la hormona tiroidea, a 80 o 100 mg una vez al día."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "La intervención fue el resmetirom, agonista oral, de acción hepática y selectivo del receptor beta de la hormona tiroidea, a 80 o 100 mg una vez al día."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Adultos con EHNA probada por biopsia y fibrosis F1B a F3, sin cirrosis."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si el resmetirom a 80 o 100 mg una vez al día, frente a placebo, logra la resolución de la esteatohepatitis no alcohólica"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Adultos con EHNA probada por biopsia y fibrosis F1B a F3, sin cirrosis."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "La población fueron adultos con esteatohepatitis no alcohólica (EHNA) confirmada por biopsia y fibrosis F1B, F2 o F3"
+        }
+      }
     }
   ],
   "preguntas": [
@@ -4793,7 +4836,7 @@
       "condicion": "Insuficiencia cardiaca",
       "area": "Medicina Interna",
       "fecha_publicacion": "2026-11-30",
-      "fecha_revision": "2026-11-30",
+      "fecha_revision": "2026-12-02",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos con insuficiencia cardiaca, con fracción de eyección reducida, levemente reducida o preservada y con diabetes o sin ella, cuya comparación principal es un inhibidor del cotransportador de sodio-glucosa tipo 2 (inhibidor de SGLT2: dapagliflozina, empagliflozina u otro fármaco que su resumen presente como de esa clase) frente a placebo, y cuyo desenlace primario es un compuesto clínico de muerte cardiovascular y de hospitalización por insuficiencia cardiaca o empeoramiento de la insuficiencia cardiaca (hospitalización o visita urgente por insuficiencia cardiaca). «Con insuficiencia cardiaca» quiere decir que la población del ensayo se define por ella: el resumen la presenta como de pacientes con insuficiencia cardiaca y los criterios de inclusión exigen insuficiencia cardiaca en clase funcional II a IV de la New York Heart Association, una fracción de eyección del ventrículo izquierdo por debajo o por encima de un límite y un péptido natriurético elevado. En esta pregunta la «intervención» es siempre el inhibidor de SGLT2 y el «comparador» el placebo, añadidos al tratamiento habitual de la insuficiencia cardiaca. No pertenecen al núcleo: los ensayos cuya población se define por un infarto agudo de miocardio, aunque exijan riesgo de insuficiencia cardiaca; los de pacientes sometidos a un implante transcatéter de válvula aórtica u otra intervención valvular, aunque exijan insuficiencia cardiaca previa; los de diabetes tipo 2 con riesgo cardiovascular alto o enfermedad cardiovascular y los de enfermedad renal crónica, aunque informen la hospitalización por insuficiencia cardiaca o admitan a pacientes con insuficiencia cardiaca; los que comparan un inhibidor de SGLT2 con el tratamiento estándar sin placebo o con otro fármaco activo; los de otros fármacos en la insuficiencia cardiaca (sacubitrilo-valsartán, finerenona, tirzepatida, digitoxina), solos o combinados con un inhibidor de SGLT2; los que tienen como desenlace primario una medida de síntomas, de capacidad de ejercicio, de laboratorio o de imagen y no un compuesto clínico; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados que comparan un inhibidor de SGLT2 con placebo, o con el tratamiento estándar sin placebo, en adultos cuya población no se define por la insuficiencia cardiaca como la define el criterio del núcleo, pero cuyo desenlace primario es un compuesto clínico que incluye la hospitalización por insuficiencia cardiaca o el empeoramiento de la insuficiencia cardiaca, y solo estos: los de pacientes hospitalizados por un infarto agudo de miocardio con riesgo de insuficiencia cardiaca, y los de pacientes con estenosis aórtica e insuficiencia cardiaca previa sometidos a un implante transcatéter de válvula aórtica. No se añaden los ensayos en la diabetes tipo 2 con riesgo cardiovascular alto o enfermedad cardiovascular, los de enfermedad renal crónica, los de otros fármacos en la insuficiencia cardiaca (sacubitrilo-valsartán, finerenona, tirzepatida, digitoxina), solos o combinados con un inhibidor de SGLT2, ni los análisis secundarios, los seguimientos o los metaanálisis. Ante la duda, no se añade.",
       "creacion": {
@@ -4945,14 +4988,14 @@
               "frase": "EMPEROR-Reduced comparó empagliflozina oral, 10 mg una vez al día, añadida al tratamiento habitual para insuficiencia cardiaca, frente a placebo con el mismo esquema posológico, sumado también al tratamiento estándar.",
               "cita": [
                 "La intervención fue empagliflozina oral, 10 mg una vez al día, añadida al tratamiento habitual para insuficiencia cardíaca",
-                "El comparador fue placebo con el mismo esquema posológico, sumado también al tratamiento estándar."
+                "El comparador fue placebo con el mismo esquema posológico, sumado también al tratamiento estándar"
               ]
             },
             "poblacion": {
               "frase": "EMPEROR-Reduced incluyó adultos con insuficiencia cardiaca crónica en clase funcional II a IV, fracción de eyección de 40% o menos y niveles elevados de NT-proBNP escalonados según esa fracción y la presencia de fibrilación auricular, con o sin diabetes.",
               "cita": [
-                "Los criterios de inclusión exigían edad de 18 años o más, insuficiencia cardíaca crónica de al menos tres meses de evolución en clase funcional II a IV, fracción de eyección de 40% o menos confirmada por imagen, niveles elevados de NT-proBNP escalonados según la fracción de eyección y la presencia de fibrilación auricular",
-                "fracción de eyección del ventrículo izquierdo del 40% o menos, con o sin diabetes"
+                "La población reclutada fueron adultos con insuficiencia cardíaca crónica en clase funcional II, III o IV de la New York Heart Association y fracción de eyección del ventrículo izquierdo del 40% o menos, con o sin diabetes",
+                "Los criterios de inclusión exigían edad de 18 años o más, insuficiencia cardíaca crónica de al menos tres meses de evolución en clase funcional II a IV, fracción de eyección de 40% o menos confirmada por imagen, niveles elevados de la fracción N-terminal del propéptido natriurético tipo B (NT-proBNP) escalonados según la fracción de eyección y la presencia de fibrilación auricular"
               ]
             },
             "desenlace": {
@@ -4963,7 +5006,7 @@
               "frase": "EMPEROR-Reduced aleatorizó 3730 pacientes en 520 centros de 20 países; la inscripción planificada de 2850 pacientes se amplió a 3600 sin conocer los datos no cegados.",
               "cita": [
                 "Se aleatorizaron 3730 pacientes, 1863 a empagliflozina y 1867 a placebo.",
-                "El estudio se realizó en 520 centros de 20 países",
+                "Los pacientes se reclutaron en 520 centros de 20 países",
                 "La inscripción planificada de 2850 pacientes se amplió a 3600 sin conocer los datos no cegados, y finalmente se aleatorizaron 3730"
               ]
             },
@@ -4988,7 +5031,7 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-30",
+            "fecha": "2026-12-02",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"
