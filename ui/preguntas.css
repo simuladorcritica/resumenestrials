@@ -94,7 +94,6 @@
 .ev-q-note{max-width:none;margin:32px 0 0;padding-top:16px;border-top:1px solid var(--ev-line)}
 .ev-q-note>span:first-child{text-align:justify;text-align-last:start}
 .ev-q-note strong{color:var(--ev-ink)}
-@media (max-width:480px){.ev-q-note>span:first-child{text-align:start}}
 
 /* ---------- Sección de la portada ---------- */
 .ev-q-home{margin-top:32px;padding-top:28px;border-top:1px solid var(--ev-line)}
