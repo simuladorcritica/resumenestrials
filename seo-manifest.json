@@ -1967,7 +1967,7 @@
     "relacionados": [
       71,
       62,
-      76
+      353
     ],
     "seo_title": "DECLARE-TIMI 58 trial: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
     "description": "DECLARE-TIMI 58: Dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores ( 8.8% frente a 9.4% ; HR 0.93; IC 95%, 0.84-1.03; P=0.17), pero…",
@@ -2002,8 +2002,8 @@
     "url": "https://resumenestrials.com/trials/deliver-dapagliflozina-reduce-empeoramiento-insuficiencia-cardiaca-fraccion-eyeccion-mayor-40/",
     "title": "DELIVER: dapagliflozina en la insuficiencia cardiaca con fracción de eyección levemente reducida o preservada",
     "relacionados": [
-      369,
       372,
+      369,
       61
     ],
     "seo_title": "DELIVER trial: dapagliflozina en la insuficiencia cardiaca con fracción de eyección levemente reducida o preservada | Resúmenes Trials",
@@ -12686,6 +12686,27 @@
       "question": "Evaluar si el baricitinib oral de 4 mg al día durante 48 semanas preserva la función de las células beta, medida con el péptido C estimulado, frente a placebo en niños, adolescentes y adultos jóvenes con diabetes tipo 1 de reciente diagnóstico.",
       "answer": "En la semana 48, la mediana del péptido C medio estimulado fue de 0.65 nmol/L/min con baricitinib frente a 0.43 con placebo (diferencia media ajustada en ln[AUC+1] 0.13; IC 95% 0.06 a 0.20; P = 0.001).",
       "population": "La población fueron niños, adolescentes y adultos jóvenes de 10 a 30 años con diabetes tipo 1 diagnosticada en los 100 días previos, al menos un autoanticuerpo contra los islotes y función beta residual: un péptido C aleatorio mayor de 0.3 nmol/L o mayor de 0.2 nmol/L en una prueba de comida mixta de 2 horas. Procedían de Australia, y la raza, referida por los pacientes o sus tutores, fue blanca en el 87% del grupo de…"
+    },
+    "datePublished": "2026-12-02"
+  },
+  "403": {
+    "slug": "levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica",
+    "path": "/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica/",
+    "url": "https://resumenestrials.com/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica/",
+    "title": "Levotiroxina intravenosa para donantes cardiacos inestables en muerte encefálica",
+    "relacionados": [],
+    "seo_title": "Levotiroxina intravenosa para donantes cardiacos inestables en muerte encefálica | Resúmenes Trials",
+    "description": "Levotiroxina intravenosa para donantes cardiacos inestables en muerte encefálica: El corazón se trasplantó en el 54.9% de los donantes con levotiroxina frente…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica-16x9.jpg",
+      "https://resumenestrials.com/images/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica-4x3.jpg",
+      "https://resumenestrials.com/images/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días.",
+      "answer": "El corazón se trasplantó en el 54.9% de los donantes con levotiroxina frente al 53.2% con salino (riesgo relativo ajustado 1.01; IC 95% 0.97 a 1.07; P = 0.57), sin diferencia significativa.",
+      "population": "La población fueron donantes potenciales de corazón en muerte encefálica, de 14 a 55 años y al menos 45 kg, con autorización para donar y para la investigación, y con inestabilidad hemodinámica: uno o más vasopresores o inótropos tras la reanimación con líquidos, sin contar la vasopresina a menos de 1 unidad por hora para la diabetes insípida. Procedían de 15 OPO de Estados Unidos; entre los donantes con el dato registrado…"
     },
     "datePublished": "2026-12-02"
   }

@@ -2423,6 +2423,49 @@
           "frase": "Evaluar si el baricitinib oral de 4 mg al día durante 48 semanas preserva la función de las células beta, medida con el péptido C estimulado, frente a placebo en niños, adolescentes y adultos jóvenes con diabetes tipo 1 de reciente diagnóstico"
         }
       }
+    },
+    {
+      "id": 403,
+      "fecha": "2026-12-02",
+      "huella": "b7914d85876ea164",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
+        }
+      }
     }
   ],
   "preguntas": [
