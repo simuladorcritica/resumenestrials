@@ -101,6 +101,10 @@ assert css.count("!important")<=10
 assert "SpecialtyClassification" in runtime and "inferSubspecialty" in runtime
 assert "import('/ui/pdf.js?v='" in runtime and "import('/reader-advertising.js')" in runtime
 assert "JSPDF_SRI" in (ROOT/"ui/pdf.js").read_text(encoding="utf8")
+# PDF: la prosa se justifica en los dos formatos, A4 y Celular (decisión del editor, 3-dic-2026); ninguna llamada la apaga para Celular.
+pdf_source=(ROOT/"ui/pdf.js").read_text(encoding="utf8")
+assert "justify:!mobile" not in pdf_source and "!mobile&&j<it.r.ls.length-1" not in pdf_source,"El PDF Celular debe justificar la prosa igual que A4"
+assert pdf_source.count("justify:true")==1 and pdf_source.count("justify:n.tagName==='P'")==1 and pdf_source.count("justify:p.tagName==='P'")==1,"Financiación y cuerpo del PDF van justificados en los dos formatos"
 for p in future.candidates():
  if not p.exists():continue
  s=p.read_text(encoding="utf8")
