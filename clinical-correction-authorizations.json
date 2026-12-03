@@ -1,98 +1,181 @@
 {
   "schema_version": 1,
-  "base_sha": "5542e689d1787a2a26aadf5805935d3e897a7c99",
+  "base_sha": "747cda25b0f2f35d7ff090e9e8b2d1d76baf0686",
   "authorizations": [
     {
-      "id": 371,
+      "id": 46,
       "fields": [
+        "autor",
+        "original",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (10 hallazgos: 1 CRÍTICO, 9 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\46_RVD-CVP\\contrainteligencia.md)."
+    },
+    {
+      "id": 377,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico, issue #436 (8 hallazgos: 1 MAYOR, 7 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\377_POPular_PAUSE_TAVI\\contrainteligencia_2.md)."
+    },
+    {
+      "id": 44,
+      "fields": [
+        "autor",
+        "financiacion",
+        "original",
+        "tipo_estudio",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (13 hallazgos: 2 CRÍTICO, 4 MAYOR, 7 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\44_MICROINHALO\\contrainteligencia_2.md)."
+    },
+    {
+      "id": 45,
+      "fields": [
+        "autor",
+        "original",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (14 hallazgos: 1 MAYOR, 13 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\45_NEURO-CONDA\\contrainteligencia_3.md)."
+    },
+    {
+      "id": 68,
+      "fields": [
+        "fecha",
         "financiacion",
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección del equipo crítico, issue #422 (18 hallazgos: 4 MAYOR, 14 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\371_EARLY_TAVR\\contrainteligencia_2.md)."
+      "reason": "Corrección del equipo crítico, issue #435 (26 hallazgos: 4 CRÍTICO, 5 MAYOR, 17 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\68_ROSE\\contrainteligencia_2.md)."
     },
     {
-      "id": 42,
+      "id": 47,
       "fields": [
         "autor",
-        "financiacion",
         "original",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (8 hallazgos: 1 CRÍTICO, 1 MAYOR, 6 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\47_SS-ICU-AW\\contrainteligencia_2.md)."
+    },
+    {
+      "id": 48,
+      "fields": [
+        "autor",
+        "original",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (6 hallazgos: 2 MAYOR, 4 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\48_broncoscopia-PCT\\contrainteligencia.md)."
+    },
+    {
+      "id": 49,
+      "fields": [
+        "financiacion",
         "objetivo",
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (22 hallazgos: 2 CRÍTICO, 9 MAYOR, 11 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\42_HORIZON-IC\\contrainteligencia.md)."
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (16 hallazgos: 2 CRÍTICO, 2 MAYOR, 12 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\49_SONIA\\contrainteligencia_3.md)."
     },
     {
-      "id": 43,
+      "id": 368,
       "fields": [
-        "autor",
-        "original",
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (13 hallazgos: 2 CRÍTICO, 1 MAYOR, 10 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\43_Ceftolozano-ceftazidima_ELF\\contrainteligencia.md)."
-    },
-    {
-      "id": 59,
-      "fields": [
-        "financiacion",
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico, issue #421 (20 hallazgos: 3 CRÍTICO, 6 MAYOR, 11 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\59_EMPEROR-Reduced\\contrainteligencia.md)."
-    },
-    {
-      "id": 39,
-      "fields": [
-        "financiacion",
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (15 hallazgos: 3 MAYOR, 12 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\39_LATITUDE\\contrainteligencia.md)."
-    },
-    {
-      "id": 40,
-      "fields": [
-        "autor",
-        "original",
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (12 hallazgos: 1 CRÍTICO, 3 MAYOR, 8 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\40_Sonda_oroesofágica_decanulación\\contrainteligencia.md)."
-    },
-    {
-      "id": 38,
-      "fields": [
-        "financiacion",
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (13 hallazgos: 2 CRÍTICO, 11 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\38_BEAT_Tuberculosis\\contrainteligencia.md)."
+      "reason": "Corrección del equipo crítico, issue #388 (7 hallazgos: 7 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\368_VANISH2\\contrainteligencia.md)."
     },
     {
       "id": 37,
       "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (9 hallazgos: 9 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\37_OCEAN\\contrainteligencia_5.md)."
+    },
+    {
+      "id": 192,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (13 hallazgos: 13 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\192_ARDSNet-VT\\contrainteligencia_2.md)."
+    },
+    {
+      "id": 278,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico, issue #251 (10 hallazgos: 10 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\278_MAPLE-HCM\\contrainteligencia_2.md)."
+    },
+    {
+      "id": 155,
+      "fields": [
         "financiacion",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (14 hallazgos: 3 MAYOR, 11 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\37_OCEAN\\contrainteligencia_3.md)."
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (10 hallazgos: 10 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\155_BB-postIAM-IPD\\contrainteligencia_2.md)."
+    },
+    {
+      "id": 317,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico, issue #312 (12 hallazgos: 12 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\317_TRANSCEND\\contrainteligencia_3.md)."
+    },
+    {
+      "id": 29,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (13 hallazgos: 13 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\29_CHAMPION-AF\\contrainteligencia_2.md)."
+    },
+    {
+      "id": 274,
+      "fields": [
+        "objetivo",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico, issue #208 (12 hallazgos: 12 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\274_TACSI\\contrainteligencia_3.md)."
     }
   ]
 }

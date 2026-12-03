@@ -793,8 +793,8 @@
     "title": "VentSetFib: ajustes del ventilador para la fibrobroncoscopia durante la ventilación mecánica",
     "relacionados": [
       205,
-      48,
-      174
+      174,
+      48
     ],
     "seo_title": "VentSetFib trial: ajustes del ventilador para la fibrobroncoscopia durante la ventilación mecánica | Resúmenes Trials",
     "description": "VentSetFib: Los ajustes optimizados casi eliminaron el evento adverso grave: ocurrió en 1 de 23 (4%) frente a 22 de 23 (96%) con los ajustes convencionales…",
@@ -925,7 +925,7 @@
       167
     ],
     "seo_title": "CHAMPION-AF trial: cierre de la orejuela auricular izquierda o anticoagulación en la fibrilación auricular | Resúmenes Trials",
-    "description": "CHAMPION-AF: El dispositivo fue no inferior en eficacia ( 5.7% frente a 4.8%; diferencia 0.9 puntos; IC 95%, -0.8 a 2.6; p<0.001 para no inferioridad ) y…",
+    "description": "CHAMPION-AF: El dispositivo fue no inferior en eficacia ( 5.7% con el dispositivo frente a 4.8% con anticoagulación; diferencia 0.9 puntos; IC 95%, -0.8 a…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -940,11 +940,11 @@
     ],
     "intent": {
       "question": "Determinar si el cierre percutáneo de la orejuela izquierda con Watchman FLX es no inferior a los anticoagulantes orales directos para un compuesto de muerte cardiovascular, ictus o embolia sistémica, y superior en hemorragia no ligada al procedimiento, en la fibrilación auricular apta para anticoagular.",
-      "answer": "El dispositivo fue no inferior en eficacia ( 5.7% frente a 4.8%; diferencia 0.9 puntos; IC 95%, -0.8 a 2.6; p<0.001 para no inferioridad ) y superior en seguridad, con menos hemorragia no ligada al procedimiento ( 10.9% frente a 19.0%; razón de riesgos 0.55; p<0.001 ).",
-      "population": "La población fueron pacientes con fibrilación auricular y riesgo aumentado de ictus, definido por una puntuación CHA2DS2-VASc de 2 o más en varones y de 3 o más en mujeres, en una escala de 0 a 9 en la que un valor mayor indica más riesgo embólico, que además eran candidatos adecuados a la anticoagulación. Se excluyeron el infarto, el ictus o el accidente isquémico transitorio en los 30 días previos y la hemorragia mayor…"
+      "answer": "El dispositivo fue no inferior en eficacia ( 5.7% con el dispositivo frente a 4.8% con anticoagulación; diferencia 0.9 puntos; IC 95%, -0.8 a 2.6; p<0.001 para no inferioridad ) y superior en seguridad, con menos hemorragia no ligada al procedimiento ( 10.9% con el dispositivo frente a 19.0% con anticoagulación; hazard ratio…",
+      "population": "La población fueron pacientes con fibrilación auricular y riesgo aumentado de ictus, definido por una puntuación CHA2DS2-VASc de 2 o más en varones y de 3 o más en mujeres, en una escala de 0 a 9 en la que un valor mayor indica más riesgo embólico, que además eran candidatos adecuados a la anticoagulación. Se excluyeron, entre otros, el infarto, el ictus o el accidente isquémico transitorio en los 30 días previos, la…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-02"
   },
   "30": {
     "slug": "ez-pave-objetivo-intensivo-colesterol-ldl-menor-55-mg-dl-menor",
@@ -1204,7 +1204,7 @@
       "population": "La población fueron pacientes que habían recibido una ablación con catéter exitosa de fibrilación auricular no valvular al menos un año antes, sin arritmia auricular documentada, con factores de riesgo de ictus definidos por una puntuación CHA2DS2-VASc de 1 o más, o de 2 o más en mujeres y en quienes la enfermedad vascular era el factor de riesgo. La CHA2DS2-VASc estima el riesgo de ictus en la fibrilación auricular en una…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-02"
   },
   "38": {
     "slug": "beat-tuberculosis-estrategia-seis-meses-tratamiento-estandar-tuberculosis-resistente-rifampicina",
@@ -1387,7 +1387,7 @@
       212
     ],
     "seo_title": "MICROINHALO trial: manejo automático personalizado de la presión del neumotaponamiento traqueal y del drenaje de secreciones subglóticas para prevenir la neumonía en pacientes intubados en estado crítico | Resúmenes Trials",
-    "description": "MICROINHALO: El manejo automático de la presión del neumotaponamiento y el drenaje subglótico no redujo la colonización traqueal bacteriana al día 3 (37%…",
+    "description": "MICROINHALO: El manejo automático de la presión del neumotaponamiento y el drenaje subglótico no mostró diferencia significativa en la colonización traqueal…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -1407,11 +1407,11 @@
     ],
     "intent": {
       "question": "Evaluar si el manejo automático y personalizado de la presión del neumotaponamiento (Pcuff), basado en la medición de CO2 espirado, combinado con el drenaje automático de secreciones subglóticas, reduce la colonización traqueal bacteriana al tercer día en pacientes críticos con intubación orotraqueal, frente al manejo manual convencional.",
-      "answer": "El manejo automático de la presión del neumotaponamiento y el drenaje subglótico no redujo la colonización traqueal bacteriana al día 3 (37% frente a 41,5%; p = 0.52), su desenlace principal, aunque como hallazgo secundario, no cegado, se asoció con una menor incidencia de neumonía asociada a ventilación mecánica diagnosticada…",
+      "answer": "El manejo automático de la presión del neumotaponamiento y el drenaje subglótico no mostró diferencia significativa en la colonización traqueal bacteriana al tercer día (37% con manejo automático frente a 41,5% con manual; diferencia absoluta −4 puntos; IC 95% −16 a 8; p = 0,52), su desenlace principal, aunque como hallazgo…",
       "population": "En pacientes adultos críticos con intubación orotraqueal y ventilación mecánica invasiva de duración esperada superior a 48 horas, ¿reduce el manejo automático y personalizado de la presión del neumotaponamiento (Pcuff) combinado con el drenaje automático de secreciones subglóticas, frente al manejo manual convencional, la colonización traqueal bacteriana al tercer día de intubación?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-02"
   },
   "45": {
     "slug": "neuro-conda-sedacion-temprana-isoflurano-inhalado-pacientes-neurocriticos-monitorizacion-presion",
@@ -1439,11 +1439,11 @@
     ],
     "intent": {
       "question": "Evaluar la eficacia y la seguridad de la sedación temprana con isoflurano inhalado, frente a propofol intravenoso, en pacientes neurocríticos con monitorización invasiva de la presión intracraneal y sin hipertensión intracraneal.",
-      "answer": "La sedación con isoflurano fue eficaz en el 100% de los pacientes, igual que con propofol , y no comprometió la presión intracraneal ni la presión de perfusión cerebral, con valores incluso más favorables de ambas a las 48-72 horas, en un ensayo piloto pequeño que no permite concluir superioridad clínica.",
+      "answer": "La sedación con isoflurano fue eficaz en el 100% de los pacientes, igual que con propofol , y no comprometió la presión intracraneal ni la presión de perfusión cerebral, con presión intracraneal más baja con isoflurano a las 48 y 72 horas y presión de perfusión cerebral más alta a las 72 horas en comparaciones descriptivas sin…",
       "population": "En pacientes neurocríticos adultos con monitorización invasiva de la presión intracraneal (PIC) y sin hipertensión intracraneal, ¿es factible y segura la sedación temprana con isoflurano inhalado, en comparación con propofol intravenoso, sin comprometer la presión intracraneal ni la presión de perfusión cerebral?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-02"
   },
   "46": {
     "slug": "titulacion-de-la-presion-ensayo-piloto-aleatorizado",
@@ -1455,7 +1455,7 @@
       48
     ],
     "seo_title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis trial: ensayo piloto controlado aleatorizado | Resúmenes Trials",
-    "description": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: El protocolo RVD-CVP se administró con…",
+    "description": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: El protocolo de titulación de la presión…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -1480,11 +1480,11 @@
     ],
     "intent": {
       "question": "Evaluar la factibilidad y la seguridad de un protocolo de titulación de la presión venosa central guiado por Doppler de la vena renal (RVD-CVP) en pacientes con sepsis, y explorar señales preliminares sobre desenlaces renales y hemodinámicos frente a la atención habitual.",
-      "answer": "El protocolo RVD-CVP se administró con fidelidad casi perfecta (100% de administración completa) , y se asoció de forma exploratoria a un menor uso de terapia de reemplazo renal (9,52% frente a 23,44%), aunque un análisis de supervivencia sobre la incidencia de lesión renal aguda a 28 días mostró una tendencia no significativa…",
+      "answer": "El protocolo de titulación de la presión venosa central guiada por Doppler de la vena renal (RVD-CVP) se administró de forma completa en el 100% de los pacientes del grupo de intervención (63 de 63) , y se asoció de forma exploratoria a un menor uso de terapia de reemplazo renal (9,52% con el protocolo frente a 23,44% con la…",
       "population": "En pacientes adultos con sepsis y monitorización de la presión venosa central (PVC), ¿es factible y segura la titulación de la PVC guiada por Doppler de la vena renal (protocolo RVD-CVP), y qué señales preliminares aporta sobre desenlaces renales y hemodinámicos frente a la atención habitual?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-02"
   },
   "47": {
     "slug": "eficacia-de-un-dispositivo-ensayo-autocontrolado",
@@ -1502,11 +1502,11 @@
     ],
     "intent": {
       "question": "Evaluar la eficacia de un dispositivo robótico de rehabilitación de miembro inferior basado en suspensión (SS), añadido a la fisioterapia convencional, en la mejora del grosor muscular y la función del miembro inferior en pacientes con debilidad adquirida en la UCI (ICU-AW), comparando cada extremidad de intervención con la extremidad contralateral del mismo paciente como control.",
-      "answer": "A las dos semanas, el grosor muscular del miembro inferior fue significativamente mayor en la extremidad tratada con el dispositivo SS que en la extremidad control del mismo paciente (p < 0,01), con una reducción acumulada de solo el 0,2% frente al 6,3% en la extremidad control, junto con mejoras significativas en la puntuación…",
+      "answer": "A las dos semanas, el grosor muscular del miembro inferior fue significativamente mayor en la extremidad tratada con el dispositivo SS que en la extremidad control del mismo paciente (p < 0,01), con una reducción total desde el valor basal, según los autores, del 0,2% frente al 6,3% en la extremidad control, junto con una…",
       "population": "En pacientes críticos con debilidad adquirida en la UCI (ICU-acquired weakness, ICU-AW), ¿mejora la incorporación de un dispositivo robótico de rehabilitación de miembro inferior basado en suspensión (SS), añadido a la fisioterapia convencional, el grosor muscular y la función del miembro inferior, en comparación con la fisioterapia convencional aplicada al miembro contralateral del mismo paciente?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-02"
   },
   "48": {
     "slug": "impacto-de-la-broncoscopia-ensayo-clinico-aleatorizado",
@@ -1515,11 +1515,11 @@
     "title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea",
     "relacionados": [
       25,
-      80,
-      46
+      46,
+      80
     ],
     "seo_title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea | Resúmenes Trials",
-    "description": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea: Las complicaciones mayores de la PCT fueron idénticas con y sin guía broncoscópica…",
+    "description": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea: El desenlace compuesto principal de complicaciones a las 24 horas de la…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/impacto-de-la-broncoscopia-ensayo-clinico-aleatorizado-16x9.jpg",
@@ -1528,11 +1528,11 @@
     ],
     "intent": {
       "question": "Evaluar si el uso de broncoscopio durante la traqueostomía percutánea dilatacional (PCT) mejora la seguridad del procedimiento, en comparación con su realización sin broncoscopio, en pacientes en ventilación mecánica.",
-      "answer": "Las complicaciones mayores de la PCT fueron idénticas con y sin guía broncoscópica (5,2% en ambos grupos; p = 0,8) , sin diferencias en mortalidad a 30 días ni en estancia hospitalaria, mientras que el broncoscopio prolongó el procedimiento en aproximadamente un 30% y se asoció a mayor hipertensión intraprocedimiento (38% frente…",
+      "answer": "El desenlace compuesto principal de complicaciones a las 24 horas de la traqueostomía percutánea no difirió significativamente entre grupos, y las complicaciones mayores no difirieron significativamente entre grupos (10 pacientes sin broncoscopio frente a 8 con broncoscopio; riesgo relativo 0,79, IC95% 0,3-1,96; p = 0,8) , sin…",
       "population": "En pacientes en ventilación mecánica que requieren traqueostomía percutánea dilatacional (PCT), ¿mejora la guía broncoscópica la seguridad del procedimiento, en comparación con su realización sin broncoscopio, en términos de complicaciones periprocedimiento a las 24 horas?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-02"
   },
   "49": {
     "slug": "sonia-glucocorticoides-orales-dosis-bajas-atencion-estandar-neumonia-adquirida-comunidad",
@@ -1543,7 +1543,7 @@
       133
     ],
     "seo_title": "SONIA trial: ensayo pragmático de glucocorticoides en la neumonía adquirida en la comunidad | Resúmenes Trials",
-    "description": "SONIA: La mortalidad a 30 días fue menor con glucocorticoides adyuvantes que con la atención estándar sola: 22.6% frente a 26.0% (razón de riesgos, 0.84; IC…",
+    "description": "SONIA: La mortalidad a 30 días fue menor con glucocorticoides adyuvantes que con la atención estándar sola: 22.6% frente a 26.0% (hazard ratio, 0.84; IC 95%…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -1562,12 +1562,12 @@
       "https://resumenestrials.com/images/trials/sonia-glucocorticoides-orales-dosis-bajas-atencion-estandar-neumonia-adquirida-comunidad-1x1.jpg"
     ],
     "intent": {
-      "question": "Evaluar si añadir glucocorticoides orales en dosis bajas a la atención estándar reduce la mortalidad a 30 días en adultos hospitalizados con neumonía adquirida en la comunidad en hospitales de bajos recursos sin acceso a cuidados intensivos.",
-      "answer": "La mortalidad a 30 días fue menor con glucocorticoides adyuvantes que con la atención estándar sola: 22.6% frente a 26.0% (razón de riesgos, 0.84; IC 95%, 0.73 a 0.97; p=0.02).",
+      "question": "Evaluar si añadir glucocorticoides orales en dosis bajas a la atención estándar reduce la mortalidad a 30 días en adultos hospitalizados con neumonía adquirida en la comunidad en hospitales de bajos recursos con acceso muy limitado o inexistente a cuidados intensivos.",
+      "answer": "La mortalidad a 30 días fue menor con glucocorticoides adyuvantes que con la atención estándar sola: 22.6% frente a 26.0% (hazard ratio, 0.84; IC 95%, 0.73 a 0.97; p=0.02).",
       "population": "El estudio buscó responder si, en adultos hospitalizados con neumonía adquirida en la comunidad en un entorno de bajos recursos, añadir glucocorticoides orales en dosis bajas a la atención estándar reducía la mortalidad, en comparación con la atención estándar sola. La población fueron pacientes adultos, de 18 años o más, ingresados en salas de medicina general de hospitales públicos de Kenia con diagnóstico clínico de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-02"
   },
   "50": {
     "slug": "plasmar-plasma-convalesciente-no-mejora-estado-clinico-ni-reduce-mortalidad",
@@ -2204,7 +2204,7 @@
       171
     ],
     "seo_title": "ROSE trial: bloqueo neuromuscular temprano en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
-    "description": "ROSE: El bloqueo neuromuscular temprano no redujo la mortalidad hospitalaria a los 90 días frente a la atención habitual ( 42.8% frente a 42.5% ; diferencia…",
+    "description": "ROSE: El bloqueo neuromuscular temprano no mostró diferencia significativa en la mortalidad hospitalaria a los 90 días frente a la atención habitual ( 42.5%…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -2229,11 +2229,11 @@
     ],
     "intent": {
       "question": "Determinar si la infusión temprana y continua de cisatracurio durante 48 horas, con sedación profunda concomitante, reduce la mortalidad hospitalaria a los 90 días en comparación con una estrategia habitual sin bloqueo neuromuscular sistemático y con sedación más ligera, en pacientes con síndrome de dificultad respiratoria aguda moderado a grave.",
-      "answer": "El bloqueo neuromuscular temprano no redujo la mortalidad hospitalaria a los 90 días frente a la atención habitual ( 42.8% frente a 42.5% ; diferencia, -0.3 puntos porcentuales; IC 95%, -6.4 a 5.9; P=0.93), y se asoció con más eventos cardiovasculares graves ( 14 frente a 4 eventos ; P=0.02).",
+      "answer": "El bloqueo neuromuscular temprano no mostró diferencia significativa en la mortalidad hospitalaria a los 90 días frente a la atención habitual ( 42.5% con cisatracurio frente a 42.8% con atención habitual ; diferencia, -0.3 puntos porcentuales; IC 95%, -6.4 a 5.9; P=0.93), y se asoció con más eventos cardiovasculares graves ( 14…",
       "population": "La población fueron adultos bajo ventilación mecánica invasiva, reclutados en 48 hospitales de Estados Unidos, con síndrome de dificultad respiratoria aguda moderado a grave, definido por una razón entre la presión parcial de oxígeno arterial y la fracción inspirada de oxígeno menor de 150 mmHg con una presión positiva al final de la espiración de al menos 8 cm de agua durante menos de 48 horas; el artículo reporta que el…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-02"
   },
   "69": {
     "slug": "clovers-restringir-fluidos-priorizar-vasopresores-no-cambia-mortalidad-hipotension-septica",
@@ -3076,7 +3076,7 @@
     "relacionados": [
       99,
       276,
-      277
+      274
     ],
     "seo_title": "PREMIUM trial: omisión del ácido acetilsalicílico en el momento de la intervención coronaria percutánea primaria en el infarto con elevación del ST | Resúmenes Trials",
     "description": "PREMIUM: La monoterapia con prasugrel iniciada antes de la angioplastia primaria no demostró ser no inferior a la doble antiagregación a 12 meses ( 11.0%…",
@@ -3709,8 +3709,8 @@
     "title": "ROCKET AF: rivaroxabán frente a warfarina en la fibrilación auricular no valvular",
     "relacionados": [
       93,
-      37,
-      362
+      362,
+      37
     ],
     "seo_title": "ROCKET AF trial: rivaroxabán frente a warfarina en la fibrilación auricular no valvular | Resúmenes Trials",
     "description": "ROCKET AF: Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica ( HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin…",
@@ -4495,8 +4495,8 @@
     "url": "https://resumenestrials.com/trials/librexia-acs-milvexian-anadido-terapia-antiplaquetaria-tras-sindrome-coronario-agudo/",
     "title": "LIBREXIA ACS: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo",
     "relacionados": [
-      274,
       107,
+      274,
       325
     ],
     "seo_title": "LIBREXIA ACS trial: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo | Resúmenes Trials",
@@ -4731,8 +4731,8 @@
     "title": "STARRT-AKI: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda",
     "relacionados": [
       193,
-      234,
-      228
+      228,
+      234
     ],
     "seo_title": "STARRT-AKI trial: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda | Resúmenes Trials",
     "description": "STARRT-AKI: El inicio acelerado de la terapia de reemplazo renal, frente a una estrategia estándar, se asoció a una mortalidad a 90 días sin diferencia…",
@@ -5046,7 +5046,7 @@
       "population": "La población fueron adultos con un infarto de miocardio reciente, dentro de los 14 días previos a la aleatorización aunque el límite varió entre 7 y 14 días según el ensayo, y una fracción de eyección ventricular izquierda conservada, de al menos 50%, sin ninguna otra indicación para recibir un betabloqueador. Los pacientes procedían de España, Suecia, Noruega, Dinamarca, Italia, Japón, Estonia y Nueva Zelanda; no se recogió…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-02"
   },
   "156": {
     "slug": "core-timi-72a-y-core2-timi-olezarsen-hipertrigliceridemia-grave-riesgo-pancreatitis",
@@ -5850,7 +5850,7 @@
     "relacionados": [
       171,
       205,
-      201
+      192
     ],
     "seo_title": "OSCAR trial: ventilación oscilatoria de alta frecuencia en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
     "description": "OSCAR: Sin diferencia significativa en la mortalidad a 30 días ( 41.7% frente a 41.1% ; p = 0.85 ; odds ratio ajustada de supervivencia del grupo convencional…",
@@ -6191,11 +6191,11 @@
     ],
     "intent": {
       "question": "Determinar si ventilar con un volumen corriente bajo, frente a uno tradicional, reduce la mortalidad y aumenta los días sin ventilación en la lesión pulmonar aguda y el SDRA.",
-      "answer": "La mortalidad antes del alta a domicilio respirando sin ayuda fue menor con volumen corriente bajo ( 31.0% frente a 39.8% ; IC 95% de la diferencia, 2.4 a 15.3 puntos; p = 0.007 ), con más días sin ventilación (12 frente a 10; p = 0.007).",
+      "answer": "La mortalidad antes del alta a domicilio respirando sin ayuda fue menor con volumen corriente bajo que con volumen tradicional ( 31.0% frente a 39.8% ; IC 95% de la diferencia, 2.4 a 15.3 puntos; p = 0.007 ), con más días sin ventilación (media de 12 con volumen bajo frente a 10 con volumen tradicional; p = 0.007).",
       "population": "Población. Adultos intubados y en ventilación mecánica con lesión pulmonar aguda o síndrome de dificultad respiratoria aguda (SDRA), atendidos en 10 centros universitarios de la red del National Heart, Lung, and Blood Institute en Estados Unidos. En el grupo con volumen bajo y en el tradicional, respectivamente, el 75% y el 71% eran de raza blanca, el 16% y el 19% de raza negra, el 5% y el 7% hispanos, y el 4% y el 3% de otro…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-02"
   },
   "193": {
     "slug": "icraki-hemodialisis-intermitente-terapia-reemplazo-renal-continua-lesion-renal-aguda",
@@ -8698,11 +8698,11 @@
     "title": "TACSI: ticagrelor y aspirina o aspirina sola tras la cirugía coronaria por síndrome coronario agudo",
     "relacionados": [
       276,
-      107,
-      275
+      94,
+      107
     ],
     "seo_title": "TACSI trial: ticagrelor y aspirina o aspirina sola tras la cirugía coronaria por síndrome coronario agudo | Resúmenes Trials",
-    "description": "TACSI: El compuesto de muerte, infarto, ictus o nueva revascularización ocurrió en el 4.8% con ticagrelor más aspirina frente al 4.6% con aspirina sola , sin…",
+    "description": "TACSI: El compuesto de muerte, infarto, ictus o nueva revascularización ocurrió en el 4.8% con ticagrelor más ácido acetilsalicílico frente al 4.6% con ácido…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -8716,11 +8716,12 @@
       "https://resumenestrials.com/images/trials/tacsi-ticagrelor-aspirina-aspirina-sola-tras-cirugia-coronaria-sindrome-coronario-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si añadir ticagrelor a la aspirina durante 1 año tras una cirugía de revascularización coronaria por síndrome coronario agudo reduce el compuesto de muerte, infarto, ictus o nueva revascularización frente a la aspirina sola.",
-      "answer": "El compuesto de muerte, infarto, ictus o nueva revascularización ocurrió en el 4.8% con ticagrelor más aspirina frente al 4.6% con aspirina sola , sin diferencia significativa ( HR 1.06; IC 95% 0.72-1.56; P=0.77 ).",
+      "question": "Determinar si añadir ticagrelor al ácido acetilsalicílico durante 1 año tras una cirugía de revascularización coronaria por síndrome coronario agudo reduce el compuesto de muerte, infarto, ictus o nueva revascularización frente al ácido acetilsalicílico solo.",
+      "answer": "El compuesto de muerte, infarto, ictus o nueva revascularización ocurrió en el 4.8% con ticagrelor más ácido acetilsalicílico frente al 4.6% con ácido acetilsalicílico solo , sin diferencia significativa ( hazard ratio (HR) 1.06; IC 95% 0.72-1.56; P=0.77 ).",
       "population": "La población fueron adultos de 18 años o más con un síndrome coronario agudo, infarto con o sin elevación del ST o angina inestable, en las 6 semanas previas a una primera cirugía de revascularización coronaria aislada, que dieron su consentimiento entre 3 y 14 días después de operarse. Procedían de Dinamarca, Finlandia, Islandia, Noruega y Suecia. Raza y etnia: No reportado, porque no se recogieron."
     },
-    "datePublished": "2026-11-04"
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-02"
   },
   "277": {
     "slug": "target-first-suspension-temprana-aspirina-tras-icp-infarto-agudo-miocardio-riesgo",
@@ -8908,9 +8909,10 @@
     "intent": {
       "question": "Determinar si el aficamten en monoterapia mejora el consumo pico de oxígeno a las 24 semanas más que el metoprolol en monoterapia en adultos con miocardiopatía hipertrófica obstructiva sintomática.",
       "answer": "A las 24 semanas, la media del cambio del consumo pico de oxígeno fue de 1.1 ml por kilogramo por minuto con aficamten y de −1.2 con metoprolol, una diferencia de medias por mínimos cuadrados de 2.3 ml por kilogramo por minuto (IC 95% 1.5 a 3.1; P<0.001) .",
-      "population": "La población fueron adultos de 18 a 85 años con miocardiopatía hipertrófica obstructiva sintomática: grosor de pared de al menos 15 mm (o 13 mm con variante genética causal o historia familiar), fracción de eyección de al menos 60% y gradiente del tracto de salida de 30 mm Hg o más en reposo o de 50 mm Hg o más con Valsalva. Debían estar en clase II o III de la NYHA, con consumo pico de oxígeno menor del 100% del predicho y…"
+      "population": "La población fueron adultos de 18 a 85 años con miocardiopatía hipertrófica obstructiva sintomática: grosor de pared de al menos 15 mm (o 13 mm con variante genética causal o historia familiar), fracción de eyección de al menos 60% y gradiente del tracto de salida de 30 mm Hg o más en reposo o de 50 mm Hg o más con Valsalva. Debían estar en clase II o III de la New York Heart Association (NYHA), con consumo pico de oxígeno…"
     },
-    "datePublished": "2026-11-05"
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-02"
   },
   "279": {
     "slug": "reboot-betabloqueadores-tras-infarto-miocardio-fraccion-eyeccion-reducida",
@@ -8919,8 +8921,8 @@
     "title": "REBOOT: betabloqueadores tras un infarto de miocardio sin fracción de eyección reducida",
     "relacionados": [
       280,
-      393,
-      155
+      155,
+      393
     ],
     "seo_title": "REBOOT trial: betabloqueadores tras un infarto de miocardio sin fracción de eyección reducida | Resúmenes Trials",
     "description": "REBOOT: El compuesto de muerte por cualquier causa, reinfarto u hospitalización por insuficiencia cardiaca ocurrió en 316 frente a 307 pacientes (22.5 frente…",
@@ -10086,7 +10088,8 @@
       "answer": "A las 52 semanas tras la escalada, el cambio medio estimado del IMC fue de -16.5% con setmelanotida frente a 3.3% con placebo (diferencia -19.8 puntos porcentuales; IC 95% -24.6 a -15.1; P<0.001).",
       "population": "Se estudió a personas desde los 4 años con obesidad hipotalámica adquirida, es decir, la ganancia de peso sostenida que aparece cuando un tumor, su tratamiento o una lesión dañan el hipotálamo. Debían tener un craneofaringioma u otra lesión hipotalámica tratada al menos 6 meses antes, o una lesión documentada, con ganancia de peso ligada a ella. El índice de masa corporal (IMC) debía estar en el percentil 95 o más en menores…"
     },
-    "datePublished": "2026-11-13"
+    "datePublished": "2026-11-13",
+    "dateModified": "2026-12-02"
   },
   "318": {
     "slug": "overlord-ms-rituximab-ocrelizumab-esclerosis-multiple-recurrente-diagnostico-reciente",
@@ -11615,10 +11618,11 @@
     ],
     "intent": {
       "question": "Comparar la ablación con catéter con los fármacos antiarrítmicos (sotalol o amiodarona) como estrategia inicial en pacientes con infarto de miocardio previo, desfibrilador automático implantable y taquicardia ventricular, según un compuesto de muerte y recurrencias arrítmicas.",
-      "answer": "El desenlace primario compuesto (muerte por cualquier causa o, pasados 14 días, descarga apropiada del desfibrilador, tormenta de taquicardia ventricular o taquicardia ventricular tratada por debajo del límite de detección) ocurrió en el 50.7% con ablación frente al 60.6% con antiarrítmicos ( hazard ratio 0.75; IC 95% 0.58 a…",
+      "answer": "El desenlace primario compuesto (muerte por cualquier causa o, pasados 14 días, descarga apropiada del desfibrilador, tormenta de taquicardia ventricular o taquicardia ventricular sostenida tratada por debajo del límite de detección del desfibrilador) ocurrió en el 50.7% con ablación frente al 60.6% con antiarrítmicos ( hazard…",
       "population": "La población fueron pacientes con infarto de miocardio previo y una taquicardia ventricular (TV) monomórfica en los 6 meses previos, sin tomar antiarrítmicos de clase I o III: TV sostenida terminada con fármacos, cardioversión o terapia manual del desfibrilador, episodios repetidos tratados con estimulación antitaquicardia, al menos una descarga apropiada o 3 o más episodios en 24 horas. Todos llevaban un desfibrilador…"
     },
-    "datePublished": "2026-11-25"
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-12-02"
   },
   "369": {
     "slug": "summit-tirzepatida-insuficiencia-cardiaca-fraccion-eyeccion-preservada-obesidad",
@@ -11873,7 +11877,8 @@
       "answer": "El compuesto primario a 30 días ocurrió en el 16.5% con continuación frente al 14.8% con interrupción (diferencia de riesgo 1.7 puntos porcentuales; IC 95% −3.1 a 6.6; P=0.18 para no inferioridad): el límite superior rebasó el margen de 4.0 puntos , de modo que no se demostró la no inferioridad, y tampoco hubo diferencia…",
       "population": "La población fueron pacientes con anticoagulación oral crónica y un implante transcatéter de válvula aórtica (TAVI) programado por vía transfemoral o transsubclavia, en 22 centros de los Países Bajos, Bélgica, Dinamarca, Irlanda, Italia y Luxemburgo. La raza y la etnia no se recogieron de rutina; según los autores, era una población del noroeste de Europa."
     },
-    "datePublished": "2026-11-27"
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-12-02"
   },
   "378": {
     "slug": "abyss-interrupcion-continuacion-betabloqueadores-tras-infarto-miocardio",
@@ -12343,8 +12348,8 @@
     "url": "https://resumenestrials.com/trials/reduce-ami-betabloqueantes-despues-infarto-miocardio-fraccion-eyeccion-conservada/",
     "title": "REDUCE-AMI: betabloqueantes después de un infarto de miocardio con fracción de eyección conservada",
     "relacionados": [
-      280,
       279,
+      280,
       155
     ],
     "seo_title": "REDUCE-AMI trial: betabloqueantes después de un infarto de miocardio con fracción de eyección conservada | Resúmenes Trials",
@@ -12599,8 +12604,8 @@
     "title": "INSPIRES: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico",
     "relacionados": [
       325,
-      274,
-      345
+      345,
+      383
     ],
     "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
     "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008). El…",
