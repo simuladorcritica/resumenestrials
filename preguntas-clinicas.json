@@ -2337,6 +2337,49 @@
           "frase": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola"
         }
       }
+    },
+    {
+      "id": 401,
+      "fecha": "2026-12-02",
+      "huella": "35a19c8f2360a7df",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH"
+        }
+      }
     }
   ],
   "preguntas": [

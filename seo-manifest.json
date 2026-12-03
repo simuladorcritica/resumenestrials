@@ -2651,8 +2651,8 @@
     "title": "APROCCHSS: hidrocortisona más fludrocortisona en adultos con shock séptico",
     "relacionados": [
       133,
-      203,
-      181
+      181,
+      203
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
     "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% vs 49.1%; razón de riesgo 0.88, IC 95%, 0.78 a…",
@@ -3518,6 +3518,7 @@
     "url": "https://resumenestrials.com/trials/iprex-profilaxis-preexposicion-emtricitabina-tenofovir-prevencion-vih-hombres-tienen-sexo/",
     "title": "iPrEx: quimioprofilaxis preexposición para la prevención del VIH en hombres que tienen sexo con hombres",
     "relacionados": [
+      401,
       109,
       355
     ],
@@ -3543,8 +3544,8 @@
     "url": "https://resumenestrials.com/trials/hptn-052-inicio-temprano-tratamiento-antirretroviral-prevenir-transmision-vih-1-parejas/",
     "title": "HPTN 052: prevención de la infección por VIH-1 con tratamiento antirretroviral temprano",
     "relacionados": [
-      108,
       355,
+      108,
       39
     ],
     "seo_title": "HPTN 052 trial: prevención de la infección por VIH-1 con tratamiento antirretroviral temprano | Resúmenes Trials",
@@ -8499,8 +8500,7 @@
     "title": "HARVEST: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa",
     "relacionados": [
       361,
-      38,
-      273
+      38
     ],
     "seo_title": "HARVEST trial: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa | Resúmenes Trials",
     "description": "HARVEST: Sin diferencia significativa en la mortalidad a 6 meses: murieron 109 de 249 participantes con dosis alta (estimación de Kaplan-Meier, 44.6% ) y 100…",
@@ -8667,8 +8667,8 @@
     "url": "https://resumenestrials.com/trials/una-dosis-frente-a-tres-dosis-de-penicilina-g-benzatina-en-la-sifilis-temprana/",
     "title": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana",
     "relacionados": [
-      355,
-      266
+      401,
+      355
     ],
     "seo_title": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana | Resúmenes Trials",
     "description": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana: Una sola dosis fue no inferior a tres: la respuesta serológica a los 6 meses…",
@@ -11203,9 +11203,9 @@
     "url": "https://resumenestrials.com/trials/stepup-tratamiento-pareja-masculina-prevenir-recurrencia-vaginosis-bacteriana/",
     "title": "StepUp: tratamiento de la pareja masculina para prevenir la recurrencia de la vaginosis bacteriana",
     "relacionados": [
+      401,
       109,
-      108,
-      273
+      108
     ],
     "seo_title": "StepUp trial: tratamiento de la pareja masculina para prevenir la recurrencia de la vaginosis bacteriana | Resúmenes Trials",
     "description": "StepUp: Tratar también a la pareja masculina redujo la recurrencia de la vaginosis bacteriana en las 12 semanas: en el análisis por intención de tratar…",
@@ -12624,6 +12624,37 @@
       "question": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola en pacientes con ictus isquémico leve o ataque isquémico transitorio de alto riesgo de presunto origen aterosclerótico.",
       "answer": "El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008).",
       "population": "La población fueron adultos de 35 a 80 años de 222 hospitales de China, el 98.5% de etnia Han, con un ictus isquémico leve o un ataque isquémico transitorio (AIT) de alto riesgo de presunto origen aterosclerótico, sin trombólisis ni trombectomía. La NIHSS (escala de ictus de los Institutos Nacionales de Salud, de 0 a 42) mide la gravedad y la ABCD2 (edad, presión arterial, rasgos clínicos, duración y diabetes; de 0 a 7) el…"
+    },
+    "datePublished": "2026-12-02"
+  },
+  "401": {
+    "slug": "dpep-profilaxis-doxiciclina-prevenir-infecciones-transmision-sexual-mujeres",
+    "path": "/trials/dpep-profilaxis-doxiciclina-prevenir-infecciones-transmision-sexual-mujeres/",
+    "url": "https://resumenestrials.com/trials/dpep-profilaxis-doxiciclina-prevenir-infecciones-transmision-sexual-mujeres/",
+    "title": "dPEP: profilaxis con doxiciclina para prevenir las infecciones de transmisión sexual en mujeres",
+    "relacionados": [
+      108,
+      355,
+      273
+    ],
+    "seo_title": "dPEP trial: profilaxis con doxiciclina para prevenir las infecciones de transmisión sexual en mujeres | Resúmenes Trials",
+    "description": "dPEP: Las infecciones de transmisión sexual incidentes fueron 50 con doxiciclina (25.1 por 100 personas-año) frente a 59 con atención estándar (29.0 por 100…",
+    "clusters": [
+      {
+        "name": "Enfermedades infecciosas",
+        "path": "/medicina-interna/infecciosas/",
+        "url": "https://resumenestrials.com/medicina-interna/infecciosas/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/dpep-profilaxis-doxiciclina-prevenir-infecciones-transmision-sexual-mujeres-16x9.jpg",
+      "https://resumenestrials.com/images/trials/dpep-profilaxis-doxiciclina-prevenir-infecciones-transmision-sexual-mujeres-4x3.jpg",
+      "https://resumenestrials.com/images/trials/dpep-profilaxis-doxiciclina-prevenir-infecciones-transmision-sexual-mujeres-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH.",
+      "answer": "Las infecciones de transmisión sexual incidentes fueron 50 con doxiciclina (25.1 por 100 personas-año) frente a 59 con atención estándar (29.0 por 100 personas-año) , sin diferencia significativa (riesgo relativo 0.88; IC 95% 0.60 a 1.29; P = 0.51).",
+      "population": "La población fueron mujeres de 18 a 30 años de Kisumu, en Kenia, no embarazadas, que recibían profilaxis preexposición (PrEP) frente al virus de la inmunodeficiencia humana (VIH) con tenofovir disoproxilo fumarato (300 mg al día) y emtricitabina (200 mg al día). Todas se identificaron como negras. Según los autores, la profilaxis posexposición (PEP) con doxiciclina ya había reducido las infecciones de transmisión sexual (ITS)…"
     },
     "datePublished": "2026-12-02"
   }
