@@ -39,7 +39,7 @@
     "relacionados": [
       230,
       149,
-      181
+      9
     ],
     "seo_title": "ARISE FLUIDS trial: vasopresores o líquidos en el shock séptico temprano | Resúmenes Trials",
     "description": "ARISE FLUIDS: La mediana de días vivo y fuera del hospital no mostró diferencia significativa: 76 frente a 76 (diferencia 0.0 días; IC 95%, −2.7 a 2.7…",
@@ -270,7 +270,7 @@
     "relacionados": [
       20,
       181,
-      333
+      2
     ],
     "seo_title": "CLEANSE trial: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina: ensayo multicéntrico aleatorizado y controlado | Resúmenes Trials",
     "description": "CLEANSE: La mortalidad a 28 días fue del 44% con hemoadsorción frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR]…",
@@ -302,7 +302,7 @@
       "population": "La población fueron adultos, de 18 años o más, con shock séptico según los criterios Sepsis-3 que requerían dosis altas de vasopresores, definidas como noradrenalina a 0.2 mcg/kg/min o más, o una dosis equipotente de otro vasopresor. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-10"
+    "dateModified": "2026-12-03"
   },
   "10": {
     "slug": "digisep-secuenciacion-metagenomica-anadida-microbiologia-estandar-sepsis-shock-septico",
@@ -1616,7 +1616,7 @@
       304
     ],
     "seo_title": "SPRINT trial: ensayo aleatorizado de control intensivo frente a estándar de la presión arterial | Resúmenes Trials",
-    "description": "SPRINT: El control intensivo de la presión sistólica redujo el desenlace cardiovascular combinado en un 25% (HR 0,75; IC95% 0,64 a 0,89; p<0,001) y la muerte…",
+    "description": "SPRINT: El control intensivo de la presión sistólica redujo el desenlace cardiovascular combinado (primario) en un 25% (hazard ratio [HR] 0,75; IC95% 0,64 a…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1636,11 +1636,11 @@
     ],
     "intent": {
       "question": "Determinar si, en adultos sin diabetes con riesgo cardiovascular aumentado, tratar hasta una presión arterial sistólica menor a 120 mmHg reduce los eventos cardiovasculares mayores y la muerte, en comparación con el objetivo estándar de menos de 140 mmHg.",
-      "answer": "El control intensivo de la presión sistólica redujo el desenlace cardiovascular combinado en un 25% (HR 0,75; IC95% 0,64 a 0,89; p<0,001) y la muerte por cualquier causa en un 27% (HR 0,73; IC95% 0,60 a 0,90; p=0,003), por lo que el ensayo se detuvo antes de lo previsto, tras una mediana de seguimiento de 3,26 años , aunque…",
+      "answer": "El control intensivo de la presión sistólica redujo el desenlace cardiovascular combinado (primario) en un 25% (hazard ratio [HR] 0,75; IC95% 0,64 a 0,89; p<0,001), y la muerte por cualquier causa fue un 27% menor (HR 0,73; IC95% 0,60 a 0,90; p=0,003; secundario con IC no ajustado por multiplicidad).",
       "population": "SPRINT buscó responder si, en adultos de 50 años o más con presión sistólica elevada y riesgo cardiovascular aumentado pero sin diabetes, tratar hasta un objetivo de presión sistólica menor a 120 mmHg reduciría la aparición de eventos cardiovasculares mayores y la muerte, frente al objetivo convencional de menos de 140 mmHg. Para entrar al ensayo, los participantes debían tener una presión sistólica basal de entre 130 y 180…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "52": {
     "slug": "adrenal-hidrocortisona-shock-septico-no-reduce-mortalidad-90-dias",
@@ -1653,7 +1653,7 @@
       113
     ],
     "seo_title": "ADRENAL trial: tratamiento coadyuvante con glucocorticoides en pacientes con shock séptico | Resúmenes Trials",
-    "description": "ADRENAL: La hidrocortisona no redujo la mortalidad a 90 días frente a placebo ( 27.9% frente a 28.8% ; OR 0.95; IC 95%, 0.82-1.10; P=0.50), aunque aceleró la…",
+    "description": "ADRENAL: La hidrocortisona no mostró diferencia significativa en la mortalidad a 90 días frente a placebo ( 27.9% con hidrocortisona frente a 28.8% con…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -1673,11 +1673,11 @@
     ],
     "intent": {
       "question": "Determinar si la hidrocortisona intravenosa en infusión continua reduce la mortalidad por cualquier causa a 90 días, en comparación con placebo, en pacientes con shock séptico bajo ventilación mecánica.",
-      "answer": "La hidrocortisona no redujo la mortalidad a 90 días frente a placebo ( 27.9% frente a 28.8% ; OR 0.95; IC 95%, 0.82-1.10; P=0.50), aunque aceleró la resolución del shock (mediana de 3 frente a 4 días ; HR 1.32; IC 95%, 1.23-1.41; P<0.001).",
+      "answer": "La hidrocortisona no mostró diferencia significativa en la mortalidad a 90 días frente a placebo ( 27.9% con hidrocortisona frente a 28.8% con placebo ; odds ratio [OR] 0.95; IC 95%, 0.82-1.10; P=0.50), aunque aceleró la resolución del shock, un desenlace secundario (mediana de 3 frente a 4 días , respectivamente; hazard ratio…",
       "population": "ADRENAL, acrónimo de \"Adjunctive Corticosteroid Treatment in Critically Ill Patients with Septic Shock\", buscó responder si la hidrocortisona reduce la mortalidad en pacientes con shock séptico, una pregunta que llevaba décadas sin resolverse de forma concluyente pese a ensayos previos con resultados contradictorios. Incluyó adultos de 18 años o más, ingresados en unidades de cuidados intensivos, bajo ventilación mecánica, con…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-03"
   },
   "53": {
     "slug": "smart-cristaloides-balanceados-solucion-salina-adultos-criticamente-enfermos",
@@ -1709,7 +1709,7 @@
       "population": "La población estudiada fueron adultos de 18 años o más ingresados en cinco unidades de cuidados intensivos de un centro académico estadounidense, sin restricción por diagnóstico de ingreso."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "54": {
     "slug": "salt-ed-cristaloides-balanceados-solucion-salina-adultos-no-criticamente-enfermos",
@@ -1737,11 +1737,11 @@
     ],
     "intent": {
       "question": "Comparar el efecto de los cristaloides balanceados frente a la solución salina sobre los días libres de hospital y sobre la incidencia de eventos adversos renales mayores en adultos no críticamente enfermos tratados con líquidos intravenosos en el servicio de urgencias.",
-      "answer": "Los cristaloides balanceados no mostraron diferencia significativa en los días libres de hospital frente a la solución salina (mediana de 25 días en ambos grupos; odds ratio ajustado 0.98 , IC 95% 0.92 a 1.04; P=0.41), pero sí redujeron la incidencia de eventos adversos renales mayores a 30 días ( 4.7% frente a 5.6% ; odds ratio…",
+      "answer": "Los cristaloides balanceados no mostraron diferencia significativa en los días libres de hospital frente a la solución salina (mediana de 25 días en ambos grupos; odds ratio ajustado 0.98 , IC 95% 0.92 a 1.04; P=0.41), pero sí redujeron la incidencia de eventos adversos renales mayores a 30 días, un desenlace secundario clave (…",
       "population": "La población fueron adultos de 18 años o más, de raza blanca, negra u otra según fue registrada por el propio paciente o su representante en el expediente clínico, atendidos en el servicio de urgencias de un único hospital académico de Nashville, Estados Unidos."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-03"
   },
   "55": {
     "slug": "plus-solucion-multielectrolitica-balanceada-solucion-salina-adultos-criticamente-enfermos",
@@ -1754,7 +1754,7 @@
       210
     ],
     "seo_title": "PLUS trial: solución multielectrolítica balanceada frente a solución salina en adultos en estado crítico | Resúmenes Trials",
-    "description": "PLUS: La mortalidad a 90 días fue prácticamente idéntica con la solución balanceada y con el salino ( 21.8% frente a 22.0% ; diferencia absoluta -0.15 puntos…",
+    "description": "PLUS: La mortalidad a 90 días fue similar, sin diferencia significativa, con la solución balanceada y con el salino ( 21.8% frente a 22.0% ; diferencia…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -1769,11 +1769,11 @@
     ],
     "intent": {
       "question": "Determinar si el uso de una solución multielectrolítica balanceada (Plasma-Lyte 148) en lugar de solución salina al 0.9% para la reanimación y el mantenimiento hídrico de adultos críticamente enfermos en la unidad de cuidados intensivos reduce la mortalidad por cualquier causa a los 90 días o el riesgo de lesión renal aguda.",
-      "answer": "La mortalidad a 90 días fue prácticamente idéntica con la solución balanceada y con el salino ( 21.8% frente a 22.0% ; diferencia absoluta -0.15 puntos porcentuales , IC 95% -3.60 a 3.30; p=0.90), y tampoco hubo diferencias relevantes en la necesidad de terapia de reemplazo renal ( 12.7% frente a 12.9% ) ni en el aumento máximo…",
-      "population": "Los investigadores incluyeron adultos de 18 años o más ingresados en la unidad de cuidados intensivos en Australia y Nueva Zelanda, en quienes el clínico tratante consideraba necesaria la reanimación con líquidos y en quienes tanto la solución balanceada como el salino se juzgaban igualmente apropiados. El artículo no reporta datos de raza o etnia de los participantes."
+      "answer": "La mortalidad a 90 días fue similar, sin diferencia significativa, con la solución balanceada y con el salino ( 21.8% frente a 22.0% ; diferencia absoluta -0.15 puntos porcentuales , IC 95% -3.60 a 3.30; p=0.90), y tampoco hubo diferencias relevantes en la necesidad de terapia de reemplazo renal ( 12.7% frente a 12.9% ) ni en el…",
+      "population": "Los investigadores incluyeron adultos de 18 años o más ingresados en la unidad de cuidados intensivos en Australia y Nueva Zelanda, en quienes el clínico tratante consideraba necesaria la reanimación con líquidos y en quienes tanto la solución balanceada como el salino se juzgaban igualmente apropiados. En los pacientes de Australia no se recogieron datos de raza ni etnia; en los de Nueva Zelanda, la etnia registrada en la…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-03"
   },
   "56": {
     "slug": "box-objetivos-presion-arterial-media-tras-paro-cardiaco-pacientes-comatosos",
@@ -1786,7 +1786,7 @@
       128
     ],
     "seo_title": "BOX trial: objetivos de presión arterial en supervivientes comatosos de un paro cardiaco | Resúmenes Trials",
-    "description": "BOX: El objetivo de presión arterial media alto (77 mmHg) no redujo la combinación de muerte o discapacidad neurológica grave frente al objetivo bajo (63…",
+    "description": "BOX: El objetivo de presión arterial media alto (77 mmHg) no mostró una diferencia significativa en la combinación de muerte o discapacidad neurológica grave…",
     "clusters": [
       {
         "name": "SDRA y ECMO",
@@ -1815,12 +1815,12 @@
       "https://resumenestrials.com/images/trials/box-objetivos-presion-arterial-media-tras-paro-cardiaco-pacientes-comatosos-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si, en adultos comatosos reanimados tras un paro cardiaco extrahospitalario de presunta causa cardiaca, un objetivo de presión arterial media de 77 mmHg reduce la muerte o la discapacidad neurológica grave a 90 días en comparación con un objetivo de 63 mmHg.",
-      "answer": "El objetivo de presión arterial media alto (77 mmHg) no redujo la combinación de muerte o discapacidad neurológica grave frente al objetivo bajo (63 mmHg): el desenlace ocurrió en el 34% frente al 32% de los pacientes (cociente de riesgos instantáneos 1,08 ; IC 95%: 0,84 a 1,37; p = 0,56).",
-      "population": "Se incluyeron adultos de 18 años o más que permanecían en coma tras un paro cardiaco extrahospitalario de presunta causa cardiaca, con retorno sostenido de la circulación espontánea, reclutados en Dinamarca. El dato de raza o etnia no se reportó, porque el registro danés de paro cardiaco no recoge esa variable por normativa."
+      "question": "Determinar si, en adultos comatosos reanimados tras un paro cardiaco extrahospitalario de presunta causa cardiaca, un objetivo de presión arterial media de 77 mmHg o uno de 63 mmHg es superior para prevenir la muerte o la discapacidad neurológica grave a 90 días.",
+      "answer": "El objetivo de presión arterial media alto (77 mmHg) no mostró una diferencia significativa en la combinación de muerte o discapacidad neurológica grave frente al objetivo bajo (63 mmHg): el desenlace ocurrió en el 34% frente al 32% de los pacientes (hazard ratio 1.08 ; IC 95%: 0.84 a 1.37; p = 0.56).",
+      "population": "Se incluyeron adultos de 18 años o más que permanecían en coma tras un paro cardiaco extrahospitalario de presunta causa cardiaca, con retorno sostenido de la circulación espontánea, reclutados en Dinamarca. El dato de raza o etnia no se reportó: no formaba parte de la base de datos del ensayo ni del registro danés de paro cardiaco."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-03"
   },
   "57": {
     "slug": "decode-ckd-dapagliflozina-reduce-masa-ventricular-izquierda-enfermedad-renal-cronica",
@@ -2651,8 +2651,8 @@
     "title": "APROCCHSS: hidrocortisona más fludrocortisona en adultos con shock séptico",
     "relacionados": [
       133,
-      181,
-      203
+      203,
+      181
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
     "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% vs 49.1%; razón de riesgo 0.88, IC 95%, 0.78 a…",
@@ -3577,8 +3577,8 @@
     "title": "PROSEVA: posición prona en el síndrome de dificultad respiratoria aguda grave",
     "relacionados": [
       78,
-      174,
-      201
+      170,
+      174
     ],
     "seo_title": "PROSEVA trial: posición prona en el síndrome de dificultad respiratoria aguda grave | Resúmenes Trials",
     "description": "PROSEVA: La mortalidad a los 28 días fue mucho menor con posición prona: 16.0% frente a 32.8% (hazard ratio, 0.39; IC95%, 0.25 a 0.63; p<0.001) , con un…",
@@ -3678,7 +3678,7 @@
     "relacionados": [
       333,
       149,
-      52
+      230
     ],
     "seo_title": "CLASSIC trial: restricción de líquidos intravenosos en pacientes de UCI con shock séptico | Resúmenes Trials",
     "description": "CLASSIC: La mortalidad a los 90 días no mostró diferencia significativa entre los grupos: 42.3% en el grupo de restricción de fluidos frente a 42.1% en el…",
@@ -4342,8 +4342,8 @@
     "title": "CAPE COD: hidrocortisona en la neumonía grave adquirida en la comunidad",
     "relacionados": [
       49,
-      208,
-      81
+      52,
+      208
     ],
     "seo_title": "CAPE COD trial: hidrocortisona en la neumonía grave adquirida en la comunidad | Resúmenes Trials",
     "description": "CAPE COD: La mortalidad a 28 días fue menor con hidrocortisona, 6.2% frente a 11.9% con placebo (diferencia absoluta −5.6 puntos porcentuales; IC 95%, −9.6 a…",
@@ -4731,8 +4731,8 @@
     "title": "STARRT-AKI: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda",
     "relacionados": [
       193,
-      228,
-      234
+      234,
+      228
     ],
     "seo_title": "STARRT-AKI trial: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda | Resúmenes Trials",
     "description": "STARRT-AKI: El inicio acelerado de la terapia de reemplazo renal, frente a una estrategia estándar, se asoció a una mortalidad a 90 días sin diferencia…",
@@ -5166,7 +5166,7 @@
     "title": "C-TRACT: tratamiento endovascular del síndrome postrombótico",
     "relacionados": [],
     "seo_title": "C-TRACT trial: tratamiento endovascular del síndrome postrombótico | Resúmenes Trials",
-    "description": "C-TRACT: Menor gravedad del síndrome postrombótico con terapia endovascular ( VCSS 8.1 vs 10.0 ; diferencia −2.0; p=0.001) y mejor calidad de vida, pero con…",
+    "description": "C-TRACT: Menor gravedad del síndrome postrombótico con terapia endovascular (escala de gravedad clínica venosa, VCSS: 8.1 con terapia endovascular vs 10.0 con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/c-tract-terapia-endovascular-sindrome-postrombotico-16x9.jpg",
@@ -5175,11 +5175,11 @@
     ],
     "intent": {
       "question": "Determinar si la terapia endovascular con colocación de stent en la vena ilíaca, sumada al cuidado estándar, reduce la gravedad del síndrome postrombótico a los 6 meses en pacientes con obstrucción ilíaca confirmada por imagen.",
-      "answer": "Menor gravedad del síndrome postrombótico con terapia endovascular ( VCSS 8.1 vs 10.0 ; diferencia −2.0; p=0.001) y mejor calidad de vida, pero con más sangrado (11.6% vs 3.6%; RR 3.22).",
-      "population": "Población. Adultos con síndrome postrombótico moderado o severo, definido por una puntuación de 8 o más en la escala VCSS, de 10 o más en la escala de Villalta, o la presencia de una úlcera venosa abierta, y con obstrucción de la vena ilíaca confirmada por imagen, oclusión o estenosis del 50% o más. Reclutados en 29 centros de Estados Unidos; el 65.2 a 69.6% eran de raza blanca y el 20.5 a 27.7% de raza negra, con un 10.7 a…"
+      "answer": "Menor gravedad del síndrome postrombótico con terapia endovascular (escala de gravedad clínica venosa, VCSS: 8.1 con terapia endovascular vs 10.0 con cuidado estándar ; diferencia −2.0; p=0.001) y mejor calidad de vida, pero con más sangrado (11.6% con terapia endovascular vs 3.6% con cuidado estándar; riesgo relativo 3.22).",
+      "population": "Población. Adultos con síndrome postrombótico moderado o severo, definido por una puntuación de 8 o más en la escala de gravedad clínica venosa (VCSS, Venous Clinical Severity Score), de 10 o más en la escala de Villalta, o la presencia de una úlcera venosa abierta, y con obstrucción de la vena ilíaca confirmada por imagen, oclusión o estenosis del 50% o más. Reclutados en 29 centros de Estados Unidos; el 65.2 a 69.6% eran de…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-25"
+    "dateModified": "2026-12-03"
   },
   "161": {
     "slug": "optimal-ultrasonido-intravascular-angiografia-guiar-intervencion-tronco-coronario-izquierdo",
@@ -5459,11 +5459,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir la reparación transcatéter de la válvula tricúspide al tratamiento médico mejora un compuesto jerárquico de muerte, hospitalización por insuficiencia cardiaca y calidad de vida, frente al tratamiento médico solo, en pacientes con insuficiencia tricuspídea grave y alto riesgo de descompensación.",
-      "answer": "La reparación fue superior en el compuesto jerárquico, con una razón de victorias de 2.42 (IC 95%, 1.76 a 3.33; p<0.001) , y redujo la muerte u hospitalización por insuficiencia cardiaca a 3 años ( razón de riesgos 0.40; IC 95%, 0.29 a 0.55; p<0.001 ).",
+      "answer": "La reparación fue superior en el compuesto jerárquico, con una razón de victorias de 2.42 (IC 95%, 1.76 a 3.33; p<0.001) , y redujo la muerte u hospitalización por insuficiencia cardiaca a 3 años ( hazard ratio 0.40; IC 95%, 0.29 a 0.55; p<0.001 ).",
       "population": "La población fueron adultos con insuficiencia tricuspídea al menos grave y síntomas pese a un tratamiento médico estable de 30 días o más, con el diurético ajustado a la dosis óptima, y con riesgo avanzado de nuevos eventos de insuficiencia cardiaca. Ese riesgo se definió por una descompensación en los 12 meses previos, un síndrome cardiorrenal, es decir, una filtración glomerular estimada menor de 60 ml/min/1.73 m², o un…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-03"
   },
   "170": {
     "slug": "loco2-oxigeno-conservador-oxigeno-liberal-sindrome-dificultad-respiratoria-aguda-temprano",
@@ -5476,7 +5476,7 @@
       171
     ],
     "seo_title": "LOCO2 trial: oxigenoterapia liberal o conservadora en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
-    "description": "LOCO2: Sin beneficio del oxígeno conservador: la mortalidad a 28 días fue del 34.3% frente al 26.5%, una diferencia de 7.8 puntos porcentuales (IC 95%, −4.8 a…",
+    "description": "LOCO2: Sin diferencia significativa en la mortalidad a 28 días: el 34.3% con oxígeno conservador frente al 26.5% con oxígeno liberal, una diferencia de 7.8…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -5496,11 +5496,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de oxígeno conservador, con una PaO2 de 55 a 70 mmHg, reduce la mortalidad a los 28 días frente a una estrategia liberal en adultos con síndrome de dificultad respiratoria aguda temprano.",
-      "answer": "Sin beneficio del oxígeno conservador: la mortalidad a 28 días fue del 34.3% frente al 26.5%, una diferencia de 7.8 puntos porcentuales (IC 95%, −4.8 a 20.6; valor p: No reportado) , y a los 90 días fue mayor con la estrategia conservadora (44.4% frente a 30.4%; diferencia 14.0 puntos; IC 95%, 0.7 a 27.2).",
-      "population": "La población fueron adultos con síndrome de dificultad respiratoria aguda según la definición de Berlín, intubados y ventilados desde hacía menos de 12 horas, con un cociente entre presión arterial de oxígeno y fracción inspirada de oxígeno (PaO2/FiO2) de 300 mmHg o menos con una PEEP de al menos 5 cmH2O, menos de 7 días entre la agresión pulmonar y los síntomas, opacidades bilaterales y una insuficiencia respiratoria no…"
+      "answer": "Sin diferencia significativa en la mortalidad a 28 días: el 34.3% con oxígeno conservador frente al 26.5% con oxígeno liberal, una diferencia de 7.8 puntos porcentuales (IC 95%, −4.8 a 20.6; valor p: No reportado) , y a los 90 días, un desenlace secundario, fue mayor con la estrategia conservadora (44.4% frente al 30.4% con la…",
+      "population": "La población fueron adultos con síndrome de dificultad respiratoria aguda según la definición de Berlín, intubados y ventilados desde hacía menos de 12 horas, con un cociente entre presión arterial de oxígeno y fracción inspirada de oxígeno (PaO2/FiO2) de 300 mmHg o menos con una presión positiva al final de la espiración (PEEP) de al menos 5 cmH2O, menos de 7 días entre la agresión pulmonar y los síntomas, opacidades…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-03"
   },
   "171": {
     "slug": "oscillate-ventilacion-oscilatoria-alta-frecuencia-temprana-ventilacion-convencional-pulmon",
@@ -5836,11 +5836,11 @@
     ],
     "intent": {
       "question": "Determinar si el baño diario con toallitas de clorhexidina reduce la adquisición de gérmenes multirresistentes y las bacteriemias intrahospitalarias en unidades de alto riesgo.",
-      "answer": "Menor adquisición de gérmenes multirresistentes ( 5.10 frente a 6.60 casos por 1000 pacientes-día; p = 0.03 ) y de bacteriemia intrahospitalaria ( 4.78 frente a 6.60 casos por 1000 pacientes-día; p = 0.007 ) con clorhexidina.",
+      "answer": "Menor adquisición de gérmenes multirresistentes ( 5.10 frente a 6.60 casos por 1000 pacientes-día; p = 0.03 ) y de bacteriemia intrahospitalaria ( 4.78 frente a 6.60 casos por 1000 pacientes-día; p = 0.007 ) con clorhexidina frente al periodo control.",
       "population": "Población. Pacientes ingresados en nueve unidades de alto riesgo de infección intrahospitalaria, ocho unidades de cuidados intensivos y una de trasplante de médula ósea, de seis hospitales de Estados Unidos. La raza, la etnia y las características individuales de los pacientes no se reportaron. Intervención. Baño diario con toallitas desechables impregnadas con gluconato de clorhexidina al 2%, sin enjuague, aplicado por…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-03"
   },
   "183": {
     "slug": "oscar-ventilacion-oscilatoria-alta-frecuencia-ventilacion-convencional-sindrome-dificultad",
@@ -6304,8 +6304,8 @@
     "url": "https://resumenestrials.com/trials/save-o2-ai-titulacion-autonoma-oxigeno-titulacion-manual-adultos-hospitalizados/",
     "title": "SAVE-O2 AI: titulación autónoma del oxígeno para mantener la normoxemia en adultos con enfermedad aguda",
     "relacionados": [
-      1,
-      263
+      263,
+      1
     ],
     "seo_title": "SAVE-O2 AI trial: titulación autónoma del oxígeno para mantener la normoxemia en adultos con enfermedad aguda | Resúmenes Trials",
     "description": "SAVE-O2 AI: Los pacientes con titulación autónoma pasaron una media del 85% del tiempo en normoxemia frente al 63% con titulación manual, una diferencia…",
@@ -6550,9 +6550,7 @@
     "path": "/trials/survive-levosimendan-dobutamina-insuficiencia-cardiaca-aguda-descompensada/",
     "url": "https://resumenestrials.com/trials/survive-levosimendan-dobutamina-insuficiencia-cardiaca-aguda-descompensada/",
     "title": "SURVIVE: levosimendán frente a dobutamina en pacientes con insuficiencia cardiaca aguda descompensada",
-    "relacionados": [
-      178
-    ],
+    "relacionados": [],
     "seo_title": "SURVIVE trial: levosimendán frente a dobutamina en pacientes con insuficiencia cardiaca aguda descompensada | Resúmenes Trials",
     "description": "SURVIVE: La mortalidad a 180 días fue del 26% con levosimendán frente al 28% con dobutamina (hazard ratio 0.91; IC 95%, 0.74 a 1.13; p = 0.40) , sin…",
     "clusters": [
@@ -8146,7 +8144,8 @@
       "answer": "La mortalidad a 90 días fue del 26.4% con la solución balanceada frente al 27.2% con la salina al 0.9% (HR ajustado 0.97; IC 95%, 0.90 a 1.05; p = 0.47) , sin diferencia significativa.",
       "population": "La población fueron adultos ingresados en unidades de cuidados intensivos (UCI) de Brasil que necesitaban al menos una expansión de volumen, sin alta prevista al día siguiente y con al menos un factor de riesgo de lesión renal aguda. Raza o etnia: No reportado."
     },
-    "datePublished": "2026-11-01"
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-12-03"
   },
   "255": {
     "slug": "bling-iii-infusiones-continuas-intermitentes-antibioticos-betalactamicos-pacientes-estado",
@@ -8224,7 +8223,8 @@
     "title": "VICTAS: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis",
     "relacionados": [
       87,
-      195
+      195,
+      52
     ],
     "seo_title": "VICTAS trial: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis | Resúmenes Trials",
     "description": "VICTAS: La mediana de días libres de ventilador y vasopresores a 30 días fue de 25 con la combinación frente a 26 con placebo (diferencia de medianas −1 día…",
@@ -9690,7 +9690,7 @@
     "relacionados": [
       303,
       86,
-      30
+      51
     ],
     "seo_title": "OPTIMAL-STROKE trial: control intensivo de la presión arterial en pacientes con ictus isquémico previo | Resúmenes Trials",
     "description": "OPTIMAL-STROKE: Con una mediana de 3.9 años, el desenlace cardiovascular primario ocurrió en el 10.9% con el objetivo sistólico menor de 120 mm Hg y en el…",
@@ -9823,7 +9823,8 @@
       "answer": "En el análisis por protocolo, con un margen de 0.69 puntos porcentuales, el ácido acetilsalicílico no cumplió el criterio de no inferioridad en muerte o tromboembolia venosa sintomática a 6 meses frente al rivaroxabán ( 1.24% frente a 0.94%; diferencia 0.30 puntos porcentuales; IC 95%, -0.20 a 0.81; p=0.10 ) ni frente a la…",
       "population": "La población fueron adultos de 21 años o más con una artroplastia total electiva de cadera o de rodilla por artrosis, incluidas revisiones, en 34 centros de Estados Unidos y Canadá, sin anticoagulación prolongada. Alrededor del 79% eran de raza blanca y del 15% de raza negra, y los hispanos fueron el 2% en cadera y el 3.3% en rodilla. Se compararon tres pautas orales durante 30 días. Con ácido acetilsalicílico, 162 mg justo…"
     },
-    "datePublished": "2026-11-12"
+    "datePublished": "2026-11-12",
+    "dateModified": "2026-12-03"
   },
   "309": {
     "slug": "origin-3-atacicept-nefropatia-iga-analisis-final-eficacia-ensayo-fase-3",
@@ -10057,7 +10058,8 @@
       "answer": "El compuesto primario de muerte cardiovascular, infarto o ictus no mortales ocurrió en 222 pacientes con doble antiagregación frente a 266 con aspirina sola ( 5.8% frente a 6.8% a 36 meses; HR 0.82; IC 95% 0.69 a 0.98; P = 0.03 ).",
       "population": "La población fueron adultos de 18 a 75 años con enfermedad coronaria multivaso que, 12 meses después de un stent farmacoactivo, seguían estables y sin eventos isquémicos ni hemorrágicos mayores con doble antiagregación plaquetaria (DAPT, por sus siglas en inglés). Todos eran chinos, de 97 centros de China; el 98.1% era de etnia han."
     },
-    "datePublished": "2026-11-13"
+    "datePublished": "2026-11-13",
+    "dateModified": "2026-12-03"
   },
   "317": {
     "slug": "transcend-setmelanotida-tratamiento-obesidad-hipotalamica-adquirida",
@@ -12184,9 +12186,10 @@
     "intent": {
       "question": "Evaluar si el aficamten, frente a placebo, mejora el consumo pico de oxígeno a las 24 semanas en adultos con miocardiopatía hipertrófica obstructiva sintomática.",
       "answer": "A las 24 semanas, el consumo pico de oxígeno cambió en media 1.8 ml/kg/min con aficamten y 0.0 con placebo (diferencia de medias de mínimos cuadrados 1.7 ml/kg/min ; IC 95% 1.0 a 2.4; P<0.001).",
-      "population": "La población fueron adultos de 18 a 85 años con miocardiopatía hipertrófica obstructiva sintomática: grosor de la pared del ventrículo izquierdo de al menos 15 mm sin otra causa, fracción de eyección del ventrículo izquierdo (FEVI) de al menos el 60%, gradiente del tracto de salida del ventrículo izquierdo de al menos 30 mm Hg en reposo y 50 mm Hg tras la maniobra de Valsalva, clase funcional II o III de la New York Heart…"
+      "population": "La población fueron adultos de 18 a 85 años con miocardiopatía hipertrófica obstructiva sintomática: grosor de la pared del ventrículo izquierdo de al menos 15 mm (o de al menos 13 mm con mutación causal conocida o antecedentes familiares de la enfermedad) sin otra causa, fracción de eyección del ventrículo izquierdo (FEVI) de al menos el 60%, gradiente del tracto de salida del ventrículo izquierdo de al menos 30 mm Hg en…"
     },
-    "datePublished": "2026-11-30"
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-03"
   },
   "388": {
     "slug": "laste-trombectomia-ictus-infarto-extenso-tamano-no-restringido",
@@ -12709,10 +12712,11 @@
       "https://resumenestrials.com/images/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica-1x1.jpg"
     ],
     "intent": {
-      "question": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días.",
+      "question": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, con una supervivencia del injerto a 30 días no inferior.",
       "answer": "El corazón se trasplantó en el 54.9% de los donantes con levotiroxina frente al 53.2% con salino (riesgo relativo ajustado 1.01; IC 95% 0.97 a 1.07; P = 0.57), sin diferencia significativa.",
       "population": "La población fueron donantes potenciales de corazón en muerte encefálica, de 14 a 55 años y al menos 45 kg, con autorización para donar y para la investigación, y con inestabilidad hemodinámica: uno o más vasopresores o inótropos tras la reanimación con líquidos, sin contar la vasopresina a menos de 1 unidad por hora para la diabetes insípida. Procedían de 15 OPO de Estados Unidos; entre los donantes con el dato registrado…"
     },
-    "datePublished": "2026-12-02"
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-03"
   }
 }
