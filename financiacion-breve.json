@@ -302,39 +302,39 @@
    "conflictos": "No consta en el resumen."
   },
   "51": {
-   "de": "433570a6ce59",
-   "pago": "Institutos Nacionales de Salud de Estados Unidos (NIH): financiamiento público, no de la industria farmacéutica.",
-   "papel": "Takeda Pharmaceuticals International y Arbor Pharmaceuticals donaron azilsartán (el 5% de la medicación antihipertensiva del ensayo), sin otra participación en el diseño, el análisis o la publicación.",
+   "de": "af2cc2760106",
+   "pago": "Institutos Nacionales de Salud de Estados Unidos (NIH), con el NHLBI como patrocinador; financiamiento público, no de la industria farmacéutica.",
+   "papel": "Takeda Pharmaceuticals International y Arbor Pharmaceuticals donaron azilsartán, sin otra participación en el diseño, el análisis o la publicación.",
    "conflictos": "No consta en el resumen."
   },
   "52": {
-   "de": "139343c4f16a",
+   "de": "4b159a3186b7",
    "pago": "Fondos públicos: National Health and Medical Research Council de Australia, Health Research Council de Nueva Zelanda y, de forma indirecta, el National Institute for Health Research del Reino Unido.",
-   "papel": "Pfizer suministró la hidrocortisona y Radpharm Scientific el placebo; ninguna de las dos empresas participó en el diseño, la conducción, el análisis o la redacción.",
+   "papel": "Pfizer suministró la hidrocortisona y Radpharm Scientific el placebo; ninguna participó en el diseño, la conducción, el análisis o la redacción.",
    "conflictos": "No consta en el resumen."
   },
   "53": {
-   "de": "234005ae8467",
+   "de": "548d673b6c84",
    "pago": "Instituto Vanderbilt para la Investigación Clínica y Traslacional, con fondos públicos del Centro Nacional para el Avance de las Ciencias Traslacionales.",
    "papel": "No hubo financiamiento de ningún fabricante de soluciones cristaloides.",
    "conflictos": "No consta en el resumen."
   },
   "54": {
-   "de": "395c5080b901",
-   "pago": "Vanderbilt Institute for Clinical and Translational Research, con fondos de los Institutos Nacionales de Salud (NIH) de Estados Unidos y del Departamento de Asuntos de los Veteranos: financiamiento público e institucional.",
-   "papel": "Sin participación de ningún fabricante de cristaloides.",
+   "de": "ba56fda6c823",
+   "pago": "Vanderbilt Institute for Clinical and Translational Research, con fondos de los Institutos Nacionales de Salud (NIH) de Estados Unidos y del Departamento de Asuntos de los Veteranos.",
+   "papel": "Ninguna empresa figura entre los financiadores.",
    "conflictos": "No consta en el resumen."
   },
   "55": {
-   "de": "3e429605c9eb",
+   "de": "a8ef9d87ba4e",
    "pago": "National Health and Medical Research Council de Australia y Health Research Council de Nueva Zelanda.",
-   "papel": "Baxter Healthcare Corporation, fabricante de Plasma-Lyte 148, fabricó, suministró y distribuyó gratis los líquidos del ensayo; no participó en el diseño, la conducción, el análisis ni la redacción.",
+   "papel": "Baxter Healthcare Corporation, fabricante de Plasma-Lyte 148, y su filial fabricaron, suministraron y distribuyeron los líquidos; no participaron en el diseño, el análisis ni la redacción.",
    "conflictos": "No consta en el resumen."
   },
   "56": {
-   "de": "d2d103db2ea8",
+   "de": "2a4557b08a57",
    "pago": "Fundación Novo Nordisk; el salario del último autor lo financió en un 50% la Fundación Lundbeck.",
-   "papel": "Ninguna de las dos entidades es fabricante de un fármaco o dispositivo empleado en el estudio.",
+   "papel": "No consta en el resumen.",
    "conflictos": "No consta en el resumen."
   },
   "57": {
@@ -1016,10 +1016,10 @@
    "conflictos": "Sí: el primer autor, el autor de correspondencia y el último declaran becas, honorarios o cofinanciación de Edwards; la mayoría de los coautores declara vínculos con Edwards o con Abbott."
   },
   "170": {
-   "de": "79164d24df15",
+   "de": "513afbbeaf49",
    "pago": "Ministerio de Salud de Francia (programa hospitalario de investigación clínica interregional).",
-   "papel": "No hubo apoyo comercial; el financiador no intervino en el diseño, el análisis ni la redacción.",
-   "conflictos": "Sí, ajenos al trabajo: el autor principal refiere honorarios de ASTEN y de Baxter y apoyo no económico de Getinge, y otro autor, honorarios de Pfizer Francia. El resto, ninguno o solo la beca del ensayo."
+   "papel": "No hubo apoyo comercial; el financiador no influyó en el diseño, la recogida ni el análisis de los datos, ni en la redacción.",
+   "conflictos": "Sí, ajenos al trabajo: el autor principal declara honorarios de ASTEN y de Baxter y apoyo no económico de Getinge, y otro autor, honorarios de Pfizer Francia."
   },
   "171": {
    "de": "5ac5a62fb842",
@@ -1514,10 +1514,10 @@
    "conflictos": "No consta en el resumen."
   },
   "253": {
-   "de": "162522a9e88c",
+   "de": "08ae774a25db",
    "pago": "Ministerio de Salud de Brasil, mediante el Programa de Desenvolvimento Institucional do Sistema Único de Saúde.",
-   "papel": "Baxter Hospitalar suministró los líquidos y la logística y figura como patrocinador secundario; según el artículo, no tuvo ningún papel en el diseño ni en la conducción del estudio.",
-   "conflictos": "Sí: cinco autores declaran conflictos; Azevedo y Kellum, honorarios o becas de Baxter International, y Zampieri, Veiga y Serpa-Neto, de otras empresas. Los demás autores no declaran conflictos."
+   "papel": "Baxter Hospitalar suministró los líquidos y la logística y figura como patrocinador secundario en versiones del protocolo; según el artículo, no tuvo papel en el diseño ni en la conducción.",
+   "conflictos": "Sí: cinco autores declaran conflictos; Azevedo y Kellum, honorarios o becas de Baxter International, y Zampieri, Veiga y Serpa-Neto, de otras empresas."
   },
   "254": {
    "de": "caa881aea5d4",
@@ -2414,7 +2414,7 @@
    "conflictos": "Sí: Richard J. MacIsaac, consultoría para Eli Lilly, Novo Nordisk y Sanofi Pasteur; Kay y Thomas recibieron inhibidores de Lilly para estudios preclínicos; Kay, So y Gorelik declaran relaciones con el St. Vincent's Institute."
   },
   "403": {
-   "de": "2ee4ccda3900",
+   "de": "e0a3f781846e",
    "pago": "Mid-America Transplant, patrocinador del ensayo; becas públicas (CTSA UL1 TR002345 y National Cancer Institute P30 CA091842) y la Foundation for Barnes-Jewish Hospital.",
    "papel": "Según el protocolo, el patrocinador no intervendría en el diseño, el análisis ni la redacción, aunque le asigna apoyo administrativo para coordinar el estudio y hacer los análisis estadísticos.",
    "conflictos": "Sí: Rajat Dhar, consultoría para Mid-America Transplant y Marinus Pharmaceuticals; Abhijit V. Lele, apoyo salarial de LifeCenter Northwest; Paul A. Lange, empleo en Donor Alliance y regalías de UpToDate."

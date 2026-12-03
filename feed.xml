@@ -7,6 +7,13 @@
   <updated>2026-12-03T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
   <entry>
+    <title>CLEANSE: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina: ensayo multicéntrico aleatorizado y controlado</title>
+    <id>https://resumenestrials.com/trials/cleanse-hemoadsorcion-ha-330-shock-septico-requiere-dosis-altas-noradrenalina/</id>
+    <link href="https://resumenestrials.com/trials/cleanse-hemoadsorcion-ha-330-shock-septico-requiere-dosis-altas-noradrenalina/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si añadir dos sesiones de hemoadsorción con el cartucho HA-330 al tratamiento estándar reduce la mortalidad a 28 días en adultos con shock séptico que requieren dosis altas de vasopresores.</summary>
+  </entry>
+  <entry>
     <title>CHAMPION-AF: cierre de la orejuela auricular izquierda o anticoagulación en la fibrilación auricular</title>
     <id>https://resumenestrials.com/trials/champion-af-cierre-percutaneo-orejuela-izquierda-anticoagulantes-orales-directos-fibrilacion/</id>
     <link href="https://resumenestrials.com/trials/champion-af-cierre-percutaneo-orejuela-izquierda-anticoagulantes-orales-directos-fibrilacion/"/>
@@ -63,6 +70,48 @@
     <summary>Evaluar si añadir glucocorticoides orales en dosis bajas a la atención estándar reduce la mortalidad a 30 días en adultos hospitalizados con neumonía adquirida en la comunidad en hospitales de bajos recursos con acceso muy limitado o inexistente a cuidados intensivos.</summary>
   </entry>
   <entry>
+    <title>SPRINT: ensayo aleatorizado de control intensivo frente a estándar de la presión arterial</title>
+    <id>https://resumenestrials.com/trials/sprint-control-intensivo-versus-estandar-presion-arterial-sistolica/</id>
+    <link href="https://resumenestrials.com/trials/sprint-control-intensivo-versus-estandar-presion-arterial-sistolica/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si, en adultos sin diabetes con riesgo cardiovascular aumentado, tratar hasta una presión arterial sistólica menor a 120 mmHg reduce los eventos cardiovasculares mayores y la muerte, en comparación con el objetivo estándar de menos de 140 mmHg.</summary>
+  </entry>
+  <entry>
+    <title>ADRENAL: tratamiento coadyuvante con glucocorticoides en pacientes con shock séptico</title>
+    <id>https://resumenestrials.com/trials/adrenal-hidrocortisona-shock-septico-no-reduce-mortalidad-90-dias/</id>
+    <link href="https://resumenestrials.com/trials/adrenal-hidrocortisona-shock-septico-no-reduce-mortalidad-90-dias/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si la hidrocortisona intravenosa en infusión continua reduce la mortalidad por cualquier causa a 90 días, en comparación con placebo, en pacientes con shock séptico bajo ventilación mecánica.</summary>
+  </entry>
+  <entry>
+    <title>SMART: cristaloides balanceados frente a solución salina en adultos en estado crítico</title>
+    <id>https://resumenestrials.com/trials/smart-cristaloides-balanceados-solucion-salina-adultos-criticamente-enfermos/</id>
+    <link href="https://resumenestrials.com/trials/smart-cristaloides-balanceados-solucion-salina-adultos-criticamente-enfermos/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si el uso de cristaloides balanceados, en comparación con solución salina al 0,9%, reduce la incidencia de eventos renales adversos mayores a 30 días en adultos ingresados en unidades de cuidados intensivos.</summary>
+  </entry>
+  <entry>
+    <title>SALT-ED: cristaloides balanceados frente a solución salina en adultos que no están en estado crítico</title>
+    <id>https://resumenestrials.com/trials/salt-ed-cristaloides-balanceados-solucion-salina-adultos-no-criticamente-enfermos/</id>
+    <link href="https://resumenestrials.com/trials/salt-ed-cristaloides-balanceados-solucion-salina-adultos-no-criticamente-enfermos/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Comparar el efecto de los cristaloides balanceados frente a la solución salina sobre los días libres de hospital y sobre la incidencia de eventos adversos renales mayores en adultos no críticamente enfermos tratados con líquidos intravenosos en el servicio de urgencias.</summary>
+  </entry>
+  <entry>
+    <title>PLUS: solución multielectrolítica balanceada frente a solución salina en adultos en estado crítico</title>
+    <id>https://resumenestrials.com/trials/plus-solucion-multielectrolitica-balanceada-solucion-salina-adultos-criticamente-enfermos/</id>
+    <link href="https://resumenestrials.com/trials/plus-solucion-multielectrolitica-balanceada-solucion-salina-adultos-criticamente-enfermos/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si el uso de una solución multielectrolítica balanceada (Plasma-Lyte 148) en lugar de solución salina al 0.9% para la reanimación y el mantenimiento hídrico de adultos críticamente enfermos en la unidad de cuidados intensivos reduce la mortalidad por cualquier causa a los 90 días o el…</summary>
+  </entry>
+  <entry>
+    <title>BOX: objetivos de presión arterial en supervivientes comatosos de un paro cardiaco</title>
+    <id>https://resumenestrials.com/trials/box-objetivos-presion-arterial-media-tras-paro-cardiaco-pacientes-comatosos/</id>
+    <link href="https://resumenestrials.com/trials/box-objetivos-presion-arterial-media-tras-paro-cardiaco-pacientes-comatosos/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si, en adultos comatosos reanimados tras un paro cardiaco extrahospitalario de presunta causa cardiaca, un objetivo de presión arterial media de 77 mmHg o uno de 63 mmHg es superior para prevenir la muerte o la discapacidad neurológica grave a 90 días.</summary>
+  </entry>
+  <entry>
     <title>ROSE: bloqueo neuromuscular temprano en el síndrome de dificultad respiratoria aguda</title>
     <id>https://resumenestrials.com/trials/rose-bloqueo-neuromuscular-temprano-sdra-no-reduce-mortalidad/</id>
     <link href="https://resumenestrials.com/trials/rose-bloqueo-neuromuscular-temprano-sdra-no-reduce-mortalidad/"/>
@@ -77,11 +126,46 @@
     <summary>Determinar si el tratamiento con un betabloqueador reduce la muerte por cualquier causa, el infarto de miocardio o la insuficiencia cardiaca en pacientes con un infarto reciente y una fracción de eyección ventricular izquierda conservada, de al menos 50%, sin otra indicación para el fármaco.</summary>
   </entry>
   <entry>
+    <title>C-TRACT: tratamiento endovascular del síndrome postrombótico</title>
+    <id>https://resumenestrials.com/trials/c-tract-terapia-endovascular-sindrome-postrombotico/</id>
+    <link href="https://resumenestrials.com/trials/c-tract-terapia-endovascular-sindrome-postrombotico/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si la terapia endovascular con colocación de stent en la vena ilíaca, sumada al cuidado estándar, reduce la gravedad del síndrome postrombótico a los 6 meses en pacientes con obstrucción ilíaca confirmada por imagen.</summary>
+  </entry>
+  <entry>
+    <title>TRIC-I-HF-DZHK24: intervención sobre la válvula tricúspide en la insuficiencia cardiaca</title>
+    <id>https://resumenestrials.com/trials/tric-i-hf-dzhk24-reparacion-transcateter-valvula-tricuspide-mas-tratamiento-medico-tratamiento/</id>
+    <link href="https://resumenestrials.com/trials/tric-i-hf-dzhk24-reparacion-transcateter-valvula-tricuspide-mas-tratamiento-medico-tratamiento/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si añadir la reparación transcatéter de la válvula tricúspide al tratamiento médico mejora un compuesto jerárquico de muerte, hospitalización por insuficiencia cardiaca y calidad de vida, frente al tratamiento médico solo, en pacientes con insuficiencia tricuspídea grave y alto riesgo de…</summary>
+  </entry>
+  <entry>
+    <title>LOCO2: oxigenoterapia liberal o conservadora en el síndrome de dificultad respiratoria aguda</title>
+    <id>https://resumenestrials.com/trials/loco2-oxigeno-conservador-oxigeno-liberal-sindrome-dificultad-respiratoria-aguda-temprano/</id>
+    <link href="https://resumenestrials.com/trials/loco2-oxigeno-conservador-oxigeno-liberal-sindrome-dificultad-respiratoria-aguda-temprano/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si una estrategia de oxígeno conservador, con una PaO2 de 55 a 70 mmHg, reduce la mortalidad a los 28 días frente a una estrategia liberal en adultos con síndrome de dificultad respiratoria aguda temprano.</summary>
+  </entry>
+  <entry>
+    <title>Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital</title>
+    <id>https://resumenestrials.com/trials/bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes/</id>
+    <link href="https://resumenestrials.com/trials/bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si el baño diario con toallitas de clorhexidina reduce la adquisición de gérmenes multirresistentes y las bacteriemias intrahospitalarias en unidades de alto riesgo.</summary>
+  </entry>
+  <entry>
     <title>Ventilación con volúmenes corrientes más bajos en comparación con volúmenes corrientes tradicionales en la lesión pulmonar aguda y el síndrome de dificultad respiratoria aguda</title>
     <id>https://resumenestrials.com/trials/volumen-corriente-bajo-frente-a-tradicional-en-la-lesion-pulmonar-aguda-y-el-sdra/</id>
     <link href="https://resumenestrials.com/trials/volumen-corriente-bajo-frente-a-tradicional-en-la-lesion-pulmonar-aguda-y-el-sdra/"/>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Determinar si ventilar con un volumen corriente bajo, frente a uno tradicional, reduce la mortalidad y aumenta los días sin ventilación en la lesión pulmonar aguda y el SDRA.</summary>
+  </entry>
+  <entry>
+    <title>BaSICS: efecto del tratamiento con líquidos intravenosos con una solución balanceada frente a solución salina al 0.9% sobre la mortalidad en pacientes en estado crítico</title>
+    <id>https://resumenestrials.com/trials/basics-efecto-tratamiento-liquidos-intravenosos-solucion-balanceada-solucion-salina-0/</id>
+    <link href="https://resumenestrials.com/trials/basics-efecto-tratamiento-liquidos-intravenosos-solucion-balanceada-solucion-salina-0/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si una solución balanceada, Plasma-Lyte 148, mejora la supervivencia a 90 días frente a la solución salina al 0.9% en pacientes críticos que requieren cargas de volumen.</summary>
   </entry>
   <entry>
     <title>TACSI: ticagrelor y aspirina o aspirina sola tras la cirugía coronaria por síndrome coronario agudo</title>
@@ -96,6 +180,20 @@
     <link href="https://resumenestrials.com/trials/maple-hcm-aficamten-metoprolol-monoterapia-miocardiopatia-hipertrofica-obstructiva/"/>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Determinar si el aficamten en monoterapia mejora el consumo pico de oxígeno a las 24 semanas más que el metoprolol en monoterapia en adultos con miocardiopatía hipertrófica obstructiva sintomática.</summary>
+  </entry>
+  <entry>
+    <title>PEPPER: prevención de la tromboembolia venosa tras el reemplazo total de cadera o de rodilla</title>
+    <id>https://resumenestrials.com/trials/pepper-prevencion-tromboembolia-venosa-tras-reemplazo-total-cadera-rodilla/</id>
+    <link href="https://resumenestrials.com/trials/pepper-prevencion-tromboembolia-venosa-tras-reemplazo-total-cadera-rodilla/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si el ácido acetilsalicílico no es inferior a la warfarina ni al rivaroxabán para prevenir la muerte o la tromboembolia venosa sintomática tras una artroplastia total de cadera o de rodilla, y si estos anticoagulantes no son inferiores a él en seguridad.</summary>
+  </entry>
+  <entry>
+    <title>DAPT-MVD: doble antiagregación plaquetaria prolongada para la enfermedad arterial coronaria multivaso</title>
+    <id>https://resumenestrials.com/trials/dapt-mvd-doble-antiagregacion-plaquetaria-prolongada-enfermedad-arterial-coronaria-multivaso/</id>
+    <link href="https://resumenestrials.com/trials/dapt-mvd-doble-antiagregacion-plaquetaria-prolongada-enfermedad-arterial-coronaria-multivaso/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Determinar si prolongar 12 meses la doble antiagregación plaquetaria con clopidogrel y aspirina, frente a la aspirina sola, reduce el compuesto de muerte cardiovascular, infarto o ictus no mortales en pacientes con enfermedad coronaria multivaso estables 12 meses después de un stent farmacoactivo.</summary>
   </entry>
   <entry>
     <title>TRANSCEND: setmelanotida para el tratamiento de la obesidad hipotalámica adquirida</title>
@@ -117,6 +215,20 @@
     <link href="https://resumenestrials.com/trials/popular-pause-tavi-continuacion-interrupcion-anticoagulacion-oral-implante-transcateter-valvula/"/>
     <updated>2026-12-03T00:00:00Z</updated>
     <summary>Determinar si mantener la anticoagulación oral durante el implante transcatéter de válvula aórtica es no inferior a interrumpirla en el compuesto de muerte cardiovascular, ictus, infarto, complicaciones vasculares mayores o sangrado mayor a 30 días.</summary>
+  </entry>
+  <entry>
+    <title>SEQUOIA-HCM: aficamten en la miocardiopatía hipertrófica obstructiva sintomática</title>
+    <id>https://resumenestrials.com/trials/sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica/</id>
+    <link href="https://resumenestrials.com/trials/sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Evaluar si el aficamten, frente a placebo, mejora el consumo pico de oxígeno a las 24 semanas en adultos con miocardiopatía hipertrófica obstructiva sintomática.</summary>
+  </entry>
+  <entry>
+    <title>Levotiroxina intravenosa para donantes cardiacos inestables en muerte encefálica</title>
+    <id>https://resumenestrials.com/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica/</id>
+    <link href="https://resumenestrials.com/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, con una supervivencia del injerto a 30 días no inferior.</summary>
   </entry>
   <entry>
     <title>MAESTRO-NASH: ensayo de fase 3, aleatorizado y controlado, del resmetirom en la esteatohepatitis no alcohólica con fibrosis hepática</title>
@@ -152,13 +264,6 @@
     <link href="https://resumenestrials.com/trials/bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente/"/>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Evaluar si el baricitinib oral de 4 mg al día durante 48 semanas preserva la función de las células beta, medida con el péptido C estimulado, frente a placebo en niños, adolescentes y adultos jóvenes con diabetes tipo 1 de reciente diagnóstico.</summary>
-  </entry>
-  <entry>
-    <title>Levotiroxina intravenosa para donantes cardiacos inestables en muerte encefálica</title>
-    <id>https://resumenestrials.com/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica/</id>
-    <link href="https://resumenestrials.com/trials/levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica/"/>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días.</summary>
   </entry>
   <entry>
     <title>BEAT Tuberculosis: ensayo pragmático de una estrategia de 6 meses en la tuberculosis resistente a rifampicina</title>
@@ -250,110 +355,5 @@
     <link href="https://resumenestrials.com/trials/bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular/"/>
     <updated>2026-12-01T00:00:00Z</updated>
     <summary>Evaluar si el olezarsén subcutáneo mensual a 50 u 80 mg, frente a placebo, reduce el porcentaje de cambio de los triglicéridos a los 6 meses en adultos con hipertrigliceridemia moderada y riesgo cardiovascular elevado o con hipertrigliceridemia grave.</summary>
-  </entry>
-  <entry>
-    <title>STEP-HFpEF DM: semaglutida en pacientes con insuficiencia cardiaca relacionada con la obesidad y diabetes tipo 2</title>
-    <id>https://resumenestrials.com/trials/step-hfpef-dm-semaglutida-pacientes-insuficiencia-cardiaca-relacionada-obesidad-diabetes-tipo-2/</id>
-    <link href="https://resumenestrials.com/trials/step-hfpef-dm-semaglutida-pacientes-insuficiencia-cardiaca-relacionada-obesidad-diabetes-tipo-2/"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Evaluar el efecto de la semaglutida subcutánea de 2.4 mg una vez a la semana frente a placebo sobre los síntomas, la limitación física y el peso en pacientes con insuficiencia cardiaca con fracción de eyección preservada, obesidad y diabetes tipo 2.</summary>
-  </entry>
-  <entry>
-    <title>LIXIPARK: ensayo de lixisenatida en la enfermedad de Parkinson temprana</title>
-    <id>https://resumenestrials.com/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana/</id>
-    <link href="https://resumenestrials.com/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana/"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Evaluar si la lixisenatida subcutánea diaria durante 12 meses, añadida al tratamiento dopaminérgico, frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana.</summary>
-  </entry>
-  <entry>
-    <title>CERTAIN-1: cefepima-taniborbactam en la infección complicada del tracto urinario</title>
-    <id>https://resumenestrials.com/trials/certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario/</id>
-    <link href="https://resumenestrials.com/trials/certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario/"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Determinar si la cefepima-taniborbactam es no inferior, y después superior, al meropenem en el éxito clínico y microbiológico combinado en adultos hospitalizados con infección urinaria complicada o pielonefritis aguda.</summary>
-  </entry>
-  <entry>
-    <title>SNAP: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina</title>
-    <id>https://resumenestrials.com/trials/snap-cefazolina-penicilinas-antiestafilococicas-bacteriemia-staphylococcus-aureus-sensible/</id>
-    <link href="https://resumenestrials.com/trials/snap-cefazolina-penicilinas-antiestafilococicas-bacteriemia-staphylococcus-aureus-sensible/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Determinar si la cefazolina es no inferior a las penicilinas antiestafilocócicas (flucloxacilina o cloxacilina) para la mortalidad por cualquier causa a 90 días en la bacteriemia por Staphylococcus aureus sensible a meticilina.</summary>
-  </entry>
-  <entry>
-    <title>FAST III: fisiología basada en angiografía para guiar la revascularización coronaria</title>
-    <id>https://resumenestrials.com/trials/fast-iii-vffr-obtenido-angiografia-ffr-guia-presion-guiar-revascularizacion-coronaria/</id>
-    <link href="https://resumenestrials.com/trials/fast-iii-vffr-obtenido-angiografia-ffr-guia-presion-guiar-revascularizacion-coronaria/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Determinar si guiar la revascularización de lesiones coronarias intermedias con el vFFR, derivado solo de la angiografía, no es inferior a hacerlo con el FFR medido con guía de presión, en cuanto a muerte, infarto o revascularización a un año.</summary>
-  </entry>
-  <entry>
-    <title>CHIP-BCIS3: descarga del ventrículo izquierdo en la intervención coronaria percutánea de alto riesgo</title>
-    <id>https://resumenestrials.com/trials/chip-bcis3-descarga-ventriculo-izquierdo-bomba-flujo-microaxial-cuidado-estandar-intervencion/</id>
-    <link href="https://resumenestrials.com/trials/chip-bcis3-descarga-ventriculo-izquierdo-bomba-flujo-microaxial-cuidado-estandar-intervencion/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Determinar si la descarga electiva del ventrículo izquierdo con una bomba de flujo microaxial reduce la muerte y las complicaciones mayores, frente al cuidado estándar, en pacientes con disfunción ventricular grave sometidos a intervención coronaria percutánea compleja.</summary>
-  </entry>
-  <entry>
-    <title>FIND-CKD: finerenona en personas con enfermedad renal crónica sin diabetes</title>
-    <id>https://resumenestrials.com/trials/find-ckd-finerenona-placebo-enfermedad-renal-cronica-diabetes/</id>
-    <link href="https://resumenestrials.com/trials/find-ckd-finerenona-placebo-enfermedad-renal-cronica-diabetes/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Determinar si la finerenona, frente a placebo, frena la caída del filtrado glomerular a lo largo de 32 meses en adultos con enfermedad renal crónica sin diabetes.</summary>
-  </entry>
-  <entry>
-    <title>ADAPT AF-DES: tratamiento de la fibrilación auricular en pacientes con stents liberadores de fármaco</title>
-    <id>https://resumenestrials.com/trials/adapt-af-des-monoterapia-anticoagulante-anticoagulante-mas-clopidogrel-fibrilacion-auricular/</id>
-    <link href="https://resumenestrials.com/trials/adapt-af-des-monoterapia-anticoagulante-anticoagulante-mas-clopidogrel-fibrilacion-auricular/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Determinar si, más de un año después de implantar un stent liberador de fármaco, la monoterapia con un anticoagulante oral directo no es inferior a la combinación de ese anticoagulante con clopidogrel para los eventos adversos clínicos netos a un año, en pacientes con fibrilación auricular.</summary>
-  </entry>
-  <entry>
-    <title>Efectos de la sedestación en sillón fuera de la cama sobre la oxigenación en pacientes de UCI con respiración espontánea que reciben soporte respiratorio</title>
-    <id>https://resumenestrials.com/trials/posicion-en-sillon-fuera-de-la-cama-frente-a-posicion-semiincorporada-en-la-cama-para/</id>
-    <link href="https://resumenestrials.com/trials/posicion-en-sillon-fuera-de-la-cama-frente-a-posicion-semiincorporada-en-la-cama-para/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Comparar el efecto de la posición en sillón fuera de la cama frente a la posición semiincorporada en la cama sobre la oxigenación, medida por la relación PaO2/FiO2, en pacientes de cuidados intensivos con respiración espontánea bajo soporte respiratorio.</summary>
-  </entry>
-  <entry>
-    <title>PlasmAr: ensayo aleatorizado de plasma de convalecientes en la neumonía grave por Covid-19</title>
-    <id>https://resumenestrials.com/trials/plasmar-plasma-convalesciente-no-mejora-estado-clinico-ni-reduce-mortalidad/</id>
-    <link href="https://resumenestrials.com/trials/plasmar-plasma-convalesciente-no-mejora-estado-clinico-ni-reduce-mortalidad/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Evaluar si una infusión de plasma convaleciente, añadida al tratamiento estándar, mejora el estado clínico a los 30 días en adultos hospitalizados con neumonía grave por Covid-19, en comparación con placebo.</summary>
-  </entry>
-  <entry>
-    <title>TRISCEND II: reemplazo valvular transcatéter en la insuficiencia tricuspídea grave</title>
-    <id>https://resumenestrials.com/trials/triscend-ii-reemplazo-valvular-transcateter-insuficiencia-tricuspidea-grave/</id>
-    <link href="https://resumenestrials.com/trials/triscend-ii-reemplazo-valvular-transcateter-insuficiencia-tricuspidea-grave/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Determinar si el reemplazo valvular tricuspídeo transcatéter con el sistema EVOQUE, sumado al tratamiento médico, es superior al tratamiento médico solo en un desenlace jerárquico a 1 año que ordena muerte, asistencia ventricular o trasplante, cirugía o intervención tricuspídea posterior…</summary>
-  </entry>
-  <entry>
-    <title>RAISE: reteplasa frente a alteplasa en el ictus isquémico agudo</title>
-    <id>https://resumenestrials.com/trials/raise-reteplasa-alteplasa-ictus-isquemico-agudo/</id>
-    <link href="https://resumenestrials.com/trials/raise-reteplasa-alteplasa-ictus-isquemico-agudo/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado funcional excelente a los 90 días en el ictus isquémico agudo tratado en las primeras 4.5 horas.</summary>
-  </entry>
-  <entry>
-    <title>TRACE-III: tenecteplasa para el ictus isquémico entre 4.5 y 24 horas sin trombectomía</title>
-    <id>https://resumenestrials.com/trials/trace-iii-tenecteplasa-ictus-isquemico-4-5-24-horas-trombectomia/</id>
-    <link href="https://resumenestrials.com/trials/trace-iii-tenecteplasa-ictus-isquemico-4-5-24-horas-trombectomia/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Evaluar si la tenecteplasa intravenosa administrada entre 4.5 y 24 horas aumenta, frente al tratamiento médico estándar, la proporción de pacientes sin discapacidad a los 90 días en el ictus isquémico por oclusión de gran vaso con tejido salvable y sin acceso a trombectomía.</summary>
-  </entry>
-  <entry>
-    <title>SYNERGY-NASH: tirzepatida para la esteatohepatitis asociada a disfunción metabólica con fibrosis hepática</title>
-    <id>https://resumenestrials.com/trials/synergy-nash-tirzepatida-esteatohepatitis-asociada-disfuncion-metabolica-fibrosis-hepatica/</id>
-    <link href="https://resumenestrials.com/trials/synergy-nash-tirzepatida-esteatohepatitis-asociada-disfuncion-metabolica-fibrosis-hepatica/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Evaluar si la tirzepatida subcutánea semanal a 5, 10 o 15 mg, frente a placebo, logra a las 52 semanas la resolución de la esteatohepatitis asociada a disfunción metabólica sin empeoramiento de la fibrosis en pacientes con fibrosis moderada o grave confirmada por biopsia.</summary>
-  </entry>
-  <entry>
-    <title>FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2</title>
-    <id>https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/</id>
-    <link href="https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/"/>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Evaluar si la semaglutida subcutánea semanal reduce los eventos renales mayores frente a placebo en adultos con diabetes tipo 2 y enfermedad renal crónica de alto riesgo.</summary>
   </entry>
 </feed>
