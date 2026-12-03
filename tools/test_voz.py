@@ -109,7 +109,7 @@ for r in datos:
     assert all(re.fullmatch(f"(?:[^{I}{F}]|{I}[^{I}{F}]+{F})*", x) for x in marcadas), f"resumen {r['id']}: marcas mal cerradas"
     # La presentación siempre lleva algo en inglés: la revista con su nombre completo (y el nombre del ensayo, si lo tiene).
     # El 17-nov-2026 llegó el primer resumen de «Crit Care Med», que no estaba en el léxico, y este control lo detectó.
-    assert str(r.get("revista") or "").strip() in voz.LEX["revistas"], f"resumen {r['id']}: la revista «{r.get('revista')}» no tiene nombre para leerse (tools/voz_lexico.json, «revistas»)"
+    assert voz.nombre_revista(r.get("revista")), f"resumen {r['id']}: la revista «{r.get('revista')}» no tiene nombre para leerse (tools/voz_lexico.json, «revistas» o «revistas_palabras»)"
     assert I in marcadas[0], f"resumen {r['id']}: la presentación no lleva la revista en inglés"
     peticiones = voz.peticiones(r)
     grupos = voz.partes(r)
@@ -147,6 +147,20 @@ assert any("signos sin regla" in p for p in voz.revisar(raro)), "un signo sin re
 sin_revista = dict(datos[0], revista="Rev Inexistente Med")
 assert any("no tiene nombre para leerse" in p for p in voz.revisar(sin_revista)), "una revista sin nombre hablado debe detectarse"
 assert voz.LEX["revistas"]["Crit Care Med"] == "Critical Care Medicine" and not voz.revisar(dict(datos[0], revista="")), "sin revista no hay nada que nombrar"
+# Una revista que aún no está en «revistas» se arma palabra por palabra (norma NLM) si todas sus palabras se conocen: un resumen
+# de una revista nueva no se queda sin audio (pasó con el 380, «Eur J Heart Fail»). Las ya listadas no cambian.
+assert all(voz.nombre_revista(a) == n for a, n in voz.LEX["revistas"].items()), "las revistas del léxico se dicen como estaban"
+for abreviatura, nombre in (("Eur J Heart Fail", "European Journal of Heart Failure"), ("Am J Med", "American Journal of Medicine"), ("J Hepatol", "Journal of Hepatology"),
+                            ("Nat Commun", "Nature Communications"), ("Diabetologia", "Diabetologia"), ("Rev Inexistente Med", None), ("XYZ", None), ("", None)):
+    assert voz.nombre_revista(abreviatura) == nombre, f"revista «{abreviatura}»: {voz.nombre_revista(abreviatura)!r}"
+armada = dict(datos[0], revista="Am J Med")
+assert not voz.revisar(armada) and "Publicado en American Journal of Medicine" in voz.bloques(armada)[0] and I in voz.bloques(armada, True)[0], "una revista armada se dice completa y en inglés"
+# Unidades al cuadrado o al cubo: las del léxico con su nombre y, como red de seguridad, cualquier otra «al cuadrado» o «al cubo»
+# (el resumen 160 se quedó sin audio por «cm³»).
+assert voz.leer(voz.canonico("2442.1 cm3 frente a 2392.2 cm³")) == "2442.1 centímetros cúbicos frente a 2392.2 centímetros cúbicos"
+assert voz.leer("3 km² y 5 dm³") == "3 km al cuadrado y 5 dm al cubo" and voz.leer("20 kg/m²") == "20 kilogramos por metro cuadrado"
+cubico = dict(datos[0], cuerpo=datos[0]["cuerpo"].replace("</p>", " Superficie de 3 km² y volumen de 5 dm³.</p>", 1))
+assert not voz.revisar(cubico), voz.revisar(cubico)
 
 # 5. Un párrafo más largo que el límite de la API se parte por oraciones sin perder nada.
 largo = " ".join(f"Oración número {i} con sus datos." for i in range(400))
