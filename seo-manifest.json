@@ -4495,8 +4495,8 @@
     "url": "https://resumenestrials.com/trials/librexia-acs-milvexian-anadido-terapia-antiplaquetaria-tras-sindrome-coronario-agudo/",
     "title": "LIBREXIA ACS: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo",
     "relacionados": [
-      107,
       274,
+      107,
       325
     ],
     "seo_title": "LIBREXIA ACS trial: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo | Resúmenes Trials",
@@ -5545,8 +5545,8 @@
     "url": "https://resumenestrials.com/trials/prodige-4-accord-11-folfirinox-gemcitabina-primera-linea-cancer-pancreas-metastasico/",
     "title": "PRODIGE 4-ACCORD 11: FOLFIRINOX frente a gemcitabina en el cáncer de páncreas metastásico",
     "relacionados": [
-      172,
-      242
+      242,
+      172
     ],
     "seo_title": "PRODIGE 4-ACCORD 11 trial: FOLFIRINOX frente a gemcitabina en el cáncer de páncreas metastásico | Resúmenes Trials",
     "description": "PRODIGE 4-ACCORD 11: FOLFIRINOX prolongó la mediana de supervivencia global: 11.1 frente a 6.8 meses (hazard ratio [HR] para la muerte 0.57; IC 95%, 0.45 a…",
@@ -7154,7 +7154,7 @@
     "relacionados": [
       145,
       219,
-      64
+      351
     ],
     "seo_title": "HERO-19 trial: anticoagulación profiláctica frente a terapéutica en pacientes hospitalizados con COVID-19 | Resúmenes Trials",
     "description": "HERO-19: El desenlace primario ocurrió en el 21% con anticoagulación terapéutica frente al 29% con profiláctica , con un cociente de riesgos de 0.74 (IC 95%…",
@@ -9208,7 +9208,7 @@
     "relacionados": [
       272,
       314,
-      310
+      288
     ],
     "seo_title": "ACHIEVE-1 trial: orforglipron, agonista oral de molécula pequeña del receptor de GLP-1, en la diabetes tipo 2 temprana | Resúmenes Trials",
     "description": "ACHIEVE-1: Con orforglipron a 3, 12 y 36 mg, la HbA1c bajó a las 40 semanas 0.83, 1.06 y 1.07 puntos más que con placebo (IC 95% −1.10 a −0.56, −1.33 a −0.79…",
@@ -10321,7 +10321,7 @@
     "relacionados": [
       298,
       51,
-      303
+      284
     ],
     "seo_title": "IMPACTS-BP trial: estrategias multifacéticas para el control de la hipertensión en pacientes de bajos ingresos | Resúmenes Trials",
     "description": "IMPACTS-BP: A los 18 meses, la presión sistólica bajó en promedio 15.5 mm Hg con la estrategia multifacética frente a 9.1 mm Hg con la atención habitual…",
@@ -10915,6 +10915,7 @@
     "url": "https://resumenestrials.com/trials/select-gca-ensayo-fase-3-upadacitinib-arteritis-celulas-gigantes/",
     "title": "SELECT-GCA: ensayo de fase 3 de upadacitinib para la arteritis de células gigantes",
     "relacionados": [
+      402,
       330
     ],
     "seo_title": "SELECT-GCA trial: ensayo de fase 3 de upadacitinib para la arteritis de células gigantes | Resúmenes Trials",
@@ -11174,7 +11175,7 @@
     "relacionados": [
       175,
       264,
-      289
+      402
     ],
     "seo_title": "2IQP trial: ensayo aleatorizado de administración automatizada de insulina en la diabetes tipo 2 | Resúmenes Trials",
     "description": "2IQP: La hemoglobina glucada a las 13 semanas bajó de 8.2% a 7.3% con administración automatizada de insulina y de 8.1% a 7.7% en el grupo control, que…",
@@ -12655,6 +12656,36 @@
       "question": "Determinar si la profilaxis posexposición con doxiciclina, tomada dentro de las 72 horas después de una relación sexual sin preservativo, reduce la incidencia de infecciones por Chlamydia trachomatis, Neisseria gonorrhoeae o Treponema pallidum frente a la atención estándar en mujeres kenianas de 18 a 30 años que reciben profilaxis preexposición frente al VIH.",
       "answer": "Las infecciones de transmisión sexual incidentes fueron 50 con doxiciclina (25.1 por 100 personas-año) frente a 59 con atención estándar (29.0 por 100 personas-año) , sin diferencia significativa (riesgo relativo 0.88; IC 95% 0.60 a 1.29; P = 0.51).",
       "population": "La población fueron mujeres de 18 a 30 años de Kisumu, en Kenia, no embarazadas, que recibían profilaxis preexposición (PrEP) frente al virus de la inmunodeficiencia humana (VIH) con tenofovir disoproxilo fumarato (300 mg al día) y emtricitabina (200 mg al día). Todas se identificaron como negras. Según los autores, la profilaxis posexposición (PEP) con doxiciclina ya había reducido las infecciones de transmisión sexual (ITS)…"
+    },
+    "datePublished": "2026-12-02"
+  },
+  "402": {
+    "slug": "bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente",
+    "path": "/trials/bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente/",
+    "url": "https://resumenestrials.com/trials/bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente/",
+    "title": "BANDIT: baricitinib y función de las células beta en pacientes con diabetes tipo 1 de reciente diagnóstico",
+    "relacionados": [
+      346,
+      354
+    ],
+    "seo_title": "BANDIT trial: baricitinib y función de las células beta en pacientes con diabetes tipo 1 de reciente diagnóstico | Resúmenes Trials",
+    "description": "BANDIT: En la semana 48, la mediana del péptido C medio estimulado fue de 0.65 nmol/L/min con baricitinib frente a 0.43 con placebo (diferencia media ajustada…",
+    "clusters": [
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente-16x9.jpg",
+      "https://resumenestrials.com/images/trials/bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente-4x3.jpg",
+      "https://resumenestrials.com/images/trials/bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si el baricitinib oral de 4 mg al día durante 48 semanas preserva la función de las células beta, medida con el péptido C estimulado, frente a placebo en niños, adolescentes y adultos jóvenes con diabetes tipo 1 de reciente diagnóstico.",
+      "answer": "En la semana 48, la mediana del péptido C medio estimulado fue de 0.65 nmol/L/min con baricitinib frente a 0.43 con placebo (diferencia media ajustada en ln[AUC+1] 0.13; IC 95% 0.06 a 0.20; P = 0.001).",
+      "population": "La población fueron niños, adolescentes y adultos jóvenes de 10 a 30 años con diabetes tipo 1 diagnosticada en los 100 días previos, al menos un autoanticuerpo contra los islotes y función beta residual: un péptido C aleatorio mayor de 0.3 nmol/L o mayor de 0.2 nmol/L en una prueba de comida mixta de 2 horas. Procedían de Australia, y la raza, referida por los pacientes o sus tutores, fue blanca en el 87% del grupo de…"
     },
     "datePublished": "2026-12-02"
   }
