@@ -48,7 +48,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = 5  # Sube cuando cambien las reglas de lectura o el léxico (queda anotada en cada audio generado).
+VERSION = 6  # Sube cuando cambien las reglas de lectura o el léxico (queda anotada en cada audio generado).
 LEX = json.loads((ROOT / "tools" / "voz_lexico.json").read_text(encoding="utf-8"))
 SIN_VOZ = {"Referencia y registro"}
 LIMITE_BYTES = 4500  # La API admite 5000 bytes de texto por petición.
@@ -240,6 +240,10 @@ def leer(t, marcas=False):
     t = _RE_SUELTA.sub(_suelta, t)
     t = _RE_POR.sub(lambda m: _unidad(m.group(1), True), t)
     t = re.sub(r"[µμ]", "micro", t)
+    # Red de seguridad (v6): un «²» o «³» pegado a una unidad que aún no está en el léxico se dice «al cuadrado» o «al cubo»,
+    # para que una unidad nueva no deje un resumen sin audio (pasó con «cm³» en el resumen 160).
+    t = re.sub(r"(?<=[" + _LETRA + r"])²", " al cuadrado", t)
+    t = re.sub(r"(?<=[" + _LETRA + r"])³", " al cubo", t)
     # Siglas estadísticas
     for sigla, completo in LEX["siglas"].items():
         t = re.sub(r"(?<![" + _LETRA + r"0-9-])" + re.escape(sigla) + r"(?![" + _LETRA + r"0-9-])", completo, t)
@@ -271,8 +275,37 @@ def leer(t, marcas=False):
     return _unir(t.strip()) if marcas else t.strip()
 
 
+def nombre_revista(abreviatura):
+    """Nombre completo, en inglés, con que se dice una revista; None si no se puede saber.
+    1) El de «revistas» del léxico. 2) Una sola palabra: la norma NLM no abrevia los títulos de una palabra
+    («Circulation», «Gut»). 3) Varias palabras: se arma con «revistas_palabras» solo si están todas
+    («Eur J Heart Fail» → «European Journal of Heart Failure»). Así una revista nueva no deja un resumen sin audio,
+    y la voz sigue sin leer nunca una abreviatura tal cual."""
+    a = str(abreviatura or "").strip()
+    if not a:
+        return None
+    if a in LEX["revistas"]:
+        return LEX["revistas"][a]
+    palabras = a.split()
+    tabla = LEX.get("revistas_palabras", {})
+    if len(palabras) == 1:
+        return a if re.fullmatch(r"[A-Z][a-z]{3,}", a) else None
+    if any(w.startswith("_") or w not in tabla for w in palabras):
+        return None
+    dichas = []
+    for i, w in enumerate(palabras):
+        completa = tabla[w]
+        if i == len(palabras) - 1:
+            completa = completa.removesuffix(" of")  # «Eur Respir J» → «… Journal»
+        elif w == "J":
+            completa = "Journal of"  # «Eur J Heart Fail» → «European Journal of Heart Failure»
+        dichas.append(completa)
+    return " ".join(dichas)
+
+
 def revista_hablada(r):
-    return LEX["revistas"].get(str(r.get("revista") or "").strip(), str(r.get("revista") or "").strip())
+    a = str(r.get("revista") or "").strip()
+    return nombre_revista(a) or a
 
 
 def bloques(r, marcas=False):
@@ -282,7 +315,7 @@ def bloques(r, marcas=False):
     presentacion = "Resúmenes Trials. " + leer(str(r["titulo"]).strip(), marcas).rstrip(".") + "."
     revista = revista_hablada(r)
     if revista:
-        if marcas and str(r.get("revista") or "").strip() in LEX["revistas"]:
+        if marcas and nombre_revista(r.get("revista")):
             revista = _INI + revista + _FIN
         presentacion += f" Publicado en {revista}" + (f", el {fecha}." if fecha else ".")
     out = [presentacion]
@@ -381,7 +414,7 @@ def revisar(r):
     problemas = []
     # La revista se dice con su nombre completo, en inglés. Sin ese nombre la voz leería la abreviatura tal cual («Crit Care Med»).
     revista = str(r.get("revista") or "").strip()
-    if revista and revista not in LEX["revistas"]:
+    if revista and not nombre_revista(revista):
         problemas.append(f"la revista «{revista}» no tiene nombre para leerse (tools/voz_lexico.json, «revistas»)")
     partes = secciones(r)
     if not partes or any(not p for _, p in partes):
