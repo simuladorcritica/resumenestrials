@@ -1,3 +1,11 @@
+## 2026-12-02 · Todo el texto corrido, justificado (también en celular)
+
+- **Regla del editor.** Todo el texto de la página va justificado. No cambia ninguna palabra: solo la alineación.
+- **Celular.** El texto de los resúmenes, las páginas institucionales, las preguntas clínicas, el pie y los textos de apoyo se justifican también en pantallas de hasta 480 px, con las palabras enteras (sin partirlas con guion). Antes iban alineados a la izquierda (decisión de octubre de 2026). El editor lo eligió sobre capturas reales, entre tres opciones (izquierda, justificado con palabras enteras, justificado con guiones).
+- **En todas las pantallas** se justifican además: la pregunta y el hallazgo del ensayo destacado de la portada, los tres renglones de financiación de la ficha de las tarjetas, las notas «Cómo se elaboró» y «Avisos por correo», la fe de erratas, la introducción y los hallazgos del mapa, la frase del mapa en la portada y el texto de la página de registro.
+- **Los títulos no se justifican** (tarjetas, listas, lector): al ser renglones cortos y de letra grande, el justificado les abre huecos muy visibles. Tampoco las etiquetas, los temas, las fechas, las tablas ni los botones.
+- **Pruebas.** `prose-justification-smoke.mjs` y `editorial-reader-smoke.mjs` exigen ahora el justificado también en celular. El tope de 2em para los huecos en celular pertenecía a la decisión anterior y se sustituye por dos exigencias: que no quede activo ningún corte de palabra y que cada renglón de dos o más palabras, salvo el último del párrafo, llegue al borde derecho de la columna. El hueco más ancho se anota en el informe.
+
 ## 2026-11-16 · Biblioteca por fecha del artículo y Neumología en azul
 
 - **Biblioteca de ensayos (portada).** Las tarjetas van del ensayo más reciente al más antiguo según la fecha en que el artículo se publicó en su revista (antes: según cuándo se subió el resumen al sitio). Un resumen nuevo de un artículo antiguo aparece en el lugar que le toca por su fecha, no arriba. El bloque de la edición, las 12 tarjetas a la vista y «Ver más» no cambian.
