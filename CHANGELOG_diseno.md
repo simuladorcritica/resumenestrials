@@ -1,3 +1,8 @@
+## 2026-12-03 · PDF en formato Celular, justificado
+
+- **Qué cambia.** El PDF para celular justifica el texto igual que el de computadora (A4): los «Puntos clave», la financiación y el cuerpo del resumen, con las palabras enteras y la última línea de cada párrafo al inicio. Antes iba alineado a la izquierda. Decisión del editor, tras justificar la web en celular.
+- **Qué no cambia.** El título, la ficha, las citas, el aviso y el pie. Tampoco el texto: en los 806 PDF de formato Celular (403 resúmenes, completo y breve) las palabras y su orden interno son idénticos antes y después, y cada PDF conserva su número de páginas.
+
 ## 2026-12-02 · Todo el texto corrido, justificado (también en celular)
 
 - **Regla del editor.** Todo el texto de la página va justificado. No cambia ninguna palabra: solo la alineación.

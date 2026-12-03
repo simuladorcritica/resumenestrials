@@ -119,7 +119,7 @@ export async function generatePDF(item,{brief=false,format='a4',download=true}={
    if(k===startPg)label('Puntos clave',M+pad,boxTop+17,U,C.accent,7.6);
    for(const it of items.filter(it=>it.pg===k)){if(it.sep!=null){doc.setDrawColor(...C.line);doc.setLineWidth(.5);doc.line(M+pad,it.sep,M+U-pad,it.sep);continue}
     let yy=it.by;label(it.r.k,M+pad,yy,LAB,C.muted,mobile?7.2:7.4,9.5);if(mobile)yy+=13;
-    it.r.ls.forEach((l,j)=>{drawLine(l,kx,yy,ks,kw,!mobile&&j<it.r.ls.length-1&&l.ws.length>1,0,it.r.ls.space);yy+=klh})}}
+    it.r.ls.forEach((l,j)=>{drawLine(l,kx,yy,ks,kw,j<it.r.ls.length-1&&l.ws.length>1,0,it.r.ls.space);yy+=klh})}}
   y=segs[segs.length-1].bottom+(mobile?18:20);
  }
  // Ficha del estudio: the same fields as before, in the same order.
@@ -127,18 +127,20 @@ export async function generatePDF(item,{brief=false,format='a4',download=true}={
  const fs=mobile?8.5:7.8,flh=mobile?12:11.4;
  for(const[k,v]of fields){ensure(flh*2);if(mobile){label(k,M,y,U,C.muted,7,9);y+=11;y=para([{t:v}],{x:M,width:U,size:fs,lh:flh,fonts:{r:'ui',b:'ui'}})+flh+5}else{label(k,M,y,LAB,C.muted,7.4,9.5);y=para([{t:v}],{x:TX,width:TW,size:fs,lh:flh,fonts:{r:'ui',b:'ui'}})+flh+4}}
  // Body: marginal section labels on A4, labels above the text on Celular.
+ // Both formats justify the prose («Puntos clave», Financiación and the body) with whole words; the last line of a paragraph
+ // stays at the start (editor decision, 3 Dec 2026: Celular was left-aligned before).
  const bs=mobile?13:10,blh=mobile?19:15.5;
  function section(title,color,fn,{size=bs,lh=blh}={}){
   if(mobile){ensure(lh*2+28);y+=14;label(title,M,y,U,color);y+=17;fn();y+=4;return}
   ensure(lh*3);y+=lh*.6;const pg=doc.getNumberOfPages(),end=label(title,M,y,LAB,color);fn();if(doc.getNumberOfPages()===pg)y=Math.max(y,end+lh)
  }
  y+=mobile?0:blh*.6;
- if(item.financiacion)section('Financiación',C.muted,()=>{para([{t:plain(item.financiacion)}],{size:mobile?10.5:9,lh:mobile?15:13.5,justify:!mobile})});
+ if(item.financiacion)section('Financiación',C.muted,()=>{para([{t:plain(item.financiacion)}],{size:mobile?10.5:9,lh:mobile?15:13.5,justify:true})});
  const nodes=[...source.children];
  for(let i=0;i<nodes.length;i++){
-  const n=nodes[i];if(n.tagName!=='H2'){if(n.textContent.trim())para(n,{size:bs,lh:blh,justify:!mobile&&n.tagName==='P'});continue}
+  const n=nodes[i];if(n.tagName!=='H2'){if(n.textContent.trim())para(n,{size:bs,lh:blh,justify:n.tagName==='P'});continue}
   const title=n.textContent.replace(/\s+/g,' ').trim(),paras=[];while(nodes[i+1]&&nodes[i+1].tagName!=='H2')paras.push(nodes[++i]);
-  section(title,C.accent,()=>{paras.filter(p=>p.textContent.trim()).forEach((p,j)=>{if(j)y+=mobile?8:0;para(p,{size:bs,lh:blh,justify:!mobile&&p.tagName==='P',indent:!mobile&&j?12:0})})});
+  section(title,C.accent,()=>{paras.filter(p=>p.textContent.trim()).forEach((p,j)=>{if(j)y+=mobile?8:0;para(p,{size:bs,lh:blh,justify:p.tagName==='P',indent:!mobile&&j?12:0})})});
  }
  // Closing block (last page): how to cite, notice and contacts.
  y+=mobile?16:blh;ensure(blh*4);doc.setDrawColor(...C.line);doc.setLineWidth(.6);doc.line(M,y-(mobile?6:8),W-M,y-(mobile?6:8));
