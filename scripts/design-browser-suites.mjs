@@ -206,7 +206,7 @@ async function mapBand(p,label){
  assert.equal(band.length,1,label+' has one map band');const b=band[0],trials=[...model.trials.values()];
  assert.equal(b.heading,'Mapa de evidencia');assert.equal(b.href,'/mapa/');assert(b.name&&b.height>=44&&b.width>=44,label+' the miniature is one link of at least 44 px');assert(b.below,label+' band sits below the edition');assert.equal(b.controls,0);
  assert.deepEqual(b.years,model.bins);assert.deepEqual(b.columns,model.bins.map((_,bin)=>({dots:trials.filter(t=>t.bin===bin).length,critical:trials.filter(t=>t.bin===bin&&t.area==='Medicina Crítica').length})),label+' one small dot per record, stacked by year and coloured by area');assert.equal(b.columns.reduce((n,c)=>n+c.dots,0),data.length);
- assert.deepEqual(b.legend,['Medicina Crítica','Medicina Interna']);assert.deepEqual(b.buttons,['Explorar el mapa|/mapa/']);assert(!/\d\s*(ensayos?|res[uú]menes)/i.test(b.text)&&!b.text.includes(String(data.length)),label+' band shows no counts');
+ assert.deepEqual(b.legend,['Medicina Crítica','Medicina Interna']);assert.deepEqual(b.buttons,['Explorar el mapa|/mapa/']);assert(!/\d\s*(ensayos?|res[uú]menes)/i.test(b.text)&&!new RegExp('(^|\\D)'+data.length+'(\\D|$)').test(b.text),label+' band shows no counts');
 }
 // Five sections in the masthead: between 1100 px (where the bar shows them) and 1280 px they stay on one line and the search keeps a usable width.
 async function mastheadFit(p,base){
