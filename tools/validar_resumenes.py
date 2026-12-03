@@ -73,7 +73,7 @@ TAGS_PERMITIDAS = {"h2", "p", "strong", "em"}
 # por revista y se avisa si aparece un valor distinto para la misma revista.
 IF_REFERENCIA = {
     "NEJM": "84.5",
-    "Intensive Care Med": "21.2",
+    "Intensive Care Med": "22.0",  # JIF 2025 (JCR 2026); antes 21.2 (JIF 2024)
     "Critical Care": "11.4",
     "Lancet Respir Med": "32.8",
 }
