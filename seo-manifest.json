@@ -106,8 +106,8 @@
     "url": "https://resumenestrials.com/trials/logical-oxigeno-conservador-oxigeno-liberal-paciente-inconsciente-tras-paro-cardiaco/",
     "title": "LOGICAL: oxígeno conservador en pacientes sin respuesta tras un paro cardiaco",
     "relacionados": [
-      170,
       60,
+      170,
       251
     ],
     "seo_title": "LOGICAL trial: oxígeno conservador en pacientes sin respuesta tras un paro cardiaco | Resúmenes Trials",
@@ -308,10 +308,10 @@
     "slug": "digisep-secuenciacion-metagenomica-anadida-microbiologia-estandar-sepsis-shock-septico",
     "path": "/trials/digisep-secuenciacion-metagenomica-anadida-microbiologia-estandar-sepsis-shock-septico/",
     "url": "https://resumenestrials.com/trials/digisep-secuenciacion-metagenomica-anadida-microbiologia-estandar-sepsis-shock-septico/",
-    "title": "Ensayo aleatorizado y controlado DigiSep: efectos de una intervención de metagenómica clínica sobre los desenlaces clínicos, los costos sanitarios y la calidad de vida relacionada con la salud en pacientes con sepsis o shock séptico",
+    "title": "DigiSep: efectos de una intervención de metagenómica clínica sobre los desenlaces clínicos, los costos sanitarios y la calidad de vida relacionada con la salud en pacientes con sepsis o shock séptico: resultados del ensayo aleatorizado y controlado",
     "relacionados": [],
-    "seo_title": "Ensayo aleatorizado y controlado DigiSep trial: efectos de una intervención de metagenómica clínica sobre los desenlaces clínicos, los costos sanitarios y la calidad de vida relacionada con la salud en pacientes con sepsis o shock séptico | Resúmenes Trials",
-    "description": "Ensayo aleatorizado y controlado DigiSep: El puntaje DOOR/RADAR a 28 días no mostró diferencia significativa: 3.21 frente a 3.49 (diferencia −0.28; IC 95%…",
+    "seo_title": "DigiSep trial: efectos de una intervención de metagenómica clínica sobre los desenlaces clínicos, los costos sanitarios y la calidad de vida relacionada con la salud en pacientes con sepsis o shock séptico: resultados del ensayo aleatorizado y controlado | Resúmenes Trials",
+    "description": "DigiSep: El puntaje DOOR/RADAR medio a 28 días no mostró diferencia significativa: 3.21 con metagenómica frente a 3.49 con microbiología estándar (diferencia…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -326,11 +326,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir la secuenciación metagenómica de nueva generación (mNGS) del ADN microbiano libre en plasma a la microbiología estándar mejora el desenlace clínico, medido con el puntaje DOOR/RADAR a 28 días, en adultos con sepsis o shock séptico.",
-      "answer": "El puntaje DOOR/RADAR a 28 días no mostró diferencia significativa: 3.21 frente a 3.49 (diferencia −0.28; IC 95%, −0.58 a 0.03; p=0.149).",
+      "answer": "El puntaje DOOR/RADAR medio a 28 días no mostró diferencia significativa: 3.21 con metagenómica frente a 3.49 con microbiología estándar (diferencia −0.28; IC 95%, −0.58 a 0.03; p=0.149).",
       "population": "La población fueron adultos, de 18 años o más, con sepsis o shock séptico según los criterios Sepsis-3 y con el diagnóstico establecido en las 24 horas previas. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-10"
+    "dateModified": "2026-12-03"
   },
   "11": {
     "slug": "promine-propofol-ketamina-intubacion-secuencia-rapida-paciente-critico",
@@ -652,7 +652,7 @@
       "population": "La población fueron adultos, de 18 años o más, con shock séptico endotóxico, un subtipo de shock séptico caracterizado por endotoxina circulante alta y fallo de varios órganos. Para entrar debían tener hipotensión que requiriera más de 0.05 mcg/kg/min de noradrenalina o un vasopresor equivalente durante al menos dos horas y hasta 30 horas antes de la aleatorización, reanimación previa con más de 30 mL/kg de líquidos, infección…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-03"
   },
   "21": {
     "slug": "e-crrt-integracion-separacion-circuito-depuracion-renal-continua-paciente-ecmo",
@@ -1848,11 +1848,11 @@
     ],
     "intent": {
       "question": "Determinar si la dapagliflozina, frente a placebo, reduce el índice de masa ventricular izquierda a los 6 meses en personas con enfermedad renal crónica de causas diversas.",
-      "answer": "La dapagliflozina redujo el índice de masa ventricular izquierda frente a placebo (diferencia media estimada de −8.44 g/m² ; IC 95%, −11.83 a −5.06; P<0.001), un efecto consistente en los subgrupos analizados y sin exceso relevante de eventos adversos graves.",
+      "answer": "La dapagliflozina redujo el índice de masa ventricular izquierda frente a placebo (diferencia media estimada de −8.44 g/m² ; IC 95%, −11.83 a −5.06; P<0.001), un efecto que pareció consistente en los subgrupos de un análisis post hoc; hubo eventos adversos graves en 5 pacientes (4.5%) con dapagliflozina frente a 2 (1.9%) con…",
       "population": "La población del estudio fueron adultos con enfermedad renal crónica reclutados en Dinamarca a partir de una cohorte observacional y de registros nacionales daneses; la muestra fue mayoritariamente de raza blanca, sin un desglose numérico exacto en el artículo, reflejo de la composición demográfica del país. Podían participar quienes tuvieran una tasa de filtración glomerular estimada de entre 20 y 59 ml/minuto/1.73 m2, o de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "58": {
     "slug": "figaro-dkd-finerenona-reduce-eventos-cardiovasculares-diabetes-tipo-2-enfermedad-renal",
@@ -1861,8 +1861,8 @@
     "title": "FIGARO-DKD: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2",
     "relacionados": [
       157,
-      35,
-      291
+      291,
+      35
     ],
     "seo_title": "FIGARO-DKD trial: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2 | Resúmenes Trials",
     "description": "FIGARO-DKD: La finerenona redujo el desenlace cardiovascular compuesto frente a placebo ( 12.4% frente a 14.2% ; HR 0.87; IC 95%, 0.76-0.98; P=0.03), un…",
@@ -1889,7 +1889,7 @@
       "population": "La población fueron adultos con diabetes tipo 2 y enfermedad renal crónica reclutados en 48 países, de raza mayoritariamente blanca (71.8%), con un 19.8% de raza asiática, un 4.7% de otras razas y un 3.5% de raza negra, esta última con una representación reducida que limita la posibilidad de generalizar los hallazgos a esa población. Podían participar quienes tuvieran un cociente albúmina-creatinina en orina de entre 30 y…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "59": {
     "slug": "emperor-reduced-empagliflozina-reduce-hospitalizaciones-insuficiencia-cardiaca",
@@ -1938,7 +1938,7 @@
       79
     ],
     "seo_title": "ICU-ROX trial: oxigenoterapia conservadora durante la ventilación mecánica en la UCI | Resúmenes Trials",
-    "description": "ICU-ROX: La oxigenoterapia conservadora no mostró diferencia frente a la habitual en los días libres de ventilador (mediana de 21.3 frente a 22.1 días…",
+    "description": "ICU-ROX: La oxigenoterapia conservadora no mostró diferencia significativa frente a la habitual en los días libres de ventilador (mediana de 21.3 frente a…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -1953,11 +1953,11 @@
     ],
     "intent": {
       "question": "Determinar si la oxigenoterapia conservadora aumenta el número de días libres de ventilador a los 28 días, en comparación con la oxigenoterapia habitual, en adultos que requieren ventilación mecánica en la unidad de cuidados intensivos.",
-      "answer": "La oxigenoterapia conservadora no mostró diferencia frente a la habitual en los días libres de ventilador (mediana de 21.3 frente a 22.1 días ; diferencia -0.3; IC 95%, -2.1 a 1.6; P=0.80), ni en la mortalidad a 180 días ( 35.7% frente a 34.5% ; OR 1.05; IC 95%, 0.81-1.37).",
-      "population": "La población fueron adultos de 18 años o más ingresados en unidades de cuidados intensivos de Australia y Nueva Zelanda con expectativa de requerir ventilación mecánica más allá del día siguiente al reclutamiento; la raza o etnia de los participantes no se reportó en el artículo."
+      "answer": "La oxigenoterapia conservadora no mostró diferencia significativa frente a la habitual en los días libres de ventilador (mediana de 21.3 frente a 22.1 días ; diferencia -0.3; IC 95%, -2.1 a 1.6; P=0.80), ni en la mortalidad a 180 días ( 35.7% frente a 34.5% ; odds ratio 1.05; IC 95%, 0.81 a 1.37).",
+      "population": "La población fueron adultos de 18 años o más ingresados en unidades de cuidados intensivos de Australia y Nueva Zelanda con expectativa de requerir ventilación mecánica más allá del día siguiente al reclutamiento; la etnia solo se recogió en los participantes de Nueva Zelanda (299 en el grupo conservador y 303 en el habitual) y la informa el apéndice: europeos, 65.6% frente a 64.4%, y maoríes, 15.1% frente a 11.6%…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "61": {
     "slug": "declare-timi-58-dapagliflozina-no-reduce-eventos-cardiovasculares-mayores-pero-si-evita",
@@ -1965,12 +1965,12 @@
     "url": "https://resumenestrials.com/trials/declare-timi-58-dapagliflozina-no-reduce-eventos-cardiovasculares-mayores-pero-si-evita/",
     "title": "DECLARE-TIMI 58: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2",
     "relacionados": [
-      71,
       62,
-      353
+      71,
+      125
     ],
     "seo_title": "DECLARE-TIMI 58 trial: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
-    "description": "DECLARE-TIMI 58: Dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores ( 8.8% frente a 9.4% ; HR 0.93; IC 95%, 0.84-1.03; P=0.17), pero…",
+    "description": "DECLARE-TIMI 58: Dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores (P<0.001 para no inferioridad), sin diferencia significativa en…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1990,11 +1990,11 @@
     ],
     "intent": {
       "question": "Evaluar la seguridad cardiovascular y la eficacia de la dapagliflozina, frente a placebo, sobre los eventos cardiovasculares mayores y sobre la combinación de muerte cardiovascular u hospitalización por insuficiencia cardiaca, en pacientes con diabetes tipo 2 que tenían o estaban en riesgo de enfermedad cardiovascular aterosclerótica.",
-      "answer": "Dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores ( 8.8% frente a 9.4% ; HR 0.93; IC 95%, 0.84-1.03; P=0.17), pero redujo la combinación de muerte cardiovascular u hospitalización por insuficiencia cardiaca ( 4.9% frente a 5.8% ; HR 0.83; IC 95%, 0.73-0.95; P=0.005), a expensas de menos…",
+      "answer": "Dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores (P<0.001 para no inferioridad), sin diferencia significativa en superioridad ( 8.8% frente a 9.4% ; hazard ratio [HR] 0.93; IC 95%, 0.84-1.03; P=0.17), pero redujo la combinación de muerte cardiovascular u hospitalización por insuficiencia cardiaca (…",
       "population": "La población fueron adultos de 40 años o más con diabetes tipo 2, con hemoglobina glucosilada de entre 6.5% y 12.0% y función renal preservada, con aclaramiento de creatinina de 60 ml por minuto o más, que tenían enfermedad cardiovascular aterosclerótica establecida o bien múltiples factores de riesgo para desarrollarla. La mayoría de los participantes eran de raza blanca, cerca de 8 de cada 10, autoinformada por el propio…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "62": {
     "slug": "deliver-dapagliflozina-reduce-empeoramiento-insuficiencia-cardiaca-fraccion-eyeccion-mayor-40",
@@ -2022,11 +2022,11 @@
     ],
     "intent": {
       "question": "Determinar si la dapagliflozina, añadida al tratamiento habitual, reduce el riesgo combinado de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular en pacientes con insuficiencia cardiaca y fracción de eyección mayor del 40%, en comparación con placebo.",
-      "answer": "Dapagliflozina redujo el desenlace combinado de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular frente a placebo ( 16.4% frente a 19.5% ; HR 0.82; IC 95%, 0.73-0.92; P<0.001), un beneficio impulsado sobre todo por menos hospitalizaciones por insuficiencia cardiaca.",
+      "answer": "Dapagliflozina redujo el desenlace combinado de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular frente a placebo ( 16.4% frente a 19.5% ; HR 0.82; IC 95%, 0.73-0.92; P<0.001); las hospitalizaciones por insuficiencia cardiaca, componente sin contraste formal, fueron del 10.5% con dapagliflozina frente al 13.3%…",
       "population": "La población fueron adultos de 40 años o más con insuficiencia cardiaca crónica sintomática, en clase funcional II a IV de la New York Heart Association, con una fracción de eyección del ventrículo izquierdo mayor del 40%, evidencia de cardiopatía estructural y péptido natriurético elevado, con o sin diabetes tipo 2 asociada. La mayoría de los participantes eran de raza blanca, cerca de 7 de cada 10 según lo informado por los…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "63": {
     "slug": "everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo",
@@ -2035,7 +2035,7 @@
     "title": "EVERDAC: aplazamiento del cateterismo arterial en pacientes en estado crítico con shock",
     "relacionados": [],
     "seo_title": "EVERDAC trial: aplazamiento del cateterismo arterial en pacientes en estado crítico con shock | Resúmenes Trials",
-    "description": "EVERDAC: Diferir la cateterización arterial fue no inferior a la inserción temprana en la mortalidad a 28 días ( 34.3% frente a 36.9% ; diferencia de riesgo…",
+    "description": "EVERDAC: Diferir la cateterización arterial fue no inferior a la inserción temprana en la mortalidad a 28 días ( 34.3% frente a 36.9% , respectivamente…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo-16x9.jpg",
@@ -2044,11 +2044,11 @@
     ],
     "intent": {
       "question": "Determinar si diferir la inserción de un catéter arterial, sustituyéndola por monitorización no invasiva con manguito braquial automatizado, es no inferior a la inserción arterial temprana en cuanto a mortalidad por cualquier causa a 28 días en pacientes críticos con shock.",
-      "answer": "Diferir la cateterización arterial fue no inferior a la inserción temprana en la mortalidad a 28 días ( 34.3% frente a 36.9% ; diferencia de riesgo ajustada, -3.2 puntos porcentuales; IC 95%, -8.9 a 2.5; P=0.006 para no inferioridad), con muchos menos hematomas o hemorragias relacionados con el catéter ( 1.0% frente a 8.2%…",
-      "population": "La población fueron adultos mayores de 18 años ingresados en la unidad de cuidados intensivos con menos de 24 horas de evolución de un shock, definido por hipotensión persistente (presión sistólica menor de 90 mmHg o presión arterial media menor de 65 mmHg) durante más de 15 minutos, o por el inicio de vasopresores, junto con al menos un signo de hipoperfusión tisular. Todos los pacientes fueron reclutados en Francia, en nueve…"
+      "answer": "Diferir la cateterización arterial fue no inferior a la inserción temprana en la mortalidad a 28 días ( 34.3% frente a 36.9% , respectivamente; diferencia de riesgo ajustada, -3.2 puntos porcentuales; IC 95%, -8.9 a 2.5; P=0.006 para no inferioridad), con muchos menos hematomas o hemorragias relacionados con el catéter ( 1.0%…",
+      "population": "La población fueron adultos de 18 años o más ingresados en la unidad de cuidados intensivos con menos de 24 horas de evolución de un shock, definido por hipotensión persistente (presión sistólica menor de 90 mmHg o presión arterial media menor de 65 mmHg) durante más de 15 minutos, o por el inicio de vasopresores, junto con al menos un signo de hipoperfusión tisular. Todos los pacientes fueron reclutados en Francia, en nueve…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "64": {
     "slug": "recovery-dexametasona-reduce-mortalidad-covid-19-grave-pero-no-oxigeno",
@@ -2057,8 +2057,8 @@
     "title": "RECOVERY: dexametasona en pacientes hospitalizados con Covid-19",
     "relacionados": [
       136,
-      196,
-      127
+      127,
+      196
     ],
     "seo_title": "RECOVERY trial: dexametasona en pacientes hospitalizados con Covid-19 | Resúmenes Trials",
     "description": "RECOVERY: La dexametasona redujo la mortalidad a 28 días frente al tratamiento habitual ( 22.9% frente a 25.7% ; razón de tasas ajustada por edad, 0.83; IC…",
@@ -2077,10 +2077,10 @@
     "intent": {
       "question": "Evaluar si la dexametasona oral o intravenosa, comparada con el tratamiento habitual, reduce la mortalidad por cualquier causa a 28 días en pacientes hospitalizados por Covid-19.",
       "answer": "La dexametasona redujo la mortalidad a 28 días frente al tratamiento habitual ( 22.9% frente a 25.7% ; razón de tasas ajustada por edad, 0.83; IC 95%, 0.75-0.93; P<0.001), con el mayor beneficio en pacientes con ventilación mecánica invasiva ( 29.3% frente a 41.4% ) y sin beneficio demostrado en quienes no recibían soporte…",
-      "population": "La población fueron pacientes adultos hospitalizados por Covid-19 sospechada clínicamente o confirmada por laboratorio en 176 hospitales del Servicio Nacional de Salud del Reino Unido; inicialmente se exigía al menos 18 años, límite que se eliminó a partir del 9 de mayo de 2020, y se permitió incluir a mujeres embarazadas o en lactancia. El 74% de los pacientes analizados era de raza blanca y el 18% pertenecía a un grupo…"
+      "population": "La población fueron pacientes hospitalizados por Covid-19 sospechada clínicamente o confirmada por laboratorio en 176 organizaciones del Servicio Nacional de Salud del Reino Unido; inicialmente se exigía al menos 18 años, límite que se eliminó a partir del 9 de mayo de 2020, y se permitió incluir a mujeres embarazadas o en lactancia. El 74% de los pacientes del grupo dexametasona y el 73% de los de atención habitual eran de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-03"
   },
   "65": {
     "slug": "mends2-dexmedetomidina-no-supera-propofol-sedacion-pacientes-sepsis",
@@ -2090,10 +2090,10 @@
     "relacionados": [
       22,
       259,
-      194
+      132
     ],
     "seo_title": "MENDS2 trial: dexmedetomidina o propofol para la sedación de adultos con sepsis en ventilación mecánica | Resúmenes Trials",
-    "description": "MENDS2: La dexmedetomidina no ofreció ventaja sobre el propofol en los días vivos sin delirio ni coma (mediana ajustada de 10.7 frente a 10.8 días ; razón de…",
+    "description": "MENDS2: Sin diferencia significativa entre dexmedetomidina y propofol en los días vivos sin delirio ni coma (mediana ajustada de 10.7 frente a 10.8 días…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -2112,12 +2112,12 @@
       "https://resumenestrials.com/images/trials/mends2-dexmedetomidina-no-supera-propofol-sedacion-pacientes-sepsis-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si la sedación con dexmedetomidina, en comparación con propofol, aumenta el número de días vivos sin delirio ni coma durante los primeros 14 días de ventilación mecánica en adultos con sepsis tratados con estrategias de sedación ligera.",
-      "answer": "La dexmedetomidina no ofreció ventaja sobre el propofol en los días vivos sin delirio ni coma (mediana ajustada de 10.7 frente a 10.8 días ; razón de momios 0.96; IC 95%, 0.74-1.26; P=0.79), ni en la mortalidad a 90 días ( 38% frente a 39% ; HR 1.06; IC 95%, 0.74-1.52).",
+      "question": "Determinar si la sedación con dexmedetomidina, en comparación con propofol, aumenta el número de días vivos sin delirio ni coma durante el periodo de intervención de 14 días en adultos con sepsis tratados con estrategias de sedación ligera.",
+      "answer": "Sin diferencia significativa entre dexmedetomidina y propofol en los días vivos sin delirio ni coma (mediana ajustada de 10.7 frente a 10.8 días ; razón de momios 0.96; IC 95%, 0.74-1.26; P=0.79), ni en la mortalidad a 90 días ( 38% frente a 39% ; hazard ratio 1.06; IC 95%, 0.74-1.52).",
       "population": "Se incluyeron adultos ingresados de forma consecutiva en una unidad de cuidados intensivos médica o quirúrgica de Estados Unidos, con infección sospechada o confirmada, que requerían ventilación mecánica invasiva con sedación continua; la raza o grupo étnico fue documentado por el paciente o el médico tratante, con predominio de pacientes de raza blanca."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-03"
   },
   "66": {
     "slug": "digit-hf-digitoxin-reduce-riesgo-combinado-muerte-u-hospitalizacion-insuficiencia-cardiaca",
@@ -3271,7 +3271,7 @@
     "relacionados": [
       101,
       291,
-      57
+      58
     ],
     "seo_title": "DAPA-CKD trial: dapagliflozina en pacientes con enfermedad renal crónica | Resúmenes Trials",
     "description": "DAPA-CKD: La dapagliflozina redujo el compuesto de descenso sostenido del 50% o más en la tasa de filtrado glomerular, enfermedad renal terminal, o muerte de…",
@@ -3900,9 +3900,9 @@
     "url": "https://resumenestrials.com/trials/tavi-pci-momento-optimo-intervencion-coronaria-percutanea-implante-valvular-aortico-transcateter/",
     "title": "TAVI PCI: momento de la intervención coronaria percutánea en pacientes sometidos a implante percutáneo de válvula aórtica",
     "relacionados": [
-      124,
       123,
-      392
+      392,
+      124
     ],
     "seo_title": "TAVI PCI trial: momento de la intervención coronaria percutánea en pacientes sometidos a implante percutáneo de válvula aórtica | Resúmenes Trials",
     "description": "TAVI PCI: TAVI antes de la PCI fue no inferior a PCI antes del TAVI en el desenlace compuesto a un año (22.2% frente a 24.2%; diferencia de riesgo −2.0…",
@@ -4032,7 +4032,7 @@
       120
     ],
     "seo_title": "PARTNER 3 trial: reemplazo percutáneo de válvula aórtica con válvula expandible con balón en pacientes de bajo riesgo | Resúmenes Trials",
-    "description": "PARTNER 3: El compuesto de muerte, ictus o rehospitalización a 1 año fue menor con TAVI ( 8.5% frente a 15.1%; HR 0.54; IC 95%, 0.37 a 0.79; p=0.001 para…",
+    "description": "PARTNER 3: El compuesto de muerte, ictus o rehospitalización a 1 año fue menor con el reemplazo percutáneo de la válvula aórtica (TAVI) que con cirugía ( 8.5%…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/partner-3-reemplazo-percutaneo-reemplazo-quirurgico-valvula-aortica-pacientes-riesgo-16x9.jpg",
@@ -4041,11 +4041,11 @@
     ],
     "intent": {
       "question": "Determinar si el reemplazo percutáneo de la válvula aórtica (TAVI) con la válvula SAPIEN 3 es no inferior, y eventualmente superior, al reemplazo quirúrgico en el compuesto de muerte, ictus o rehospitalización a 1 año, en pacientes con estenosis aórtica grave y bajo riesgo quirúrgico.",
-      "answer": "El compuesto de muerte, ictus o rehospitalización a 1 año fue menor con TAVI ( 8.5% frente a 15.1%; HR 0.54; IC 95%, 0.37 a 0.79; p=0.001 para superioridad ), con menos fibrilación auricular y estancias más cortas, aunque con más bloqueo de rama izquierda nuevo.",
+      "answer": "El compuesto de muerte, ictus o rehospitalización a 1 año fue menor con el reemplazo percutáneo de la válvula aórtica (TAVI) que con cirugía ( 8.5% con TAVI frente a 15.1% con cirugía; hazard ratio 0.54; intervalo de confianza del 95%, 0.37 a 0.79; p=0.001 para superioridad ), con menos fibrilación auricular y estancias más…",
       "population": "La población fueron adultos con estenosis aórtica calcificada grave y bajo riesgo de muerte con la cirugía, definido por una puntuación STS-PROM (Society of Thoracic Surgeons Predicted Risk of Mortality, que estima el riesgo de muerte a 30 días de la cirugía cardiaca en una escala de 0 a 100%, donde un valor más alto indica mayor riesgo) menor de 4%, con acuerdo entre el equipo local y el comité de revisión de casos del…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-18"
+    "dateModified": "2026-12-03"
   },
   "125": {
     "slug": "leader-liraglutida-desenlaces-cardiovasculares-diabetes-tipo-2",
@@ -4055,7 +4055,7 @@
     "relacionados": [
       71,
       76,
-      353
+      61
     ],
     "seo_title": "LEADER trial: liraglutida y desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
     "description": "LEADER: El desenlace cardiovascular compuesto ocurrió en 13.0% de los pacientes con liraglutida frente a 14.9% con placebo (HR 0.87; IC 95% 0.78 a 0.97…",
@@ -4317,6 +4317,7 @@
     "title": "MIND-USA: haloperidol y ziprasidona para el tratamiento del delirium en la enfermedad crítica",
     "relacionados": [
       250,
+      65,
       259
     ],
     "seo_title": "MIND-USA trial: haloperidol y ziprasidona para el tratamiento del delirium en la enfermedad crítica | Resúmenes Trials",
@@ -5644,11 +5645,11 @@
     "title": "PATCH-Trauma: ácido tranexámico prehospitalario en el traumatismo grave",
     "relacionados": [
       214,
-      239,
-      222
+      222,
+      239
     ],
     "seo_title": "PATCH-Trauma trial: ácido tranexámico prehospitalario en el traumatismo grave | Resúmenes Trials",
-    "description": "PATCH-Trauma: La supervivencia con buena función a los 6 meses fue prácticamente idéntica: 53.7% frente a 53.5% , con un riesgo relativo de 1.00 (IC 95%, 0.90…",
+    "description": "PATCH-Trauma: La supervivencia con buena función a los 6 meses fue similar, sin diferencia significativa: 53.7% con ácido tranexámico frente a 53.5% con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/patch-trauma-acido-tranexamico-prehospitalario-placebo-traumatismo-grave-riesgo-coagulopatia-16x9.jpg",
@@ -5657,11 +5658,11 @@
     ],
     "intent": {
       "question": "Determinar si el ácido tranexámico iniciado antes del ingreso hospitalario aumenta la supervivencia con un resultado funcional favorable a los 6 meses en adultos con traumatismo grave y riesgo de coagulopatía.",
-      "answer": "La supervivencia con buena función a los 6 meses fue prácticamente idéntica: 53.7% frente a 53.5% , con un riesgo relativo de 1.00 (IC 95%, 0.90 a 1.12; p = 0.95).",
+      "answer": "La supervivencia con buena función a los 6 meses fue similar, sin diferencia significativa: 53.7% con ácido tranexámico frente a 53.5% con placebo , con un riesgo relativo de 1.00 (IC 95%, 0.90 a 1.12; p = 0.95).",
       "population": "La población fueron adultos de 18 años o más con un traumatismo grave sospechado, atendidos en el lugar del accidente por paramédicos o médicos y trasladados por ambulancia terrestre o aérea a centros de trauma participantes de Australia, Nueva Zelanda y Alemania, todos sistemas de trauma avanzados. La raza o etnia fue No reportado. Para entrar debían tener un alto riesgo de coagulopatía inducida por el trauma, estimado con la…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-03"
   },
   "178": {
     "slug": "doremi-milrinona-dobutamina-choque-cardiogenico",
@@ -5698,7 +5699,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados en la unidad de cuidados intensivos cardiacos de un solo centro canadiense con choque cardiogénico en los estadios B, C, D o E de la clasificación de la Society for Cardiovascular Angiography and Interventions, conocida como SCAI. Esta escala va de la A a la E: A es el paciente en riesgo sin signos de choque, B el choque incipiente con hipotensión relativa sin…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-03"
   },
   "179": {
     "slug": "dobutamina-intraoperatoria-prevencion-lesion-renal-aguda-tras-cirugia-control-foco",
@@ -6408,7 +6409,7 @@
       195
     ],
     "seo_title": "VANISH trial: efecto de la vasopresina temprana frente a la noradrenalina sobre la insuficiencia renal en pacientes con shock séptico | Resúmenes Trials",
-    "description": "VANISH: Los días libres de insuficiencia renal no difirieron entre vasopresina y norepinefrina ( p = 0.88 ): de los pacientes sin insuficiencia renal al…",
+    "description": "VANISH: Los días libres de insuficiencia renal no difirieron significativamente entre vasopresina y norepinefrina ( p = 0.88 ): de los pacientes sin…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -6433,11 +6434,11 @@
     ],
     "intent": {
       "question": "Comparar el efecto de la vasopresina temprana frente a la norepinefrina sobre la insuficiencia renal en pacientes con shock séptico.",
-      "answer": "Los días libres de insuficiencia renal no difirieron entre vasopresina y norepinefrina ( p = 0.88 ): de los pacientes sin insuficiencia renal al inicio, sobrevivieron 28 días sin desarrollarla el 57.0% frente al 59.2% (diferencia, −2.3%; IC 95%, −13.0% a 8.5%); el reemplazo renal, un desenlace secundario, se usó menos con…",
+      "answer": "Los días libres de insuficiencia renal no difirieron significativamente entre vasopresina y norepinefrina ( p = 0.88 ): de los pacientes sin insuficiencia renal al inicio, sobrevivieron 28 días sin desarrollarla el 57.0% con vasopresina frente al 59.2% con norepinefrina (diferencia, −2.3%; IC 95%, −13.0% a 8.5%); el reemplazo…",
       "population": "La población fueron adultos de 16 años o más con shock séptico, es decir, sepsis con al menos 2 de los 4 criterios de respuesta inflamatoria sistémica por una infección conocida o sospechada, que seguían necesitando vasopresores pese a una reanimación con líquidos adecuada, atendidos en 18 unidades de cuidados intensivos generales del Reino Unido. La etnia se tomó de la historia clínica: el 85% era de etnia blanca."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-03"
   },
   "204": {
     "slug": "elain-inicio-temprano-diferido-terapia-reemplazo-renal-lesion-renal-aguda",
@@ -7737,7 +7738,7 @@
       313
     ],
     "seo_title": "NHS-Galleri trial: efecto del cribado con una prueba de detección temprana multicáncer sobre el diagnóstico de cáncer en estadio avanzado | Resúmenes Trials",
-    "description": "NHS-Galleri: El cáncer en estadio III o IV en 12 tipos preespecificados no se redujo de forma significativa tras tres rondas: 706 frente a 688 casos, con una…",
+    "description": "NHS-Galleri: El cáncer en estadio III o IV en 12 tipos preespecificados no se redujo de forma significativa tras tres rondas: 706 casos en el grupo…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/nhs-galleri-efecto-cribado-prueba-deteccion-temprana-multicancer-diagnostico-cancer-estadio-16x9.jpg",
@@ -7746,10 +7747,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir una prueba multicáncer de detección temprana en sangre, en tres rondas anuales, a la atención habitual reduce la incidencia de cáncer en estadio III o IV en 12 tipos preespecificados.",
-      "answer": "El cáncer en estadio III o IV en 12 tipos preespecificados no se redujo de forma significativa tras tres rondas: 706 frente a 688 casos, con una razón de tasas de 1.03 (IC 95%, 0.92 a 1.14; p = 0.63) .",
+      "answer": "El cáncer en estadio III o IV en 12 tipos preespecificados no se redujo de forma significativa tras tres rondas: 706 casos en el grupo intervención frente a 688 en el control , con una razón de tasas de 1.03 (IC 95%, 0.92 a 1.14; p = 0.63) .",
       "population": "La población fueron personas de 50 a 77 años, sin síntomas que motivaran estudio, residentes en ocho de las 21 regiones de las Cancer Alliances de Inglaterra, elegidas por su mayor mortalidad por cáncer, su peor diagnóstico en estadio temprano y su mayor diversidad étnica. La raza o etnia la declaró cada participante: el 93.6% eran blancos, el 3.3% asiáticos y el 1.4% negros."
     },
-    "datePublished": "2026-10-27"
+    "datePublished": "2026-10-27",
+    "dateModified": "2026-12-03"
   },
   "231": {
     "slug": "iconic-objetivos-oxigenacion-conservadores-liberales-pacientes-unidad-cuidados-intensivos",
@@ -9271,8 +9273,8 @@
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
       385,
-      157,
-      58
+      58,
+      157
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -12490,7 +12492,7 @@
       353
     ],
     "seo_title": "LIXIPARK trial: ensayo de lixisenatida en la enfermedad de Parkinson temprana | Resúmenes Trials",
-    "description": "LIXIPARK: A los 12 meses, la puntuación motora de la MDS-UPDRS cambió -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86 a…",
+    "description": "LIXIPARK: A los 12 meses, el cambio medio de la puntuación motora fue de -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana-16x9.jpg",
@@ -12499,10 +12501,11 @@
     ],
     "intent": {
       "question": "Evaluar si la lixisenatida subcutánea diaria durante 12 meses, añadida al tratamiento dopaminérgico, frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana.",
-      "answer": "A los 12 meses, la puntuación motora de la MDS-UPDRS cambió -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86 a 5.30; P=0.007).",
+      "answer": "A los 12 meses, el cambio medio de la puntuación motora fue de -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86 a 5.30; P=0.007).",
       "population": "La población fueron personas de 40 a 75 años con enfermedad de Parkinson diagnosticada en los 3 años previos, sin fluctuaciones motoras ni discinesias, con al menos un mes de tratamiento dopaminérgico estable (levodopa, agonista dopaminérgico, inhibidor de la monoaminooxidasa B o una combinación). Raza o etnia: No reportado por normativa, porque la ley francesa prohíbe recoger ese dato sin una justificación específica."
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-03"
   },
   "397": {
     "slug": "certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario",
@@ -12608,7 +12611,7 @@
     "relacionados": [
       325,
       345,
-      383
+      316
     ],
     "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
     "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008). El…",
