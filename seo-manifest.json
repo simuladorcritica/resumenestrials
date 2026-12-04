@@ -432,7 +432,7 @@
       224
     ],
     "seo_title": "TOWAR trial: reanimación prehospitalaria con sangre total tipo O en el trauma y la hemorragia | Resúmenes Trials",
-    "description": "TOWAR: La mortalidad a 30 días fue 25.9% frente a 20.5% (OR ajustado 1.24; IC 95% 0.87-1.76; P=0.24), sin diferencia significativa. La sangre total…",
+    "description": "TOWAR: La mortalidad a 30 días fue del 25.9% con sangre total frente al 20.5% con hemocomponentes (odds ratio [OR] ajustado 1.24; intervalo de confianza [IC]…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/towar-sangre-total-tipo-prehospitalaria-hemocomponentes-trauma-hemorragia-16x9.jpg",
@@ -441,11 +441,11 @@
     ],
     "intent": {
       "question": "Determinar si la transfusión prehospitalaria de hasta 2 unidades de sangre total tipo O de título bajo reduce la mortalidad a 30 días frente a los hemocomponentes en pacientes con lesión traumática y riesgo de shock hemorrágico.",
-      "answer": "La mortalidad a 30 días fue 25.9% frente a 20.5% (OR ajustado 1.24; IC 95% 0.87-1.76; P=0.24), sin diferencia significativa.",
+      "answer": "La mortalidad a 30 días fue del 25.9% con sangre total frente al 20.5% con hemocomponentes (odds ratio [OR] ajustado 1.24; intervalo de confianza [IC] del 95%, 0.87 a 1.76; P=0.24), sin diferencia significativa.",
       "population": "La población fueron pacientes de 18 a 90 años con una lesión traumática que motivó una transfusión prehospitalaria por riesgo de shock hemorrágico, atendidos por bases médicas aéreas en Estados Unidos y Canadá. Para entrar debían haber tenido al menos un episodio de hipotensión, definida como una presión arterial sistólica de 90 mm Hg o menos, junto con taquicardia, definida como una frecuencia cardiaca de 108 latidos por…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-04"
   },
   "15": {
     "slug": "smart-decision-suspension-continuacion-betabloqueador-tras-infarto-miocardio",
@@ -616,11 +616,11 @@
     ],
     "intent": {
       "question": "Determinar si la trombectomía endovascular sumada al tratamiento médico es superior al tratamiento médico solo para mejorar la independencia funcional a los 90 días en adultos con ictus isquémico por oclusión de vaso mediano y déficit moderado a grave, dentro de 24 horas.",
-      "answer": "La independencia funcional a 90 días fue del 58.6% con trombectomía frente al 46.6% con tratamiento médico solo (RR ajustado 1.24; IC 95% 1.07-1.44; P=0.004); según el artículo, hacía falta tratar a 8.2 pacientes para lograr una independencia funcional adicional.",
+      "answer": "La independencia funcional a 90 días fue del 58.6% con trombectomía frente al 46.6% con tratamiento médico solo (RR ajustado 1.24; IC 95% 1.07-1.44; P=0.004); el número necesario a tratar, calculado con los eventos de cada grupo, fue de 9 (el artículo da 8.2) para lograr una independencia funcional adicional.",
       "population": "La población fueron adultos de 18 años o más, con independencia funcional previa al ictus, que presentaban un déficit neurológico moderado a grave dentro de las 24 horas desde la última vez que se les vio sanos. El déficit se definió por la escala de ictus de los Institutos Nacionales de Salud, la NIHSS, con un puntaje de 6 o más; esta escala va de 0 a 42 y un valor más alto indica mayor daño neurológico. Debían tener una…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-04"
   },
   "20": {
     "slug": "tigris-hemoadsorcion-polimixina-b-shock-septico-endotoxico",
@@ -1781,8 +1781,8 @@
     "url": "https://resumenestrials.com/trials/box-objetivos-presion-arterial-media-tras-paro-cardiaco-pacientes-comatosos/",
     "title": "BOX: objetivos de presión arterial en supervivientes comatosos de un paro cardiaco",
     "relacionados": [
-      251,
       67,
+      251,
       128
     ],
     "seo_title": "BOX trial: objetivos de presión arterial en supervivientes comatosos de un paro cardiaco | Resúmenes Trials",
@@ -2126,11 +2126,11 @@
     "title": "DIGIT-HF: digitoxina en pacientes con insuficiencia cardiaca y fracción de eyección reducida",
     "relacionados": [
       59,
-      73,
-      92
+      92,
+      73
     ],
     "seo_title": "DIGIT-HF trial: digitoxina en pacientes con insuficiencia cardiaca y fracción de eyección reducida | Resúmenes Trials",
-    "description": "DIGIT-HF: El digitoxin redujo el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca frente a placebo ( 39.5% frente a…",
+    "description": "DIGIT-HF: La digitoxina redujo el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca frente a placebo ( 39.5% con…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2144,12 +2144,12 @@
       "https://resumenestrials.com/images/trials/digit-hf-digitoxin-reduce-riesgo-combinado-muerte-u-hospitalizacion-insuficiencia-cardiaca-1x1.jpg"
     ],
     "intent": {
-      "question": "Evaluar si el digitoxin, añadido al tratamiento médico dirigido por guías, reduce el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca en pacientes con insuficiencia cardiaca crónica y fracción de eyección reducida, en comparación con placebo.",
-      "answer": "El digitoxin redujo el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca frente a placebo ( 39.5% frente a 44.1% ; HR 0.82; IC 95%, 0.69-0.98; P=0.03), sin diferencia significativa en la mortalidad aislada ( 27.2% frente a 29.5% ; HR 0.86; IC 95%, 0.69-1.07).",
+      "question": "Evaluar si la digitoxina, añadida al tratamiento médico dirigido por guías, reduce el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca en pacientes con insuficiencia cardiaca crónica y fracción de eyección reducida, en comparación con placebo.",
+      "answer": "La digitoxina redujo el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca frente a placebo ( 39.5% con digitoxina frente a 44.1% con placebo ; hazard ratio [HR] 0.82; IC 95%, 0.69-0.98; P=0.03), sin diferencia significativa en la mortalidad aislada ( 27.2% con digitoxina frente a 29.5%…",
       "population": "Se incluyeron adultos con insuficiencia cardiaca crónica sintomática y fracción de eyección del ventrículo izquierdo del 40% o menos con clase funcional III o IV de la New York Heart Association, o del 30% o menos con clase funcional II, que ya recibían tratamiento basado en evidencia para insuficiencia cardiaca durante al menos 6 meses, reclutados en 65 centros de Alemania, Austria y Serbia. El artículo no reporta la raza o…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-04"
   },
   "67": {
     "slug": "box-fiebre-prolongar-prevencion-fiebre-tras-paro-cardiaco-no-cambia-pronostico",
@@ -2159,10 +2159,10 @@
     "relacionados": [
       56,
       90,
-      83
+      251
     ],
     "seo_title": "BOX trial: duración de la prevención de la fiebre con dispositivo tras un paro cardiaco | Resúmenes Trials",
-    "description": "BOX: Prolongar la prevención de fiebre hasta 72 horas no redujo la muerte ni la discapacidad cerebral grave a los 90 días frente a 36 horas ( 33.6% frente a…",
+    "description": "BOX: Prolongar la prevención de la fiebre con dispositivo hasta 72 horas, frente a 36 horas, no produjo una diferencia significativa en la muerte o la…",
     "clusters": [
       {
         "name": "SDRA y ECMO",
@@ -2187,11 +2187,11 @@
     ],
     "intent": {
       "question": "Determinar si prolongar el control activo de la fiebre mediante dispositivo hasta 72 horas, en comparación con 36 horas, reduce la muerte o la discapacidad cerebral grave a los 90 días en pacientes comatosos reanimados tras un paro cardiaco extrahospitalario de causa presuntamente cardiaca.",
-      "answer": "Prolongar la prevención de fiebre hasta 72 horas no redujo la muerte ni la discapacidad cerebral grave a los 90 días frente a 36 horas ( 33.6% frente a 32.3% ; HR 0.99; IC 95%, 0.77-1.26; P=0.70), aunque sí redujo la proporción de pacientes con temperatura mayor de 37.7 grados ( 38.1% frente a 50.1% ; RR 1.28; IC 95%…",
-      "population": "Los participantes fueron adultos que permanecían en coma al ingreso hospitalario tras la reanimación de un paro cardiaco extrahospitalario de causa presuntamente cardiaca, reclutados en dos centros daneses; el artículo no reporta datos de raza o etnia, en línea con la normativa danesa de protección de datos que restringe su recolección (No reportado por normativa)."
+      "answer": "Prolongar la prevención de la fiebre con dispositivo hasta 72 horas, frente a 36 horas, no produjo una diferencia significativa en la muerte o la discapacidad cerebral grave a los 90 días ( 33.6% frente a 32.3% ; hazard ratio 0.99; intervalo de confianza del 95%, 0.77-1.26; P=0.70), y la fiebre por encima de 37.7 grados fue…",
+      "population": "Los participantes fueron adultos que permanecían en coma al ingreso hospitalario tras la reanimación de un paro cardiaco extrahospitalario de causa presuntamente cardiaca, reclutados en dos centros daneses; el artículo no reporta datos de raza o etnia; según el suplemento, la etnia no formaba parte de la base de datos del ensayo ni del registro danés de paro cardiaco (No reportado)."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-04"
   },
   "68": {
     "slug": "rose-bloqueo-neuromuscular-temprano-sdra-no-reduce-mortalidad",
@@ -2241,11 +2241,12 @@
     "url": "https://resumenestrials.com/trials/clovers-restringir-fluidos-priorizar-vasopresores-no-cambia-mortalidad-hipotension-septica/",
     "title": "CLOVERS: manejo restrictivo o liberal temprano de líquidos en la hipotensión inducida por sepsis",
     "relacionados": [
+      149,
       230,
-      149
+      168
     ],
     "seo_title": "CLOVERS trial: manejo restrictivo o liberal temprano de líquidos en la hipotensión inducida por sepsis | Resúmenes Trials",
-    "description": "CLOVERS: La estrategia restrictiva de fluidos con vasopresores tempranos no redujo la mortalidad a 90 días frente a la estrategia liberal ( 14.0% frente a…",
+    "description": "CLOVERS: La estrategia restrictiva de fluidos con vasopresores tempranos no mostró una diferencia significativa en la muerte antes del alta a domicilio hasta…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -2265,11 +2266,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia restrictiva de fluidos con vasopresores tempranos reduce la mortalidad por cualquier causa antes del alta a domicilio a los 90 días, en comparación con una estrategia liberal de fluidos, en pacientes con hipotensión inducida por sepsis.",
-      "answer": "La estrategia restrictiva de fluidos con vasopresores tempranos no redujo la mortalidad a 90 días frente a la estrategia liberal ( 14.0% frente a 14.9% ; diferencia -0.9 puntos porcentuales; IC 95%, -4.4 a 2.6; P=0.61), pese a lograr una separación clara en el volumen de líquidos y el uso de vasopresores entre ambos grupos.",
-      "population": "La población fueron adultos de 18 años o más, con infección sospechada o confirmada e hipotensión inducida por sepsis, definida como presión arterial sistólica menor de 100 mmHg o presión arterial media menor de 65 mmHg tras recibir al menos 1 litro de cristaloide intravenoso, siempre que la hipotensión persistiera pese a haber recibido entre 1 y 3 litros de fluido y hubiera transcurrido menos de 4 horas desde que se cumplió…"
+      "answer": "La estrategia restrictiva de fluidos con vasopresores tempranos no mostró una diferencia significativa en la muerte antes del alta a domicilio hasta el día 90 frente a la estrategia liberal (restrictiva frente a liberal, 14.0% frente a 14.9% ; diferencia -0.9 puntos porcentuales; IC 95%, -4.4 a 2.6; P=0.61), pese a lograr una…",
+      "population": "La población fueron adultos de 18 años o más, con infección sospechada o confirmada e hipotensión inducida por sepsis, definida como presión arterial sistólica menor de 100 mmHg, presión arterial media menor de 65 mmHg o infusión de vasopresor en curso tras recibir al menos 1 litro de fluido intravenoso, siempre que la hipotensión persistiera pese a haber recibido entre 1 y 3 litros de fluido y hubiera transcurrido menos de 4…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-04"
   },
   "70": {
     "slug": "epanic-retrasar-nutricion-parenteral-octavo-dia-reduce-infecciones-acorta-estancia",
@@ -2937,8 +2938,8 @@
     "title": "TAME: hipercapnia leve o normocapnia tras un paro cardiaco extrahospitalario",
     "relacionados": [
       83,
-      67,
-      131
+      131,
+      67
     ],
     "seo_title": "TAME trial: hipercapnia leve o normocapnia tras un paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "TAME: Sin diferencia en el resultado neurológico favorable a 6 meses entre la hipercapnia leve y la normocapnia ( 43.5% vs 44.6% ; razón de riesgo 0.98; IC…",
@@ -3371,8 +3372,8 @@
     "title": "IMPROVE-IT: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos",
     "relacionados": [
       30,
-      18,
-      276
+      276,
+      18
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
@@ -3614,8 +3615,7 @@
     "title": "PADN-HF-PH: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca",
     "relacionados": [
       66,
-      347,
-      370
+      347
     ],
     "seo_title": "PADN-HF-PH trial: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca | Resúmenes Trials",
     "description": "PADN-HF-PH: El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (25.7% a 2 años) frente a 42 de 130…",
@@ -4925,7 +4925,7 @@
       "population": "La población del estudio fueron hombres y mujeres de al menos 40 años, con diabetes tipo 2 y enfermedad cardiovascular aterosclerótica ya establecida (coronaria, cerebrovascular o arterial periférica, confirmada con criterios objetivos como estenosis significativa, antecedente de infarto o ictus, o revascularización previa), reclutados en 30 países de América, Europa y la región Asia-Pacífico; el 81.5% de los pacientes con…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-04"
   },
   "152": {
     "slug": "tencraos-tenecteplasa-oclusion-aguda-arteria-central-retina",
@@ -4934,11 +4934,11 @@
     "title": "TenCRAOS: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina",
     "relacionados": [
       293,
-      383,
-      399
+      399,
+      383
     ],
     "seo_title": "TenCRAOS trial: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina | Resúmenes Trials",
-    "description": "TenCRAOS: A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y aspirina, respectivamente (diferencia de…",
+    "description": "TenCRAOS: A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y ácido acetilsalicílico, respectivamente…",
     "clusters": [
       {
         "name": "Neurología",
@@ -4952,12 +4952,12 @@
       "https://resumenestrials.com/images/trials/tencraos-tenecteplasa-oclusion-aguda-arteria-central-retina-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si la tenecteplasa intravenosa administrada dentro de las 4.5 horas tras el inicio de los síntomas logra mayor recuperación visual que la aspirina oral en pacientes con oclusión aguda no arterítica de la arteria central de la retina.",
-      "answer": "A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y aspirina, respectivamente (diferencia de riesgo, -3.7 puntos porcentuales; IC 95% -22.0 a 14.7; P=0.69).",
+      "question": "Determinar si la tenecteplasa intravenosa administrada dentro de las 4.5 horas tras el inicio de los síntomas logra mayor recuperación visual que el ácido acetilsalicílico oral en pacientes con oclusión aguda no arterítica de la arteria central de la retina.",
+      "answer": "A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y ácido acetilsalicílico, respectivamente (diferencia de riesgo, -3.7 puntos porcentuales; IC 95% -22.0 a 14.7; P=0.69).",
       "population": "La población fue de adultos de al menos 18 años, con oclusión aguda no arterítica de la arteria central de la retina diagnosticada por un oftalmólogo, con una agudeza visual corregida de 1.0 logMAR (logaritmo del mínimo ángulo de resolución; valores más altos indican peor visión) o peor en el ojo afectado (equivalente a una visión decimal de 0.1 o menor, o una fracción de 20/200 o peor) y con posibilidad de recibir tratamiento…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-04"
   },
   "153": {
     "slug": "coralreef-lipids-enlicitide-oral-placebo-reducir-colesterol-ldl",
@@ -5072,7 +5072,7 @@
       "population": "Población: adultos de al menos 18 años con hipertrigliceridemia grave, definida como un triglicérido en ayunas de 500 mg/dl (5.65 mmol/l) o más, confirmado en dos visitas mientras recibían tratamiento hipolipemiante estable según el estándar local de atención. Fueron mayoritariamente de raza blanca (88.4%), con un 5.4% de raza asiática y un 2.1% de raza negra, y un 12.3% se identificó como hispano o latino, datos…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-04"
   },
   "157": {
     "slug": "fine-one-finerenona-diabetes-tipo-1-enfermedad-renal-cronica",
@@ -6131,8 +6131,8 @@
     "title": "ALVEOLI: presiones positivas al final de la espiración más altas frente a más bajas en pacientes con síndrome de dificultad respiratoria aguda",
     "relacionados": [
       192,
-      205,
-      206
+      206,
+      205
     ],
     "seo_title": "ALVEOLI trial: presiones positivas al final de la espiración más altas frente a más bajas en pacientes con síndrome de dificultad respiratoria aguda | Resúmenes Trials",
     "description": "ALVEOLI: Sin diferencia significativa en la muerte antes del alta ( 24.9% con PEEP baja frente a 27.5% con PEEP alta ; IC 95% de la diferencia, −10.0 a 4.7; p…",
@@ -6503,11 +6503,11 @@
     ],
     "intent": {
       "question": "Comparar una estrategia de ventilación de pulmón abierto, con volumen corriente bajo, maniobras de reclutamiento y PEEP alta, frente a una estrategia establecida de volumen corriente bajo, para reducir la mortalidad hospitalaria en la lesión pulmonar aguda y el síndrome de dificultad respiratoria aguda.",
-      "answer": "La mortalidad hospitalaria fue del 36.4% con la ventilación de pulmón abierto frente al 40.4% con el volumen corriente bajo (riesgo relativo 0.90; IC 95%, 0.77 a 1.05; p = 0.19) , sin diferencia significativa; la hipoxemia refractaria fue menos frecuente, 4.6% frente a 10.2% .",
-      "population": "La población fueron pacientes con ventilación mecánica invasiva, con una edad media de alrededor de 55 años, y lesión pulmonar aguda, definida por síntomas respiratorios nuevos en los 28 días previos, opacidades bilaterales en la radiografía de tórax y una PaO2/FIO2 de 250 o menos. El umbral incluía tanto la lesión pulmonar aguda como su forma más grave, el síndrome de dificultad respiratoria aguda (SDRA). Procedían de 30…"
+      "answer": "La mortalidad hospitalaria fue del 36.4% con la ventilación de pulmón abierto frente al 40.4% con el volumen corriente bajo (riesgo relativo 0.90; IC 95%, 0.77 a 1.05; p = 0.19) , sin diferencia significativa; la hipoxemia refractaria, un desenlace secundario, fue menos frecuente, 4.6% con pulmón abierto frente a 10.2% con el…",
+      "population": "La población fueron pacientes con ventilación mecánica invasiva, con una edad media de alrededor de 55 años, y lesión pulmonar aguda, definida por síntomas respiratorios nuevos en los 28 días previos, opacidades bilaterales en la radiografía de tórax y un cociente entre la presión arterial de oxígeno y la fracción inspirada de oxígeno (PaO2/FIO2) de 250 o menos. El umbral incluía tanto la lesión pulmonar aguda como su forma…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-04"
   },
   "206": {
     "slug": "express-peep-alta-titulada-presion-meseta-peep-moderada-lesion-pulmonar",
@@ -8057,8 +8057,8 @@
     "title": "BOX: objetivos de oxígeno en supervivientes comatosos de un paro cardiaco",
     "relacionados": [
       56,
-      4,
-      83
+      67,
+      4
     ],
     "seo_title": "BOX trial: objetivos de oxígeno en supervivientes comatosos de un paro cardiaco | Resúmenes Trials",
     "description": "BOX: Sin diferencia significativa en muerte o alta con discapacidad grave o coma a 90 días: 32.0% con la meta restrictiva frente a 33.9% con la liberal…",
@@ -8270,7 +8270,7 @@
       328
     ],
     "seo_title": "ISCHEMIA trial: estrategia inicial invasiva o conservadora en la enfermedad coronaria estable | Resúmenes Trials",
-    "description": "ISCHEMIA: No hubo diferencia significativa en el desenlace primario entre la estrategia invasiva y la conservadora: razón de riesgos 0.93 (IC 95%, 0.80 a…",
+    "description": "ISCHEMIA: No hubo diferencia significativa en el desenlace primario entre la estrategia invasiva y la conservadora: hazard ratio 0.93 (IC 95%, 0.80 a 1.08…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -8285,10 +8285,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia invasiva inicial, con coronariografía y revascularización cuando fuera factible añadidas al tratamiento médico, reduce el compuesto de muerte cardiovascular, infarto de miocardio u hospitalización por angina inestable, insuficiencia cardiaca o paro cardiaco reanimado frente a una estrategia conservadora inicial en pacientes con enfermedad coronaria estable e isquemia moderada o grave.",
-      "answer": "No hubo diferencia significativa en el desenlace primario entre la estrategia invasiva y la conservadora: razón de riesgos 0.93 (IC 95%, 0.80 a 1.08; p=0.34) ; a 5 años la tasa acumulada fue de 16.4% frente a 18.2% (diferencia de −1.8 puntos; IC 95%, −4.7 a 1.0) .",
+      "answer": "No hubo diferencia significativa en el desenlace primario entre la estrategia invasiva y la conservadora: hazard ratio 0.93 (IC 95%, 0.80 a 1.08; p=0.34) ; con la estrategia invasiva frente a la conservadora, la tasa acumulada fue mayor a los 6 meses (5.3% frente a 3.4%; diferencia de 1.9 puntos; IC 95%, 0.8 a 3.0) y a 5 años…",
       "population": "La población fueron adultos de 21 años o más con enfermedad coronaria estable e isquemia moderada o grave en una prueba de esfuerzo indicada por motivos clínicos, reclutados en 37 países. La raza o grupo étnico fue autorreportada: 66.3% blancos, 29.0% asiáticos y 4.0% negros, y el 15.8% se identificó como hispano o latino. La isquemia debía alcanzar umbrales concretos según la técnica: al menos 10% de miocardio isquémico en la…"
     },
-    "datePublished": "2026-11-02"
+    "datePublished": "2026-11-02",
+    "dateModified": "2026-12-04"
   },
   "259": {
     "slug": "nonseda-ausencia-sedacion-sedacion-ligera-pacientes-criticos-ventilacion-mecanica",
@@ -9589,7 +9590,7 @@
     "relacionados": [
       302,
       394,
-      18
+      353
     ],
     "seo_title": "Lp(a)HORIZON trial: pelacarsén y desenlaces cardiovasculares en pacientes con lipoproteína(a) elevada | Resúmenes Trials",
     "description": "Lp(a)HORIZON: Con una mediana de 4.7 años y una reducción de la lipoproteína(a) del 78.4% al año, el evento cardiovascular adverso mayor ocurrió en el 12.3%…",
@@ -9713,7 +9714,8 @@
       "answer": "Con una mediana de 3.9 años, el desenlace cardiovascular primario ocurrió en el 10.9% con el objetivo sistólico menor de 120 mm Hg y en el 13.5% con el objetivo menor de 140 mm Hg ( hazard ratio 0.79; IC 95% 0.67 a 0.94; P = 0.007 ).",
       "population": "La población fueron adultos de Brasil con ictus isquémico o accidente isquémico transitorio (AIT) previos, estables en las 48 horas anteriores y con presión arterial sistólica (PAS) de 130 a 180 mm Hg. La raza se autodeclaró, en cada grupo: blancos, 56.7% y 56.9%; pardos, 29.5% y 30.0%, y negros, 12.3% y 12.0%."
     },
-    "datePublished": "2026-11-11"
+    "datePublished": "2026-11-11",
+    "dateModified": "2026-12-04"
   },
   "305": {
     "slug": "shasta-3-y-shasta-4-plozasiran-hipertrigliceridemia-grave-riesgo-pancreatitis",
@@ -11970,7 +11972,8 @@
       "answer": "La media ajustada de diuresis a las 3 horas fue de 1099 ml con suero hipertónico y furosemida frente a 1103 ml con furosemida sola (diferencia −4.6 ml; p=0.963 ; IC 95%: No reportado), sin diferencia significativa en los 167 pacientes del análisis por intención de tratar modificada (168 aleatorizados).",
       "population": "La población fueron adultos con insuficiencia cardiaca crónica atendidos en consultas de insuficiencia cardiaca de 13 hospitales de España por un empeoramiento que, a juicio del médico, requería diurético intravenoso sin cumplir criterios formales de ingreso. Debían tener al menos dos signos de sobrecarga de volumen (edema periférico, ingurgitación yugular, ascitis o derrame pleural), una fracción aminoterminal del propéptido…"
     },
-    "datePublished": "2026-11-27"
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-12-04"
   },
   "381": {
     "slug": "surmount-osa-tirzepatida-tratamiento-apnea-obstructiva-sueno-obesidad",
@@ -12032,7 +12035,8 @@
       "answer": "El Rankin modificado de 0 o 1 a los 90 días se alcanzó en el 79.5% con reteplasa frente al 70.4% con alteplasa (RR 1.13; IC 95% 1.05 a 1.21; P<0.001 para no inferioridad y P=0.002 para superioridad) ; la hemorragia intracraneal sintomática fue del 2.4% con reteplasa frente al 2.0% con alteplasa, sin diferencia significativa (RR…",
       "population": "La población fueron adultos de 18 a 80 años con un ictus isquémico agudo discapacitante, con 4 a 25 puntos en la escala de ictus de los Institutos Nacionales de Salud (NIHSS), que va de 0 a 42 y aumenta con la gravedad, tratables con trombólisis intravenosa en las 4.5 horas siguientes a la última vez que se les vio bien y con una puntuación previa de 1 o menos en la escala de Rankin modificada, que va de 0 (sin síntomas) a 6…"
     },
-    "datePublished": "2026-11-30"
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-04"
   },
   "383": {
     "slug": "trace-iii-tenecteplasa-ictus-isquemico-4-5-24-horas-trombectomia",
@@ -12258,7 +12262,8 @@
       "answer": "Entre 18,219 pacientes del análisis por intención de tratar (de 18,226 aleatorizados), el compuesto de infarto, ictus o muerte cardiovascular a 90 días ocurrió en el 4.8% con CSL112 frente al 5.2% con placebo (hazard ratio [HR] 0.93; IC 95% 0.81 a 1.05; P=0.24), sin diferencia significativa.",
       "population": "La población fueron adultos con un infarto agudo de miocardio tipo 1 (espontáneo), enfermedad coronaria multivaso y factores de riesgo cardiovascular adicionales, atendidos en 886 centros de 49 países. El 85.3% del grupo de CSL112 y el 84.5% del de placebo se declararon blancos."
     },
-    "datePublished": "2026-11-30"
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-04"
   },
   "390": {
     "slug": "enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral",
@@ -12412,7 +12417,8 @@
       "answer": "La mortalidad hospitalaria fue del 18.0% con la estrategia liberal frente al 18.3% con la habitual (149/830 frente a 149/816; riesgo relativo 0.98; IC 95%, 0.80 a 1.20; p=0.82), sin diferencia significativa, aunque el grupo liberal recibió una mediana de 1500 mL frente a 500 mL hasta la transferencia en urgencias.",
       "population": "La población fueron adultos atendidos por paramédicos en Ontario, Canadá, con sospecha de sepsis, definida por tres elementos a la vez: infección sospechada por el paramédico, fiebre de 38.0 °C o más medida o registrada en las 24 horas previas, y presión arterial sistólica menor de 100 mm Hg; para entrar en esta aleatorización, además, el paramédico tenía que haber canalizado una vía intravenosa. Raza u origen étnico: No…"
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-04"
   },
   "394": {
     "slug": "bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular",
@@ -12505,7 +12511,7 @@
       "population": "La población fueron personas de 40 a 75 años con enfermedad de Parkinson diagnosticada en los 3 años previos, sin fluctuaciones motoras ni discinesias, con al menos un mes de tratamiento dopaminérgico estable (levodopa, agonista dopaminérgico, inhibidor de la monoaminooxidasa B o una combinación). Raza o etnia: No reportado por normativa, porque la ley francesa prohíbe recoger ese dato sin una justificación específica."
     },
     "datePublished": "2026-12-01",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-04"
   },
   "397": {
     "slug": "certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario",

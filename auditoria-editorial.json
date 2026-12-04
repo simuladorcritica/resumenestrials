@@ -1,21 +1,13 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "estandar": "noviembre de 2026",
   "archivo": {
     "total": 403,
-    "auditados": 282,
-    "sin_auditar": 121
+    "auditados": 298,
+    "sin_auditar": 105
   },
   "en_revision": [
-    57,
-    58,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
     66,
     67,
     69,
@@ -126,22 +118,9 @@
     372,
     373,
     375,
-    378,
-    379,
     380,
-    381,
     382,
-    383,
-    384,
-    385,
-    386,
-    388,
-    389,
-    390,
-    391,
-    392,
-    393,
-    394
+    396
   ],
   "sin_auditar": [
     70,
@@ -248,43 +227,22 @@
     369,
     372,
     373,
-    375,
-    378,
-    379,
-    380,
-    381,
-    382,
-    383,
-    384,
-    385,
-    386,
-    388,
-    389,
-    390,
-    391,
-    392,
-    393,
-    394
+    375
   ],
   "con_errores_abiertos": [
-    57,
-    58,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
     66,
     67,
     69,
     258,
-    304
+    304,
+    380,
+    382,
+    396
   ],
   "errores_abiertos": {
-    "CRÍTICO": 27,
-    "MAYOR": 61,
-    "MENOR": 813
+    "CRÍTICO": 13,
+    "MAYOR": 23,
+    "MENOR": 728
   },
   "correcciones": [
     {
@@ -304,6 +262,23 @@
         "MENOR": 11
       },
       "texto": "Corregimos 12 errores (1 mayor y 11 menores) que encontró nuestro equipo crítico: datos bibliográficos, estadística, interpretación de resultados, omisiones y redacción clínica. Cambió: financiación y conflictos de interés, objetivo, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 396,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 8
+      },
+      "texto": "Corregimos 8 errores (8 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés, estadística, poblacion y redaccion. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
     },
     {
       "id": 387,
@@ -446,6 +421,22 @@
       "texto": "Corregimos 15 errores (15 menores) que encontró nuestro equipo crítico: financiacion y redaccion. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
     },
     {
+      "id": 203,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 9
+      },
+      "texto": "Corregimos 9 errores (9 menores) que encontró nuestro equipo crítico: cifras, interpretación de resultados y omisiones. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
       "id": 192,
       "fecha": "2026-12-03",
       "pr": 450,
@@ -476,6 +467,57 @@
         "MENOR": 9
       },
       "texto": "Corregimos 9 errores (9 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y interpretación de resultados. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 178,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 9
+      },
+      "texto": "Corregimos 9 errores (9 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés, interpretación de resultados y omisiones. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 177,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 8
+      },
+      "texto": "Corregimos 8 errores (8 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y interpretación de resultados. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 176,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 8
+      },
+      "texto": "Corregimos 8 errores (8 menores) que encontró nuestro equipo crítico: conflictos de interés y interpretación de resultados. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
     },
     {
       "id": 170,
@@ -543,6 +585,22 @@
       "texto": "Corregimos 10 errores (10 menores) que encontró nuestro equipo crítico: datos bibliográficos y redaccion. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
     },
     {
+      "id": 124,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 8
+      },
+      "texto": "Corregimos 8 errores (8 menores) que encontró nuestro equipo crítico: redaccion. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
       "id": 68,
       "fecha": "2026-12-03",
       "pr": 450,
@@ -559,6 +617,147 @@
         "MENOR": 17
       },
       "texto": "Corregimos 26 errores (4 críticos, 5 mayores y 17 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés, datos bibliográficos, estadística, interpretación de resultados, omisiones y redacción clínica. Cambió: fecha, financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 65,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "autor",
+        "fecha",
+        "financiacion",
+        "objetivo",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 1,
+        "MAYOR": 9,
+        "MENOR": 12
+      },
+      "texto": "Corregimos 22 errores (1 crítico, 9 mayores y 12 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: autores, fecha, financiación y conflictos de interés, objetivo, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 64,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 2,
+        "MAYOR": 6,
+        "MENOR": 13
+      },
+      "texto": "Corregimos 21 errores (2 críticos, 6 mayores y 13 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 63,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 2,
+        "MAYOR": 1,
+        "MENOR": 15
+      },
+      "texto": "Corregimos 18 errores (2 críticos, 1 mayor y 15 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 62,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 4,
+        "MENOR": 13
+      },
+      "texto": "Corregimos 17 errores (4 mayores y 13 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 61,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "autor",
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 4,
+        "MAYOR": 10,
+        "MENOR": 7
+      },
+      "texto": "Corregimos 21 errores (4 críticos, 10 mayores y 7 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: autores, financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 60,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 2,
+        "MAYOR": 6,
+        "MENOR": 13
+      },
+      "texto": "Corregimos 21 errores (2 críticos, 6 mayores y 13 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 58,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "fecha",
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 2,
+        "MAYOR": 4,
+        "MENOR": 15
+      },
+      "texto": "Corregimos 21 errores (2 críticos, 4 mayores y 15 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: fecha, financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 57,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "autor",
+        "financiacion",
+        "original",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 1,
+        "MAYOR": 2,
+        "MENOR": 15
+      },
+      "texto": "Corregimos 18 errores (1 crítico, 2 mayores y 15 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: autores, financiación y conflictos de interés, enlace al artículo original, hallazgo principal, resumen completo y resumen breve."
     },
     {
       "id": 56,
@@ -805,6 +1004,40 @@
         "MENOR": 13
       },
       "texto": "Corregimos 13 errores (13 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés y estadística. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 20,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 8
+      },
+      "texto": "Corregimos 8 errores (8 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés, datos bibliográficos y redaccion. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 10,
+      "fecha": "2026-12-03",
+      "pr": 456,
+      "campos": [
+        "titulo",
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 7
+      },
+      "texto": "Corregimos 7 errores (7 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés, estadística y redacción clínica. Cambió: título, financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
     },
     {
       "id": 9,
