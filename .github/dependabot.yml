@@ -10,6 +10,12 @@ updates:
       # (scripts/validate-playwright-container.mjs). Un PR que solo sube el paquete npm falla siempre
       # (PR #264): la versión se sube a mano, en los tres sitios juntos.
       - dependency-name: playwright
+      # axe-core y jspdf también están anotados en deno.lock (lista de dependencias de package.json), y CI corre
+      # `deno check --frozen`: un PR que solo sube package.json y pnpm-lock.yaml falla siempre (PR #351).
+      # Se suben a mano, en package.json, pnpm-lock.yaml y deno.lock a la vez. Las alertas de seguridad de
+      # Dependabot no dependen de esta lista.
+      - dependency-name: axe-core
+      - dependency-name: jspdf
   - package-ecosystem: github-actions
     directory: /
     schedule:
