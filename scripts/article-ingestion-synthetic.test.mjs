@@ -22,7 +22,10 @@ test('una alta sintética N+1 genera página, canonical, sitemap, schema, hub y 
     const data = JSON.parse(before.toString('utf8'));
     const nextId = Math.max(...data.map((item) => Number(item.id))) + 1;
     // La alta sintética debe ser la más reciente para entrar en el feed (las 50 últimas por fecha editorial).
-    const fechas = data.map((item) => item.fecha_publicacion_resumen).filter((value) => /^\d{4}-\d{2}-\d{2}$/.test(value || '')).sort();
+    // La fecha editorial del feed es fecha_revision, actualizado o fecha_publicacion_resumen (en ese orden, como en
+    // generar_seo.py): se toma la más reciente de las tres. Con solo fecha_publicacion_resumen, un día con muchas
+    // correcciones (fecha_revision posterior) dejaba la alta sintética fuera de las 50 y la prueba fallaba sin motivo.
+    const fechas = data.flatMap((item) => [item.fecha_revision, item.actualizado, item.fecha_publicacion_resumen]).filter((value) => /^\d{4}-\d{2}-\d{2}$/.test(value || '')).sort();
     const ultima = fechas.at(-1) || '2026-09-03';
     const fechaAlta = new Date(Date.parse(`${ultima}T12:00:00Z`) + 864e5).toISOString().slice(0, 10);
     const synthetic = {
@@ -46,6 +49,10 @@ test('una alta sintética N+1 genera página, canonical, sitemap, schema, hub y 
       cuerpo: '<h2>Fixture</h2><p>Contenido técnico temporal.</p>',
       corto: '<p>Fixture técnico temporal.</p>',
       fecha_publicacion_resumen: fechaAlta,
+      // Una alta nueva no tiene revisión: sin esto heredaría la fecha_revision del último resumen (copiado arriba)
+      // y esa sería su fecha editorial en el feed, no fechaAlta.
+      fecha_revision: undefined,
+      actualizado: undefined,
     };
     const serialized = JSON.stringify([...data, synthetic], null, 2)
       .replace(`"id": ${nextId},`, `"id": ${nextId}.0,`);
