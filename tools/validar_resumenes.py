@@ -75,7 +75,7 @@ IF_REFERENCIA = {
     "NEJM": "84.5",
     "Intensive Care Med": "22.0",  # JIF 2025 (JCR 2026); antes 21.2 (JIF 2024)
     "Critical Care": "11.4",
-    "Lancet Respir Med": "32.8",
+    "Lancet Respir Med": "34.7",  # JIF 2025 (JCR 2026); antes 32.8 (JIF 2024)
 }
 
 EMOJI = re.compile(
