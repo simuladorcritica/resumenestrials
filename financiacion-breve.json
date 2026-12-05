@@ -44,10 +44,10 @@
    "conflictos": "No consta en el resumen."
   },
   "8": {
-   "de": "8b432a22a753",
+   "de": "ff2b1816148a",
    "pago": "Sin financiación: los autores declaran no haber recibido fondos de ninguna fuente.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No: los autores declaran no tener conflictos; el autor de correspondencia fue primer autor del equipo que desarrolló el puntaje evaluado."
+   "conflictos": "No: los autores declaran no tener conflictos; el autor de correspondencia fue primer autor del artículo que desarrolló y validó el puntaje evaluado."
   },
   "9": {
    "de": "cd42a807b573",
@@ -86,10 +86,10 @@
    "conflictos": "Sí: varios coautores declaran consultorías, subvenciones o acciones con empresas de transfusión y hemostasia; el primer autor, Guyette y el último autor no declararon conflictos."
   },
   "15": {
-   "de": "df601a2d4d72",
+   "de": "a54e97f8a2cc",
    "pago": "Patient-Centered Clinical Research Coordinating Center del Ministerio de Salud y Bienestar de Corea del Sur, mediante una beca pública.",
-   "papel": "El financiador es un organismo público, no un fabricante; ensayo iniciado por investigadores, que lo diseñaron, analizaron los datos y decidieron publicarlo.",
-   "conflictos": "Sí: el primer autor, el autor principal y otros coautores declaran becas de investigación de empresas de dispositivos y farmacéuticas (Abbott, Boston Scientific, Medtronic, entre otras)."
+   "papel": "El financiador es un organismo público, no un fabricante; según el artículo, los autores diseñaron el ensayo, analizaron los datos y decidieron enviarlo para publicación.",
+   "conflictos": "Sí: el primer autor, el autor principal y otros coautores declaran becas de empresas de dispositivos o farmacéuticas, como Abbott, Boston Scientific y Medtronic."
   },
   "16": {
    "de": "c5667eafed15",
@@ -230,10 +230,10 @@
    "conflictos": "Sí: cuatro autores declararon vínculos, entre ellos un coautor en un comité de Otsuka Pharmaceutical, fabricante del delamanid incluido en la pauta; la mayoría no refirió conflictos."
   },
   "39": {
-   "de": "e73bf2a8ab05",
-   "pago": "El Instituto Nacional de Alergias y Enfermedades Infecciosas de los NIH, un organismo público, con apoyo de otros institutos de los NIH; ViiV Healthcare y Johnson & Johnson donaron el producto estudiado.",
+   "de": "7cd20225bf52",
+   "pago": "El Instituto Nacional de Alergias y Enfermedades Infecciosas de los NIH, un organismo público, con apoyo de otros institutos; ViiV Healthcare y Johnson & Johnson donaron el producto estudiado.",
    "papel": "ViiV Healthcare y Johnson & Johnson contribuyeron al diseño del ensayo y revisaron una versión previa del manuscrito, pero no participaron en el análisis de los datos.",
-   "conflictos": "Sí: varios coautores son empleados de los fabricantes y otros declararon consultorías o financiación de ViiV; la primera autora no refirió conflictos."
+   "conflictos": "Sí: varios coautores son empleados de los fabricantes y otros declararon consultorías o financiación de ViiV, Gilead o Merck; la primera autora no refirió conflictos."
   },
   "40": {
    "de": "96eeed7e43c3",
@@ -296,9 +296,9 @@
    "conflictos": "No consta en el resumen."
   },
   "50": {
-   "de": "6e42c79a7b3b",
+   "de": "bf095dcbfae9",
    "pago": "Las propias instituciones participantes, entre ellas el Hospital Italiano de Buenos Aires; no se recibió financiamiento externo.",
-   "papel": "Sin patrocinio de ninguna empresa farmacéutica ni fabricante de hemoderivados.",
+   "papel": "Ninguna empresa figura entre los financiadores.",
    "conflictos": "No consta en el resumen."
   },
   "51": {
@@ -398,9 +398,9 @@
    "conflictos": "Sí: el último autor y el primer autor declararon honorarios por consultoría y conferencias de múltiples compañías farmacéuticas y de dispositivos, ninguna vinculada a la fabricación del digitoxin."
   },
   "67": {
-   "de": "cc20fa373c07",
-   "pago": "Fundación Novo Nordisk, con becas individuales de la Fundación Lundbeck y de la propia Fundación Novo Nordisk para el Dr. Hassager y el Dr. Beske.",
-   "papel": "El artículo no reporta financiamiento ni suministro gratuito de los dispositivos de control de temperatura (Belmont Medical Technologies y Zoll) por parte de sus fabricantes.",
+   "de": "b94536eb9792",
+   "pago": "Fundación Novo Nordisk, con becas individuales de la Fundación Lundbeck y de la propia Fundación Novo Nordisk.",
+   "papel": "El artículo no reporta financiamiento ni suministro gratuito de los dispositivos de control de temperatura por parte de sus fabricantes.",
    "conflictos": "No consta en el resumen."
   },
   "68": {
@@ -410,10 +410,10 @@
    "conflictos": "No consta en el resumen."
   },
   "69": {
-   "de": "d93ef997df31",
-   "pago": "Fondos exclusivamente públicos: doce subvenciones del National Heart, Lung, and Blood Institute (NHLBI) estadounidense a los centros de la red PETAL.",
-   "papel": "Ningún fabricante suministró el producto estudiado: los cristaloides y los vasopresores correspondieron al abastecimiento hospitalario habitual.",
-   "conflictos": "Sí: tres coautores declararon vínculos con Baxter Healthcare, fabricante de soluciones intravenosas; el primer autor, honorarios, opciones sobre acciones y subvenciones de empresas de diagnóstico en sepsis."
+   "de": "3fb9401ed73d",
+   "pago": "Fondos exclusivamente públicos: trece subvenciones del National Heart, Lung, and Blood Institute (NHLBI) a los centros de la red PETAL.",
+   "papel": "Ninguna empresa figura entre los financiadores.",
+   "conflictos": "Sí: tres coautores declararon vínculos con Baxter Healthcare, fabricante de soluciones intravenosas; el primer autor, consultoría y subvenciones de empresas de diagnóstico."
   },
   "70": {
    "de": "b847eee40060",
@@ -902,9 +902,9 @@
    "conflictos": "No consta en el resumen."
   },
   "151": {
-   "de": "ed9e2f070ad0",
+   "de": "8b69ee579fb3",
    "pago": "Eli Lilly and Company, que fabrica tirzepatida y dulaglutida.",
-   "papel": "Diseñó el ensayo con el comité académico, supervisó su conducción, monitorizó los centros, recolectó los datos, hizo el análisis inicial, revisó el manuscrito y prestó asistencia editorial.",
+   "papel": "Diseñó el ensayo con el comité académico, supervisó su conducción, recolectó los datos, hizo el análisis inicial, revisó el manuscrito y prestó asistencia editorial.",
    "conflictos": "No consta en el resumen."
   },
   "152": {
@@ -932,9 +932,9 @@
    "conflictos": "No consta en el resumen."
   },
   "156": {
-   "de": "ca2effbd33d1",
+   "de": "5c8dcbf7ae7a",
    "pago": "Ionis Pharmaceuticals, la empresa que desarrolla el olezarsén.",
-   "papel": "Los ensayos se diseñaron en colaboración entre el TIMI Study Group y el patrocinador; todos los análisis los realizó el TIMI Study Group sobre una base de datos mantenida de forma independiente.",
+   "papel": "Los ensayos se diseñaron en colaboración entre el TIMI Study Group y el patrocinador; todos los análisis los realizó el TIMI Study Group.",
    "conflictos": "No consta en el resumen."
   },
   "157": {
@@ -1070,9 +1070,9 @@
    "conflictos": "Sí: Kwadwo Kyeremanteng refirió una consultoría con Edwards Lifesciences; los otros 21 autores no declararon conflictos."
   },
   "179": {
-   "de": "1746dbe89191",
+   "de": "ee695998c534",
    "pago": "Fondos públicos chinos, del Ministerio de Educación y de la Fundación Nacional de Ciencias Naturales.",
-   "papel": "Sin financiación declarada de la industria; los financiadores no participaron en el diseño, el análisis ni la redacción.",
+   "papel": "Sin financiación declarada de la industria; los financiadores no participaron en el diseño, el análisis, la redacción ni la decisión de enviarlo a publicación.",
    "conflictos": "No: ningún autor declaró conflictos de interés."
   },
   "180": {
@@ -1226,9 +1226,9 @@
    "conflictos": "No consta en el resumen."
   },
   "205": {
-   "de": "ee2dcab5d408",
+   "de": "35fb0f475499",
    "pago": "Canadian Institutes of Health Research y Hamilton Health Sciences Foundation.",
-   "papel": "El artículo no reporta financiamiento de la industria.",
+   "papel": "Ninguna empresa figura entre los financiadores; los financiadores no participaron en el diseño, los datos ni el manuscrito.",
    "conflictos": "No consta en el resumen."
   },
   "206": {
@@ -1544,10 +1544,10 @@
    "conflictos": "Sí: catorce autores declaran conflictos, entre ellos becas u honorarios de compañías como Janssen, Pfizer, Regeneron y Grifols. Los demás autores no declaran conflictos."
   },
   "258": {
-   "de": "bf1390ddeb09",
-   "pago": "National Heart, Lung, and Blood Institute de Estados Unidos (patrocinador), con aportes de Arbor Pharmaceuticals y AstraZeneca y premios del National Center for Advancing Translational Sciences.",
-   "papel": "Abbott Vascular, Medtronic, St. Jude Medical y Volcano donaron stents, guías de presión y consolas; según el artículo, la industria no accedió a los datos ni participó en el diseño, el análisis ni el manuscrito.",
-   "conflictos": "Sí: varios coautores declararon becas u honorarios de fabricantes de stents y guías de presión como Abbott Vascular y Medtronic, y de fabricantes de fármacos del estudio; el primer autor solo declaró becas del NHLBI."
+   "de": "88658ac76867",
+   "pago": "National Heart, Lung, and Blood Institute de Estados Unidos (patrocinador), con aportes de Arbor Pharmaceuticals y AstraZeneca.",
+   "papel": "Varias empresas donaron stents, guías de presión, consolas, fármacos o podómetros; según el artículo, no participaron en el diseño, el análisis ni el manuscrito.",
+   "conflictos": "Sí: varios coautores declararon becas u honorarios de fabricantes de stents y guías de presión como Abbott Vascular y Medtronic, y de fabricantes de fármacos del estudio."
   },
   "259": {
    "de": "3a85d818b3b9",
@@ -2288,9 +2288,9 @@
    "conflictos": "Sí: cuatro autores son empleados de Lilly y otros siete declaran consultoría, subvenciones o contratos con la empresa."
   },
   "382": {
-   "de": "8d1c6cafe5ab",
-   "pago": "China Resources Angde Biotech Pharma, fabricante de la reteplasa, y becas de varias instituciones, entre ellas la Fundación Nacional de Ciencias Naturales de China y la Comisión de Ciencia y Tecnología de Beijing.",
-   "papel": "Suministró gratis la reteplasa y la alteplasa; según el artículo, no participó en el análisis ni en la interpretación.",
+   "de": "dee41c36f160",
+   "pago": "China Resources Angde Biotech Pharma, fabricante de la reteplasa, y becas de varias instituciones públicas de China.",
+   "papel": "Suministró gratis la reteplasa y la alteplasa; según el artículo, no participó en el análisis ni en la interpretación, aunque según el protocolo los datos son de su propiedad.",
    "conflictos": "No: ninguno de los 16 autores declaró conflictos de interés."
   },
   "383": {

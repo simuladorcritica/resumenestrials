@@ -256,11 +256,11 @@
     ],
     "intent": {
       "question": "Determinar si guiar la decisión de extubar con el Extubation Predictive Score (ExPreS) reduce la reintubación dentro de las 48 horas frente al protocolo habitual en adultos ventilados que superan una prueba de respiración espontánea.",
-      "answer": "El fracaso de la extubación a 48 horas fue del 13.0% con el protocolo habitual frente al 8.0% con el ExPreS , sin diferencia significativa en el análisis principal (diferencia de 5.0 puntos; IC 95% impreso en el artículo como −0.45 a −10.41, incoherente con la diferencia y con el valor p; p=0.070).",
-      "population": "La población fueron adultos, de 18 años o más, sin COVID-19, que llevaban al menos 24 horas con ventilación mecánica invasiva y que habían superado una prueba de respiración espontánea. La raza o etnia no se reporta."
+      "answer": "El fracaso de la extubación a 48 horas fue del 13.0% con el protocolo habitual frente al 8.0% con el ExPreS , sin diferencia significativa en el análisis principal (p=0.070; en la regresión logística, razón de momios 0.585, IC 95% 0.326 a 1.050).",
+      "population": "La población fueron adultos, de 18 años o más, sin COVID-19, que llevaban al menos 24 horas con ventilación mecánica invasiva y que cumplían los criterios para iniciar una prueba de respiración espontánea; según los métodos, se aleatorizaban en ese momento, antes de la prueba, aunque el resumen del artículo habla de pacientes que ya la habían superado. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-10"
+    "dateModified": "2026-12-04"
   },
   "9": {
     "slug": "cleanse-hemoadsorcion-ha-330-shock-septico-requiere-dosis-altas-noradrenalina",
@@ -458,7 +458,7 @@
       279
     ],
     "seo_title": "SMART-DECISION trial: suspensión del tratamiento con betabloqueadores tras un infarto de miocardio | Resúmenes Trials",
-    "description": "SMART-DECISION: El desenlace primario compuesto ocurrió en 58 frente a 74 pacientes ( 7.2% frente al 9.0% , estimación de Kaplan-Meier a 4 años; HR 0.80; IC…",
+    "description": "SMART-DECISION: El desenlace primario compuesto ocurrió en 58 pacientes del grupo de suspensión y 74 del de continuación ( 7.2% frente al 9.0% , estimación de…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -473,11 +473,11 @@
     ],
     "intent": {
       "question": "Determinar si la suspensión del betabloqueador es no inferior a su continuación en pacientes estables, sin insuficiencia cardiaca ni disfunción sistólica, que lo recibían desde hacía al menos un año tras un infarto de miocardio.",
-      "answer": "El desenlace primario compuesto ocurrió en 58 frente a 74 pacientes ( 7.2% frente al 9.0% , estimación de Kaplan-Meier a 4 años; HR 0.80; IC 95% 0.57-1.13; P=0.001 para no inferioridad), cumpliendo el margen preespecificado de 1.4.",
+      "answer": "El desenlace primario compuesto ocurrió en 58 pacientes del grupo de suspensión y 74 del de continuación ( 7.2% frente al 9.0% , estimación de Kaplan-Meier a 4 años; hazard ratio 0.80; intervalo de confianza del 95%, 0.57-1.13; P=0.001 para no inferioridad), cumpliendo el margen preespecificado de 1.4.",
       "population": "La población fueron pacientes en condición estable tras un infarto de miocardio, con una fracción de eyección del ventrículo izquierdo de al menos 40%, sin insuficiencia cardiaca, que llevaban al menos un año recibiendo un betabloqueador y que habían permanecido libres de eventos desde el infarto índice hasta el tamizaje. Todos fueron atendidos en Corea del Sur, y la raza y el origen étnico no se reportaron de forma explícita."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-04"
   },
   "16": {
     "slug": "trident-tres-antihipertensivos-dosis-bajas-sola-pildora-tras-hemorragia-intracerebral",
@@ -1256,10 +1256,10 @@
     "intent": {
       "question": "Determinar si cambiar a cabotegravir-rilpivirina inyectable mensual reduce el fracaso del régimen frente a continuar el tratamiento antirretroviral oral, en personas con VIH y dificultades de adherencia que ya habían logrado la supresión viral.",
       "answer": "El inyectable mensual fue superior: el fracaso del régimen a la semana 48 fue del 22.8% frente al 41.2% con el tratamiento oral (diferencia -18.4 puntos porcentuales; IC 98.4%, -32.4 a -4.3; p=0.002) (primer evento: fracaso virológico en 5 con el inyectable frente a 32 con el oral, e interrupción permanente en 24 frente a 23).",
-      "population": "La población fueron adultos con VIH y antecedente de dificultades de adherencia, definidas por una respuesta virológica pobre o pérdida del seguimiento clínico durante al menos 6 meses consecutivos en los 18 meses previos, sin coinfección por hepatitis B y sin mutaciones de resistencia clínicamente relevantes a rilpivirina ni a inhibidores de la integrasa. No se excluyó a nadie por su recuento de CD4, por consumo de alcohol o…"
+      "population": "La población fueron adultos con VIH y antecedente de dificultades de adherencia, definidas por una respuesta virológica pobre o pérdida del seguimiento clínico durante al menos 6 meses consecutivos en los 18 meses previos, sin coinfección por hepatitis B y sin mutaciones de resistencia clínicamente relevantes a rilpivirina ni a inhibidores de la integrasa. Se excluyó además, entre otros, a embarazadas o en lactancia y a…"
     },
     "datePublished": "2026-08-20",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-04"
   },
   "40": {
     "slug": "alimentacion-oro-esofagica-intermitente-frente-a-sonda-nasogastrica-para-acelerar-la",
@@ -1603,7 +1603,7 @@
       "population": "El estudio se preguntó si, en adultos hospitalizados con neumonía grave por SARS-CoV-2, transfundir una dosis de plasma de pacientes recuperados de Covid-19 mejoraba el estado clínico a los 30 días frente a una infusión de solución salina. La población eran pacientes de 18 años o más, internados, con reacción en cadena de la polimerasa positiva para SARS-CoV-2, neumonía confirmada por imágenes y al menos un criterio de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-04"
   },
   "51": {
     "slug": "sprint-control-intensivo-versus-estandar-presion-arterial-sistolica",
@@ -2033,7 +2033,9 @@
     "path": "/trials/everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo/",
     "url": "https://resumenestrials.com/trials/everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo/",
     "title": "EVERDAC: aplazamiento del cateterismo arterial en pacientes en estado crítico con shock",
-    "relacionados": [],
+    "relacionados": [
+      198
+    ],
     "seo_title": "EVERDAC trial: aplazamiento del cateterismo arterial en pacientes en estado crítico con shock | Resúmenes Trials",
     "description": "EVERDAC: Diferir la cateterización arterial fue no inferior a la inserción temprana en la mortalidad a 28 días ( 34.3% frente a 36.9% , respectivamente…",
     "clusters": [],
@@ -4630,11 +4632,11 @@
     ],
     "intent": {
       "question": "Determinar si la administración prehospitalaria de 2 unidades de plasma descongelado, durante el transporte aéreo, reduce la mortalidad a 30 días en pacientes traumatizados en riesgo de choque hemorrágico, frente a la reanimación estándar sin plasma.",
-      "answer": "La mortalidad a 30 días fue 23.2% con plasma prehospitalario frente a 33.0% con reanimación estándar (diferencia, −9.8 puntos porcentuales; IC 95%, −18.6 a −1.0; p=0.03) , con un efecto similar en los 9 subgrupos preespecificados, sin heterogeneidad (p=0.79).",
+      "answer": "La mortalidad a 30 días fue 23.2% con plasma prehospitalario frente a 33.0% con reanimación estándar (diferencia, −9.8 puntos porcentuales; IC 95%, −18.6 a −1.0; p=0.03) , con un efecto similar, según los autores, en los 9 subgrupos preespecificados, sin heterogeneidad (p=0.79).",
       "population": "La población fueron pacientes traumatizados en riesgo de choque hemorrágico, trasladados por transporte aéreo medicalizado desde la escena del accidente o transferidos desde un hospital referente hacia un centro de trauma participante, en varios estados de Estados Unidos. La raza la informó el paciente o un familiar: alrededor de 84% a 90% blancos y 6% a 11% negros, sin diferencias relevantes entre grupos."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-12-04"
   },
   "143": {
     "slug": "revise-profilaxis-ulceras-estres-ventilacion-mecanica-invasiva",
@@ -4646,7 +4648,7 @@
       7
     ],
     "seo_title": "REVISE trial: profilaxis de la úlcera de estrés durante la ventilación mecánica invasiva | Resúmenes Trials",
-    "description": "REVISE: El sangrado digestivo alto clínicamente importante ocurrió en 1.0% con pantoprazol frente a 3.5% con placebo (cociente de riesgos instantáneos, 0.30…",
+    "description": "REVISE: El sangrado digestivo alto clínicamente importante ocurrió en 1.0% con pantoprazol frente a 3.5% con placebo (hazard ratio [HR], 0.30; IC 95%, 0.19 a…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -4661,11 +4663,11 @@
     ],
     "intent": {
       "question": "Determinar si el pantoprazol intravenoso, frente a placebo, reduce el sangrado digestivo alto clínicamente importante en pacientes críticos con ventilación mecánica invasiva, sin aumentar la mortalidad a 90 días.",
-      "answer": "El sangrado digestivo alto clínicamente importante ocurrió en 1.0% con pantoprazol frente a 3.5% con placebo (cociente de riesgos instantáneos, 0.30; IC 95%, 0.19 a 0.47; p<0.001) , sin diferencia significativa en la mortalidad a 90 días (29.1% con pantoprazol frente a 30.9% con placebo; cociente de riesgos instantáneos, 0.94…",
+      "answer": "El sangrado digestivo alto clínicamente importante ocurrió en 1.0% con pantoprazol frente a 3.5% con placebo (hazard ratio [HR], 0.30; IC 95%, 0.19 a 0.47; p<0.001) , sin diferencia significativa en la mortalidad a 90 días (29.1% con pantoprazol frente a 30.9% con placebo; HR, 0.94; IC 95%, 0.85 a 1.04; p=0.25).",
       "population": "La población fueron adultos de 18 años o más en estado crítico que recibían ventilación mecánica invasiva y en quienes se esperaba que continuara más allá del día siguiente a la aleatorización, reclutados en unidades de cuidados intensivos de Australia, Brasil, Canadá, Inglaterra, Kuwait, Pakistán, Arabia Saudita y Estados Unidos. La raza o el grupo étnico no se reportó."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-12-04"
   },
   "144": {
     "slug": "hyperion-manejo-especifico-temperatura-paro-cardiaco-ritmo-no-desfibrilable",
@@ -4731,8 +4733,8 @@
     "url": "https://resumenestrials.com/trials/starrt-aki-momento-inicio-terapia-reemplazo-renal-lesion-renal-aguda/",
     "title": "STARRT-AKI: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda",
     "relacionados": [
+      211,
       193,
-      234,
       228
     ],
     "seo_title": "STARRT-AKI trial: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda | Resúmenes Trials",
@@ -5078,13 +5080,13 @@
     "slug": "fine-one-finerenona-diabetes-tipo-1-enfermedad-renal-cronica",
     "path": "/trials/fine-one-finerenona-diabetes-tipo-1-enfermedad-renal-cronica/",
     "url": "https://resumenestrials.com/trials/fine-one-finerenona-diabetes-tipo-1-enfermedad-renal-cronica/",
-    "title": "FINE-ONE: finerenona en la diabetes tipo 1 con enfermedad renal crónica",
+    "title": "FINE-ONE: finerenona en la diabetes tipo 1 y la enfermedad renal crónica",
     "relacionados": [
       35,
       58,
       291
     ],
-    "seo_title": "FINE-ONE trial: finerenona en la diabetes tipo 1 con enfermedad renal crónica | Resúmenes Trials",
+    "seo_title": "FINE-ONE trial: finerenona en la diabetes tipo 1 y la enfermedad renal crónica | Resúmenes Trials",
     "description": "FINE-ONE: El cociente albúmina-creatinina urinario se redujo 34% con finerenona frente a 12% con placebo en promedio durante los 6 meses (razón de medias…",
     "clusters": [
       {
@@ -5104,7 +5106,7 @@
       "population": "La población fueron adultos de 18 años o más con diabetes tipo 1 y enfermedad renal crónica, definida por un filtrado glomerular estimado de 25 a menos de 90 ml por minuto por 1.73 m2 y albuminuria de 200 a menos de 5000 mg de albúmina por gramo de creatinina, documentada durante al menos 3 meses, y que ya recibían un inhibidor de la enzima convertidora de angiotensina o un antagonista del receptor de angiotensina II. Los…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-25"
+    "dateModified": "2026-12-04"
   },
   "158": {
     "slug": "pisces-aceite-pescado-eventos-cardiovasculares-pacientes-hemodialisis",
@@ -5358,7 +5360,7 @@
       "population": "Población. Adultos de 70 años o más que vivían de forma independiente en la comunidad, sin antecedente de enfermedad cardiovascular, diabetes ni demencia. Reclutados en consultorios médicos generales de toda Australia; el 98.3% de los participantes fue clasificado como de raza blanca. Intervención. Atorvastatina oral, 40 mg una vez al día tras un periodo de ajuste de dosis de 4 semanas que inició en 20 mg. Comparador. Placebo…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-04"
   },
   "167": {
     "slug": "single-af-anticoagulacion-oral-directa-fibrilacion-auricular-riesgo-intermedio-accidente",
@@ -5708,8 +5710,8 @@
     "title": "Dobutamina intraoperatoria más noradrenalina para prevenir la lesión renal aguda postoperatoria en el shock séptico",
     "relacionados": [
       203,
-      181,
-      211
+      211,
+      181
     ],
     "seo_title": "Dobutamina intraoperatoria más noradrenalina para prevenir la lesión renal aguda postoperatoria en el shock séptico | Resúmenes Trials",
     "description": "Dobutamina intraoperatoria más noradrenalina para prevenir la lesión renal aguda postoperatoria en el shock séptico: La lesión renal aguda en los 7 días…",
@@ -5741,7 +5743,7 @@
       "population": "La población fueron adultos de 18 años o más con shock séptico que necesitaban una cirugía para controlar el foco infeccioso, con una duración prevista de más de 1 hora. El shock séptico se definió con los criterios Sepsis-3: sepsis con hipotensión persistente que exige vasopresor para mantener una presión arterial media de 65 mm Hg o más y un lactato mayor de 2 mmol/L pese a una reanimación adecuada con volumen. Podían entrar…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-04"
   },
   "180": {
     "slug": "prevent-ventilacion-bolsa-mascarilla-intubacion-traqueal-adulto-estado-critico",
@@ -5975,14 +5977,14 @@
     "slug": "epvent-peep-guiada-presion-esofagica-lesion-pulmonar-aguda-sdra",
     "path": "/trials/epvent-peep-guiada-presion-esofagica-lesion-pulmonar-aguda-sdra/",
     "url": "https://resumenestrials.com/trials/epvent-peep-guiada-presion-esofagica-lesion-pulmonar-aguda-sdra/",
-    "title": "EPVent: ventilación mecánica guiada por presión esofágica en la lesión pulmonar aguda",
+    "title": "Ventilación mecánica guiada por presión esofágica en la lesión pulmonar aguda",
     "relacionados": [
       199,
       191,
       192
     ],
-    "seo_title": "EPVent trial: ventilación mecánica guiada por presión esofágica en la lesión pulmonar aguda | Resúmenes Trials",
-    "description": "EPVent: La relación PaO2/FiO2 a las 72 horas fue 88 mm Hg mayor con la PEEP guiada por presión esofágica (IC 95%, 78.1 a 98.3; p = 0.002 ), sin diferencia…",
+    "seo_title": "Ventilación mecánica guiada por presión esofágica en la lesión pulmonar aguda | Resúmenes Trials",
+    "description": "Ventilación mecánica guiada por presión esofágica en la lesión pulmonar aguda: La relación PaO2/FiO2 a las 72 horas fue 88 mm Hg mayor con la PEEP guiada por…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -6002,11 +6004,11 @@
     ],
     "intent": {
       "question": "Determinar si ajustar la PEEP según la presión esofágica mejora la oxigenación a las 72 horas frente a la estrategia de la red ARDSNet en la lesión pulmonar aguda y el SDRA.",
-      "answer": "La relación PaO2/FiO2 a las 72 horas fue 88 mm Hg mayor con la PEEP guiada por presión esofágica (IC 95%, 78.1 a 98.3; p = 0.002 ), sin diferencia significativa en la mortalidad a 28 días (17% frente a 39%; p = 0.055; riesgo relativo 0.43; IC 95%, 0.17 a 1.07).",
+      "answer": "La relación PaO2/FiO2 a las 72 horas fue 88 mm Hg mayor con la PEEP guiada por presión esofágica (IC 95%, 78.1 a 98.3; p = 0.002 ), sin diferencia significativa en la mortalidad a 28 días (17% con la estrategia guiada frente a 39% con la estrategia ARDSNet; p = 0.055; riesgo relativo 0.43; IC 95%, 0.17 a 1.07).",
       "population": "Población. Adultos con lesión pulmonar aguda o síndrome de dificultad respiratoria aguda (SDRA) según las definiciones de la Conferencia de Consenso Americano-Europea, en ventilación mecánica en las unidades de cuidados intensivos médica y quirúrgica de un hospital universitario de Boston, Estados Unidos. El 87% de ambos grupos era de raza blanca, según la clasificación de los investigadores. Intervención. Ajustar la presión…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-04"
   },
   "188": {
     "slug": "vasst-vasopresina-noradrenalina-shock-septico",
@@ -6093,12 +6095,12 @@
     "url": "https://resumenestrials.com/trials/metilprednisolona-en-el-sindrome-de-dificultad-respiratoria-aguda-persistente/",
     "title": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente",
     "relacionados": [
-      191,
       192,
-      78
+      191,
+      110
     ],
     "seo_title": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente | Resúmenes Trials",
-    "description": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente: Sin diferencia en la mortalidad a 60 días ( 28.6%…",
+    "description": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente: Sin diferencia significativa en la mortalidad a 60…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -6118,11 +6120,11 @@
     ],
     "intent": {
       "question": "Determinar si la metilprednisolona en dosis moderada, frente a placebo, reduce la mortalidad a 60 días en el síndrome de dificultad respiratoria aguda persistente.",
-      "answer": "Sin diferencia en la mortalidad a 60 días ( 28.6% con placebo frente a 29.2% con metilprednisolona ; diferencia 0.6 puntos; IC 95%, −12.6 a 13.9; p = 1.0 ), pese a más días sin ventilación en el primer mes (11.2 frente a 6.8; p menor de 0.001).",
+      "answer": "Sin diferencia significativa en la mortalidad a 60 días ( 28.6% con placebo frente a 29.2% con metilprednisolona ; diferencia 0.6 puntos; IC 95%, −12.6 a 13.9; p = 1.0 ); la metilprednisolona pareció dar más días sin ventilación en el primer mes (media de 11.2 frente a 6.8 con placebo; p menor de 0.001, sin ajuste por…",
       "population": "Población. Pacientes de 13 años o más, intubados y en ventilación mecánica con un síndrome de dificultad respiratoria aguda (SDRA) persistente, es decir, de 7 a 28 días de evolución, atendidos en 25 hospitales de la red, en ciudades de Estados Unidos como Seattle, Denver o Salt Lake City. Raza o etnia: No reportado. Intervención. Succinato sódico de metilprednisolona intravenoso, diluido en 50 ml de dextrosa al 5%. Se daba una…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-04"
   },
   "191": {
     "slug": "alveoli-peep-alta-peep-baja-sdra-ventilado-volumen-corriente",
@@ -6337,7 +6339,8 @@
     "title": "65: efecto de la menor exposición a vasopresores sobre la mortalidad a 90 días en pacientes mayores en estado crítico con hipotensión vasodilatadora",
     "relacionados": [
       195,
-      186
+      186,
+      63
     ],
     "seo_title": "65 trial: efecto de la menor exposición a vasopresores sobre la mortalidad a 90 días en pacientes mayores en estado crítico con hipotensión vasodilatadora | Resúmenes Trials",
     "description": "65: La mortalidad a 90 días fue del 41.0% con hipotensión permisiva frente al 43.8% con atención habitual , con una diferencia absoluta de −2.85 puntos (IC…",
@@ -6368,8 +6371,8 @@
     "title": "EPVent-2: efecto de la titulación de la PEEP con una estrategia guiada por presión esofágica frente a una estrategia empírica de PEEP alta-FiO2 sobre la muerte y los días libres de ventilación mecánica en pacientes con síndrome de dificultad respiratoria aguda",
     "relacionados": [
       187,
-      201,
-      206
+      206,
+      201
     ],
     "seo_title": "EPVent-2 trial: efecto de la titulación de la PEEP con una estrategia guiada por presión esofágica frente a una estrategia empírica de PEEP alta-FiO2 sobre la muerte y los días libres de ventilación mecánica en pacientes con síndrome de dificultad respiratoria aguda | Resúmenes Trials",
     "description": "EPVent-2: La probabilidad de un desenlace más favorable con la PEEP guiada por presión esofágica fue del 49.6% (IC 95%, 41.7% a 57.5%; p = 0.92) , sin…",
@@ -6694,10 +6697,11 @@
     ],
     "intent": {
       "question": "Determinar si una infusión intravenosa de aminoácidos reduce la lesión renal aguda en la primera semana tras la cirugía cardiaca con circulación extracorpórea, frente a placebo.",
-      "answer": "La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002) , sin diferencia significativa en la terapia de reemplazo renal y con la misma mortalidad a 30 días, 2.8% en ambos grupos.",
+      "answer": "La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002) , sin diferencia significativa en la terapia de reemplazo renal y con una mortalidad a 30 días similar, 2.8% en ambos grupos (riesgo relativo 1.02; IC 95%, 0.69 a 1.50).",
       "population": "La población fueron adultos de 18 años o más programados para cirugía cardiaca electiva con circulación extracorpórea, con una estancia prevista en cuidados intensivos de al menos una noche y una creatinina basal disponible. Procedían de 22 centros de Italia, Singapur y Croacia, la gran mayoría italianos, y el 98.4% y el 98.1% de los pacientes se identificaron como blancos."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-04"
   },
   "212": {
     "slug": "amikinhal-amikacina-inhalada-prevenir-neumonia-asociada-ventilacion-mecanica",
@@ -6817,7 +6821,7 @@
       "population": "La población fueron pacientes de 16 años o más con un traumatismo grave y una hemorragia activa que obligó a activar el protocolo local de hemorragia masiva, y que ya habían empezado a recibir al menos 1 unidad de algún componente sanguíneo. En todos los centros, uno de los criterios de activación era una presión sistólica menor de 90 mm Hg en algún momento. Se atendieron en 25 centros de trauma mayor del Reino Unido y 1 de…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-04"
   },
   "218": {
     "slug": "procoag-eficacia-seguridad-administracion-temprana-concentrado-complejo-protrombinico-4-factores",
@@ -7545,10 +7549,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir terapia endovascular al tratamiento médico aumenta la proporción de pacientes con evolución funcional excelente a 90 días en el ictus isquémico leve por oclusión de un gran vaso de la circulación anterior con tejido salvable en la perfusión.",
-      "answer": "Una escala de Rankin de 0 o 1 a los 90 días se alcanzó en el 69.4% con trombectomía frente al 50.0% con tratamiento médico solo (razón de momios 2.32; IC 95%, 1.41 a 3.81; p<0.001), sin más hemorragias sintomáticas pero con complicaciones graves del procedimiento en el 13.2%.",
+      "answer": "Una escala de Rankin de 0 o 1 a los 90 días se alcanzó en el 69.4% con trombectomía frente al 50.0% con tratamiento médico solo (razón de momios 2.32; IC 95%, 1.41 a 3.81; p<0.001), sin diferencia significativa, con un intervalo amplio, en hemorragia sintomática (2.1% y 1.9%, respectivamente; razón de momios 1.27; IC 95%, 0.21 a…",
       "population": "La población fueron adultos de 18 a 80 años con un ictus isquémico agudo leve, definido por una puntuación menor de 6 en la escala NIHSS, causado por la oclusión de una arteria grande de la circulación anterior: la carótida interna intracraneal o los segmentos M1 o M2 de la arteria cerebral media. La NIHSS mide el déficit neurológico de 0 a 42 puntos, y cuanto más alta, más grave. Además, todos debían tener mucho tejido en…"
     },
-    "datePublished": "2026-10-24"
+    "datePublished": "2026-10-24",
+    "dateModified": "2026-12-04"
   },
   "237": {
     "slug": "late-mt-trombectomia-mecanica-24-72-horas-despues-ictus-isquemico-oclusion",
@@ -9274,8 +9279,8 @@
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
       385,
-      58,
-      157
+      157,
+      58
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -9621,7 +9626,7 @@
     "relacionados": [
       301,
       353,
-      58
+      102
     ],
     "seo_title": "ZEUS trial: inhibición de la interleucina-6 con ziltivekimab en la enfermedad aterosclerótica | Resúmenes Trials",
     "description": "ZEUS: Con una mediana de seguimiento de 33 meses, la muerte cardiovascular, el infarto no mortal o el ictus no mortal ocurrieron en el 17.6% con ziltivekimab…",
@@ -11147,8 +11152,8 @@
     "title": "SOUL: semaglutida oral y desenlaces cardiovasculares en la diabetes tipo 2 de alto riesgo",
     "relacionados": [
       385,
-      125,
-      71
+      71,
+      125
     ],
     "seo_title": "SOUL trial: semaglutida oral y desenlaces cardiovasculares en la diabetes tipo 2 de alto riesgo | Resúmenes Trials",
     "description": "SOUL: El MACE de tres puntos ocurrió en el 12.0% con semaglutida oral frente al 13.8% con placebo (HR 0.86; IC 95% 0.77-0.96; P=0.006) en una mediana de…",
@@ -12164,7 +12169,8 @@
       "answer": "El uso de atención sanitaria por enfermedad respiratoria iniciado por el participante fue de 0.53 eventos por persona-año con intervención frente a 1.12 con atención habitual (razón de tasas de incidencia 0.48; IC 95% 0.36 a 0.63; P<0.001).",
       "population": "La población fueron adultos de la comunidad, en Canadá, con síntomas respiratorios, en quienes una espirometría reveló asma o enfermedad pulmonar obstructiva crónica (EPOC) no diagnosticada. La raza o etnia por grupo no se reporta; solo que un 3% de los aleatorizados eran personas negras."
     },
-    "datePublished": "2026-11-30"
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-04"
   },
   "387": {
     "slug": "sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica",
@@ -12704,7 +12710,8 @@
       "answer": "En la semana 48, la mediana del péptido C medio estimulado fue de 0.65 nmol/L/min con baricitinib frente a 0.43 con placebo (diferencia media ajustada en ln[AUC+1] 0.13; IC 95% 0.06 a 0.20; P = 0.001).",
       "population": "La población fueron niños, adolescentes y adultos jóvenes de 10 a 30 años con diabetes tipo 1 diagnosticada en los 100 días previos, al menos un autoanticuerpo contra los islotes y función beta residual: un péptido C aleatorio mayor de 0.3 nmol/L o mayor de 0.2 nmol/L en una prueba de comida mixta de 2 horas. Procedían de Australia, y la raza, referida por los pacientes o sus tutores, fue blanca en el 87% del grupo de…"
     },
-    "datePublished": "2026-12-02"
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-04"
   },
   "403": {
     "slug": "levotiroxina-intravenosa-para-donantes-cardiacos-inestables-en-muerte-encefalica",
