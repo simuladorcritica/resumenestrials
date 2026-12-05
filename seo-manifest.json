@@ -371,10 +371,10 @@
     "relacionados": [
       21,
       135,
-      234
+      225
     ],
     "seo_title": "RELIEVE-AKI trial: estrategias alternativas de tasa de ultrafiltración neta en la lesión renal aguda: ensayo clínico aleatorizado de factibilidad | Resúmenes Trials",
-    "description": "RELIEVE-AKI: La separación en la tasa media de ultrafiltración administrada fue mínima, de 2.05 frente a 1.81 mL/kg/h (diferencia 0.26; IC 95%, −0.61 a 0.09…",
+    "description": "RELIEVE-AKI: La separación en la tasa media de ultrafiltración administrada fue mínima, de 2.05 mL/kg/h en el grupo liberal frente a 1.81 en el restrictivo…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -389,11 +389,11 @@
     ],
     "intent": {
       "question": "Evaluar la factibilidad de mantener en la práctica clínica dos estrategias alternativas, restrictiva y liberal, de tasa de ultrafiltración neta durante la terapia de reemplazo renal continuo en adultos con lesión renal aguda.",
-      "answer": "La separación en la tasa media de ultrafiltración administrada fue mínima, de 2.05 frente a 1.81 mL/kg/h (diferencia 0.26; IC 95%, −0.61 a 0.09; P ajustada=0.4), sin diferencia significativa y por debajo del umbral de factibilidad de 0.53 mL/kg/h.",
+      "answer": "La separación en la tasa media de ultrafiltración administrada fue mínima, de 2.05 mL/kg/h en el grupo liberal frente a 1.81 en el restrictivo (el artículo reporta una diferencia de 0.26, con un intervalo de confianza del 95% de −0.61 a 0.09 que no la contiene; P ajustada=0.4), sin diferencia significativa y por debajo del…",
       "population": "La población fueron adultos con lesión renal aguda en estadio 3 que ya habían iniciado terapia de reemplazo renal continuo y en quienes se anticipaba la necesidad de retirar líquido durante al menos 48 horas. En cuanto a la etnia, el 90.7% era de raza blanca y el 6.2% de raza negra. Se excluyó, entre otros, a quienes tenían edema pulmonar que exigía retirada urgente de líquido, una infusión masiva de líquidos, diálisis crónica…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-05"
   },
   "13": {
     "slug": "swift-sangre-total-prehospitalaria-hemocomponentes-hemorragia-traumatica-grave",
@@ -551,7 +551,7 @@
       "population": "La población fueron adultos de 18 a 80 años con embolia pulmonar aguda de riesgo intermedio, confirmada por angiografía pulmonar por tomografía en al menos una arteria pulmonar principal o lobar proximal. El 15.8% se identificó con una raza distinta de la blanca. Para ingresar debían tener una relación entre el diámetro telediastólico del ventrículo derecho y el del izquierdo de 1.0 o mayor, troponina elevada y al menos dos…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-05"
   },
   "18": {
     "slug": "vesalius-cv-evolocumab-pacientes-infarto-miocardio-ni-ictus-previos",
@@ -662,7 +662,7 @@
     "relacionados": [
       228,
       193,
-      12
+      78
     ],
     "seo_title": "E-CRRT trial: comparación de la duración del circuito entre los abordajes de integración y de separación en pacientes con oxigenación por membrana extracorpórea que requieren terapia de reemplazo renal continua: ensayo controlado aleatorizado | Resúmenes Trials",
     "description": "E-CRRT: La duración mediana del circuito no difirió de forma significativa: 72 horas con integración frente a 71 con separación (p=0.52). Tampoco hubo…",
@@ -845,10 +845,10 @@
     "intent": {
       "question": "Determinar si la revascularización inmediata de las lesiones no culpables guiada por iFR es superior a la diferida guiada por resonancia magnética de estrés para reducir la muerte, el reinfarto o la hospitalización por insuficiencia cardiaca a 3 años en el infarto con elevación del ST y enfermedad multivaso.",
       "answer": "Sin diferencia significativa en el desenlace primario: ocurrió en 10.6% con la estrategia inmediata guiada por iFR frente a 10.2% con la diferida guiada por resonancia (hazard ratio 1.05; intervalo de confianza del 95%, 0.73 a 1.52; p=0.78) .",
-      "population": "La población fueron adultos de 18 años o más con infarto agudo de miocardio con elevación del ST a quienes se había practicado una angioplastia primaria exitosa dentro de las 12 horas del inicio de los síntomas, con flujo TIMI 3 y estenosis residual mínima de la lesión culpable, y que además tenían al menos una lesión no culpable con estenosis mayor del 50% en una arteria distinta a la del infarto, abordable por angioplastia…"
+      "population": "La población fueron adultos de 18 años o más con infarto agudo de miocardio con elevación del ST a quienes se había practicado una angioplastia primaria exitosa dentro de las 12 horas del inicio de los síntomas, con flujo TIMI (trombólisis en el infarto de miocardio) de grado 3 y estenosis residual mínima de la lesión culpable, y que además tenían al menos una lesión no culpable con estenosis mayor del 50% en una arteria…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-26"
+    "dateModified": "2026-12-05"
   },
   "27": {
     "slug": "cobrra-apixaban-rivaroxaban-riesgo-hemorragia-enfermedad-tromboembolica-venosa-aguda",
@@ -1054,7 +1054,7 @@
     "relacionados": [
       328,
       254,
-      327
+      164
     ],
     "seo_title": "FAST III trial: fisiología basada en angiografía para guiar la revascularización coronaria | Resúmenes Trials",
     "description": "FAST III: El vFFR fue no inferior: el desenlace primario ocurrió en el 7.5% con vFFR frente al 7.5% con FFR (diferencia de riesgo -0.02 puntos porcentuales…",
@@ -1073,10 +1073,10 @@
     "intent": {
       "question": "Determinar si guiar la revascularización de lesiones coronarias intermedias con el vFFR, derivado solo de la angiografía, no es inferior a hacerlo con el FFR medido con guía de presión, en cuanto a muerte, infarto o revascularización a un año.",
       "answer": "El vFFR fue no inferior: el desenlace primario ocurrió en el 7.5% con vFFR frente al 7.5% con FFR (diferencia de riesgo -0.02 puntos porcentuales; IC 95%, -2.25 a 2.21; p=0.004 para no inferioridad) , y, en quienes recibieron intervención coronaria percutánea, el tiempo de procedimiento pareció algo menor (IC no ajustado por…",
-      "population": "La población fueron adultos con lesiones coronarias intermedias, definidas por una estenosis del 30 al 80%, en un vaso nativo de al menos 2.5 mm, que se presentaban con síndrome coronario crónico, angina inestable o síndrome coronario agudo sin elevación del segmento ST. No se reportó la distribución por raza o etnia."
+      "population": "La población fueron adultos con lesiones coronarias intermedias, definidas por una estenosis del 30 al 80%, en un vaso nativo de al menos 2.5 mm, que acudían con síndrome coronario crónico, angina inestable o síndrome coronario agudo sin elevación del segmento ST; una enmienda del protocolo (diciembre de 2023, con el reclutamiento en curso) admitió también a pacientes con infarto con elevación del ST estabilizado (más de 72…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-05"
   },
   "34": {
     "slug": "chip-bcis3-descarga-ventriculo-izquierdo-bomba-flujo-microaxial-cuidado-estandar-intervencion",
@@ -1333,7 +1333,7 @@
       "population": "La población fueron adultos de 18 años o más, ingresados en la unidad de cuidados intensivos durante 72 horas o más, con ventilación mecánica de 24 horas o más, con dominio del neerlandés o del francés. Se excluyó a quienes tenían enfermedad psiquiátrica activa, aunque un antecedente de enfermedad mental no era motivo de exclusión, a quienes tenían antecedente de daño neurológico o un daño neurológico primario que motivó el…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-05"
   },
   "43": {
     "slug": "penetracion-intrapulmonar-de-ceftolozano-tazobactam-y-ceftazidima-avibactam-en-infusion",
@@ -2050,7 +2050,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados en la unidad de cuidados intensivos con menos de 24 horas de evolución de un shock, definido por hipotensión persistente (presión sistólica menor de 90 mmHg o presión arterial media menor de 65 mmHg) durante más de 15 minutos, o por el inicio de vasopresores, junto con al menos un signo de hipoperfusión tisular. Todos los pacientes fueron reclutados en Francia, en nueve…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-05"
   },
   "64": {
     "slug": "recovery-dexametasona-reduce-mortalidad-covid-19-grave-pero-no-oxigeno",
@@ -2590,11 +2590,11 @@
     "title": "FLORALI: oxígeno de alto flujo por cánula nasal en la insuficiencia respiratoria hipoxémica aguda",
     "relacionados": [
       1,
-      80,
-      139
+      139,
+      80
     ],
     "seo_title": "FLORALI trial: oxígeno de alto flujo por cánula nasal en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
-    "description": "FLORALI: Sin diferencia en la intubación entre las tres estrategias ( 38% alto flujo vs 47% oxígeno estándar vs 50% ventilación no invasiva; p=0.18 ), pero la…",
+    "description": "FLORALI: Sin diferencia significativa en la intubación entre las tres estrategias ( 38% alto flujo vs 47% oxígeno estándar vs 50% ventilación no invasiva…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -2609,11 +2609,11 @@
     ],
     "intent": {
       "question": "Determinar si el oxígeno de alto flujo o la ventilación no invasiva, comparados con el oxígeno estándar, reducen la tasa de intubación en adultos con insuficiencia respiratoria hipoxémica aguda sin hipercapnia.",
-      "answer": "Sin diferencia en la intubación entre las tres estrategias ( 38% alto flujo vs 47% oxígeno estándar vs 50% ventilación no invasiva; p=0.18 ), pero la mortalidad a 90 días, un desenlace secundario, fue significativamente menor con alto flujo (razón de riesgo de muerte de 2.01 con oxígeno estándar y de 2.50 con ventilación no…",
+      "answer": "Sin diferencia significativa en la intubación entre las tres estrategias ( 38% alto flujo vs 47% oxígeno estándar vs 50% ventilación no invasiva; p=0.18 ; odds ratio [OR] de oxígeno estándar frente a alto flujo, 1.45; intervalo de confianza [IC] del 95%, 0.83 a 2.55; OR de ventilación no invasiva frente a alto flujo, 1.65; IC…",
       "population": "Población. Adultos de 18 años o más con insuficiencia respiratoria hipoxémica aguda sin hipercapnia, ingresados en 23 unidades de cuidados intensivos de Francia y Bélgica. No se reportó la raza o etnia de los participantes. Intervención. Oxígeno de alto flujo administrado por cánula nasal binasal de gran calibre (sistema Optiflow, Fisher and Paykel), con el gas calentado y humidificado mediante un humidificador activo (MR850)…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-05"
   },
   "80": {
     "slug": "redecap-alto-flujo-capado-succion-decanulacion-traqueostomia",
@@ -4410,7 +4410,7 @@
     "relacionados": [
       234,
       193,
-      12
+      211
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -4429,10 +4429,10 @@
     "intent": {
       "question": "Comparar una estrategia de inicio temprano frente a una estrategia de inicio tardío de la terapia de reemplazo renal sobre la supervivencia a 60 días en pacientes críticamente enfermos con lesión renal aguda grave.",
       "answer": "Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de confianza del 95%, 0.82 a 1.29; p=0.79) .",
-      "population": "La población fueron adultos de 18 años o más, ingresados en cuidados intensivos con una lesión renal aguda compatible con necrosis tubular aguda de origen isquémico o tóxico, en el estadio 3 de la clasificación KDIGO (creatinina sérica al menos 3 veces el valor basal o de 4.0 mg/dl o más, o diuresis menor de 0.3 ml por kilogramo de peso por hora durante 24 horas o más, o anuria de 12 horas o más), que además recibían…"
+      "population": "La población fueron adultos de 18 años o más, ingresados en cuidados intensivos con una lesión renal aguda compatible con necrosis tubular aguda de origen isquémico o tóxico, en el estadio 3 de la clasificación KDIGO (Kidney Disease: Improving Global Outcomes, Enfermedad Renal: Mejora de los Resultados Globales; creatinina sérica al menos 3 veces el valor basal o de 4.0 mg/dl o más, o diuresis menor de 0.3 ml por kilogramo de…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-18"
+    "dateModified": "2026-12-05"
   },
   "136": {
     "slug": "remap-cap-tocilizumab-sarilumab-antagonistas-receptor-interleucina-6-pacientes-criticamente",
@@ -4588,7 +4588,7 @@
     "relacionados": [
       26,
       391,
-      164
+      184
     ],
     "seo_title": "CULPRIT-SHOCK trial: estrategias de intervención coronaria percutánea en pacientes con infarto agudo de miocardio y shock cardiogénico | Resúmenes Trials",
     "description": "CULPRIT-SHOCK: El desenlace compuesto de muerte o terapia de reemplazo renal a 30 días fue menor con angioplastia de la arteria culpable únicamente: 45.9%…",
@@ -5274,7 +5274,7 @@
     "relacionados": [
       391,
       26,
-      141
+      33
     ],
     "seo_title": "AIR-STEMI trial: revascularización completa guiada por angiografía coronaria funcional en el infarto con elevación del ST | Resúmenes Trials",
     "description": "AIR-STEMI: Menor incidencia del compuesto primario con guía funcional ( 8.9% vs 13.7% ; hazard ratio [HR] 0.62; p<0.001; NNT 21) y también del compuesto de…",
@@ -5711,7 +5711,7 @@
     "relacionados": [
       203,
       211,
-      181
+      135
     ],
     "seo_title": "Dobutamina intraoperatoria más noradrenalina para prevenir la lesión renal aguda postoperatoria en el shock séptico | Resúmenes Trials",
     "description": "Dobutamina intraoperatoria más noradrenalina para prevenir la lesión renal aguda postoperatoria en el shock séptico: La lesión renal aguda en los 7 días…",
@@ -5889,8 +5889,8 @@
     "title": "IABP-SHOCK II: soporte con balón intraaórtico en el infarto de miocardio con shock cardiogénico",
     "relacionados": [
       202,
-      200,
-      141
+      141,
+      200
     ],
     "seo_title": "IABP-SHOCK II trial: soporte con balón intraaórtico en el infarto de miocardio con shock cardiogénico | Resúmenes Trials",
     "description": "IABP-SHOCK II: Sin diferencia significativa en la mortalidad a 30 días ( 39.7% frente a 41.3% ; riesgo relativo 0.96; IC 95%, 0.79 a 1.17; p = 0.69 ), sin…",
@@ -6238,8 +6238,8 @@
     "url": "https://resumenestrials.com/trials/save-icu-sedacion-inhalada-isoflurano-sedacion-intravenosa-insuficiencia-respiratoria-hipoxemica/",
     "title": "SAVE-ICU: sedación inhalada con isoflurano en adultos con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica",
     "relacionados": [
-      79,
       232,
+      79,
       88
     ],
     "seo_title": "SAVE-ICU trial: sedación inhalada con isoflurano en adultos con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica | Resúmenes Trials",
@@ -6876,10 +6876,10 @@
     "intent": {
       "question": "Evaluar si la aspirina no es inferior a la heparina de bajo peso molecular como tromboprofilaxis para prevenir la muerte por cualquier causa a 90 días en pacientes con fracturas de extremidades operadas o de pelvis o acetábulo.",
       "answer": "La mortalidad a 90 días fue del 0.78% con aspirina frente al 0.73% con heparina de bajo peso molecular (diferencia 0.05 puntos porcentuales; IC 96.2%, −0.27 a 0.38; p < 0.001 para no inferioridad) , por lo que la aspirina no fue inferior, aunque la trombosis venosa profunda, un secundario sin ajuste por multiplicidad, fue más…",
-      "population": "La población fueron adultos de 18 años o más con una fractura de una extremidad tratada con cirugía, desde la cadera hasta el mediopié o desde el hombro hasta la muñeca, o con cualquier fractura de pelvis o de acetábulo, operada o no. Se atendieron en 21 centros de trauma de Estados Unidos y Canadá. La raza o etnia la informó el paciente o su representante: el 63.2% eran blancos no hispanos, el 20.1% negros no hispanos y el…"
+      "population": "La población fueron adultos de 18 años o más con una fractura de una extremidad tratada con cirugía, desde la cadera hasta el mediopié o desde el hombro hasta la muñeca, o con cualquier fractura de pelvis o de acetábulo, operada o no; además, debían tener un riesgo aumentado de trombosis por la lesión e indicación de tromboprofilaxis farmacológica según la práctica habitual. Se atendieron en 21 centros de trauma de Estados…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-05"
   },
   "220": {
     "slug": "avert-shock-efecto-suplementacion-dosis-bajas-arginina-vasopresina-necesidad-transfusiones",
@@ -7296,7 +7296,8 @@
       "answer": "La media de hemoderivados transfundidos en 24 horas fue de 20.8 unidades con concentrados de fibrinógeno y complejo protrombínico frente a 23.8 con plasma (cociente 0.87; IC unilateral 97.5%, 0.00 a 1.19; p = 0.20) , sin diferencia significativa; el ensayo se detuvo por futilidad.",
       "population": "La población fueron pacientes de 16 años o más con un traumatismo que obligó a activar el protocolo de hemorragia masiva en la primera hora tras su llegada, atendidos en 6 centros de trauma de nivel I de Canadá, cada uno con sus propios criterios de activación. La raza y la etnia se recogieron según lo que declaraban el paciente o su representante: el 30.7% era de raza blanca, el 17.5% del sur de Asia, el 7.3% de raza negra…"
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-05"
   },
   "221": {
     "slug": "verrou-rea-citrato-trisodico-4-heparina-como-solucion-sellado-cateteres-hemodialisis",
@@ -7707,7 +7708,8 @@
       "answer": "El compuesto de muerte, cirugía no planeada, embolia o recaída ocurrió en el 12.1% con la vía intravenosa frente al 9.0% con la oral (diferencia 3.1 puntos; IC 95%, −3.4 a 9.6; p=0.40), lo que cumplió el criterio de no inferioridad sin demostrar superioridad.",
       "population": "La población fueron adultos de 18 años o más con endocarditis infecciosa del lado izquierdo del corazón, sobre válvula nativa o protésica, que cumplían los criterios de Duke modificados y tenían hemocultivos positivos para estreptococos, Enterococcus faecalis, Staphylococcus aureus o estafilococos coagulasa negativos. Además debían estar estables, con criterios concretos: al menos 10 días de antibiótico intravenoso adecuado, y…"
     },
-    "datePublished": "2026-10-27"
+    "datePublished": "2026-10-27",
+    "dateModified": "2026-12-05"
   },
   "172": {
     "slug": "cross-quimiorradioterapia-preoperatoria-cancer-esofago-union-esofagogastrica",
@@ -8272,7 +8274,7 @@
     "relacionados": [
       374,
       391,
-      328
+      26
     ],
     "seo_title": "ISCHEMIA trial: estrategia inicial invasiva o conservadora en la enfermedad coronaria estable | Resúmenes Trials",
     "description": "ISCHEMIA: No hubo diferencia significativa en el desenlace primario entre la estrategia invasiva y la conservadora: hazard ratio 0.93 (IC 95%, 0.80 a 1.08…",
@@ -8706,8 +8708,8 @@
     "title": "TACSI: ticagrelor y aspirina o aspirina sola tras la cirugía coronaria por síndrome coronario agudo",
     "relacionados": [
       276,
-      94,
-      107
+      107,
+      94
     ],
     "seo_title": "TACSI trial: ticagrelor y aspirina o aspirina sola tras la cirugía coronaria por síndrome coronario agudo | Resúmenes Trials",
     "description": "TACSI: El compuesto de muerte, infarto, ictus o nueva revascularización ocurrió en el 4.8% con ticagrelor más ácido acetilsalicílico frente al 4.6% con ácido…",
@@ -11292,11 +11294,12 @@
       "https://resumenestrials.com/images/trials/clear-colchicina-infarto-agudo-miocardio-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si la colchicina, iniciada poco después de un infarto agudo de miocardio tratado con intervención coronaria percutánea, reduce frente al placebo el compuesto de muerte cardiovascular, infarto recurrente, ictus o revascularización motivada por isquemia.",
+      "question": "Determinar si la colchicina, iniciada poco después de un infarto agudo de miocardio tratado con intervención coronaria percutánea, reduce frente al placebo el compuesto de muerte cardiovascular, infarto recurrente, ictus o revascularización coronaria no planificada motivada por isquemia.",
       "answer": "El desenlace primario ocurrió en el 9.1% con colchicina frente al 9.3% con placebo ( HR 0.99; IC 95% 0.85 a 1.16; P=0.93 ), sin diferencia significativa; la diarrea fue más frecuente con colchicina (10.2% frente a 6.6% con placebo; P<0.001).",
       "population": "La población fueron adultos con infarto agudo de miocardio tratados con intervención coronaria percutánea (ICP), casi todos con elevación del segmento ST (IAMCEST); desde abril de 2020 entraron también infartos extensos sin elevación del ST (IAMSEST) con algún factor de riesgo. Se declararon blancos el 91.6% del grupo de colchicina y el 91.9% del de placebo. Procedían de 104 centros de 14 países, con el 66.8% de cada brazo en…"
     },
-    "datePublished": "2026-11-24"
+    "datePublished": "2026-11-24",
+    "dateModified": "2026-12-05"
   },
   "358": {
     "slug": "regency-eficacia-seguridad-obinutuzumab-nefritis-lupica-activa",
@@ -11357,7 +11360,8 @@
       "answer": "La distribución de la escala de Rankin modificada a 90 días fue sin diferencia significativa entre trombectomía más tratamiento médico y tratamiento médico solo ( OR común 0.90; IC 95% 0.67 a 1.22; P=0.50 ).",
       "population": "La población fueron adultos que vivían en su casa antes de un ictus isquémico agudo por oclusión aislada de un vaso mediano o distal, confirmada por angiografía por tomografía computarizada (TC) o resonancia magnética (RM): segmento M2 no dominante o codominante, M3 o M4 de la arteria cerebral media, A1 a A3 de la cerebral anterior o P1 a P3 de la cerebral posterior. El M2 dominante se excluyó porque, según los autores, la…"
     },
-    "datePublished": "2026-11-24"
+    "datePublished": "2026-11-24",
+    "dateModified": "2026-12-05"
   },
   "360": {
     "slug": "escape-mevo-tratamiento-endovascular-ictus-debido-oclusion-vaso-mediano",
@@ -11821,7 +11825,7 @@
       "population": "La población fueron pacientes de 75 años o más, de hospitales del Servicio Nacional de Salud británico (NHS, por sus siglas en inglés) de Inglaterra y Escocia, con un infarto agudo de miocardio sin elevación del segmento ST (IAMSEST) de tipo 1, sin excluir a los frágiles, con muchas enfermedades o con deterioro cognitivo. Raza o etnia: No reportado; según los autores, la mayoría era de población caucásica."
     },
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-29"
+    "dateModified": "2026-12-05"
   },
   "375": {
     "slug": "oceanic-af-asundexian-apixaban-pacientes-fibrilacion-auricular",
@@ -12170,7 +12174,7 @@
       "population": "La población fueron adultos de la comunidad, en Canadá, con síntomas respiratorios, en quienes una espirometría reveló asma o enfermedad pulmonar obstructiva crónica (EPOC) no diagnosticada. La raza o etnia por grupo no se reporta; solo que un 3% de los aleatorizados eran personas negras."
     },
     "datePublished": "2026-11-30",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-05"
   },
   "387": {
     "slug": "sequoia-hcm-aficamten-miocardiopatia-hipertrofica-obstructiva-sintomatica",
@@ -12623,7 +12627,7 @@
     "relacionados": [
       325,
       345,
-      316
+      383
     ],
     "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
     "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008). El…",

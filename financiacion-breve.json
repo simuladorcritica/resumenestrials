@@ -56,10 +56,10 @@
    "conflictos": "No: el artículo indica que no se comunicaron conflictos relacionados con este trabajo (no se dispone de los formularios individuales)."
   },
   "10": {
-   "de": "14784fbf2fee",
+   "de": "844b55a2433a",
    "pago": "Fondo de Innovación del Comité Federal Conjunto de Alemania (G-BA), una fuente pública.",
-   "papel": "El financiador no tuvo papel en el ensayo. La prueba evaluada (DISQVER) la fabrica Noscendo GmbH, y dos miembros del equipo, empleados de esa empresa, realizaron las secuenciaciones.",
-   "conflictos": "Sí: el autor Philip Stevens y la investigadora Silke Grumaz son cofundadores, accionistas y empleados de Noscendo GmbH."
+   "papel": "El financiador no tuvo papel en el ensayo. La prueba evaluada (DISQVER) la fabrica Noscendo GmbH, y dos miembros del equipo, cofundadores y empleados de esa empresa, realizaron las secuenciaciones.",
+   "conflictos": "Sí: Philip Stevens y Silke Grumaz son cofundadores, accionistas y empleados de Noscendo GmbH; el primer autor, Thorsten Brenner, declara honorarios por conferencias de esa empresa."
   },
   "11": {
    "de": "ac0fbd86c869",
@@ -80,7 +80,7 @@
    "conflictos": "Sí: cuatro coautores son empleados del NHSBT y 14 de los 25 autores tienen afiliación al NHSBT; el primer autor y la autora principal no declararon conflictos."
   },
   "14": {
-   "de": "832ed10b78ad",
+   "de": "4617de056854",
    "pago": "Contrato W81XWH-16-D-0024 y Defense Health Agency de Estados Unidos (cartera de atención al herido en combate).",
    "papel": "Ninguna empresa figura entre los financiadores.",
    "conflictos": "Sí: varios coautores declaran consultorías, subvenciones o acciones con empresas de transfusión y hemostasia; el primer autor, Guyette y el último autor no declararon conflictos."
@@ -116,10 +116,10 @@
    "conflictos": "Sí: el autor sénior, Nogueira, y también Saver, Qureshi y Nguyen declaran consultorías, acciones o becas de empresas (Medtronic, Stryker, Cerenovus, entre otras); el primer autor y otros 45 coautores, ninguno."
   },
   "20": {
-   "de": "492b9e8b6aa5",
+   "de": "c9c8d10b8f8a",
    "pago": "Spectral Medical, la empresa que fabrica el ensayo de actividad de endotoxina con el que se seleccionan los pacientes y comercializa la terapia con polimixina B evaluada.",
-   "papel": "El financiador fue responsable del diseño, la conducción y la gestión del estudio, la interpretación de los datos y la redacción del informe; declara no haber intervenido en la recolección, el análisis ni la decisión de publicar.",
-   "conflictos": "Sí: varios autores, incluido el último, John A. Kellum, son empleados actuales o antiguos de Spectral Medical y poseen acciones; el estadístico recibió honorarios de la empresa, y Tidswell y Davison, subvenciones u honorarios."
+   "papel": "El financiador fue responsable del diseño, la conducción, la interpretación de los datos y la redacción; según el protocolo, el patrocinador o su delegada monitorizaba el estudio.",
+   "conflictos": "Sí: varios autores, incluido el último, John A. Kellum, son empleados actuales o antiguos de Spectral Medical y poseen acciones; el estadístico recibió honorarios de la empresa."
   },
   "21": {
    "de": "92a5601b868a",
@@ -374,10 +374,10 @@
    "conflictos": "Sí: seis coautores son empleados de AstraZeneca y otros 27 declararon vínculos con la empresa, incluido el primer autor, Solomon."
   },
   "63": {
-   "de": "17e034e7c0fd",
+   "de": "b210319603db",
    "pago": "Programa Hospitalario de Investigación Clínica Nacional 2017 del Ministerio de Salud francés.",
-   "papel": "Ninguna empresa figura entre los financiadores; el financiador no participó en el diseño, la ejecución, la interpretación ni la redacción.",
-   "conflictos": "Sí: Lakhal declaró honorarios de Philips, fabricante de monitores oscilométricos; Ehrmann, Nay y Lascarrou declararon otros vínculos con empresas."
+   "papel": "Ninguna empresa figura entre los financiadores; según el protocolo, el Hospital Universitario de Tours es el promotor y monitoriza los centros.",
+   "conflictos": "Sí: Lakhal declaró honorarios de consultoría de Philips, fabricante de la tecnología evaluada; Ehrmann, Nay y Lascarrou declararon otros vínculos con empresas."
   },
   "64": {
    "de": "f5bd39fc91b2",
@@ -392,10 +392,10 @@
    "conflictos": "Sí: Ely EW declaró participaciones como conferenciante con Pfizer y con Orion Corporation y una subvención de BioXcel Therapeutics."
   },
   "66": {
-   "de": "be90ab31854a",
-   "pago": "Fondos públicos: Ministerio Federal Alemán de Investigación, Tecnología y Espacio (BMFTR), con aportes de una fundación cardiológica alemana y de la Fundación Alemana del Corazón.",
-   "papel": "El artículo no reporta financiamiento ni suministro del fármaco por ninguna empresa farmacéutica, y ningún fabricante de digitoxin figura entre los patrocinadores.",
-   "conflictos": "Sí: el último autor y el primer autor declararon honorarios por consultoría y conferencias de múltiples compañías farmacéuticas y de dispositivos, ninguna vinculada a la fabricación del digitoxin."
+   "de": "50cf6cf69331",
+   "pago": "Fondos públicos: Ministerio Federal Alemán de Investigación, Tecnología y Espacio (BMFTR), con aportes de la Braukmann Wittenberg Heart Foundation y de la Fundación Alemana del Corazón.",
+   "papel": "El artículo no reporta financiamiento ni suministro del fármaco de estudio por parte de ninguna empresa farmacéutica.",
+   "conflictos": "Sí: el último autor y el primer autor declararon honorarios de múltiples compañías farmacéuticas y de dispositivos; ningún autor declaró vínculos con Merck, NextPharma ni TEVA."
   },
   "67": {
    "de": "b94536eb9792",
@@ -470,9 +470,9 @@
    "conflictos": "No consta en el resumen."
   },
   "79": {
-   "de": "65cf40c6f6cf",
-   "pago": "Programme Hospitalier de Recherche Clinique Interrégional 2010 del Ministerio de Salud francés, con apoyo adicional de la Sociedad Francesa de Medicina Intensiva y otras entidades.",
-   "papel": "Fisher and Paykel Healthcare, fabricante del sistema de alto flujo Optiflow, donó los materiales consumibles y proporcionó los mezcladores, sin otra participación en el diseño, el análisis o la decisión de publicar.",
+   "de": "36b7cbc66cbe",
+   "pago": "Programme Hospitalier de Recherche Clinique Interrégional 2010 del Ministerio de Salud francés, con apoyo de la beca SRLF-SPLF 2010, La Mutuelle de Poitiers y AADAIRC.",
+   "papel": "Fisher and Paykel Healthcare, fabricante del sistema de alto flujo Optiflow, donó mascarillas, humidificadores y cánulas y proporcionó los mezcladores, sin ninguna otra participación en el estudio.",
    "conflictos": "No consta en el resumen."
   },
   "80": {
@@ -1286,9 +1286,9 @@
    "conflictos": "No consta en el resumen."
   },
   "215": {
-   "de": "4b23c4481fb0",
+   "de": "5c1de1610773",
    "pago": "Institutos Canadienses de Investigación en Salud, Investigación y Desarrollo para la Defensa de Canadá y Octapharma, fabricante de los concentrados evaluados.",
-   "papel": "Los financiadores no intervinieron en la recogida, el análisis ni la decisión de publicar.",
+   "papel": "Los financiadores no intervinieron en los datos ni en el envío; según el protocolo, Octapharma aportaría fondos para la redacción, la gestión de datos, la estadística y la monitorización.",
    "conflictos": "No consta en el resumen."
   },
   "216": {
@@ -1310,7 +1310,7 @@
    "conflictos": "No consta en el resumen."
   },
   "219": {
-   "de": "9ecd9446ac47",
+   "de": "e6302bc4eb60",
    "pago": "Instituto de Investigación de Resultados Centrados en el Paciente (PCORI).",
    "papel": "Ninguna empresa figura entre los financiadores; según el protocolo, el patrocinador respaldó el cambio del desenlace principal y del margen de no inferioridad.",
    "conflictos": "No consta en el resumen."
