@@ -560,8 +560,8 @@
     "title": "VESALIUS-CV: evolocumab en pacientes sin infarto de miocardio ni ictus previos",
     "relacionados": [
       102,
-      30,
-      103
+      153,
+      30
     ],
     "seo_title": "VESALIUS-CV trial: evolocumab en pacientes sin infarto de miocardio ni ictus previos | Resúmenes Trials",
     "description": "VESALIUS-CV: El MACE de 3 puntos ocurrió en el 6.2% con evolocumab frente al 8.0% con placebo a cinco años (HR 0.75; IC 95% 0.65-0.86; P<0.001), con un número…",
@@ -662,7 +662,7 @@
     "relacionados": [
       228,
       193,
-      78
+      12
     ],
     "seo_title": "E-CRRT trial: comparación de la duración del circuito entre los abordajes de integración y de separación en pacientes con oxigenación por membrana extracorpórea que requieren terapia de reemplazo renal continua: ensayo controlado aleatorizado | Resúmenes Trials",
     "description": "E-CRRT: La duración mediana del circuito no difirió de forma significativa: 72 horas con integración frente a 71 con separación (p=0.52). Tampoco hubo…",
@@ -954,7 +954,7 @@
     "relacionados": [
       102,
       103,
-      153
+      97
     ],
     "seo_title": "Ez-PAVE trial: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica | Resúmenes Trials",
     "description": "Ez-PAVE: El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (hazard ratio [HR] 0.67; IC 95%…",
@@ -3374,8 +3374,8 @@
     "title": "IMPROVE-IT: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos",
     "relacionados": [
       30,
-      276,
-      18
+      18,
+      276
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
@@ -4410,7 +4410,7 @@
     "relacionados": [
       234,
       193,
-      211
+      12
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -4753,11 +4753,11 @@
     ],
     "intent": {
       "question": "Determinar si, en pacientes críticamente enfermos con lesión renal aguda grave, una estrategia acelerada de inicio de la terapia de reemplazo renal reduce la mortalidad por cualquier causa a los 90 días, en comparación con una estrategia estándar que difiere el inicio hasta que aparezcan indicaciones convencionales o la lesión persista más de 72 horas.",
-      "answer": "El inicio acelerado de la terapia de reemplazo renal, frente a una estrategia estándar, se asoció a una mortalidad a 90 días sin diferencia significativa: 43.9% frente a 43.7% de muertes (razón de riesgo, 1.00; IC 95%, 0.93 a 1.09; p=0.92) , y se asoció con más eventos adversos y con una dependencia de diálisis entre los…",
+      "answer": "El inicio acelerado de la terapia de reemplazo renal, frente a una estrategia estándar, se asoció a una mortalidad a 90 días sin diferencia significativa: 43.9% de muertes con la estrategia acelerada frente a 43.7% con la estándar (razón de riesgo, 1.00; IC 95%, 0.93 a 1.09; p=0.92) , y se asoció con más eventos adversos y con…",
       "population": "La población fueron adultos de 18 años o más ingresados a una unidad de cuidados intensivos con disfunción renal (creatinina sérica de al menos 1.13 mg/dl en mujeres o 1.47 mg/dl en hombres) y lesión renal aguda grave, clasificada en los estadios 2 o 3 de la escala KDIGO (Kidney Disease: Improving Global Outcomes), que va de 1 a 3 con estadios más altos indicando mayor gravedad; esta clasificación se determinó por duplicación…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-29"
+    "dateModified": "2026-12-06"
   },
   "147": {
     "slug": "ideal-icu-inicio-temprano-diferido-depuracion-renal-choque-septico",
@@ -4862,8 +4862,8 @@
     "title": "DEVICE: videolaringoscopia frente a laringoscopia directa para la intubación traqueal de adultos en estado crítico",
     "relacionados": [
       139,
-      180,
-      3
+      3,
+      180
     ],
     "seo_title": "DEVICE trial: videolaringoscopia frente a laringoscopia directa para la intubación traqueal de adultos en estado crítico | Resúmenes Trials",
     "description": "DEVICE: El videolaringoscopio aumentó la intubación exitosa al primer intento, 85.1% frente a 70.8% con el laringoscopio directo (diferencia absoluta, 14.3…",
@@ -4881,11 +4881,11 @@
     ],
     "intent": {
       "question": "Determinar si el uso de un videolaringoscopio, en comparación con un laringoscopio directo, aumenta la probabilidad de lograr la intubación traqueal exitosa al primer intento en adultos críticamente enfermos atendidos en el servicio de urgencias o la unidad de cuidados intensivos.",
-      "answer": "El videolaringoscopio aumentó la intubación exitosa al primer intento, 85.1% frente a 70.8% con el laringoscopio directo (diferencia absoluta, 14.3 puntos porcentuales; IC 95%, 9.9 a 18.7; p<0.001) , sin diferencias en la incidencia de complicaciones graves durante el procedimiento; el ensayo se detuvo de forma anticipada porque…",
+      "answer": "El videolaringoscopio aumentó la intubación exitosa al primer intento, 85.1% frente a 70.8% con el laringoscopio directo (diferencia absoluta, 14.3 puntos porcentuales; IC 95%, 9.9 a 18.7; p<0.001) , sin diferencia significativa en la incidencia de complicaciones graves durante el procedimiento (secundario con IC no ajustado por…",
       "population": "La población fueron adultos críticamente enfermos, de 18 años o más, que requerían intubación orotraqueal con laringoscopio en un servicio de urgencias o una unidad de cuidados intensivos; la raza o el grupo étnico se reportó, con alrededor de 50% de pacientes blancos no hispanos y 23.5% negros no hispanos, de forma similar en ambos grupos. El estudio se realizó en 17 sitios, 7 servicios de urgencias y 10 unidades de cuidados…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-06"
   },
   "151": {
     "slug": "surpass-cvot-tirzepatida-dulaglutida-desenlaces-cardiovasculares-diabetes-tipo-2",
@@ -4967,12 +4967,12 @@
     "url": "https://resumenestrials.com/trials/coralreef-lipids-enlicitide-oral-placebo-reducir-colesterol-ldl/",
     "title": "CORALreef Lipids: ensayo controlado con placebo del inhibidor oral de PCSK9 enlicitide",
     "relacionados": [
-      30,
+      18,
       102,
       116
     ],
     "seo_title": "CORALreef Lipids trial: ensayo controlado con placebo del inhibidor oral de PCSK9 enlicitide | Resúmenes Trials",
-    "description": "CORALreef Lipids: El colesterol LDL cambió −57.1% con enlicitide frente a 3.0% con placebo (diferencia ajustada entre grupos, −55.8 puntos porcentuales; IC…",
+    "description": "CORALreef Lipids: El colesterol de lipoproteínas de baja densidad (LDL) cambió −57.1% con enlicitide frente a 3.0% con placebo (diferencia ajustada entre…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -4986,12 +4986,12 @@
       "https://resumenestrials.com/images/trials/coralreef-lipids-enlicitide-oral-placebo-reducir-colesterol-ldl-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si enlicitide, un inhibidor oral de PCSK9, reduce más el colesterol LDL que el placebo a las 24 semanas en adultos con enfermedad cardiovascular aterosclerótica previa o en riesgo de un primer evento.",
-      "answer": "El colesterol LDL cambió −57.1% con enlicitide frente a 3.0% con placebo (diferencia ajustada entre grupos, −55.8 puntos porcentuales; IC 95%, −60.9 a −50.7; P<0.001) a las 24 semanas.",
-      "population": "El estudio incluyó adultos de 18 años o más con antecedente de un evento cardiovascular aterosclerótico mayor (síndrome coronario agudo, infarto, revascularización coronaria, ictus isquémico, revascularización cerebrovascular o enfermedad arterial periférica con antecedente de isquemia aguda de un miembro, revascularización o amputación mayor) y un colesterol LDL de 55 mg por decilitro o más, o bien personas sin ese…"
+      "question": "Determinar si enlicitide, un inhibidor oral de la proproteína convertasa subtilisina/kexina tipo 9 (PCSK9), reduce más el colesterol de lipoproteínas de baja densidad (LDL) que el placebo a las 24 semanas en adultos con enfermedad cardiovascular aterosclerótica previa o en riesgo de un primer evento.",
+      "answer": "El colesterol de lipoproteínas de baja densidad (LDL) cambió −57.1% con enlicitide frente a 3.0% con placebo (diferencia ajustada entre grupos, −55.8 puntos porcentuales; IC 95%, −60.9 a −50.7; P<0.001) a las 24 semanas.",
+      "population": "El estudio incluyó adultos de 18 años o más con antecedente de un evento cardiovascular aterosclerótico mayor (síndrome coronario agudo, infarto, revascularización coronaria, ictus isquémico, revascularización cerebrovascular o enfermedad arterial periférica con antecedente de isquemia aguda de un miembro, revascularización o amputación mayor) y un colesterol de lipoproteínas de baja densidad (LDL) de 55 mg por decilitro o…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-06"
   },
   "154": {
     "slug": "recovery-cirugia-temprana-tratamiento-conservador-estenosis-aortica-asintomatica-10-anos",
@@ -5341,7 +5341,7 @@
       102
     ],
     "seo_title": "STAREE trial: atorvastatina, eventos cardiovasculares y supervivencia libre de discapacidad en adultos mayores | Resúmenes Trials",
-    "description": "STAREE: Menos eventos cardiovasculares mayores con atorvastatina ( 10.9 vs 15.5 por 1000 personas-año ; HR 0.70; IC 95%, 0.61 a 0.82; p<0.001; NNT 37), sin…",
+    "description": "STAREE: Menos eventos cardiovasculares mayores con atorvastatina ( 10.9 con atorvastatina frente a 15.5 con placebo por 1000 personas-año ; hazard ratio (HR)…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5356,11 +5356,11 @@
     ],
     "intent": {
       "question": "Determinar si atorvastatina reduce los eventos cardiovasculares mayores y prolonga la supervivencia libre de discapacidad en adultos mayores sin enfermedad cardiovascular conocida.",
-      "answer": "Menos eventos cardiovasculares mayores con atorvastatina ( 10.9 vs 15.5 por 1000 personas-año ; HR 0.70; IC 95%, 0.61 a 0.82; p<0.001; NNT 37), sin diferencia significativa en la supervivencia libre de discapacidad (HR 0.94; IC 95%, 0.84 a 1.05; p=0.25).",
+      "answer": "Menos eventos cardiovasculares mayores con atorvastatina ( 10.9 con atorvastatina frente a 15.5 con placebo por 1000 personas-año ; hazard ratio (HR) 0.70; IC 95%, 0.61 a 0.82; p<0.001; número necesario a tratar de 37 a una mediana de 5.9 años, según el artículo), sin diferencia significativa en la supervivencia libre de…",
       "population": "Población. Adultos de 70 años o más que vivían de forma independiente en la comunidad, sin antecedente de enfermedad cardiovascular, diabetes ni demencia. Reclutados en consultorios médicos generales de toda Australia; el 98.3% de los participantes fue clasificado como de raza blanca. Intervención. Atorvastatina oral, 40 mg una vez al día tras un periodo de ajuste de dosis de 4 semanas que inició en 20 mg. Comparador. Placebo…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-06"
   },
   "167": {
     "slug": "single-af-anticoagulacion-oral-directa-fibrilacion-auricular-riesgo-intermedio-accidente",
@@ -5475,8 +5475,8 @@
     "title": "LOCO2: oxigenoterapia liberal o conservadora en el síndrome de dificultad respiratoria aguda",
     "relacionados": [
       174,
-      4,
-      171
+      171,
+      4
     ],
     "seo_title": "LOCO2 trial: oxigenoterapia liberal o conservadora en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
     "description": "LOCO2: Sin diferencia significativa en la mortalidad a 28 días: el 34.3% con oxígeno conservador frente al 26.5% con oxígeno liberal, una diferencia de 7.8…",
@@ -5516,7 +5516,7 @@
       174
     ],
     "seo_title": "OSCILLATE trial: ventilación oscilatoria de alta frecuencia en el síndrome de dificultad respiratoria aguda temprano | Resúmenes Trials",
-    "description": "OSCILLATE: La oscilación temprana aumentó la mortalidad hospitalaria: 47% frente a 35% (riesgo relativo 1.33; IC 95%, 1.09 a 1.64; p=0.005) , con más uso de…",
+    "description": "OSCILLATE: La oscilación temprana aumentó la mortalidad hospitalaria: 47% con oscilación frente a 35% con ventilación convencional (riesgo relativo 1.33; IC…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -5536,11 +5536,11 @@
     ],
     "intent": {
       "question": "Determinar si la ventilación oscilatoria de alta frecuencia aplicada de forma temprana reduce la mortalidad hospitalaria frente a una ventilación convencional con volumen corriente bajo y PEEP alta en adultos con síndrome de dificultad respiratoria aguda moderado a grave.",
-      "answer": "La oscilación temprana aumentó la mortalidad hospitalaria: 47% frente a 35% (riesgo relativo 1.33; IC 95%, 1.09 a 1.64; p=0.005) , con más uso de vasopresores, sedantes y bloqueo neuromuscular.",
+      "answer": "La oscilación temprana aumentó la mortalidad hospitalaria: 47% con oscilación frente a 35% con ventilación convencional (riesgo relativo 1.33; IC 95%, 1.09 a 1.64; p=0.005) , con más uso de vasopresores, sedantes y bloqueo neuromuscular.",
       "population": "La población fueron adultos de 16 a 85 años con síndrome de dificultad respiratoria aguda de inicio reciente, moderado a grave: síntomas pulmonares de menos de 2 semanas, intubación, opacidades bilaterales e hipoxemia con un cociente PaO2/FiO2 de 200 o menos con una FiO2 de al menos 0.5, que persistía tras 30 minutos con un ajuste estandarizado del ventilador. Procedían de 39 unidades de cuidados intensivos de Canadá, Estados…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-06"
   },
   "173": {
     "slug": "prodige-4-accord-11-folfirinox-gemcitabina-primera-linea-cancer-pancreas-metastasico",
@@ -5930,11 +5930,11 @@
     ],
     "intent": {
       "question": "Comparar la eficacia del infliximab, la azatioprina y su combinación para lograr la remisión clínica sin corticoides en la semana 26 en la enfermedad de Crohn moderada a grave sin tratamiento inmunosupresor previo.",
-      "answer": "Remisión sin corticoides en la semana 26 de 56.8% con la combinación, 44.4% con infliximab y 30.0% con azatioprina ( p menor de 0.001 para la combinación frente a azatioprina; p = 0.02 frente a infliximab; p = 0.006 para infliximab frente a azatioprina).",
+      "answer": "Remisión sin corticoides en la semana 26 de 56.8% con la combinación, 44.4% con infliximab y 30.0% con azatioprina ( p menor de 0.001 para la combinación frente a azatioprina; p = 0.02 frente a infliximab, comparación fuera de la secuencia jerárquica preespecificada; p = 0.006 para infliximab frente a azatioprina).",
       "population": "La población fueron adultos con enfermedad de Crohn moderada a grave que nunca habían recibido inmunosupresores ni biológicos. Debían tener al menos 21 años, una enfermedad de al menos 6 semanas de evolución y una puntuación de 220 a 450 en el índice de actividad de la enfermedad de Crohn (CDAI). Este índice suma ocho factores ponderados, con un total posible de unos 600 puntos; una cifra menor de 150 define la remisión y una…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-06"
   },
   "186": {
     "slug": "soap-ii-dopamina-noradrenalina-como-primer-vasopresor-shock",
@@ -6371,7 +6371,7 @@
     "title": "EPVent-2: efecto de la titulación de la PEEP con una estrategia guiada por presión esofágica frente a una estrategia empírica de PEEP alta-FiO2 sobre la muerte y los días libres de ventilación mecánica en pacientes con síndrome de dificultad respiratoria aguda",
     "relacionados": [
       187,
-      206,
+      205,
       201
     ],
     "seo_title": "EPVent-2 trial: efecto de la titulación de la PEEP con una estrategia guiada por presión esofágica frente a una estrategia empírica de PEEP alta-FiO2 sobre la muerte y los días libres de ventilación mecánica en pacientes con síndrome de dificultad respiratoria aguda | Resúmenes Trials",
@@ -6395,11 +6395,11 @@
     ],
     "intent": {
       "question": "Determinar si ajustar la PEEP según la presión esofágica, frente a una tabla empírica de PEEP alta, mejora un desenlace compuesto de muerte y días libres de ventilación mecánica en el síndrome de dificultad respiratoria aguda moderado o grave.",
-      "answer": "La probabilidad de un desenlace más favorable con la PEEP guiada por presión esofágica fue del 49.6% (IC 95%, 41.7% a 57.5%; p = 0.92) , sin diferencia frente a la tabla empírica; la mortalidad a 28 días fue del 32.4% frente al 30.6% .",
-      "population": "La población fueron pacientes de 16 años o más, con ventilación mecánica invasiva y síndrome de dificultad respiratoria aguda moderado o grave según la definición de Berlín, es decir, con una PaO2:FIO2 de 200 mm Hg o menos, iniciado en las 36 horas previas. Procedían de 14 hospitales de Estados Unidos y Canadá. Raza o etnia: No reportado."
+      "answer": "La probabilidad de un desenlace más favorable con la PEEP guiada por presión esofágica fue del 49.6% (IC 95%, 41.7% a 57.5%; p = 0.92) , sin diferencia significativa frente a la tabla empírica; la mortalidad a 28 días fue del 32.4% con la PEEP guiada frente al 30.6% con la tabla empírica .",
+      "population": "La población fueron pacientes de 16 años o más, con ventilación mecánica invasiva y síndrome de dificultad respiratoria aguda moderado o grave según la definición de Berlín, es decir, con un cociente entre la presión arterial de oxígeno y la fracción inspirada de oxígeno (PaO2:FIO2) de 200 mm Hg o menos, iniciado en las 36 horas previas. Procedían de 14 hospitales de Estados Unidos y Canadá. Raza o etnia: No reportado."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-06"
   },
   "203": {
     "slug": "vanish-vasopresina-temprana-norepinefrina-prevenir-insuficiencia-renal-shock-septico",
@@ -6639,7 +6639,8 @@
       "answer": "El compuesto de complicaciones a 7 días ocurrió en el 44.3% con la terapia individualizada frente al 46.9% con la habitual (riesgo relativo 0.94; IC 95.1%, 0.83 a 1.08; p = 0.38) , sin diferencias en ninguno de sus componentes.",
       "population": "La población fueron adultos de 45 años o más programados para cirugía abdominal mayor electiva sobre órganos viscerales, con anestesia general y una duración prevista de al menos 90 minutos, con al menos un criterio de alto riesgo: capacidad de ejercicio menor de 4 equivalentes metabólicos, insuficiencia renal (creatinina de 1.3 mg/dL o más, o filtrado glomerular estimado menor de 90 mL/min/1.73 m2), cardiopatía coronaria…"
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-06"
   },
   "210": {
     "slug": "fluid-ensayo-cruzado-solucion-ringer-lactato-solucion-salina-normal-todo",
@@ -6792,10 +6793,11 @@
     ],
     "intent": {
       "question": "Determinar si una infusión de tirofibán durante 24 horas iniciada tras la trombólisis intravenosa aumenta el resultado funcional excelente a los 90 días en el ictus isquémico agudo no cardioembólico sin indicación de trombectomía.",
-      "answer": "El resultado funcional excelente a los 90 días (Rankin modificado de 0 o 1) fue del 65.9% con tirofibán frente al 54.9% con placebo (razón de riesgo 1.20; IC 95%, 1.07 a 1.34; p = 0.001) ; la hemorragia intracraneal sintomática fue del 1.7% frente al 0%.",
+      "answer": "El resultado funcional excelente a los 90 días (Rankin modificado de 0 o 1) fue del 65.9% con tirofibán frente al 54.9% con placebo (razón de riesgo 1.20; IC 95%, 1.07 a 1.34; p = 0.001) ; la hemorragia intracraneal sintomática fue del 1.7% con tirofibán frente al 0% con placebo.",
       "population": "La población fueron adultos con un ictus isquémico agudo no cardioembólico, tratados con trombólisis intravenosa, con alteplasa o tenecteplasa, en las primeras 4.5 horas desde el inicio de los síntomas o desde la última vez que se les vio bien, y que no eran candidatos a trombectomía. Se atendieron en 38 centros de China. Casi todos eran de etnia han: 830 pacientes, frente a 2 de etnia hui."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-06"
   },
   "217": {
     "slug": "cryostat-2-crioprecipitado-temprano-empirico-dosis-altas-hemorragia-despues-lesion-traumatica",
@@ -6936,7 +6938,8 @@
       "answer": "La muerte por traumatismo craneal fue del 18.5% con ácido tranexámico frente al 19.8% con placebo (riesgo relativo 0.94; IC 95%, 0.86 a 1.02) , sin diferencia significativa y sin valor p reportado; los eventos vasculares oclusivos fueron similares, 1.6% en ambos grupos considerando a todos los pacientes.",
       "population": "La población fueron adultos con traumatismo craneoencefálico atendidos en 175 hospitales de 29 países, dentro de las 3 horas siguientes a la lesión, con una puntuación de 12 o menos en la escala de coma de Glasgow o cualquier sangrado intracraneal en la tomografía, y sin hemorragia extracraneal importante. Entre los países figuran Pakistán, el Reino Unido, Malasia, Georgia y España. El criterio fundamental fue que el médico…"
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-06"
   },
   "222": {
     "slug": "woman-efecto-administracion-precoz-acido-tranexamico-mortalidad-histerectomia-otras-morbilidades",
@@ -7217,7 +7220,7 @@
       199
     ],
     "seo_title": "ART trial: efecto del reclutamiento pulmonar y la PEEP titulada frente a PEEP baja sobre la mortalidad en pacientes con síndrome de dificultad respiratoria aguda | Resúmenes Trials",
-    "description": "ART: La mortalidad a 28 días fue mayor con reclutamiento y PEEP titulada, 55.3% frente a 49.3% (HR 1.20; IC 95%, 1.01 a 1.42; p = 0.041) , con más barotrauma…",
+    "description": "ART: La mortalidad a 28 días fue mayor con reclutamiento y PEEP titulada que con PEEP baja, 55.3% frente a 49.3% (HR 1.20; IC 95%, 1.01 a 1.42; p = 0.041)…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -7237,10 +7240,11 @@
     ],
     "intent": {
       "question": "Determinar si el reclutamiento alveolar con PEEP titulada según la mejor distensibilidad reduce la mortalidad a 28 días frente a una estrategia de PEEP baja en el síndrome de dificultad respiratoria aguda moderado o grave.",
-      "answer": "La mortalidad a 28 días fue mayor con reclutamiento y PEEP titulada, 55.3% frente a 49.3% (HR 1.20; IC 95%, 1.01 a 1.42; p = 0.041) , con más barotrauma y menos días sin ventilador como desenlaces secundarios exploratorios.",
+      "answer": "La mortalidad a 28 días fue mayor con reclutamiento y PEEP titulada que con PEEP baja, 55.3% frente a 49.3% (HR 1.20; IC 95%, 1.01 a 1.42; p = 0.041) , con más barotrauma y menos días sin ventilador como desenlaces secundarios exploratorios.",
       "population": "La población fueron adultos con ventilación mecánica invasiva y síndrome de dificultad respiratoria aguda moderado o grave de menos de 72 horas de evolución, atendidos en 120 unidades de cuidados intensivos de 9 países: Brasil, Argentina, Colombia, Italia, Polonia, Portugal, Malasia, España y Uruguay. La raza o etnia: No reportado."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-06"
   },
   "202": {
     "slug": "impress-in-severe-shock-soporte-circulatorio-mecanico-percutaneo-balon-contrapulsacion",
@@ -7583,9 +7587,10 @@
     "intent": {
       "question": "Determinar si la trombectomía endovascular sumada al tratamiento médico mejora la función a 90 días frente al tratamiento médico solo en pacientes con ictus por oclusión de un gran vaso anterior y tejido salvable que llegan entre 24 y 72 horas después del inicio.",
       "answer": "La trombectomía desplazó la escala de Rankin a 90 días hacia una mejor función, con una razón de momios común de 1.74 (IC 95%, 1.19 a 2.55; p = 0.005), pero la hemorragia sintomática fue del 4.8% frente a ninguna en el control.",
-      "population": "La población fueron adultos con un ictus isquémico agudo por oclusión de una arteria grande de la circulación anterior, desde la carótida interna extracraneal hasta el segmento M2 de la arteria cerebral media, que llegaban entre 24 y 72 horas después del inicio de los síntomas o de la última vez que se les vio bien. Debían tener un déficit al menos moderado, con 6 puntos o más en la escala NIHSS, que mide el déficit…"
+      "population": "La población fueron adultos con un ictus isquémico agudo por oclusión de una arteria grande de la circulación anterior, desde la carótida interna extracraneal hasta el segmento M2 de la arteria cerebral media, que llegaban entre 24 y 72 horas después del inicio de los síntomas o de la última vez que se les vio bien. Debían tener un déficit neurológico con 6 puntos o más en la escala de ictus de los Institutos Nacionales de…"
     },
-    "datePublished": "2026-10-24"
+    "datePublished": "2026-10-24",
+    "dateModified": "2026-12-06"
   },
   "238": {
     "slug": "triumph-1-osa-y-triumph-2-retatrutida-vez-semana-tratamiento-apnea-obstructiva-sueno",
@@ -8467,9 +8472,10 @@
     "intent": {
       "question": "Determinar si la insulina efsitora alfa una vez por semana no es inferior a la insulina degludec diaria en el cambio de la HbA1c a 52 semanas en adultos con diabetes tipo 2 que nunca habían recibido insulina.",
       "answer": "La efsitora semanal fue no inferior a la degludec diaria: la HbA1c media bajó 1.26 frente a 1.17 puntos, con una diferencia de -0.09 puntos porcentuales (IC 95%, -0.22 a 0.04; p<0.001 para no inferioridad) , sin alcanzar la superioridad (p = 0.19).",
-      "population": "La población fueron adultos con diabetes tipo 2 que nunca habían usado insulina, con HbA1c de 7.0 a 10.5% y un índice de masa corporal de 45.0 o menos, tratados de forma estable durante al menos 3 meses con uno a tres antidiabéticos no insulínicos. Participaron 121 centros de 10 países de América, Europa y Asia: Estados Unidos, Canadá, México, Brasil, República Checa, Alemania, Grecia, China, Japón y Corea del Sur. La raza y…"
+      "population": "La población fueron adultos con diabetes tipo 2 que nunca habían usado insulina, con hemoglobina glucosilada (HbA1c) de 7.0 a 10.5% y un índice de masa corporal de 45.0 o menos, tratados de forma estable durante al menos 3 meses con uno a tres antidiabéticos no insulínicos. Participaron 121 centros de 10 países de América, Europa y Asia: Estados Unidos, Canadá, México, Brasil, República Checa, Alemania, Grecia, China, Japón y…"
     },
-    "datePublished": "2026-11-03"
+    "datePublished": "2026-11-03",
+    "dateModified": "2026-12-06"
   },
   "265": {
     "slug": "most-argatroban-eptifibatida-intravenosos-adyuvantes-ictus-isquemico",
@@ -11422,7 +11428,8 @@
       "answer": "En la población por intención de tratar modificada, con un 80.7% de desenlaces favorables en la semana 73 con el tratamiento estándar, fueron no inferiores (margen de −12 puntos) BCLLfxZ, con una diferencia de 9.8 puntos (IC 95% 0.9 a 18.7); BLMZ, 8.3 (IC 95% −0.8 a 17.4); BDLLfxZ, 4.6 (IC 95% −4.9 a 14.1), y DCMZ, 2.5 (IC 95%…",
       "population": "La población fueron personas de 15 años o más con tuberculosis pulmonar resistente a rifampicina y sensible a fluoroquinolonas, confirmada con pruebas moleculares rápidas avaladas por la Organización Mundial de la Salud (OMS), en 12 centros de Georgia, India, Kazajistán, Lesoto, Pakistán, Perú y Sudáfrica, con o sin infección por el virus de la inmunodeficiencia humana (VIH). Raza y etnia: No reportado."
     },
-    "datePublished": "2026-11-24"
+    "datePublished": "2026-11-24",
+    "dateModified": "2026-12-06"
   },
   "362": {
     "slug": "azalea-timi-71-abelacimab-rivaroxaban-pacientes-fibrilacion-auricular",
@@ -11791,9 +11798,10 @@
     "intent": {
       "question": "Determinar si el edoxabán en monoterapia reduce los eventos clínicos adversos netos a 12 meses frente al edoxabán más un antiagregante único en pacientes con fibrilación auricular y enfermedad coronaria estable.",
       "answer": "El desenlace clínico neto a 12 meses ocurrió en el 6.8% con edoxabán solo frente al 16.2% con edoxabán más un antiagregante (hazard ratio 0.44; IC 95% 0.30 a 0.65; P<0.001).",
-      "population": "La población fueron adultos con fibrilación auricular no valvular, paroxística o prevalente, con una puntuación CHA2DS2-VASc de 2 o más, y enfermedad coronaria estable. Esta escala estima el riesgo de ictus en la fibrilación auricular; va de 0 a 9. La enfermedad coronaria estable fue un síndrome coronario crónico tratado con intervención coronaria percutánea (ICP) o cirugía de revascularización al menos 6 meses antes, un…"
+      "population": "La población fueron adultos con fibrilación auricular no valvular, paroxística, persistente o permanente, con una puntuación CHA2DS2-VASc de 2 o más, y enfermedad coronaria estable. Esta escala estima el riesgo de ictus en la fibrilación auricular; va de 0 a 9. La enfermedad coronaria estable fue un síndrome coronario crónico tratado con intervención coronaria percutánea (ICP) o cirugía de revascularización al menos 6 meses…"
     },
-    "datePublished": "2026-11-26"
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-12-06"
   },
   "374": {
     "slug": "bhf-senior-rita-estrategia-tratamiento-invasivo-pacientes-mayores-infarto-miocardio",
@@ -12213,8 +12221,8 @@
     "url": "https://resumenestrials.com/trials/laste-trombectomia-ictus-infarto-extenso-tamano-no-restringido/",
     "title": "LASTE: trombectomía para el ictus con un infarto extenso de tamaño no restringido",
     "relacionados": [
-      236,
       237,
+      236,
       359
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
@@ -12627,7 +12635,7 @@
     "relacionados": [
       325,
       345,
-      383
+      237
     ],
     "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
     "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008). El…",

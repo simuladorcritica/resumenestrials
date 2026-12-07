@@ -914,10 +914,10 @@
    "conflictos": "No consta en el resumen."
   },
   "153": {
-   "de": "ab3f6a95800a",
-   "pago": "MSD (Merck & Co., Rahway, Nueva Jersey), fabricante de enlicitide.",
-   "papel": "Diseñó el ensayo con un comité científico asesor, dos autores que lo representaban analizaron los datos, participó en su interpretación y en el manuscrito y aportó un redactor médico.",
-   "conflictos": "Sí: dos autores son representantes del patrocinador."
+   "de": "f02bbb96188f",
+   "pago": "MSD (Merck & Co.), fabricante de enlicitide; según el apéndice, el trabajo de Alberico L. Catapano recibió apoyo parcial del Ministerio de Salud de Italia.",
+   "papel": "Diseñó el ensayo con un comité científico asesor, colaboró en el manuscrito, dos autores representantes del patrocinador analizaron los datos y un redactor médico suyo hizo el primer borrador.",
+   "conflictos": "Sí: dos autores representan al patrocinador; los investigadores trabajaron bajo acuerdos de confidencialidad con él."
   },
   "154": {
    "de": "df8b2b1b5ba7",
@@ -1022,10 +1022,10 @@
    "conflictos": "Sí, ajenos al trabajo: el autor principal declara honorarios de ASTEN y de Baxter y apoyo no económico de Getinge, y otro autor, honorarios de Pfizer Francia."
   },
   "171": {
-   "de": "5ac5a62fb842",
-   "pago": "Canadian Institutes of Health Research, un organismo público, y King Abdullah International Medical Research Center de Riad.",
-   "papel": "CareFusion, fabricante del oscilador SensorMedics 3100B, prestó nueve equipos y dio apoyo técnico, sin participar en el diseño, el análisis ni la redacción.",
-   "conflictos": "Sí: un autor refiere honorarios y becas de varias farmacéuticas y otro, honorarios de consultoría de Maquet, Novalung, Gambro, Ikaria y Hemodec. Ningún otro autor declaró conflictos relevantes."
+   "de": "fcf1a968d5b9",
+   "pago": "Los Canadian Institutes of Health Research y el King Abdullah International Medical Research Center de Riad.",
+   "papel": "CareFusion, fabricante del oscilador, prestó nueve equipos y dio apoyo técnico, sin participar en el diseño, la recogida ni el análisis de los datos, ni en la redacción del manuscrito.",
+   "conflictos": "Sí: Ferguson y Meade declaran el apoyo en especie de CareFusion; Granton y Slutsky refieren vínculos con varias empresas, y Slutsky un conflicto académico."
   },
   "172": {
    "de": "43a0a215522c",
@@ -1202,9 +1202,9 @@
    "conflictos": "No consta en el resumen."
   },
   "201": {
-   "de": "750c527d7e79",
+   "de": "66a20de4a8b7",
    "pago": "Programa de Apoyo al Desarrollo Institucional del Sistema Único de Salud (PROADI) del Ministerio de Salud de Brasil.",
-   "papel": "Ninguna empresa figura entre los financiadores.",
+   "papel": "Ninguna empresa figura entre los financiadores; según el protocolo, el Instituto de Investigación HCor es el patrocinador y responsable del análisis de los datos.",
    "conflictos": "No consta en el resumen."
   },
   "202": {
@@ -1292,9 +1292,9 @@
    "conflictos": "No consta en el resumen."
   },
   "216": {
-   "de": "bba08c0b4a34",
-   "pago": "Fondos de Investigación Fundamental para las Universidades Centrales de China.",
-   "papel": "Lunan Pharmaceutical Group fabricó y suministró el tirofibán y el placebo; según el artículo, el patrocinador no intervino en el diseño, la conducción, el análisis ni la publicación.",
+   "de": "f7428e9d331e",
+   "pago": "Fondos de Investigación Fundamental para las Universidades Centrales de China; el tirofibán y el placebo los fabricó y suministró Lunan Pharmaceutical Group.",
+   "papel": "Según el artículo, el patrocinador no intervino en el diseño ni en la conducción del ensayo, en la recogida ni en el análisis de los datos ni en la comunicación de los resultados.",
    "conflictos": "No consta en el resumen."
   },
   "217": {
@@ -1418,7 +1418,7 @@
    "conflictos": "No consta en el resumen."
   },
   "237": {
-   "de": "9ee40909a40c",
+   "de": "015376e9a965",
    "pago": "Fondos públicos chinos y Union Strong Tech (Beijing), fabricante del programa de perfusión U-Guard usado para seleccionar a la mayoría de los pacientes.",
    "papel": "Union Strong Tech aparece además como organización de gestión de los centros; según los autores, los financiadores no intervinieron en el diseño, el análisis ni la redacción.",
    "conflictos": "No consta en el resumen."
