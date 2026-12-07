@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "estandar": "noviembre de 2026",
   "archivo": {
     "total": 403,
@@ -193,7 +193,7 @@
   "errores_abiertos": {
     "CRÍTICO": 0,
     "MAYOR": 0,
-    "MENOR": 444
+    "MENOR": 448
   },
   "correcciones": [
     {
