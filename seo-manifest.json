@@ -342,7 +342,7 @@
       180
     ],
     "seo_title": "PROMINE trial: propofol frente a ketamina en la intubación de secuencia rápida de pacientes en estado crítico | Resúmenes Trials",
-    "description": "PROMINE: La mediana de la presión arterial media más baja en los primeros diez minutos fue 66 frente a 60 mmHg a favor de la ketamina (diferencia de medias…",
+    "description": "PROMINE: La mediana de la presión arterial media más baja en los primeros diez minutos fue 66 mmHg con ketamina frente a 60 mmHg con propofol (diferencia de…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -357,11 +357,11 @@
     ],
     "intent": {
       "question": "Evaluar si la ketamina, frente al propofol, produce una menor caída de la presión arterial media en los primeros diez minutos tras la inducción para la intubación de secuencia rápida en pacientes críticos.",
-      "answer": "La mediana de la presión arterial media más baja en los primeros diez minutos fue 66 frente a 60 mmHg a favor de la ketamina (diferencia de medias ajustada 6.0; IC 95%, −0.0 a 11.9; p=0.05): cumple justo el umbral preespecificado de p ≤ 0.05, con un límite inferior del IC de −0.0 (frágil) y una estimación puntual por debajo de…",
+      "answer": "La mediana de la presión arterial media más baja en los primeros diez minutos fue 66 mmHg con ketamina frente a 60 mmHg con propofol (diferencia de medias ajustada 6.0; IC 95%, −0.0 a 11.9; p=0.05): cumple justo el umbral preespecificado de p ≤ 0.05, con un límite inferior del IC de −0.0 (frágil) y una estimación puntual por…",
       "population": "La población fueron adultos, de 18 años o más, ingresados en cuidados intensivos que requerían intubación orotraqueal mediante secuencia rápida. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-26"
+    "dateModified": "2026-12-07"
   },
   "12": {
     "slug": "relieve-aki-ultrafiltracion-neta-restrictiva-liberal-lesion-renal-aguda",
@@ -813,10 +813,10 @@
     "intent": {
       "question": "Determinar si unos ajustes del ventilador optimizados para la broncoscopia, con volumen controlado, flujo inspiratorio bajo y volumen corriente bajo, reducen los eventos adversos graves durante la broncoscopia flexible respecto a los ajustes convencionales en el paciente intubado.",
       "answer": "Los ajustes optimizados casi eliminaron el evento adverso grave: ocurrió en 1 de 23 (4%) frente a 22 de 23 (96%) con los ajustes convencionales (riesgo relativo 0.05; IC 95%, 0.007 a 0.31; diferencia de riesgo -91.3%; p<0.001).",
-      "population": "La población fueron adultos críticos, intubados, sedados y con ventilación mecánica por insuficiencia respiratoria aguda, que precisaban una broncoscopia flexible en la unidad de cuidados intensivos; el artículo no reportó la raza ni la etnia. Se excluyeron las contraindicaciones absolutas a la broncoscopia, como el síndrome de dificultad respiratoria aguda grave o el shock refractario, y las asincronías graves."
+      "population": "La población fueron adultos críticos, intubados, sedados y con ventilación mecánica por insuficiencia respiratoria aguda, que precisaban una broncoscopia flexible en la unidad de cuidados intensivos; el artículo no reportó la raza ni la etnia. Se excluyeron, entre otros, las contraindicaciones absolutas a la broncoscopia (como el síndrome de dificultad respiratoria aguda grave o el shock refractario), las asincronías graves o…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-26"
+    "dateModified": "2026-12-07"
   },
   "26": {
     "slug": "imodern-revascularizacion-coronaria-inmediata-guiada-ifr-diferida-guiada-resonancia-estres",
@@ -1140,7 +1140,7 @@
       "population": "La población fueron adultos sin diabetes con enfermedad renal crónica, definida por un filtrado glomerular estimado de 25 a menos de 60 ml/min/1.73 m2 con un cociente albúmina-creatinina de 200 a 500, o de 25 a menos de 90 con un cociente de 500 a 3500, que ya recibían un inhibidor del sistema renina-angiotensina. Según raza o etnia declarada, en torno al 55% eran asiáticos, el 41% blancos y menos del 3% negros."
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-07"
   },
   "36": {
     "slug": "adapt-af-des-monoterapia-anticoagulante-anticoagulante-mas-clopidogrel-fibrilacion-auricular",
@@ -1235,7 +1235,7 @@
       "population": "La población fueron personas de 6 años o más con tuberculosis pulmonar resistente a rifampicina, con o sin resistencia añadida a isoniacida o a fluoroquinolonas, incluidas mujeres embarazadas o en lactancia, un grupo habitualmente excluido de los ensayos. La raza, declarada por los participantes, fue negra en el 76.9%, mixta en el 22.3% y blanca en el 0.7%."
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-07"
   },
   "39": {
     "slug": "latitude-cabotegravir-rilpivirina-inyectable-mensual-tratamiento-oral-personas-vih-dificultades",
@@ -1860,9 +1860,9 @@
     "url": "https://resumenestrials.com/trials/figaro-dkd-finerenona-reduce-eventos-cardiovasculares-diabetes-tipo-2-enfermedad-renal/",
     "title": "FIGARO-DKD: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2",
     "relacionados": [
+      35,
       157,
-      291,
-      35
+      291
     ],
     "seo_title": "FIGARO-DKD trial: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2 | Resúmenes Trials",
     "description": "FIGARO-DKD: La finerenona redujo el desenlace cardiovascular compuesto frente a placebo ( 12.4% frente a 14.2% ; HR 0.87; IC 95%, 0.76-0.98; P=0.03), un…",
@@ -3148,7 +3148,7 @@
     "relacionados": [
       95,
       75,
-      101
+      35
     ],
     "seo_title": "CREDENCE trial: canagliflozina y desenlaces renales en la diabetes tipo 2 con nefropatía | Resúmenes Trials",
     "description": "CREDENCE: La canagliflozina redujo el compuesto de enfermedad renal terminal, duplicación de la creatinina o muerte renal o cardiovascular frente a placebo (…",
@@ -3273,8 +3273,8 @@
     "title": "DAPA-CKD: dapagliflozina en pacientes con enfermedad renal crónica",
     "relacionados": [
       101,
-      291,
-      58
+      35,
+      291
     ],
     "seo_title": "DAPA-CKD trial: dapagliflozina en pacientes con enfermedad renal crónica | Resúmenes Trials",
     "description": "DAPA-CKD: La dapagliflozina redujo el compuesto de descenso sostenido del 50% o más en la tasa de filtrado glomerular, enfermedad renal terminal, o muerte de…",
@@ -4410,7 +4410,7 @@
     "relacionados": [
       234,
       193,
-      12
+      211
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -7726,7 +7726,7 @@
       242
     ],
     "seo_title": "CROSS trial: quimiorradioterapia preoperatoria en el cáncer de esófago o de la unión esofagogástrica | Resúmenes Trials",
-    "description": "CROSS: La quimiorradioterapia antes de la cirugía alargó la mediana de supervivencia de 24.0 a 49.4 meses, con HR 0.657 (IC 95%, 0.495 a 0.871; p=0.003) , y…",
+    "description": "CROSS: La mediana de supervivencia fue de 49.4 meses con quimiorradioterapia y cirugía frente a 24.0 meses con cirugía sola, con HR 0.657 (IC 95%, 0.495 a…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/cross-quimiorradioterapia-preoperatoria-cancer-esofago-union-esofagogastrica-16x9.jpg",
@@ -7735,10 +7735,11 @@
     ],
     "intent": {
       "question": "Determinar si la quimiorradioterapia preoperatoria con carboplatino y paclitaxel semanales y 41.4 Gy de radioterapia, seguida de cirugía, mejora la supervivencia global frente a la cirugía sola en el cáncer de esófago o de la unión esofagogástrica resecable.",
-      "answer": "La quimiorradioterapia antes de la cirugía alargó la mediana de supervivencia de 24.0 a 49.4 meses, con HR 0.657 (IC 95%, 0.495 a 0.871; p=0.003) , y elevó la resección completa R0 del 69% al 92%, sin diferencias significativas en la mortalidad hospitalaria.",
+      "answer": "La mediana de supervivencia fue de 49.4 meses con quimiorradioterapia y cirugía frente a 24.0 meses con cirugía sola, con HR 0.657 (IC 95%, 0.495 a 0.871; p=0.003) , y la resección completa R0, del 92% con quimiorradioterapia frente al 69% con cirugía sola, sin diferencias significativas en la mortalidad hospitalaria.",
       "population": "La población fueron adultos de 18 a 75 años con un carcinoma de esófago o de la unión esofagogástrica potencialmente curable y confirmado por histología: carcinoma escamoso, adenocarcinoma o carcinoma indiferenciado de células grandes, atendidos en hospitales de los Países Bajos. Raza o etnia: No reportado."
     },
-    "datePublished": "2026-10-27"
+    "datePublished": "2026-10-27",
+    "dateModified": "2026-12-07"
   },
   "176": {
     "slug": "nhs-galleri-efecto-cribado-prueba-deteccion-temprana-multicancer-diagnostico-cancer-estadio",
@@ -9287,8 +9288,8 @@
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
       385,
-      157,
-      58
+      35,
+      157
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -10737,7 +10738,8 @@
       "answer": "En 1721 de los 1767 pacientes aleatorizados con bronquiectasias, incluidos en el análisis principal por intención de tratar modificada, el brensocatib una vez al día redujo las exacerbaciones frente al placebo, con una tasa anualizada de exacerbaciones de 1.02 con 10 mg y 1.04 con 25 mg frente a 1.29 con placebo (razón de tasas…",
       "population": "Se estudió a pacientes con bronquiectasias no debidas a fibrosis quística, confirmadas por tomografía computarizada (TC) de los 5 años previos, y con exacerbaciones frecuentes: adultos de 18 a 85 años con al menos dos tratadas con antibiótico en el último año y adolescentes de 12 a 17 años con al menos una. Según su propio informe, el 73.6% eran blancos; procedían de 390 centros de 35 países de Norteamérica, Europa, Japón…"
     },
-    "datePublished": "2026-11-17"
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
   },
   "339": {
     "slug": "centerstone-eficacia-tratamiento-baloxavir-prevenir-transmision-influenza",
@@ -10766,7 +10768,8 @@
       "answer": "Hasta el día 5, la transmisión de influenza confirmada por PCR a los convivientes fue de 9.5% con baloxavir frente a 13.4% con placebo (incidencias ajustadas; razón de momios [OR] ajustada 0.68; IC del 95.38%, 0.50 a 0.93; P = 0.01).",
       "population": "La población la formaron casos índice de 5 a 64 años sin alto riesgo de complicaciones, con influenza A o B confirmada por reacción en cadena de la polimerasa (PCR) o prueba antigénica, prueba negativa para el SARS-CoV-2 (exigida desde agosto de 2020) y 48 horas o menos de síntomas, que vivieran con al menos un conviviente elegible. El hogar entraba si todos los convivientes, tamizados en las 24 horas siguientes a la…"
     },
-    "datePublished": "2026-11-17"
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
   },
   "340": {
     "slug": "advance-htn-eficacia-seguridad-lorundrostat-pacientes-hipertension-no-controlada",
@@ -10790,7 +10793,8 @@
       "answer": "A las 12 semanas, la diferencia de medias de mínimos cuadrados frente a placebo en el cambio de la presión sistólica media de 24 horas fue de -7.9 mm Hg con 50 mg estables (IC 97.5% -13.3 a -2.6; P=0.001) y de -6.5 mm Hg con ajuste a 100 mg (IC 97.5% -11.8 a -1.2; P=0.006) .",
       "population": "La población fueron adultos que tomaban de dos a cinco antihipertensivos y tenían en consulta una sistólica de 140 a 180 mm Hg con diastólica de 65 a 110 mm Hg, o una diastólica de 90 a 110 mm Hg. Dejaban su tratamiento y pasaban 3 semanas con un régimen estandarizado: olmesartán 40 mg diarios más indapamida 2.5 mg o hidroclorotiazida 25 mg, con amlodipino 10 mg si tomaban de tres a cinco fármacos, y placebo en simple ciego…"
     },
-    "datePublished": "2026-11-17"
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
   },
   "341": {
     "slug": "gemini-1-ribupatida-vez-semana-perder-peso-adultos-china-sobrepeso-u",
@@ -10821,7 +10825,8 @@
       "answer": "A la semana 48, el cambio medio estimado del peso fue de -10.7%, -16.4% y -17.7% con ribupatida 2, 4 y 6 mg, frente a -1.4% con placebo (diferencias de -9.3 [IC 95% -11.4 a -7.3], -15.0 [IC 95% -17.1 a -12.9] y -16.3 [IC 95% -18.4 a -14.2] puntos porcentuales; P<0.001 para todas).",
       "population": "Población: adultos de China, de 18 años o más y sin diabetes, con un índice de masa corporal (IMC) de 28 o más, o de 24 o más con al menos una comorbilidad ligada al peso, como prediabetes o hipertensión, según los umbrales chinos de obesidad y sobrepeso. Entre el 92.2% y el 97.9% de cada grupo se declaró de etnia han. Intervención: ribupatida (HRS9531), un agonista dual de los receptores del polipéptido insulinotrópico…"
     },
-    "datePublished": "2026-11-18"
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-12-07"
   },
   "342": {
     "slug": "gemini-1-y-gemini-2-tolebrutinib-teriflunomida-esclerosis-multiple-recurrente",
@@ -10843,9 +10848,10 @@
     "intent": {
       "question": "Determinar si el tolebrutinib, un inhibidor oral de la tirosina cinasa de Bruton que penetra en el sistema nervioso central, reduce la tasa anualizada de brotes frente a la teriflunomida en adultos con esclerosis múltiple recurrente, en dos ensayos gemelos.",
       "answer": "La tasa anualizada de brotes no mostró diferencia significativa entre tolebrutinib y teriflunomida ni en GEMINI 1 ( 0.13 con tolebrutinib frente a 0.12 con teriflunomida ; razón de tasas 1.06; IC 95%, 0.81 a 1.39; P = 0.67) ni en GEMINI 2 (0.11 en ambos grupos; razón de tasas 1.00; IC 95%, 0.75 a 1.32; P = 0.98).",
-      "population": "Población. Adultos de 18 a 55 años con esclerosis múltiple recurrente (criterios de McDonald de 2017) y enfermedad activa: al menos un brote en el último año, dos en los últimos dos años o una lesión captante de gadolinio en la resonancia del último año. Debían puntuar 5.5 o menos en la Expanded Disability Status Scale (EDSS), que mide la discapacidad neurológica de 0 a 10.0: a más puntos, más discapacidad. La mayoría era de…"
+      "population": "Población. Personas de 18 a 55 años según el artículo y el protocolo (de 15 a 55 según la lista de criterios de inclusión que acompaña al artículo) con esclerosis múltiple recurrente (criterios de McDonald de 2017) y enfermedad activa: al menos un brote en el último año, dos en los últimos dos años o una lesión captante de gadolinio en la resonancia del último año. Debían puntuar 5.5 o menos en la Expanded Disability Status…"
     },
-    "datePublished": "2026-11-18"
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-12-07"
   },
   "343": {
     "slug": "hercules-tolebrutinib-esclerosis-multiple-secundaria-progresiva-no-recurrente",
@@ -10929,7 +10935,8 @@
       "answer": "La independencia funcional a 90 días (Rankin de 0 a 2) se logró en el 89.6% con alteplasa frente al 72.6% con tratamiento estándar (riesgo relativo ajustado 1.16 ; IC 95% 1.03 a 1.30; p=0.01).",
       "population": "La población fueron adultos con ictus isquémico agudo de la circulación posterior, atendidos entre 4.5 y 24 horas después del inicio y sin trombectomía planeada; el artículo pide 18 años o más, y el protocolo, más de 18. En el ictus del despertar o sin testigos, el inicio era el punto medio entre la última vez que se vio bien al paciente y el hallazgo de los síntomas. El diagnóstico se confirmaba con resonancia magnética (RM)…"
     },
-    "datePublished": "2026-11-18"
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-12-07"
   },
   "346": {
     "slug": "select-gca-ensayo-fase-3-upadacitinib-arteritis-celulas-gigantes",
@@ -11115,7 +11122,8 @@
       "answer": "El apixabán a dosis reducida fue no inferior a la dosis plena: la tromboembolia venosa recurrente ocurrió en 18 pacientes con 2.5 mg (2.1%) y en 24 con 5.0 mg (2.8%) (subhazard ratio ajustado, 0.76; IC 95%, 0.41 a 1.41; p=0.001 para no inferioridad; margen, 2.00) .",
       "population": "La población fueron adultos con cáncer activo, es decir, con enfermedad medible o tratamiento oncológico en curso o previsto, que habían tenido una trombosis venosa profunda (TVP) proximal de miembro inferior o una embolia pulmonar (EP) segmentaria o mayor, sintomática o incidental, y que ya habían completado al menos 6 meses de anticoagulación con heparina de bajo peso molecular (HBPM), un anticoagulante oral directo (ACOD) o…"
     },
-    "datePublished": "2026-11-23"
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-12-07"
   },
   "352": {
     "slug": "dapatavi-dapagliflozina-pacientes-sometidos-implante-transcateter-valvula-aortica",
@@ -11429,7 +11437,7 @@
       "population": "La población fueron personas de 15 años o más con tuberculosis pulmonar resistente a rifampicina y sensible a fluoroquinolonas, confirmada con pruebas moleculares rápidas avaladas por la Organización Mundial de la Salud (OMS), en 12 centros de Georgia, India, Kazajistán, Lesoto, Pakistán, Perú y Sudáfrica, con o sin infección por el virus de la inmunodeficiencia humana (VIH). Raza y etnia: No reportado."
     },
     "datePublished": "2026-11-24",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-07"
   },
   "362": {
     "slug": "azalea-timi-71-abelacimab-rivaroxaban-pacientes-fibrilacion-auricular",
@@ -11801,7 +11809,7 @@
       "population": "La población fueron adultos con fibrilación auricular no valvular, paroxística, persistente o permanente, con una puntuación CHA2DS2-VASc de 2 o más, y enfermedad coronaria estable. Esta escala estima el riesgo de ictus en la fibrilación auricular; va de 0 a 9. La enfermedad coronaria estable fue un síndrome coronario crónico tratado con intervención coronaria percutánea (ICP) o cirugía de revascularización al menos 6 meses…"
     },
     "datePublished": "2026-11-26",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-07"
   },
   "374": {
     "slug": "bhf-senior-rita-estrategia-tratamiento-invasivo-pacientes-mayores-infarto-miocardio",
@@ -12353,7 +12361,7 @@
     "relacionados": [
       124,
       120,
-      371
+      349
     ],
     "seo_title": "DEDICATE-DZHK6 trial: tratamiento transcatéter o quirúrgico de la estenosis valvular aórtica | Resúmenes Trials",
     "description": "DEDICATE-DZHK6: La muerte por cualquier causa o el ictus al año ocurrió en el 5.4% con TAVI frente al 10.0% con cirugía (hazard ratio 0.53; IC 95% 0.35 a…",
@@ -12368,7 +12376,8 @@
       "answer": "La muerte por cualquier causa o el ictus al año ocurrió en el 5.4% con TAVI frente al 10.0% con cirugía (hazard ratio 0.53; IC 95% 0.35 a 0.79; P<0.001 para no inferioridad) , con un margen de no inferioridad de 1.14; la superioridad no se contrastó.",
       "population": "La población fueron pacientes de 65 años o más con estenosis aórtica grave y sintomática, riesgo quirúrgico bajo o intermedio por evaluación clínica y aptos para el implante transcatéter de válvula aórtica (TAVI) y para el reemplazo valvular aórtico quirúrgico (SAVR) a juicio del equipo cardiológico multidisciplinario (heart team), en 38 centros de Alemania. La raza y la etnia no se recogieron (No reportado); según los…"
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-07"
   },
   "393": {
     "slug": "reduce-ami-betabloqueantes-despues-infarto-miocardio-fraccion-eyeccion-conservada",
@@ -12503,7 +12512,8 @@
       "answer": "A la semana 52, el KCCQ-CSS mejoró en promedio 13.7 puntos con semaglutida frente a 6.4 con placebo (diferencia 7.3; IC 95% 4.1 a 10.4; P<0.001) y el peso cambió en promedio -9.8% con semaglutida frente a -3.4% con placebo (diferencia -6.4 puntos porcentuales; IC 95% -7.6 a -5.2; P<0.001), en 616 participantes aleatorizados y…",
       "population": "La población fueron adultos con insuficiencia cardiaca con fracción de eyección del ventrículo izquierdo (FEVI) de al menos 45%, un índice de masa corporal (IMC) de 30 o más y diabetes tipo 2 diagnosticada al menos 90 días antes, atendidos en 108 centros de 16 países. Según el investigador, con semaglutida y placebo eran blancos el 81.0% y el 87.6%, asiáticos el 14.5% y el 10.1% y negros el 4.2% y el 1.6%."
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-07"
   },
   "396": {
     "slug": "lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana",
