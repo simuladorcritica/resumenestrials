@@ -11,7 +11,7 @@ const manifest = JSON.parse(readFileSync('seo-manifest.json', 'utf8'));
 const baseManifest = JSON.parse(execFileSync(
   'git',
   ['-c', 'safe.directory=*', 'show', `${base}:seo-manifest.json`],
-  { encoding: 'utf8' },
+  { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 },
 ));
 const authorizations = loadClinicalCorrectionAuthorizations({ baseRef: base });
 
@@ -23,7 +23,7 @@ function articleBody(source, path) {
 
 function readCurrent(path) {
   if (head) {
-    return execFileSync('git', ['-c', 'safe.directory=*', 'show', `${head}:${path}`], { encoding: 'utf8' });
+    return execFileSync('git', ['-c', 'safe.directory=*', 'show', `${head}:${path}`], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
   }
   return readFileSync(path, 'utf8');
 }
@@ -33,7 +33,7 @@ for (const [id, baseEntry] of Object.entries(baseManifest)) {
   if (!currentEntry) throw new Error(`Falta la página canónica del resumen existente con ID ${id}`);
   const beforePath = `${baseEntry.path.slice(1)}index.html`;
   const afterPath = `${currentEntry.path.slice(1)}index.html`;
-  const before = execFileSync('git', ['-c', 'safe.directory=*', 'show', `${base}:${beforePath}`], { encoding: 'utf8' });
+  const before = execFileSync('git', ['-c', 'safe.directory=*', 'show', `${base}:${beforePath}`], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
   const after = readCurrent(afterPath);
 
   if (articleBody(before, `${base}:${beforePath}`) !== articleBody(after, afterPath)) {
