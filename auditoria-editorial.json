@@ -64,11 +64,7 @@
     310,
     311,
     313,
-    314,
-    329,
-    330,
-    331,
-    332
+    314
   ],
   "sin_auditar": [
     70,
@@ -129,18 +125,261 @@
     313,
     314
   ],
-  "con_errores_abiertos": [
-    329,
-    330,
-    331,
-    332
-  ],
+  "con_errores_abiertos": [],
   "errores_abiertos": {
     "CRÍTICO": 0,
-    "MAYOR": 5,
-    "MENOR": 406
+    "MAYOR": 0,
+    "MENOR": 310
   },
   "correcciones": [
+    {
+      "id": 351,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 7
+      },
+      "texto": "Corregimos 7 errores (7 menores) que encontró nuestro equipo crítico: estadística, omisiones y redacción clínica. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 348,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 3
+      },
+      "texto": "Corregimos 3 errores (3 menores) que encontró nuestro equipo crítico: omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 345,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "financiacion",
+        "objetivo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 8
+      },
+      "texto": "Corregimos 8 errores (8 menores) que encontró nuestro equipo crítico: conflictos de interés, omisiones y redacción clínica. Cambió: financiación y conflictos de interés, objetivo, resumen completo y resumen breve."
+    },
+    {
+      "id": 332,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 1,
+        "MENOR": 1
+      },
+      "texto": "Corregimos 2 errores (1 mayor y 1 menor) que encontró nuestro equipo crítico: cifras. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 331,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 1,
+        "MENOR": 3
+      },
+      "texto": "Corregimos 4 errores (1 mayor y 3 menores) que encontró nuestro equipo crítico: cifras, omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 330,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 2,
+        "MENOR": 3
+      },
+      "texto": "Corregimos 5 errores (2 mayores y 3 menores) que encontró nuestro equipo crítico: cifras, interpretación de resultados, omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 329,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 1,
+        "MENOR": 3
+      },
+      "texto": "Corregimos 4 errores (1 mayor y 3 menores) que encontró nuestro equipo crítico: cifras, interpretación de resultados y omisiones. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 328,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 6
+      },
+      "texto": "Corregimos 6 errores (6 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés, omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 325,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 7
+      },
+      "texto": "Corregimos 7 errores (7 menores) que encontró nuestro equipo crítico: omisiones y redaccion. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 323,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 14
+      },
+      "texto": "Corregimos 14 errores (14 menores) que encontró nuestro equipo crítico: interpretación de resultados, omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 322,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 10
+      },
+      "texto": "Corregimos 10 errores (10 menores) que encontró nuestro equipo crítico: interpretación de resultados, omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 321,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 6
+      },
+      "texto": "Corregimos 6 errores (6 menores) que encontró nuestro equipo crítico: omisiones y redaccion. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 320,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 7
+      },
+      "texto": "Corregimos 7 errores (7 menores) que encontró nuestro equipo crítico: interpretación de resultados, omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 319,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 5
+      },
+      "texto": "Corregimos 5 errores (5 menores) que encontró nuestro equipo crítico: financiamiento y omisiones. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 318,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 6
+      },
+      "texto": "Corregimos 6 errores (6 menores) que encontró nuestro equipo crítico: omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 315,
+      "fecha": "2026-12-08",
+      "pr": 477,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 7
+      },
+      "texto": "Corregimos 7 errores (7 menores) que encontró nuestro equipo crítico: interpretación de resultados, omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
     {
       "id": 395,
       "fecha": "2026-12-07",
