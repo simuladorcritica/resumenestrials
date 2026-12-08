@@ -7,7 +7,7 @@
     "relacionados": [
       79,
       88,
-      194
+      232
     ],
     "seo_title": "SOHO trial: oxígeno de alto flujo u oxígeno estándar en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "SOHO: La mortalidad a los 28 días fue del 14.6% frente al 14.6% . El alto flujo pareció reducir las intubaciones y aliviar antes la disnea (desenlaces…",
@@ -2033,9 +2033,7 @@
     "path": "/trials/everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo/",
     "url": "https://resumenestrials.com/trials/everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo/",
     "title": "EVERDAC: aplazamiento del cateterismo arterial en pacientes en estado crítico con shock",
-    "relacionados": [
-      198
-    ],
+    "relacionados": [],
     "seo_title": "EVERDAC trial: aplazamiento del cateterismo arterial en pacientes en estado crítico con shock | Resúmenes Trials",
     "description": "EVERDAC: Diferir la cateterización arterial fue no inferior a la inserción temprana en la mortalidad a 28 días ( 34.3% frente a 36.9% , respectivamente…",
     "clusters": [],
@@ -2654,8 +2652,8 @@
     "title": "APROCCHSS: hidrocortisona más fludrocortisona en adultos con shock séptico",
     "relacionados": [
       133,
-      203,
-      181
+      181,
+      203
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
     "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% vs 49.1%; razón de riesgo 0.88, IC 95%, 0.78 a…",
@@ -4554,7 +4552,7 @@
       "population": "La población fueron adultos de 18 años o más, críticamente enfermos, que iban a someterse a intubación traqueal con sedación y laringoscopio en un servicio de urgencias o una unidad de cuidados intensivos. Por raza y grupo étnico, 59.5% y 60.8% eran blancos no hispanos, 19.2% y 23.2% negros no hispanos y 12.4% y 9.6% hispanos (ventilación no invasiva y mascarilla, respectivamente); el resto pertenecía a otros grupos o no lo…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-12-07"
   },
   "140": {
     "slug": "sup-icu-pantoprazol-pacientes-riesgo-sangrado-digestivo-unidad-cuidados-intensivos",
@@ -4573,12 +4571,12 @@
       "https://resumenestrials.com/images/trials/sup-icu-pantoprazol-pacientes-riesgo-sangrado-digestivo-unidad-cuidados-intensivos-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si el pantoprazol intravenoso, comparado con placebo, reduce la mortalidad a 90 días en adultos de la unidad de cuidados intensivos con riesgo de hemorragia digestiva.",
+      "question": "Determinar si el pantoprazol intravenoso, comparado con placebo, modifica la mortalidad a 90 días en adultos de la unidad de cuidados intensivos con riesgo de hemorragia digestiva.",
       "answer": "La mortalidad a 90 días no tuvo diferencia significativa entre pantoprazol y placebo: 31.1% frente a 30.4% (riesgo relativo, 1.02; IC 95%, 0.91 a 1.13; p=0.76) , aunque el sangrado digestivo clínicamente importante fue numéricamente menor con pantoprazol.",
       "population": "La población fueron adultos de 18 años o más ingresados de forma no electiva en la unidad de cuidados intensivos, con al menos un factor de riesgo de hemorragia digestiva clínicamente importante, como choque, uso de anticoagulantes, terapia de reemplazo renal o ventilación mecánica esperada por más de 24 horas; el estudio no reporta datos de raza o etnia. Se realizó en 33 unidades de cuidados intensivos de Dinamarca…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-12-07"
   },
   "141": {
     "slug": "culprit-shock-estrategias-angioplastia-infarto-miocardio-choque-cardiogenico",
@@ -4695,11 +4693,11 @@
     ],
     "intent": {
       "question": "Determinar si la hipotermia terapéutica moderada a 33°C, frente a la normotermia dirigida a 37°C, mejora la supervivencia con resultado neurológico favorable a los 90 días en pacientes en coma tras un paro cardiaco con ritmo no desfibrilable.",
-      "answer": "La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos porcentuales; IC 95%, 0.1 a 8.9; p=0.04) , con un número necesario a tratar de 22 y sin diferencia significativa en la mortalidad global.",
+      "answer": "La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos porcentuales; IC 95%, 0.1 a 8.9; p=0.04) , con un número necesario a tratar de 23 (calculado desde 29 de 284 con hipotermia y 17 de 297 con normotermia; el artículo lo redondea a 22) y sin…",
       "population": "La población fueron adultos de 18 años o más en coma, con puntaje de 8 o menos en la escala de coma de Glasgow, que habían sido reanimados de un paro cardiaco extrahospitalario o intrahospitalario con ritmo no desfibrilable, asistolia o actividad eléctrica sin pulso, de cualquier causa, ingresados en 25 unidades de cuidados intensivos de Francia. La raza o el grupo étnico no se reportó."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-12-07"
   },
   "145": {
     "slug": "attacc-activ-4a-y-remap-cap-anticoagulacion-terapeutica-heparina-pacientes-criticos-covid-19",
@@ -4969,7 +4967,7 @@
     "relacionados": [
       18,
       102,
-      116
+      30
     ],
     "seo_title": "CORALreef Lipids trial: ensayo controlado con placebo del inhibidor oral de PCSK9 enlicitide | Resúmenes Trials",
     "description": "CORALreef Lipids: El colesterol de lipoproteínas de baja densidad (LDL) cambió −57.1% con enlicitide frente a 3.0% con placebo (diferencia ajustada entre…",
@@ -5144,10 +5142,10 @@
     "relacionados": [
       243,
       222,
-      247
+      239
     ],
     "seo_title": "TRACTION trial: política hospitalaria de ácido tranexámico para reducir la transfusión en cirugía mayor no cardiaca | Resúmenes Trials",
-    "description": "TRACTION: Menos transfusión con ácido tranexámico ( 7.4% vs 9.8% ; riesgo relativo 0.73; número necesario a tratar 37 según el artículo, sobre la diferencia…",
+    "description": "TRACTION: Menos transfusión con ácido tranexámico ( 7.4% con ácido tranexámico frente a 9.8% con placebo ; riesgo relativo 0.73; intervalo de confianza del…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/traction-politica-hospitalaria-acido-tranexamico-reducir-transfusion-cirugia-mayor-no-16x9.jpg",
@@ -5156,11 +5154,11 @@
     ],
     "intent": {
       "question": "Determinar si una política hospitalaria de administración de ácido tranexámico durante la cirugía mayor no cardiaca reduce la transfusión de glóbulos rojos sin aumentar de forma clínicamente importante el tromboembolismo venoso.",
-      "answer": "Menos transfusión con ácido tranexámico ( 7.4% vs 9.8% ; riesgo relativo 0.73; número necesario a tratar 37 según el artículo, sobre la diferencia ajustada), con tromboembolismo venoso no inferior al placebo (2.1% vs 2.1%; riesgo relativo 0.96; intervalo de confianza del 95%, 0.65 a 1.38; margen 1.46).",
-      "population": "Población. Pacientes adultos, de 18 años o más, sometidos a cirugía mayor no cardiaca con un riesgo estimado de transfusión de glóbulos rojos del 5% o más, es decir, cirugías abiertas o laparoscópicas con una duración esperada de al menos 3 horas. Reclutados en 10 hospitales canadienses; el estudio no reporta la distribución por raza o etnia de los pacientes. Intervención. Una política hospitalaria de administración…"
+      "answer": "Menos transfusión con ácido tranexámico ( 7.4% con ácido tranexámico frente a 9.8% con placebo ; riesgo relativo 0.73; intervalo de confianza del 95%, 0.61 a 0.86; número necesario a tratar 42 calculado desde los eventos de cada brazo; 37 según el artículo), con tromboembolismo venoso no inferior al placebo (2.1% con ácido…",
+      "population": "Población. Pacientes adultos, de 18 años o más, sometidos a cirugía mayor no cardiaca, definida como cirugía con hospitalización y un riesgo estimado de transfusión de glóbulos rojos del 5% o más, que incluía en general cirugías abiertas o laparoscópicas con una duración prevista de al menos 3 horas. Reclutados en 10 hospitales canadienses; el estudio no reporta la distribución por raza o etnia de los pacientes. Intervención…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-25"
+    "dateModified": "2026-12-07"
   },
   "160": {
     "slug": "c-tract-terapia-endovascular-sindrome-postrombotico",
@@ -6082,12 +6080,12 @@
       "https://resumenestrials.com/images/trials/corticus-hidrocortisona-shock-septico-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si la hidrocortisona en dosis baja, frente a placebo, reduce la mortalidad a 28 días en el shock séptico, en especial en los pacientes sin respuesta a la corticotropina.",
+      "question": "Determinar si la hidrocortisona en dosis baja, frente a placebo, reduce la mortalidad a 28 días en una población amplia con shock séptico; el desenlace principal se midió en los pacientes sin respuesta a la corticotropina, y el estudio quería evaluar en particular a los que sí respondían, en los que el beneficio no estaba probado.",
       "answer": "Sin diferencia significativa en la mortalidad a 28 días de los pacientes sin respuesta a la corticotropina ( 39.2% con hidrocortisona frente a 36.1% con placebo ; riesgo relativo 1.09; IC 95%, 0.77 a 1.52; p = 0.69 ).",
       "population": "Población. Adultos de 18 años o más ingresados en 52 unidades de cuidados intensivos de nueve países: Austria, Bélgica, Francia, Alemania, Israel, Italia, Países Bajos, Portugal y Reino Unido. Tenían shock séptico de inicio en las 72 horas previas y debían seguir hipotensos o con vasopresores en el momento de entrar. La raza la registraron los investigadores: era blanca en el 94% del grupo hidrocortisona y en el 92% del grupo…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-07"
   },
   "190": {
     "slug": "metilprednisolona-en-el-sindrome-de-dificultad-respiratoria-aguda-persistente",
@@ -6259,10 +6257,10 @@
     "intent": {
       "question": "Determinar si una estrategia de sedación inhalada con isoflurano reduce la mortalidad hospitalaria frente a la sedación intravenosa habitual en adultos ventilados con insuficiencia respiratoria hipoxémica aguda.",
       "answer": "La mortalidad hospitalaria fue del 42.5% con la sedación inhalada frente al 43.8% con la intravenosa , con un riesgo relativo de 0.98 (IC 95%, 0.84 a 1.14; p = 0.85) , sin diferencia significativa.",
-      "population": "La población fueron adultos de 18 años o más con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica invasiva, que llevaban menos de 72 horas con sedación intravenosa y en los que se esperaba que siguieran ventilados al menos hasta el final del día siguiente. Podían tener una insuficiencia respiratoria no relacionada con COVID-19 con una relación PaO2/FiO2 menor de 300 mmHg o bien COVID-19. Se reclutaron en 14…"
+      "population": "La población fueron adultos de 18 años o más con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica invasiva, que llevaban menos de 72 horas con sedación intravenosa y en los que se esperaba que siguieran ventilados al menos hasta el final del día siguiente. Podían tener una insuficiencia respiratoria no relacionada con COVID-19 con una relación PaO2/FiO2 menor de 300 mmHg o bien COVID-19. Se aleatorizaron en…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-07"
   },
   "195": {
     "slug": "vasspr-umbral-umbral-alto-iniciar-vasopresina-shock-septico",
@@ -6339,8 +6337,7 @@
     "title": "65: efecto de la menor exposición a vasopresores sobre la mortalidad a 90 días en pacientes mayores en estado crítico con hipotensión vasodilatadora",
     "relacionados": [
       195,
-      186,
-      63
+      186
     ],
     "seo_title": "65 trial: efecto de la menor exposición a vasopresores sobre la mortalidad a 90 días en pacientes mayores en estado crítico con hipotensión vasodilatadora | Resúmenes Trials",
     "description": "65: La mortalidad a 90 días fue del 41.0% con hipotensión permisiva frente al 43.8% con atención habitual , con una diferencia absoluta de −2.85 puntos (IC…",
@@ -6362,7 +6359,7 @@
       "population": "La población fueron pacientes de 65 años o más ingresados en 65 unidades de cuidados intensivos generales del Servicio Nacional de Salud del Reino Unido, en Inglaterra, Gales e Irlanda del Norte, que recibían vasopresores por hipotensión vasodilatadora según el criterio del clínico. La raza o etnia de los participantes no se reportó."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-15"
+    "dateModified": "2026-12-07"
   },
   "199": {
     "slug": "epvent-2-peep-guiada-presion-esofagica-tabla-empirica-peep-alta-sindrome",
@@ -6765,7 +6762,7 @@
       "population": "La población fueron pacientes traumatizados de 16 años o más, o que aparentaban esa edad, atendidos en 16 centros de trauma mayor del Reino Unido, con una hemorragia del torso confirmada o sospechada que ponía en riesgo su vida y que el equipo consideraba susceptible de tratarse con oclusión aórtica. La raza o etnia no se reporta."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-07"
   },
   "216": {
     "slug": "asset-it-infusion-temprana-tirofiban-despues-trombolisis-intravenosa-ictus",
@@ -6857,8 +6854,8 @@
     "url": "https://resumenestrials.com/trials/prevent-clot-aspirina-heparina-peso-molecular-tromboprofilaxis-despues-fractura/",
     "title": "PREVENT CLOT: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura",
     "relacionados": [
-      196,
       351,
+      196,
       27
     ],
     "seo_title": "PREVENT CLOT trial: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura | Resúmenes Trials",
@@ -7114,7 +7111,8 @@
       "answer": "La mortalidad a 90 días fue del 44.7% en ambos grupos (OR 1.00; IC 95%, 0.81 a 1.23; P = 0.99) , sin diferencias significativas en la dependencia de diálisis; la hipofosfatemia fue más frecuente con la dosis alta (65.1% frente a 54.0%; P < 0.0001).",
       "population": "La población fueron adultos en estado crítico de 35 UCI de Australia y Nueva Zelanda, con lesión renal aguda que el médico tratante consideraba candidata a terapia de reemplazo renal. La raza o etnia no se reporta."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-07"
   },
   "229": {
     "slug": "cathedia-cateterizacion-venosa-femoral-yugular-riesgo-eventos-nosocomiales-adultos-requieren",
@@ -7188,7 +7186,7 @@
       203
     ],
     "seo_title": "OptimaCC trial: epinefrina frente a norepinefrina en el shock cardiogénico tras un infarto agudo de miocardio | Resúmenes Trials",
-    "description": "OptimaCC: La evolución del índice cardiaco no difirió entre epinefrina y norepinefrina ( p = 0.43 ; efecto e IC 95% no reportados), pero el shock refractario…",
+    "description": "OptimaCC: La evolución del índice cardiaco no difirió de forma significativa entre epinefrina y norepinefrina ( p = 0.43 ; efecto e IC 95% no reportados)…",
     "clusters": [
       {
         "name": "Hemodinámica y cardiovascular",
@@ -7203,11 +7201,11 @@
     ],
     "intent": {
       "question": "Comparar la eficacia hemodinámica y la seguridad de la epinefrina y la norepinefrina en el shock cardiogénico por infarto agudo de miocardio revascularizado.",
-      "answer": "La evolución del índice cardiaco no difirió entre epinefrina y norepinefrina ( p = 0.43 ; efecto e IC 95% no reportados), pero el shock refractario fue más frecuente con epinefrina, 37% frente a 7% (OR 8.24; IC 95%, 1.61 a 42.18).",
+      "answer": "La evolución del índice cardiaco no difirió de forma significativa entre epinefrina y norepinefrina ( p = 0.43 ; efecto e IC 95% no reportados), pero el shock refractario fue más frecuente con epinefrina, 37% con epinefrina frente a 7% con norepinefrina (OR 8.24; IC 95%, 1.61 a 42.18).",
       "population": "La población fueron adultos mayores de 18 años con shock cardiogénico por infarto agudo de miocardio ya revascularizado con éxito mediante intervención coronaria percutánea, atendidos en 9 unidades de cuidados intensivos de Francia. La raza o etnia: No reportado."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-07"
   },
   "201": {
     "slug": "art-efecto-reclutamiento-pulmonar-peep-titulada-peep-baja-mortalidad-pacientes",
@@ -7410,7 +7408,7 @@
     "relacionados": [
       174,
       78,
-      194
+      88
     ],
     "seo_title": "REST trial: efecto de la ventilación con volumen corriente más bajo facilitada por extracción extracorpórea de dióxido de carbono frente a la ventilación estándar sobre la mortalidad a 90 días en pacientes con insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "REST: La mortalidad a 90 días fue del 41.5% con ECCO2R frente al 39.5% con ventilación estándar , sin diferencia significativa (riesgo relativo 1.05; IC 95%…",
@@ -7599,8 +7597,8 @@
     "title": "TRIUMPH-1-OSA y TRIUMPH-2-OSA: retatrutida una vez por semana para el tratamiento de la apnea obstructiva del sueño",
     "relacionados": [
       381,
-      314,
-      311
+      311,
+      314
     ],
     "seo_title": "TRIUMPH-1-OSA y TRIUMPH-2-OSA trial: retatrutida una vez por semana para el tratamiento de la apnea obstructiva del sueño | Resúmenes Trials",
     "description": "TRIUMPH-1-OSA y TRIUMPH-2-OSA: Con 9 mg de retatrutida, la diferencia frente al placebo en el cambio del índice de apnea-hipopnea a las 80 semanas fue de…",
@@ -7621,7 +7619,8 @@
       "answer": "Con 9 mg de retatrutida, la diferencia frente al placebo en el cambio del índice de apnea-hipopnea a las 80 semanas fue de −24.4 eventos por hora (IC 95%, −34.1 a −14.7; p<0.001) en adultos sin diabetes y de −14.4 (IC 95%, −21.6 a −7.2; p<0.001) en adultos con diabetes tipo 2.",
       "population": "La población fueron adultos con apnea obstructiva del sueño de moderada a grave, definida por un índice de apnea-hipopnea, el número de apneas e hipopneas por hora de sueño, de al menos 15 en una polisomnografía de cribado, con un índice de masa corporal de 27 o más. TRIUMPH-1-OSA incluyó a personas sin diabetes tipo 2, y TRIUMPH-2-OSA, a personas con diabetes tipo 2 con una hemoglobina glucosilada de 6.5 a 10.5%. Podían…"
     },
-    "datePublished": "2026-10-24"
+    "datePublished": "2026-10-24",
+    "dateModified": "2026-12-07"
   },
   "239": {
     "slug": "tich-2-acido-tranexamico-hemorragia-intracerebral-primaria-hiperaguda",
@@ -7666,7 +7665,7 @@
       366
     ],
     "seo_title": "POET II trial: tratamiento antibiótico adaptado a la respuesta o de duración estándar para la endocarditis infecciosa | Resúmenes Trials",
-    "description": "POET II: La estrategia adaptada dio una mediana de 183 frente a 169 días vivos y sin antibiótico en 6 meses (diferencia de 13 días; IC 95%, 12 a 13; p<0.001)…",
+    "description": "POET II: La estrategia adaptada dio en 6 meses una mediana de 183 días vivos y sin antibiótico, frente a 169 con la duración estándar (rango intercuartílico…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -7681,10 +7680,11 @@
     ],
     "intent": {
       "question": "Determinar si suspender el antibiótico según la respuesta clínica, tras una duración mínima, aumenta los días vivo y sin antibiótico sin empeorar la seguridad frente a la duración estándar en la endocarditis infecciosa izquierda estabilizada.",
-      "answer": "La estrategia adaptada dio una mediana de 183 frente a 169 días vivos y sin antibiótico en 6 meses (diferencia de 13 días; IC 95%, 12 a 13; p<0.001) y fue no inferior en muerte, cirugía no planeada o embolia (8.2% frente a 10.7%; diferencia −2.4 puntos; IC 95%, −7.7 a 2.7; p<0.001 para no inferioridad), pero con más recaídas…",
+      "answer": "La estrategia adaptada dio en 6 meses una mediana de 183 días vivos y sin antibiótico, frente a 169 con la duración estándar (rango intercuartílico, 181 a 183 y 166 a 171; diferencia de 13 días; IC 95%, 12 a 13; p<0.001) y fue no inferior en muerte, cirugía no planeada o embolia (8.2% frente a 10.7% con la estándar; diferencia…",
       "population": "La población fueron adultos con endocarditis infecciosa del lado izquierdo del corazón, sobre válvula nativa o protésica, diagnosticada con los criterios de Duke modificados y causada por Staphylococcus aureus, Enterococcus faecalis o estreptococos. Antes de la aleatorización tenían que haber completado una duración mínima de antibiótico de 2 a 4 semanas y cumplir los seis criterios POET de estabilización: no tener prevista…"
     },
-    "datePublished": "2026-10-27"
+    "datePublished": "2026-10-27",
+    "dateModified": "2026-12-07"
   },
   "241": {
     "slug": "poet-tratamiento-antibiotico-oral-parcial-intravenoso-endocarditis",
@@ -8516,8 +8516,8 @@
     "url": "https://resumenestrials.com/trials/harvest-ensayo-rifampicina-oral-dosis-alta-adultos-meningitis-tuberculosa/",
     "title": "HARVEST: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa",
     "relacionados": [
-      361,
-      38
+      38,
+      361
     ],
     "seo_title": "HARVEST trial: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa | Resúmenes Trials",
     "description": "HARVEST: Sin diferencia significativa en la mortalidad a 6 meses: murieron 109 de 249 participantes con dosis alta (estimación de Kaplan-Meier, 44.6% ) y 100…",
@@ -10640,7 +10640,8 @@
       "answer": "A la semana 72, el cambio medio del peso fue de -20.2% con tirzepatida frente a -13.7% con semaglutida (diferencia -6.5 puntos porcentuales; IC 95% -8.1 a -4.9; P<0.001).",
       "population": "Entraron adultos sin diabetes con un índice de masa corporal (IMC) de 30 o más, o de 27 o más con al menos una complicación de la obesidad (hipertensión, dislipidemia, apnea obstructiva del sueño o enfermedad cardiovascular), y al menos un intento fallido de bajar de peso con dieta. Según su propia declaración, el 76.1% eran blancos, el 19.2% negros y el 26.1% hispanos, todos de Estados Unidos, incluido Puerto Rico."
     },
-    "datePublished": "2026-11-17"
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
   },
   "336": {
     "slug": "matinee-mepolizumab-prevenir-exacerbaciones-epoc-fenotipo-eosinofilico",
@@ -10671,7 +10672,8 @@
       "answer": "En pacientes con EPOC, exacerbaciones frecuentes y al menos 300 eosinófilos por microlitro que recibían triple terapia inhalada, la tasa anualizada de exacerbaciones moderadas o graves fue de 0.80 con mepolizumab frente a 1.01 con placebo (razón de tasas 0.79; IC 95% 0.66 a 0.94; P = 0.01) .",
       "population": "Se estudió a pacientes de 40 años o más con enfermedad pulmonar obstructiva crónica (EPOC) de al menos 1 año, fumadores o exfumadores de al menos 10 paquetes-año, con obstrucción de moderada a muy grave (cociente FEV1/capacidad vital forzada menor de 0.70 y volumen espiratorio forzado en el primer segundo, FEV1, de más del 20% y hasta el 80% del predicho). En los 12 meses previos debían haber tenido al menos dos exacerbaciones…"
     },
-    "datePublished": "2026-11-17"
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-07"
   },
   "337": {
     "slug": "essence-ensayo-fase-3-semaglutida-esteatohepatitis-asociada-disfuncion-metabolica",
@@ -10881,7 +10883,8 @@
       "answer": "La progresión confirmada de la discapacidad sostenida 6 meses ocurrió en el 22.6% con tolebrutinib frente al 30.7% con placebo (HR 0.69; IC 95% 0.55 a 0.88; P=0.003).",
       "population": "Se incluyó a adultos de 18 a 60 años con esclerosis múltiple secundaria progresiva no recurrente: diagnóstico previo de la forma remitente-recurrente según los criterios de McDonald de 2017, progresión documentada de la discapacidad en los 12 meses previos, ningún brote en los 24 meses previos y una puntuación de 3.0 a 6.5 en la escala ampliada del estado de discapacidad (EDSS, por Expanded Disability Status Scale), que va de…"
     },
-    "datePublished": "2026-11-18"
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-12-07"
   },
   "344": {
     "slug": "mint-ensayo-fase-3-inebilizumab-miastenia-gravis-generalizada",
@@ -10904,7 +10907,8 @@
       "answer": "A las 26 semanas, la MG-ADL bajó 4.2 puntos con inebilizumab y 2.2 con placebo (diferencia ajustada −1.9 ; IC 95% −2.9 a −1.0; P<0.001), y la QMG, 4.8 con inebilizumab y 2.3 con placebo (diferencia −2.5 ; IC 95% −3.8 a −1.2; P<0.001).",
       "population": "Se estudió a adultos de 18 años o más con miastenia gravis generalizada autoinmune, clase II, III o IV de la Fundación de Miastenia Gravis de América (MGFA), y anticuerpos contra el receptor de acetilcolina (AChR) o contra la cinasa específica del músculo (MuSK), con control insuficiente de los síntomas pese a tratamiento estable con glucocorticoides, inmunosupresores no esteroideos o ambos. De los participantes, el 53% eran…"
     },
-    "datePublished": "2026-11-18"
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-12-07"
   },
   "345": {
     "slug": "expects-alteplasa-ictus-isquemico-circulacion-posterior-4-5-24-horas",
