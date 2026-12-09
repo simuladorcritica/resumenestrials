@@ -3340,7 +3340,7 @@
     "relacionados": [
       18,
       30,
-      97
+      153
     ],
     "seo_title": "FOURIER trial: evolocumab y desenlaces clínicos en pacientes con enfermedad cardiovascular | Resúmenes Trials",
     "description": "FOURIER: El evolocumab redujo el compuesto de muerte cardiovascular, infarto, ictus, hospitalización por angina inestable, o revascularización coronaria…",
@@ -9371,7 +9371,8 @@
       "answer": "La independencia funcional a 90 días (Rankin de 0 a 2) fue del 52.9% con tenecteplasa intravenosa más trombectomía frente al 44.1% con trombectomía sola (razón de riesgos no ajustada 1.20 ; IC 95% 1.01 a 1.43; P=0.04).",
       "population": "Podían entrar adultos con ictus isquémico agudo por oclusión de gran vaso, dentro de las 4.5 horas desde la última vez que se les vio bien y aptos para trombólisis intravenosa según las guías chinas, atendidos en 39 hospitales de China; todos eran de etnia han, según su propio informe verificado con su documento de identidad."
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-09"
   },
   "294": {
     "slug": "fibroneer-ild-nerandomilast-pacientes-fibrosis-pulmonar-progresiva",
@@ -9466,7 +9467,8 @@
       "answer": "En TRIUMPH-4 (445 aleatorizados), la retatrutida redujo el dolor WOMAC a la semana 68 más que el placebo: −1.83 (IC 95% −2.37 a −1.30) con 9 mg y −1.61 (IC 95% −2.16 a −1.07) con 12 mg, P<0.001, y el peso, con diferencias de −15.4 (IC 95% −18.7 a −12.1) y −19.2 puntos porcentuales (IC 95% −22.4 a −15.9), P<0.001.",
       "population": "Participaron adultos sin diabetes con artrosis de rodilla dolorosa y exceso de peso: dolor en la rodilla índice durante más de 12 semanas y más de 15 días del mes previo, artrosis radiográfica de grado 2 o 3 de Kellgren-Lawrence y al menos un intento fallido de adelgazar con dieta. El dolor se midió con la subescala de dolor del índice de artrosis de las universidades Western Ontario y McMaster (WOMAC), de 0 a 10, donde más…"
     },
-    "datePublished": "2026-11-10"
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-12-09"
   },
   "297": {
     "slug": "race-cars-intervenciones-comunitarias-servicios-emergencias-medicas-mejorar-supervivencia-paro",
@@ -9479,7 +9481,7 @@
       24
     ],
     "seo_title": "RACE-CARS trial: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco | Resúmenes Trials",
-    "description": "RACE-CARS: Sin diferencia significativa en la supervivencia al alta con buena función neurológica ( 9.0% vs 9.4% ; OR ajustado 0.97; IC 95%, 0.75 a 1.26; P =…",
+    "description": "RACE-CARS: Sin diferencia significativa en la supervivencia al alta con buena función neurológica ( 9.0% vs 9.4% , intervención frente a atención habitual; OR…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -9499,10 +9501,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia comunitaria y de los servicios de emergencias médicas, aplicada a condados enteros, aumenta la supervivencia al alta con buena función neurológica en adultos con paro cardiaco extrahospitalario.",
-      "answer": "Sin diferencia significativa en la supervivencia al alta con buena función neurológica ( 9.0% vs 9.4% ; OR ajustado 0.97; IC 95%, 0.75 a 1.26; P = 0.80); según los autores, el IC incluye la posibilidad de un beneficio o un daño modestos.",
+      "answer": "Sin diferencia significativa en la supervivencia al alta con buena función neurológica ( 9.0% vs 9.4% , intervención frente a atención habitual; OR ajustado 0.97; IC 95%, 0.75 a 1.26; P = 0.80); según los autores, el IC incluye la posibilidad de un beneficio o un daño modestos.",
       "population": "Población: adultos de 18 años o más con paro cardiaco extrahospitalario no traumático e intento de reanimación por los servicios de emergencias médicas (EMS, por sus siglas en inglés), en 60 condados rurales y urbanos de Carolina del Norte, Estados Unidos, con unos 8.5 millones de habitantes. Según el personal de emergencias, el 33.3% de los pacientes eran negros y el 3.9% hispanos o latinos."
     },
-    "datePublished": "2026-11-10"
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-12-09"
   },
   "298": {
     "slug": "catch-implementacion-tratamiento-combinacion-sola-pildora-mediante-atencion-equipo-control",
@@ -9514,7 +9517,7 @@
       16
     ],
     "seo_title": "CATCH trial: implementación del tratamiento con combinación en una sola píldora mediante atención en equipo para el control de la hipertensión en entornos con recursos limitados | Resúmenes Trials",
-    "description": "CATCH: A los 18 meses, la presión sistólica bajó 19.1 frente a 9.0 mm Hg , con una diferencia de menos 10.1 mm Hg (IC 95% menos 13.3 a menos 6.9; P < .001)…",
+    "description": "CATCH: A los 18 meses, la presión sistólica bajó 19.1 mm Hg con la intervención frente a 9.0 mm Hg con la atención estándar , con una diferencia de menos 10.1…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/catch-implementacion-tratamiento-combinacion-sola-pildora-mediante-atencion-equipo-control-16x9.jpg",
@@ -9523,10 +9526,11 @@
     ],
     "intent": {
       "question": "Evaluar si aplicar la combinación en una sola píldora mediante atención en equipo reduce más la presión arterial sistólica a los 18 meses que la atención estándar en adultos con hipertensión no controlada de clínicas de atención primaria de Colombia y Jamaica.",
-      "answer": "A los 18 meses, la presión sistólica bajó 19.1 frente a 9.0 mm Hg , con una diferencia de menos 10.1 mm Hg (IC 95% menos 13.3 a menos 6.9; P < .001).",
+      "answer": "A los 18 meses, la presión sistólica bajó 19.1 mm Hg con la intervención frente a 9.0 mm Hg con la atención estándar , con una diferencia de menos 10.1 mm Hg (IC 95% menos 13.3 a menos 6.9; P < .001).",
       "population": "La población fueron adultos con hipertensión no controlada de 40 clínicas de atención primaria de Colombia y Jamaica, con visitas y fármacos cubiertos por un seguro o por programas públicos. En intervención y en atención estándar se declararon negros el 36.4% y el 34.9%, multirraciales el 55.2% y el 45.5%, blancos el 1.4% y el 14.0% e indígenas el 6.3% y el 0.6%."
     },
-    "datePublished": "2026-11-10"
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-12-09"
   },
   "299": {
     "slug": "coast-af-ablacion-areas-voltaje-fibrilacion-auricular-persistente",
@@ -9562,7 +9566,8 @@
       "answer": "Recurrencia de arritmia auricular sin diferencia significativa entre la ablación ampliada y el aislamiento de venas pulmonares solo ( 49.4% frente a 57.5%; hazard ratio 0.82; IC 95%, 0.65 a 1.04; P = .11 ), con un intervalo que no descarta un beneficio clínicamente relevante.",
       "population": "Población. Adultos con fibrilación auricular persistente de más de 3 meses, candidatos a ablación con catéter, en 14 centros terciarios de Canadá. Raza o grupo étnico: No reportado. Intervención. Aislamiento de las venas pulmonares con radiofrecuencia más ablación de las áreas de bajo voltaje de la aurícula izquierda. En ambos grupos se hacía antes un mapa de voltaje de alta densidad con CARTO (más de 750 puntos con buen…"
     },
-    "datePublished": "2026-11-10"
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-12-09"
   },
   "300": {
     "slug": "stream-suspension-estatinas-adultos-mayores-enfermedad-cardiovascular",
@@ -9593,7 +9598,8 @@
       "answer": "La diferencia en el tiempo medio restringido sin eventos a 2 años fue de −2.0 semanas (IC 95% −3.7 a −0.3; P<0.001 para no inferioridad), dentro del margen de −5.2 semanas, aunque todo el intervalo quedó del lado que favorece continuar.",
       "population": "Se estudiaron adultos de 70 años o más, sin enfermedad cardiovascular aterosclerótica conocida, que tomaban una estatina en prevención primaria desde hacía al menos un año y tenían al menos dos enfermedades crónicas, reclutados en hospitales y consultorios de medicina general de Suiza, los Países Bajos y Francia. Raza y etnia: No reportado."
     },
-    "datePublished": "2026-11-10"
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-12-09"
   },
   "301": {
     "slug": "lp-a-horizon-pelacarsen-desenlaces-cardiovasculares-pacientes-lipoproteina-elevada",
@@ -9660,7 +9666,8 @@
       "answer": "Con una mediana de seguimiento de 33 meses, la muerte cardiovascular, el infarto no mortal o el ictus no mortal ocurrieron en el 17.6% con ziltivekimab y el 17.7% con placebo, sin diferencia significativa ( HR 0.99; IC 95% 0.88 a 1.11; P = 0.84 ), un IC que deja fuera el HR de 0.80 que el ensayo buscaba, aunque no descarta…",
       "population": "La población fueron adultos con tres condiciones a la vez: enfermedad cardiovascular aterosclerótica establecida (infarto o ictus previos, enfermedad arterial periférica sintomática o aterosclerosis obstructiva documentada); enfermedad renal crónica, con una tasa de filtración glomerular estimada (TFGe) de 15 a menos de 60 ml por minuto por 1.73 m2, o de 60 o más con un cociente albúmina/creatinina en orina de 200 mg/g o más…"
     },
-    "datePublished": "2026-11-11"
+    "datePublished": "2026-11-11",
+    "dateModified": "2026-12-09"
   },
   "303": {
     "slug": "optimal-diabetes-reduccion-intensiva-presion-arterial-pacientes-diabetes-tipo-2",
@@ -9751,9 +9758,10 @@
     "intent": {
       "question": "Determinar si el plozasirán subcutáneo cada 3 meses reduce, frente a placebo, los triglicéridos en ayunas a los 12 meses en adultos con hipertrigliceridemia grave y, en el análisis combinado de ambos ensayos, la pancreatitis aguda.",
       "answer": "Al mes 12, el plozasirán redujo los triglicéridos frente a placebo con una diferencia de medianas de −45 puntos porcentuales (IC 95% −51 a −38; P<0.001) en SHASTA-3 y de −47 puntos (IC 95% −54 a −39; P<0.001) en SHASTA-4.",
-      "population": "La población fueron adultos con hipertrigliceridemia grave, con triglicéridos en ayunas de al menos 500 mg/dl pese al tratamiento hipolipemiante estándar, de 214 centros en 24 países. La raza la declararon los pacientes: en SHASTA-3 eran blancos el 75% y el 73% de cada grupo, y asiáticos el 21% y el 26%; en SHASTA-4, blancos el 89% y el 84%."
+      "population": "La población fueron adultos con hipertrigliceridemia grave, con triglicéridos en ayunas de al menos 500 mg/dl pese al tratamiento hipolipemiante estándar, de 214 centros en 24 países. La raza la declararon los pacientes: en SHASTA-3 eran blancos el 75% con plozasirán y el 73% con placebo, y asiáticos el 21% y el 26%, respectivamente; en SHASTA-4, blancos el 89% con plozasirán y el 84% con placebo."
     },
-    "datePublished": "2026-11-11"
+    "datePublished": "2026-11-11",
+    "dateModified": "2026-12-09"
   },
   "306": {
     "slug": "progress-tavr-pacientes-estenosis-aortica-moderada-rasgos-riesgo",
@@ -9784,7 +9792,8 @@
       "answer": "La muerte por cualquier causa o el evento de insuficiencia cardiaca a 2 años ocurrió en el 16.7% con TAVR frente al 23.9% con vigilancia clínica (diferencia de −7.2 puntos porcentuales; IC 95% −13.1 a −1.3; P = 0.02 ; HR 0.67; IC 95% 0.48 a 0.93).",
       "population": "La población fueron adultos de 65 años o más con estenosis aórtica moderada y al menos un rasgo de riesgo, un síntoma o anomalía asociados a peor evolución. Procedían de 74 centros de 6 países, el 87.1% de Estados Unidos y el resto de Japón, Australia, Países Bajos, Canadá y Suiza. Raza y etnia solo se recogieron en Estados Unidos y Canadá: eran blancos el 92.7% del grupo TAVR y el 90.5% del de vigilancia, negros el 1.8% y el…"
     },
-    "datePublished": "2026-11-11"
+    "datePublished": "2026-11-11",
+    "dateModified": "2026-12-09"
   },
   "307": {
     "slug": "rainier-analisis-intermedio-ensayo-fase-3-povetacicept-nefropatia-iga",
@@ -9806,10 +9815,11 @@
     ],
     "intent": {
       "question": "Evaluar, en un análisis intermedio preespecificado, si el povetacicept subcutáneo cada 4 semanas reduce la proteinuria a las 36 semanas frente a placebo en adultos con nefropatía por IgA y tratamiento de fondo estable.",
-      "answer": "En el análisis intermedio, con 199 participantes en la población del análisis primario, el cociente proteína/creatinina en orina de 24 horas bajó a la semana 36 un 52.0% con povetacicept y un 4.3% con placebo ( diferencia ajustada −49.8 puntos porcentuales; IC 95% −58.6 a −39.2; P<0.001 ).",
+      "answer": "En el análisis intermedio, con 199 participantes en la población del análisis primario, el cociente proteína/creatinina en orina de 24 horas bajó a la semana 36 un 52.0% con povetacicept y un 4.3% con placebo, en medias geométricas ( diferencia ajustada −49.8 puntos porcentuales; IC 95% −58.6 a −39.2; P<0.001 ).",
       "population": "La población fueron adultos con nefropatía por IgA confirmada por biopsia, con proteinuria de al menos 1 g al día o cociente proteína/creatinina en orina de 24 horas de al menos 0.75 g/g, filtrado glomerular estimado de al menos 30 ml/min/1.73 m2 y bloqueo del sistema renina-angiotensina (inhibidor de la enzima convertidora de angiotensina o antagonista del receptor de angiotensina II) a la dosis máxima tolerada durante al…"
     },
-    "datePublished": "2026-11-11"
+    "datePublished": "2026-11-11",
+    "dateModified": "2026-12-09"
   },
   "308": {
     "slug": "pepper-prevencion-tromboembolia-venosa-tras-reemplazo-total-cadera-rodilla",
@@ -9898,7 +9908,8 @@
       "answer": "Con el estimando primario de régimen de tratamiento, el peso cambió un −8.2% con 3.6 mg y un −9.8% con 6.0 mg, frente a −3.9% con placebo: diferencias de −4.3 puntos porcentuales (IC 95%, −5.7 a −2.9) y −5.9 (IC 95%, −7.3 a −4.5) , P<0.001.",
       "population": "La población fueron adultos con diabetes tipo 2, un índice de masa corporal (IMC) de 27 o más y una hemoglobina glucosilada (HbA1c) de 6.5% a menos de 10%, tratados con dieta y ejercicio o con antidiabéticos orales, sin insulina, de 133 centros de 19 países de Asia, Europa, Norteamérica y Oceanía. Según su propio informe, alrededor del 65% eran blancos, del 26% asiáticos y del 5% al 7% negros."
     },
-    "datePublished": "2026-11-12"
+    "datePublished": "2026-11-12",
+    "dateModified": "2026-12-09"
   },
   "311": {
     "slug": "triumph-1-retatrutida-agonista-triple-receptores-hormonales-tratamiento-obesidad",
@@ -9929,7 +9940,8 @@
       "answer": "Con el estimando primario de régimen de tratamiento, el peso cambió −23.7% con 9 mg y −25.0% con 12 mg frente a −3.9% con placebo a las 80 semanas: diferencias de −19.8 puntos porcentuales (IC 95%, −21.2 a −18.4) y −21.0 (IC 95%, −22.5 a −19.6) , P<0.001.",
       "population": "La población fueron adultos con obesidad y sin diabetes: índice de masa corporal (IMC) de 30 o más, o de 27 a menos de 30 con alguna complicación; se buscó que el 80% tuviera un IMC de 35 o más. Quienes además tenían artrosis de rodilla o apnea obstructiva del sueño moderadas o graves entraban en una de dos subpoblaciones, llamadas cestas. Según su propio informe, el 73.7% eran blancos, el 7.9% asiáticos, el 7.4% negros y el…"
     },
-    "datePublished": "2026-11-12"
+    "datePublished": "2026-11-12",
+    "dateModified": "2026-12-09"
   },
   "312": {
     "slug": "solario-pautas-antibiotico-cortas-largas-ortopedia",
@@ -9982,7 +9994,8 @@
       "answer": "En este análisis interino a 5.5 años, la incidencia acumulada de cáncer colorrectal fue del 0.77% con la primera colonoscopia a los 5 años frente al 0.82% a los 3 años (diferencia de menos 0.05 puntos porcentuales; límite superior del intervalo de confianza unilateral del 99.12% de 0.68, por debajo del margen de no inferioridad…",
       "population": "La población fueron hombres y mujeres de 40 a 74 años, sin cáncer ni adenomas previos, a quienes se les había extirpado por completo en una colonoscopia de calidad al menos un adenoma de alto riesgo: un adenoma de 10 mm o más, con displasia de alto grado o con componente velloso, o de 3 a 10 adenomas de cualquier tipo. Procedían de 49 centros de endoscopia de ocho países europeos. Raza y etnia: No reportado, porque el ensayo…"
     },
-    "datePublished": "2026-11-12"
+    "datePublished": "2026-11-12",
+    "dateModified": "2026-12-09"
   },
   "314": {
     "slug": "attain-osa-orforglipron-apnea-obstructiva-sueno-resultados-2-ensayos-clinicos-aleatorizados",
@@ -9992,10 +10005,10 @@
     "relacionados": [
       381,
       238,
-      272
+      289
     ],
     "seo_title": "ATTAIN-OSA trial: orforglipron para la apnea obstructiva del sueño, resultados de 2 ensayos clínicos aleatorizados | Resúmenes Trials",
-    "description": "ATTAIN-OSA: En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó 17.8 frente a 4.5 eventos/h con orforglipron y placebo…",
+    "description": "ATTAIN-OSA: En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -10010,10 +10023,11 @@
     ],
     "intent": {
       "question": "Evaluar el efecto del orforglipron oral una vez al día frente a placebo sobre la apnea obstructiva del sueño moderada a grave en adultos con obesidad o sobrepeso, en pacientes sin presión positiva en la vía aérea (ensayo 1) y con ella (ensayo 2).",
-      "answer": "En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó 17.8 frente a 4.5 eventos/h con orforglipron y placebo (diferencia −13.2; IC 95%, −17.7 a −8.7; P < .001); en el ensayo 2 (con presión positiva), 17.3 frente a 5.3 eventos/h (diferencia −12.0; IC 95%, −17.1 a −6.9; P < .001), a las 52…",
+      "answer": "En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y placebo (diferencia −13.2; IC 95%, −17.7 a −8.7; P < .001); en el ensayo 2 (con presión positiva), 17.3 frente a 5.3 eventos/h (diferencia −12.0; IC 95%, −17.1 a −6.9; P < .001), a las…",
       "population": "Se estudió a adultos con apnea obstructiva del sueño (AOS) moderada a grave, es decir, un índice de apnea-hipopnea (IAH) de 15 eventos por hora o más en polisomnografía de lectura central, y un índice de masa corporal (IMC) de 27 o más. El ensayo 1 incluyó a quienes no podían o no querían usar presión positiva en la vía aérea (PAP); el ensayo 2, a usuarios de PAP desde hacía 3 meses o más. Se excluyó, entre otros, la diabetes…"
     },
-    "datePublished": "2026-11-13"
+    "datePublished": "2026-11-13",
+    "dateModified": "2026-12-09"
   },
   "315": {
     "slug": "acacia-hcm-aficamten-miocardiopatia-hipertrofica-no-obstructiva-sintomatica",
@@ -10512,12 +10526,12 @@
       "https://resumenestrials.com/images/trials/veritas-broncoscopia-navegacion-biopsia-transtoracica-aguja-nodulos-pulmonares-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si, en adultos con un nódulo pulmonar periférico indeterminado de 10 a 30 mm y una probabilidad de cáncer de al menos el 10%, la broncoscopia de navegación electromagnética con tomosíntesis digital no es inferior a la biopsia transtorácica con aguja guiada por TC en la precisión diagnóstica confirmada a los 12 meses.",
-      "answer": "La broncoscopia de navegación fue no inferior, con un margen de 10 puntos porcentuales, a la biopsia transtorácica con aguja guiada por TC: la precisión diagnóstica a 12 meses fue del 79.0% con broncoscopia frente al 73.6% con biopsia transtorácica (diferencia absoluta 5.4 puntos porcentuales; IC 95%, -6.5 a 17.2; p=0.003 para…",
+      "question": "Determinar si, en adultos con un nódulo pulmonar periférico indeterminado de 10 a 30 mm y una probabilidad de cáncer de al menos el 10%, la broncoscopia de navegación electromagnética con tomosíntesis digital no es inferior a la biopsia transtorácica con aguja guiada por TC en la precisión diagnóstica confirmada durante 12 meses de seguimiento.",
+      "answer": "La broncoscopia de navegación fue no inferior, con un margen de 10 puntos porcentuales, a la biopsia transtorácica con aguja guiada por TC: la precisión diagnóstica, confirmada durante 12 meses de seguimiento, fue del 79.0% con broncoscopia frente al 73.6% con biopsia transtorácica (diferencia absoluta 5.4 puntos porcentuales…",
       "population": "La población fueron adultos remitidos a biopsia de un único nódulo pulmonar periférico indeterminado de 10 a 30 mm, en el tercio medio o externo del pulmón, con una probabilidad de cáncer de al menos el 10% según el modelo de Brock o, si había tomografía por emisión de positrones (PET), el de Herder, y accesible por ambas técnicas según paneles centrales. Participaron siete centros académicos y comunitarios de Estados Unidos…"
     },
     "datePublished": "2026-11-16",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-09"
   },
   "332": {
     "slug": "fibroneer-ipf-nerandomilast-pacientes-fibrosis-pulmonar-idiopatica",
@@ -10549,7 +10563,7 @@
       "population": "La población fueron adultos de 40 años o más con fibrosis pulmonar idiopática (FPI), con una tomografía computarizada de alta resolución (TCAR) de no más de 12 meses y patrón de neumonía intersticial usual (NIU) o probable NIU confirmado centralmente; con otro patrón entraban si una biopsia previa confirmaba la FPI. Se exigía una capacidad vital forzada (FVC) de al menos el 45% del predicho y una capacidad de difusión de…"
     },
     "datePublished": "2026-11-16",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-09"
   },
   "333": {
     "slug": "un-paquete-de-reanimacion-de-1-hora-para-el-manejo-prehospitalario-del-shock-septico",
