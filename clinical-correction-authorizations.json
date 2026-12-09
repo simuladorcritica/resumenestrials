@@ -1,128 +1,99 @@
 {
   "schema_version": 1,
-  "base_sha": "3ba9d296e72b2ea23e077dbdf0e34a994a4d7fa1",
+  "base_sha": "aa17028b73301c7be3f4f7493defadeb489770e4",
   "authorizations": [
     {
-      "id": 360,
-      "fields": [
-        "cuerpo",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (4 hallazgos: 4 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\360_ESCAPE-MeVO\\contrainteligencia.md)."
-    },
-    {
-      "id": 370,
-      "fields": [
-        "cuerpo",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (1 hallazgos: 1 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\370_TRISCEND_II\\contrainteligencia_3.md)."
-    },
-    {
-      "id": 381,
+      "id": 296,
       "fields": [
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (4 hallazgos: 4 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\381_SURMOUNT-OSA\\contrainteligencia.md)."
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-296-20261209-H1, RN-296-20261209-H2, RN-296-20261209-H3, RN-296-20261209-H4, RN-296-20261209-H5, RN-296-20261209-H6, RN-296-20261209-H7; equipo editorial y contrainteligencia APROBADA (COR-296-20261209-2)."
     },
     {
-      "id": 389,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico, issue #464 (4 hallazgos: 4 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\389_AEGIS-II\\contrainteligencia_3.md)."
-    },
-    {
-      "id": 41,
-      "fields": [
-        "cuerpo",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (2 hallazgos: 2 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\41_ARMCHAIR\\contrainteligencia_4.md)."
-    },
-    {
-      "id": 21,
+      "id": 307,
       "fields": [
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\21_E-CRRT\\contrainteligencia_2.md)."
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-307-20261209-H1, RN-307-20261209-H2, RN-307-20261209-H3, RN-307-20261209-H4, RN-307-20261209-H5, RN-307-20261209-H6, RN-307-20261209-H7, RN-307-20261209-H8, RN-307-20261209-H9, RN-307-20261209-H10; equipo editorial y contrainteligencia APROBADA (COR-307-20261209-2)."
     },
     {
-      "id": 394,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (4 hallazgos: 4 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\394_Bridge-TIMI_73a\\contrainteligencia_2.md)."
-    },
-    {
-      "id": 48,
+      "id": 314,
       "fields": [
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\48_Broncoscopia-traqueostomia\\contrainteligencia.md)."
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-314-20261209-H1, RN-314-20261209-H2, RN-314-20261209-H3, RN-314-20261209-H4, RN-314-20261209-H5; equipo editorial y contrainteligencia APROBADA (COR-314-20261209-2)."
     },
     {
-      "id": 43,
+      "id": 331,
       "fields": [
+        "objetivo",
+        "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\43_Ceftolozano-ceftazidima\\contrainteligencia_2.md)."
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): EC-331-20261209-H1, EC-331-20261209-H2, EC-331-20261209-H3, EC-331-20261209-H4, EC-331-20261209-H5, EC-331-20261209-H6, EC-331-20261209-H7, EC-331-20261209-H8, EC-331-20261209-H9, EC-331-20261209-H10; issue #481; equipo editorial y contrainteligencia APROBADA (COR-331-20261209-2)."
     },
     {
-      "id": 18,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\18_VESALIUS-CV\\contrainteligencia_5.md)."
-    },
-    {
-      "id": 24,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\24_REBOARREST\\contrainteligencia_4.md)."
-    },
-    {
-      "id": 32,
-      "fields": [
-        "registro",
-        "financiacion",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico, issue #387 (2 hallazgos: 2 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\32_PANORAMIC-CanTreatCOVID\\contrainteligencia_3.md)."
-    },
-    {
-      "id": 30,
+      "id": 332,
       "fields": [
         "financiacion",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\30_Ez-PAVE\\contrainteligencia_3.md)."
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): EC-332-20261209-H1, EC-332-20261209-H2, EC-332-20261209-H3, EC-332-20261209-H4, EC-332-20261209-H5, EC-332-20261209-H6, EC-332-20261209-H7, EC-332-20261209-H8, EC-332-20261209-H9; issue #480; equipo editorial y contrainteligencia APROBADA (COR-332-20261209-4)."
     },
     {
-      "id": 16,
+      "id": 297,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-297-20261209-H1, RN-297-20261209-H2, RN-297-20261209-H3, RN-297-20261209-H4, RN-297-20261209-H5, RN-297-20261209-H6, RN-297-20261209-H7; equipo editorial y contrainteligencia APROBADA (COR-297-20261209-2)."
+    },
+    {
+      "id": 293,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-293-20261209-H1, RN-293-20261209-H2, RN-293-20261209-H3, RN-293-20261209-H4, RN-293-20261209-H5, RN-293-20261209-H6, RN-293-20261209-H7, RN-293-20261209-H8; equipo editorial y contrainteligencia APROBADA (COR-293-20261209-4)."
+    },
+    {
+      "id": 306,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-306-20261209-H1, RN-306-20261209-H2, RN-306-20261209-H3, RN-306-20261209-H4, RN-306-20261209-H5, RN-306-20261209-H6, RN-306-20261209-H7; equipo editorial y contrainteligencia APROBADA (COR-306-20261209-2)."
+    },
+    {
+      "id": 311,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-311-20261209-H1, RN-311-20261209-H2, RN-311-20261209-H3, RN-311-20261209-H4, RN-311-20261209-H5, RN-311-20261209-H6, RN-311-20261209-H7; equipo editorial y contrainteligencia APROBADA (COR-311-20261209-2)."
+    },
+    {
+      "id": 302,
       "fields": [
         "financiacion",
         "hallazgo",
@@ -130,27 +101,69 @@
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\16_TRIDENT\\contrainteligencia_3.md)."
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-302-20261209-H1, RN-302-20261209-H2, RN-302-20261209-H3, RN-302-20261209-H4, RN-302-20261209-H5, RN-302-20261209-H6, RN-302-20261209-H7; equipo editorial y contrainteligencia APROBADA (COR-302-20261209-2)."
     },
     {
-      "id": 1,
+      "id": 299,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-299-20261209-H1, RN-299-20261209-H2, RN-299-20261209-H3, RN-299-20261209-H4, RN-299-20261209-H5, RN-299-20261209-H6, RN-299-20261209-H7, RN-299-20261209-H8, RN-299-20261209-H9; equipo editorial y contrainteligencia APROBADA (COR-299-20261209-3)."
+    },
+    {
+      "id": 300,
       "fields": [
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (1 hallazgos: 1 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\1_SOHO\\contrainteligencia_3.md)."
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-300-20261209-H1, RN-300-20261209-H2, RN-300-20261209-H3, RN-300-20261209-H4, RN-300-20261209-H5, RN-300-20261209-H6; equipo editorial y contrainteligencia APROBADA (COR-300-20261209-2)."
     },
     {
-      "id": 13,
+      "id": 313,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-313-20261209-H1, RN-313-20261209-H2, RN-313-20261209-H3, RN-313-20261209-H4, RN-313-20261209-H5, RN-313-20261209-H6, RN-313-20261209-H7, RN-313-20261209-H8, RN-313-20261209-H9, RN-313-20261209-H10, RN-313-20261209-H11, RN-313-20261209-H12; equipo editorial y contrainteligencia APROBADA (COR-313-20261209-3)."
+    },
+    {
+      "id": 305,
       "fields": [
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (2 hallazgos: 2 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\13_SWiFT\\contrainteligencia_4.md)."
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-305-20261209-H1, RN-305-20261209-H3, RN-305-20261209-H4, RN-305-20261209-H5, RN-305-20261209-H6, RN-305-20261209-H7, RN-305-20261209-H8, RN-305-20261209-H9, RN-305-20261209-H10; equipo editorial y contrainteligencia APROBADA (COR-305-20261209-3)."
+    },
+    {
+      "id": 310,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-310-20261209-H1, RN-310-20261209-H2, RN-310-20261209-H3, RN-310-20261209-H4, RN-310-20261209-H5, RN-310-20261209-H6; equipo editorial y contrainteligencia APROBADA (COR-310-20261209-2)."
+    },
+    {
+      "id": 298,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección verificada (auditoría del archivo 2026-12-09): RN-298-20261209-H1, RN-298-20261209-H2, RN-298-20261209-H3, RN-298-20261209-H4, RN-298-20261209-H5, RN-298-20261209-H6, RN-298-20261209-H7, RN-298-20261209-H8; equipo editorial y contrainteligencia APROBADA (COR-298-20261209-3)."
     }
   ]
 }
