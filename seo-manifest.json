@@ -10,7 +10,7 @@
       232
     ],
     "seo_title": "SOHO trial: oxígeno de alto flujo u oxígeno estándar en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
-    "description": "SOHO: La mortalidad a los 28 días fue del 14.6% frente al 14.6% . El alto flujo pareció reducir las intubaciones y aliviar antes la disnea (desenlaces…",
+    "description": "SOHO: La mortalidad a los 28 días fue del 14.6% con alto flujo frente al 14.6% con oxígeno estándar . Según los autores, el alto flujo pareció reducir las…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -25,11 +25,11 @@
     ],
     "intent": {
       "question": "Determinar si el oxígeno de alto flujo por cánula nasal reduce la mortalidad a 28 días frente al oxígeno estándar en adultos con insuficiencia respiratoria hipoxémica aguda ingresados en cuidados intensivos.",
-      "answer": "La mortalidad a los 28 días fue del 14.6% frente al 14.6% .",
+      "answer": "La mortalidad a los 28 días fue del 14.6% con alto flujo frente al 14.6% con oxígeno estándar .",
       "population": "La población fueron adultos ingresados en cuidados intensivos por insuficiencia respiratoria hipoxémica aguda, definida por tres criterios simultáneos: frecuencia respiratoria mayor de 25 por minuto, infiltrados pulmonares en la imagen de tórax y una relación PaO2:FiO2 de 200 o menos mientras recibían oxígeno a 10 litros por minuto o más con mascarilla con reservorio. El estudio se hizo en 42 unidades de cuidados intensivos de…"
     },
     "datePublished": "2026-08-14",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-08"
   },
   "2": {
     "slug": "arise-fluids-vasopresores-liquidos-shock-septico-temprano",
@@ -406,7 +406,7 @@
       142
     ],
     "seo_title": "SWiFT trial: sangre total prehospitalaria en la hemorragia traumática | Resúmenes Trials",
-    "description": "SWiFT: El desenlace combinado de muerte o transfusión masiva a 24 horas no mostró diferencia significativa: 48.7% frente a 47.7% (RR 1.02; IC 95% 0.80-1.31…",
+    "description": "SWiFT: El desenlace combinado de muerte o transfusión masiva a 24 horas no mostró diferencia significativa: 48.7% con sangre total frente a 47.7% con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/swift-sangre-total-prehospitalaria-hemocomponentes-hemorragia-traumatica-grave-16x9.jpg",
@@ -415,11 +415,11 @@
     ],
     "intent": {
       "question": "Determinar si la transfusión prehospitalaria de hasta 2 unidades de sangre total es superior al tratamiento estándar con hemocomponentes para reducir la muerte o la transfusión masiva a 24 horas en pacientes con hemorragia traumática potencialmente mortal.",
-      "answer": "El desenlace combinado de muerte o transfusión masiva a 24 horas no mostró diferencia significativa: 48.7% frente a 47.7% (RR 1.02; IC 95% 0.80-1.31; P=0.84).",
+      "answer": "El desenlace combinado de muerte o transfusión masiva a 24 horas no mostró diferencia significativa: 48.7% con sangre total frente a 47.7% con tratamiento estándar (riesgo relativo 1.02; intervalo de confianza del 95% 0.80-1.31; P=0.84).",
       "population": "La población fueron pacientes de cualquier edad con una lesión traumática que motivó una transfusión prehospitalaria por hemorragia mayor, atendidos por servicios de ambulancia aérea en Inglaterra. El origen étnico no se recogió en el estudio. Se excluyó a quienes no permitían un acceso intravenoso o intraóseo, a quienes tenían una objeción conocida a la transfusión y a quienes ya habían recibido hemocomponentes antes de la…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-08"
   },
   "14": {
     "slug": "towar-sangre-total-tipo-prehospitalaria-hemocomponentes-trauma-hemorragia",
@@ -490,7 +490,7 @@
       239
     ],
     "seo_title": "TRIDENT trial: tres antihipertensivos a dosis bajas en una sola píldora tras una hemorragia intracerebral | Resúmenes Trials",
-    "description": "TRIDENT: El ictus recurrente ocurrió en el 4.6% frente al 7.4% (hazard ratio 0.61; IC 95% 0.41-0.92; P=0.02), con un número necesario a tratar de 35 en una…",
+    "description": "TRIDENT: El ictus recurrente ocurrió en el 4.6% con la píldora triple frente al 7.4% con placebo (hazard ratio 0.61; intervalo de confianza del 95% 0.41-0.92…",
     "clusters": [
       {
         "name": "Neurología",
@@ -505,11 +505,11 @@
     ],
     "intent": {
       "question": "Evaluar si una píldora única con tres antihipertensivos a dosis bajas, añadida al tratamiento estándar, reduce el ictus recurrente y controla mejor la presión arterial en pacientes con antecedente de hemorragia intracerebral.",
-      "answer": "El ictus recurrente ocurrió en el 4.6% frente al 7.4% (hazard ratio 0.61; IC 95% 0.41-0.92; P=0.02), con un número necesario a tratar de 35 en una mediana de 2.5 años.",
+      "answer": "El ictus recurrente ocurrió en el 4.6% con la píldora triple frente al 7.4% con placebo (hazard ratio 0.61; intervalo de confianza del 95% 0.41-0.92; P=0.02), con un número necesario a tratar, según los autores, de 35 (intervalo de confianza del 95% 24-53) en una mediana de 2.5 años.",
       "population": "La población fueron adultos con antecedente de hemorragia intracerebral espontánea, es decir, no traumática, en condición clínicamente estable y con una presión arterial sistólica de 130 a 160 mm Hg sentados y en reposo. Se reclutaron en hospitales académicos, tanto en salas de hospitalización como en consulta externa. La raza la reportó el propio paciente: el 72.6% eran asiáticos y dos tercios residían en Sri Lanka."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-08"
   },
   "17": {
     "slug": "hi-peitho-fibrinolisis-dirigida-cateter-facilitada-ultrasonido-embolia-pulmonar-aguda-riesgo",
@@ -583,7 +583,7 @@
       "population": "La población fueron adultos de alto riesgo cardiovascular, varones de 50 a 79 años y mujeres de 55 a 79, con aterosclerosis o diabetes de alto riesgo (de 10 años o más de evolución, tratada con insulina diaria o con enfermedad microvascular) y al menos un criterio adicional de alto riesgo, como edad de 65 años o más, tabaquismo activo, lípidos muy elevados o aterosclerosis y diabetes a la vez, pero sin antecedente de infarto…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-11-26"
+    "dateModified": "2026-12-08"
   },
   "19": {
     "slug": "oriental-mevo-trombectomia-endovascular-ictus-oclusion-vaso-mediano",
@@ -662,7 +662,7 @@
     "relacionados": [
       228,
       193,
-      12
+      226
     ],
     "seo_title": "E-CRRT trial: comparación de la duración del circuito entre los abordajes de integración y de separación en pacientes con oxigenación por membrana extracorpórea que requieren terapia de reemplazo renal continua: ensayo controlado aleatorizado | Resúmenes Trials",
     "description": "E-CRRT: La duración mediana del circuito no difirió de forma significativa: 72 horas con integración frente a 71 con separación (p=0.52). Tampoco hubo…",
@@ -689,7 +689,7 @@
       "population": "La población fueron adultos, de 18 años o más, ingresados en cuidados intensivos, que precisaban oxigenación por membrana extracorpórea y desarrollaban una lesión renal aguda que exigía terapia de reemplazo renal continuo. Se excluyeron el embarazo, la contraindicación a la heparina y las causas renales concretas como trombosis de ambas arterias renales, vasculitis, glomerulonefritis o causa obstructiva. La raza o etnia no se…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-12-08"
   },
   "22": {
     "slug": "shosreb-remimazolam-besilato-propofol-sedacion-ligera-corta-duracion-uci",
@@ -784,7 +784,7 @@
       "population": "La población fueron adultos de 18 a 80 años con un paro cardiaco extrahospitalario de origen no traumático, en los que habían pasado menos de 10 minutos desde el inicio del paro hasta el comienzo del soporte vital y en los que este podía continuarse tras la aleatorización; no se recogieron datos de raza ni etnia. Se excluyeron el paro traumático, la hipotermia accidental, la sospecha de hemorragia cerebral o de otra causa…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-25"
+    "dateModified": "2026-12-08"
   },
   "25": {
     "slug": "ventsetfib-ajustes-ventilador-optimizados-broncoscopia-flexible-ventilacion-mecanica",
@@ -794,7 +794,7 @@
     "relacionados": [
       205,
       174,
-      48
+      110
     ],
     "seo_title": "VentSetFib trial: ajustes del ventilador para la fibrobroncoscopia durante la ventilación mecánica | Resúmenes Trials",
     "description": "VentSetFib: Los ajustes optimizados casi eliminaron el evento adverso grave: ocurrió en 1 de 23 (4%) frente a 22 de 23 (96%) con los ajustes convencionales…",
@@ -953,8 +953,8 @@
     "title": "Ez-PAVE: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica",
     "relacionados": [
       102,
-      103,
-      97
+      153,
+      103
     ],
     "seo_title": "Ez-PAVE trial: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica | Resúmenes Trials",
     "description": "Ez-PAVE: El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (hazard ratio [HR] 0.67; IC 95%…",
@@ -973,10 +973,10 @@
     "intent": {
       "question": "Determinar si un objetivo de colesterol LDL menor de 55 mg/dl es superior a uno menor de 70 mg/dl para prevenir eventos cardiovasculares a 3 años en pacientes con enfermedad cardiovascular aterosclerótica.",
       "answer": "El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (hazard ratio [HR] 0.67; IC 95%, 0.52 a 0.86; p=0.002) , a expensas sobre todo de la revascularización.",
-      "population": "La población fueron adultos de 19 a 80 años con enfermedad cardiovascular aterosclerótica documentada, definida por antecedente de síndrome coronario agudo, angina estable con estudios de imagen o funcionales, revascularización coronaria o arterial, ictus o accidente isquémico transitorio, o enfermedad arterial periférica. Un criterio de exclusión clave fue tener un colesterol LDL menor de 70 mg/dl sin estatina."
+      "population": "La población fueron adultos de 19 a 80 años con enfermedad cardiovascular aterosclerótica documentada, definida por antecedente de síndrome coronario agudo, angina estable con estudios de imagen o funcionales, revascularización coronaria o arterial, ictus o accidente isquémico transitorio, o enfermedad arterial periférica. Entre los criterios de exclusión figuraban un colesterol LDL (de lipoproteínas de baja densidad) menor de…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-29"
+    "dateModified": "2026-12-08"
   },
   "31": {
     "slug": "snap-cefazolina-penicilinas-antiestafilococicas-bacteriemia-staphylococcus-aureus-sensible",
@@ -1044,7 +1044,7 @@
       "population": "La población fueron adultos de la comunidad con mayor riesgo, definidos por tener 50 años o más, o 18 o más con enfermedades concomitantes relevantes, con prueba positiva para SARS-CoV-2 y síntomas de 5 días o menos. La gran mayoría estaba vacunada, cerca del 98%. Se excluyeron el embarazo, la lactancia, la falta de anticoncepción eficaz no hormonal en personas en edad fértil, el tratamiento en curso con el antiviral y las…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-26"
+    "dateModified": "2026-12-08"
   },
   "33": {
     "slug": "fast-iii-vffr-obtenido-angiografia-ffr-guia-presion-guiar-revascularizacion-coronaria",
@@ -1308,10 +1308,10 @@
     "intent": {
       "question": "Comparar el efecto de la posición en sillón fuera de la cama frente a la posición semiincorporada en la cama sobre la oxigenación, medida por la relación PaO2/FiO2, en pacientes de cuidados intensivos con respiración espontánea bajo soporte respiratorio.",
       "answer": "La relación entre la presión parcial arterial de oxígeno y la fracción inspirada de oxígeno (PaO2/FiO2) aumentó 13 mmHg con la posición en sillón (intervalo de confianza del 95% [IC 95%], 1 a 24) y disminuyó 13 mmHg con la posición en cama (IC 95%, −25 a −1) (interacción grupo-tiempo, p = 0.002), sin eventos adversos graves en…",
-      "population": "La población fueron adultos con respiración espontánea ingresados en la unidad de cuidados intensivos, bajo ventilación mecánica invasiva en modalidad de presión soporte, ventilación no invasiva más de 12 horas al día, u oxígeno de alto flujo continuo, durante más de 24 horas. Se excluyeron los pacientes traqueostomizados y aquellos con contraindicación absoluta para sentarse en un sillón, como trombosis venosa profunda no…"
+      "population": "La población fueron adultos con respiración espontánea ingresados en la unidad de cuidados intensivos, bajo ventilación mecánica invasiva en modalidad de presión soporte, ventilación no invasiva más de 12 horas al día, u oxígeno de alto flujo continuo, durante más de 24 horas, o alternancia de ventilación no invasiva y oxígeno de alto flujo. Se excluyeron los pacientes traqueostomizados, aquellos con contraindicación absoluta…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-08"
   },
   "42": {
     "slug": "horizon-ic-realidad-virtual-especifica-uci-salud-mental-tras-enfermedad-critica",
@@ -1376,7 +1376,7 @@
       "population": "En pacientes adultos críticos con neumonía nosocomial (adquirida en el hospital o asociada a ventilación mecánica), ¿cómo se comparan la penetración pulmonar (líquido de revestimiento epitelial, ELF) y la probabilidad de alcanzar los objetivos farmacocinéticos/farmacodinámicos (PK/PD) de ceftolozano/tazobactam frente a ceftazidima/avibactam, ambos administrados en infusión continua?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-08"
   },
   "44": {
     "slug": "microinhalo-gestion-automatizada-presion-neumotaponamiento-drenaje-secreciones-subgloticas",
@@ -1515,8 +1515,7 @@
     "title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea",
     "relacionados": [
       25,
-      46,
-      80
+      46
     ],
     "seo_title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea | Resúmenes Trials",
     "description": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea: El desenlace compuesto principal de complicaciones a las 24 horas de la…",
@@ -1528,11 +1527,11 @@
     ],
     "intent": {
       "question": "Evaluar si el uso de broncoscopio durante la traqueostomía percutánea dilatacional (PCT) mejora la seguridad del procedimiento, en comparación con su realización sin broncoscopio, en pacientes en ventilación mecánica.",
-      "answer": "El desenlace compuesto principal de complicaciones a las 24 horas de la traqueostomía percutánea no difirió significativamente entre grupos, y las complicaciones mayores no difirieron significativamente entre grupos (10 pacientes sin broncoscopio frente a 8 con broncoscopio; riesgo relativo 0,79, IC95% 0,3-1,96; p = 0,8) , sin…",
+      "answer": "El desenlace compuesto principal de complicaciones a las 24 horas de la traqueostomía percutánea no difirió significativamente entre grupos, y las complicaciones mayores no difirieron significativamente entre grupos (p = 0,8): 5,2% en ambos según el artículo, pero su recuento da 10 sin broncoscopio frente a 8 con broncoscopio…",
       "population": "En pacientes en ventilación mecánica que requieren traqueostomía percutánea dilatacional (PCT), ¿mejora la guía broncoscópica la seguridad del procedimiento, en comparación con su realización sin broncoscopio, en términos de complicaciones periprocedimiento a las 24 horas?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-08"
   },
   "49": {
     "slug": "sonia-glucocorticoides-orales-dosis-bajas-atencion-estandar-neumonia-adquirida-comunidad",
@@ -3177,8 +3176,8 @@
     "title": "REDUCE-IT: reducción del riesgo cardiovascular con icosapento de etilo en la hipertrigliceridemia",
     "relacionados": [
       102,
-      30,
-      166
+      166,
+      30
     ],
     "seo_title": "REDUCE-IT trial: reducción del riesgo cardiovascular con icosapento de etilo en la hipertrigliceridemia | Resúmenes Trials",
     "description": "REDUCE-IT: El etil-icosapento redujo el compuesto de muerte cardiovascular, infarto no fatal, ictus no fatal, revascularización coronaria o angina inestable…",
@@ -3341,7 +3340,7 @@
     "relacionados": [
       18,
       30,
-      153
+      97
     ],
     "seo_title": "FOURIER trial: evolocumab y desenlaces clínicos en pacientes con enfermedad cardiovascular | Resúmenes Trials",
     "description": "FOURIER: El evolocumab redujo el compuesto de muerte cardiovascular, infarto, ictus, hospitalización por angina inestable, o revascularización coronaria…",
@@ -3773,8 +3772,8 @@
     "title": "BROADWAY: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular",
     "relacionados": [
       153,
-      30,
-      102
+      102,
+      30
     ],
     "seo_title": "BROADWAY trial: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular | Resúmenes Trials",
     "description": "BROADWAY: El obicetrapib redujo el colesterol LDL un 29.9% frente a un aumento de 2.7% con placebo (diferencia -32.6 puntos; IC95% -35.8 a -29.5; p<0.001)…",
@@ -4965,9 +4964,9 @@
     "url": "https://resumenestrials.com/trials/coralreef-lipids-enlicitide-oral-placebo-reducir-colesterol-ldl/",
     "title": "CORALreef Lipids: ensayo controlado con placebo del inhibidor oral de PCSK9 enlicitide",
     "relacionados": [
-      18,
+      30,
       102,
-      116
+      18
     ],
     "seo_title": "CORALreef Lipids trial: ensayo controlado con placebo del inhibidor oral de PCSK9 enlicitide | Resúmenes Trials",
     "description": "CORALreef Lipids: El colesterol de lipoproteínas de baja densidad (LDL) cambió −57.1% con enlicitide frente a 3.0% con placebo (diferencia ajustada entre…",
@@ -11423,7 +11422,8 @@
       "answer": "El resultado funcional excelente (Rankin 0 o 1) a 90 días fue del 41.6% con trombectomía frente al 43.1% con atención habitual (razón de tasas ajustada 0.95; IC 95% 0.79-1.15; P=0.61), sin diferencia significativa.",
       "population": "Se estudió a adultos de 18 años o más con ictus isquémico agudo por oclusión de vaso mediano, es decir, de los segmentos M2 o M3 de la arteria cerebral media, A2 o A3 de la cerebral anterior o P2 o P3 de la cerebral posterior, sin incluir A1 ni P1, aleatorizados dentro de las 12 horas desde la última vez que se les vio sanos. Debían puntuar más de 5 en la escala de ictus de los Institutos Nacionales de Salud (NIHSS, de 0 a 42…"
     },
-    "datePublished": "2026-11-24"
+    "datePublished": "2026-11-24",
+    "dateModified": "2026-12-08"
   },
   "361": {
     "slug": "endtb-pautas-orales-tuberculosis-resistente-rifampicina-sensible-fluoroquinolonas",
@@ -11737,7 +11737,7 @@
       "population": "La población fueron adultos con insuficiencia tricuspídea grave, masiva o torrencial (grados 3 a 5 de una escala de 0 a 5 graduada por un laboratorio central), sintomática o con hospitalización por insuficiencia cardiaca pese al tratamiento médico, y candidatos al reemplazo según el equipo cardiaco. Entre otras exclusiones figuraron: disfunción sistólica grave del ventrículo derecho, fracción de eyección del ventrículo…"
     },
     "datePublished": "2026-11-26",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-08"
   },
   "371": {
     "slug": "early-tavr-reemplazo-valvular-aortico-transcateter-estenosis-aortica-grave-asintomatica",
@@ -12046,7 +12046,8 @@
       "answer": "En el ensayo sin PAP, el índice de apnea-hipopnea cambió a la semana 52 -25.3 eventos por hora con tirzepatida frente a -5.3 con placebo (diferencia -20.0; IC 95% -25.8 a -14.2; P<0.001); en el ensayo con PAP, -29.3 con tirzepatida frente a -5.5 con placebo (diferencia -23.8; IC 95% -29.6 a -17.9; P<0.001).",
       "population": "Se incluyó a adultos con apnea obstructiva del sueño moderada a grave, con un índice de apnea-hipopnea (IAH) de 15 o más en la polisomnografía del ensayo, y obesidad, con un índice de masa corporal (IMC) de 30 o más (27 o más en Japón), sin diabetes. En los ensayos 1 y 2 eran blancos el 65.8% y el 73.1%, asiáticos el 20.1% y el 14.1%, negros el 5.6% y el 4.7%, e hispanos o latinos el 41.9% y el 32.3%. De los nueve países…"
     },
-    "datePublished": "2026-11-27"
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-12-08"
   },
   "382": {
     "slug": "raise-reteplasa-alteplasa-ictus-isquemico-agudo",
@@ -12306,7 +12307,7 @@
       "population": "La población fueron adultos con un infarto agudo de miocardio tipo 1 (espontáneo), enfermedad coronaria multivaso y factores de riesgo cardiovascular adicionales, atendidos en 886 centros de 49 países. El 85.3% del grupo de CSL112 y el 84.5% del de placebo se declararon blancos."
     },
     "datePublished": "2026-11-30",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-08"
   },
   "390": {
     "slug": "enrich-extraccion-temprana-minimamente-invasiva-hemorragia-intracerebral",
@@ -12493,7 +12494,8 @@
       "answer": "A los 6 meses, los triglicéridos bajaron de media un 57.1% con olezarsén 50 mg, un 60.9% con 80 mg y un 7.8% con placebo: diferencia de 49.3 puntos porcentuales (IC 95% 39.5 a 59.0; P<0.001) con 50 mg y de 53.1 puntos (IC 95% 43.4 a 62.9; P<0.001) con 80 mg.",
       "population": "La población fueron adultos de Estados Unidos y Canadá con hipertrigliceridemia moderada, de 150 a 499 mg/dl en ayunas, más enfermedad cardiovascular aterosclerótica o riesgo aumentado de tenerla, o con hipertrigliceridemia grave, de al menos 500 mg/dl, que debían recibir hipolipemiantes estables. El 92% eran blancos (el 38% de ellos hispanos o latinos) y el 8%, negros."
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-08"
   },
   "395": {
     "slug": "step-hfpef-dm-semaglutida-pacientes-insuficiencia-cardiaca-relacionada-obesidad-diabetes-tipo-2",
