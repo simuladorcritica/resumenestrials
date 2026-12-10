@@ -1628,9 +1628,9 @@
    "conflictos": "Sí: Hamilton declara ser consultor de Integra LifeSciences; Williams, Eklund y Malm, patentes o relaciones con empresas del campo de las derivaciones. El primer autor no declara intereses."
   },
   "272": {
-   "de": "e03e63ba6a49",
+   "de": "8c6a7fc065a4",
    "pago": "Eli Lilly, fabricante del orforglipron.",
-   "papel": "Lilly diseñó el ensayo, supervisó su realización, monitorizó los centros, reunió los datos y los analizó; hubo acuerdos de confidencialidad con el patrocinador y redactores médicos financiados por Lilly.",
+   "papel": "Lilly diseñó el ensayo, supervisó su realización, monitorizó los centros, cotejó los datos y los analizó; la recogida de datos correspondió a los investigadores y hubo redactores médicos financiados por Lilly.",
    "conflictos": "Sí: seis de los 13 autores son empleados de Lilly con acciones de la compañía y los otros siete declararon vínculos con Lilly."
   },
   "273": {
@@ -1670,9 +1670,9 @@
    "conflictos": "Sí: siete de los 33 autores son empleados de Cytokinetics y otros 17 declaran vínculos con la empresa."
   },
   "279": {
-   "de": "ad78ad3ce113",
+   "de": "9900fa9d6deb",
    "pago": "Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), con apoyo del Centro de Investigación Biomédica en Red en Enfermedades Cardiovasculares.",
-   "papel": "No consta financiamiento de la industria; el estudio no suministró medicación y fue iniciado por los investigadores.",
+   "papel": "Ninguna empresa figura entre los financiadores; según el protocolo, el estudio no suministró medicación y no consta financiamiento de la industria.",
    "conflictos": "No consta en el resumen."
   },
   "280": {
@@ -1694,9 +1694,9 @@
    "conflictos": "Sí: Gregory Piazza y Samuel Z. Goldhaber declaran apoyo, subvenciones o paneles asesores de Bristol Myers Squibb y Pfizer, y John Fanikos, consultorías para Pfizer; varios autores declaran otros vínculos con la industria."
   },
   "283": {
-   "de": "b0cae06c53e4",
-   "pago": "Sanofi, fabricante de la vacuna de dosis alta estudiada, mediante una beca de investigación al Instituto de Investigación Sanitaria de Santiago.",
-   "papel": "Sanofi aportó gratis las dosis y participó en el diseño, el protocolo y la redacción del manuscrito; según el artículo, no tuvo responsabilidades en la conducción ni en la recolección y el análisis de los datos.",
+   "de": "6090fb64f19c",
+   "pago": "Sanofi, mediante una beca de investigación al Instituto de Investigación Sanitaria de Santiago.",
+   "papel": "Sanofi aportó gratis sus dosis según el protocolo y participó en el diseño y la redacción; según el artículo no condujo el ensayo ni analizó los datos, aunque los autores reconocen su asesoría científica y bioestadística.",
    "conflictos": "No consta en el resumen."
   },
   "284": {
@@ -1712,10 +1712,10 @@
    "conflictos": "Sí: Jøns, Winsløw, Bruun y Bundgaard declaran vínculos con Biotronik, Medtronic, Novo Nordisk Fonden, Amgen, Bristol-Myers Squibb y otras empresas; diez de los catorce autores no declaran intereses."
   },
   "286": {
-   "de": "94a5708e7a72",
-   "pago": "Foreign, Commonwealth and Development Office del Reino Unido, Wellcome y National Institute for Health and Care Research; patrocinador, la Universidad de Oxford.",
+   "de": "b956608bedfd",
+   "pago": "Foreign, Commonwealth and Development Office del Reino Unido, Wellcome y National Institute for Health and Care Research; según el protocolo, el patrocinador es la Universidad de Oxford.",
    "papel": "Los documentos no identifican a ningún fabricante; según el protocolo, los fármacos los aportaba el Servicio de Control de la Peste del Ministerio de Salud Pública de Madagascar.",
-   "conflictos": "De los 18 autores, 17 no declaran conflictos de interés; Peter Horby declara una beca académica de Wellcome Trust con su institución como receptora."
+   "conflictos": "Sí: de los 18 autores, 17 no declaran conflictos de interés; Peter Horby declara una beca académica de Wellcome Trust con su institución como receptora."
   },
   "287": {
    "de": "7af013dc462e",
@@ -1742,16 +1742,16 @@
    "conflictos": "No consta en el resumen."
   },
   "291": {
-   "de": "37652c3db3e0",
+   "de": "595453993bc5",
    "pago": "Bayer, patrocinador del ensayo.",
-   "papel": "Bayer pagó la asistencia de redacción médica y decidió con los autores publicar.",
+   "papel": "Bayer pagó la asistencia de redacción médica y decidió con los autores publicar; según el protocolo, gestionaba los datos y suministraba la finerenona, la empagliflozina y los placebos.",
    "conflictos": "Sí: cinco autores son empleados de Bayer y los otros diez declaran vínculos con la empresa; nueve de ellos, también con Boehringer Ingelheim."
   },
   "292": {
-   "de": "97a2d11e5cbf",
+   "de": "013cf1b6c611",
    "pago": "Innovent Biologics, fabricante de la mazdutida.",
-   "papel": "Innovent diseñó y supervisó el ensayo con el primer autor, monitorizó los centros y recopiló y analizó los datos.",
-   "conflictos": "Sí: siete de los 23 autores son empleados de Innovent; el primer autor declara consultoría para Innovent y para Eli Lilly, entre otras compañías, y otros 14 autores declaran vínculos con Innovent como investigadores."
+   "papel": "Innovent diseñó y supervisó el ensayo con el primer autor, monitorizó los centros y compiló y analizó los datos, que recogieron los investigadores bajo acuerdos de confidencialidad.",
+   "conflictos": "Sí: siete de los 23 autores son empleados de Innovent; el primer autor declara consultoría para Innovent y para Eli Lilly, entre otras compañías, y otros 14 autores declaran vínculos con Innovent."
   },
   "293": {
    "de": "e0817233b611",
@@ -1874,9 +1874,9 @@
    "conflictos": "Sí: McNally, Ferguson, Ramsden, Scarborough y Young declararon vínculos con BoneSupport, y otros ocho autores, con empresas como Zimmer Biomet, Heraeus Medical, Johnson and Johnson, Stryker o Smith and Nephew."
   },
   "313": {
-   "de": "ec7365b2b989",
-   "pago": "Research Council of Norway, Fundación Kristian Gerhard Jebsen, Instituto de Salud Carlos III, Dutch Cancer Society, Danish Cancer Society y otras entidades: financiación pública o sin ánimo de lucro.",
-   "papel": "Sin patrocinador industrial; según el artículo, los financiadores no influyeron en el diseño ni en la conducción, ni participaron en la recogida de datos, el análisis o la redacción.",
+   "de": "aecd0029083c",
+   "pago": "Research Council of Norway, Fundación Kristian Gerhard Jebsen, Instituto de Salud Carlos III, Dutch Cancer Society, Danish Cancer Society y otras entidades, mediante becas de investigación de los países participantes.",
+   "papel": "Ninguna empresa figura entre los financiadores; según el artículo, no influyeron en el diseño ni en la conducción, ni participaron en la recogida de datos, el análisis o la redacción.",
    "conflictos": "No consta en el resumen."
   },
   "314": {

@@ -8396,7 +8396,7 @@
     "relacionados": [
       296,
       395,
-      311
+      106
     ],
     "seo_title": "STEP 9 trial: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla | Resúmenes Trials",
     "description": "STEP 9: A las 68 semanas, el peso cambió −13.7% con semaglutida frente a −3.2% con placebo (diferencia −10.5 puntos porcentuales; IC 95% −12.3 a −8.6…",
@@ -8519,7 +8519,8 @@
     "title": "HARVEST: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa",
     "relacionados": [
       38,
-      361
+      361,
+      273
     ],
     "seo_title": "HARVEST trial: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa | Resúmenes Trials",
     "description": "HARVEST: Sin diferencia significativa en la mortalidad a 6 meses: murieron 109 de 249 participantes con dosis alta (estimación de Kaplan-Meier, 44.6% ) y 100…",
@@ -8657,7 +8658,7 @@
     "relacionados": [
       289,
       314,
-      287
+      310
     ],
     "seo_title": "ATTAIN-1 trial: orforglipron, un agonista oral de molécula pequeña del receptor de GLP-1 para el tratamiento de la obesidad | Resúmenes Trials",
     "description": "ATTAIN-1: Con 36 mg, el peso bajó un 11.2% frente al 2.1% con placebo (diferencia -9.1 puntos; IC 95%, -10.1 a -8.1; p<0.001) , y las dosis de 6 y 12 mg…",
@@ -8678,7 +8679,8 @@
       "answer": "Con 36 mg, el peso bajó un 11.2% frente al 2.1% con placebo (diferencia -9.1 puntos; IC 95%, -10.1 a -8.1; p<0.001) , y las dosis de 6 y 12 mg también superaron al placebo.",
       "population": "La población fueron adultos sin diabetes con obesidad, o con sobrepeso y al menos una complicación asociada. Según raza declarada, el 56.5% eran blancos, el 28.6% asiáticos y el 8.6% negros, y el 37.6% se identificó como hispano o latino; procedían de Brasil, Estados Unidos, Japón, España, China, Eslovaquia, Corea del Sur, Taiwán e India."
     },
-    "datePublished": "2026-11-04"
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-10"
   },
   "273": {
     "slug": "una-dosis-frente-a-tres-dosis-de-penicilina-g-benzatina-en-la-sifilis-temprana",
@@ -8687,7 +8689,8 @@
     "title": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana",
     "relacionados": [
       401,
-      355
+      355,
+      266
     ],
     "seo_title": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana | Resúmenes Trials",
     "description": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana: Una sola dosis fue no inferior a tres: la respuesta serológica a los 6 meses…",
@@ -8705,10 +8708,11 @@
     ],
     "intent": {
       "question": "Determinar si, en la sífilis temprana, una sola dosis de 2.4 millones de unidades de penicilina G benzatina no es inferior a tres dosis semanales en la respuesta serológica a los 6 meses.",
-      "answer": "Una sola dosis fue no inferior a tres: la respuesta serológica a los 6 meses fue del 76% (IC 95%, 68 a 82) frente al 70% (IC 95%, 61 a 77), con una diferencia de −6 puntos porcentuales (IC 90%, −15 a 3) ; el límite superior, 3 puntos, quedó por debajo del margen de 10 puntos; el artículo no reporta valor p.",
+      "answer": "Una sola dosis fue no inferior a tres: la respuesta serológica a los 6 meses fue del 76% (IC 95%, 68 a 82) con una dosis y del 70% (IC 95%, 61 a 77) con tres, con una diferencia de −6 puntos porcentuales (IC 90%, −15 a 3) ; el límite superior, 3 puntos, quedó por debajo del margen de 10 puntos; el artículo no reporta valor p.",
       "population": "La población fueron adultos de 18 años o más con sífilis temprana, es decir, primaria, secundaria o latente temprana, con o sin infección por el virus de la inmunodeficiencia humana (VIH), en 10 centros de Estados Unidos. Según su propia declaración, el 62% era de raza negra, el 25% blanca y el 13% asiática u otra, y el 5% era hispano."
     },
-    "datePublished": "2026-11-04"
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-10"
   },
   "274": {
     "slug": "tacsi-ticagrelor-aspirina-aspirina-sola-tras-cirugia-coronaria-sindrome-coronario",
@@ -8944,7 +8948,7 @@
       393
     ],
     "seo_title": "REBOOT trial: betabloqueadores tras un infarto de miocardio sin fracción de eyección reducida | Resúmenes Trials",
-    "description": "REBOOT: El compuesto de muerte por cualquier causa, reinfarto u hospitalización por insuficiencia cardiaca ocurrió en 316 frente a 307 pacientes (22.5 frente…",
+    "description": "REBOOT: El compuesto de muerte por cualquier causa, reinfarto u hospitalización por insuficiencia cardiaca ocurrió en 316 pacientes con betabloqueador frente…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -8959,10 +8963,11 @@
     ],
     "intent": {
       "question": "Determinar si iniciar un betabloqueador oral al alta, frente a no darlo, reduce el compuesto de muerte por cualquier causa, reinfarto u hospitalización por insuficiencia cardiaca en pacientes con infarto agudo de miocardio, manejo invasivo y fracción de eyección del ventrículo izquierdo mayor de 40%.",
-      "answer": "El compuesto de muerte por cualquier causa, reinfarto u hospitalización por insuficiencia cardiaca ocurrió en 316 frente a 307 pacientes (22.5 frente a 21.7 eventos por 1000 pacientes-año) a una mediana de 3.7 años, sin diferencia significativa ( hazard ratio 1.04; IC 95%, 0.89 a 1.22; p=0.63 ).",
+      "answer": "El compuesto de muerte por cualquier causa, reinfarto u hospitalización por insuficiencia cardiaca ocurrió en 316 pacientes con betabloqueador frente a 307 sin él (22.5 frente a 21.7 eventos por 1000 pacientes-año) a una mediana de 3.7 años, sin diferencia significativa ( hazard ratio 1.04; IC 95%, 0.89 a 1.22; p=0.63 ).",
       "population": "La población fueron adultos con un infarto agudo de miocardio de tipo 1 o 2, con o sin elevación del ST, que recibieron coronariografía durante el ingreso, cualquiera que fuera la estrategia final, y tenían una fracción de eyección del ventrículo izquierdo (FEVI) mayor de 40% antes del alta, sin antecedente de insuficiencia cardiaca ni clase Killip II o mayor. Procedían de España e Italia; la raza y la etnia: No reportado…"
     },
-    "datePublished": "2026-11-05"
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-10"
   },
   "280": {
     "slug": "betami-danblock-betabloqueadores-tras-infarto-miocardio-pacientes-insuficiencia-cardiaca",
@@ -8993,7 +8998,8 @@
       "answer": "Tras una mediana de 3.5 años, el compuesto de muerte o eventos cardiovasculares mayores ocurrió en el 14.2% con betabloqueador frente al 16.3% sin él (HR 0.85; IC 95%, 0.75 a 0.98; p=0.03).",
       "population": "La población fueron pacientes hospitalizados por un infarto de miocardio con fracción de eyección del ventrículo izquierdo (FEVI) conservada o levemente reducida y sin insuficiencia cardiaca, en Dinamarca y Noruega; la raza y el origen étnico no se recogieron (No reportado). Los criterios de entrada difirieron entre ensayos: BETAMI exigía un infarto tipo 1, una FEVI de al menos 40%, revascularización y consentimiento en los 7…"
     },
-    "datePublished": "2026-11-05"
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-10"
   },
   "281": {
     "slug": "baxhtn-eficacia-seguridad-baxdrostat-hipertension-no-controlada-resistente",
@@ -9016,7 +9022,8 @@
       "answer": "A las 12 semanas, la diferencia frente a placebo en la presión sistólica sentada fue de −8.7 mm Hg (IC 95% −11.5 a −5.8; P<0.001) con 1 mg y de −9.8 mm Hg (IC 95% −12.6 a −7.0; P<0.001) con 2 mg.",
       "population": "La población fueron adultos con una presión sistólica sentada en consulta de 140 a menos de 170 mm Hg pese a dosis máximas toleradas, durante al menos 4 semanas, de dos antihipertensivos (hipertensión no controlada) o de tres o más (hipertensión resistente), siempre con un diurético. Procedían de 214 centros de varios continentes; según su propio informe, alrededor de dos tercios eran blancos, una cuarta parte asiáticos y…"
     },
-    "datePublished": "2026-11-05"
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-10"
   },
   "282": {
     "slug": "hi-pro-apixaban-tratamiento-extendido-tromboembolia-venosa-provocada",
@@ -9047,7 +9054,8 @@
       "answer": "Con apixabán 2.5 mg dos veces al día durante 12 meses, la tromboembolia venosa recurrente fue del 1.3% frente al 10.0% con placebo (HR 0.13 ; IC 95% 0.04 a 0.36 ; p<0.001).",
       "population": "La población fueron adultos de 18 años o más con tromboembolia venosa (trombosis venosa profunda, embolia pulmonar o ambas) objetivamente confirmada tras un factor provocador transitorio, como cirugía mayor, traumatismo, enfermedad médica aguda o inmovilidad, que llevaban al menos 3 meses de anticoagulación y tenían al menos un factor de riesgo persistente: inmovilidad persistente, IMC de 30 o más, insuficiencia cardiaca…"
     },
-    "datePublished": "2026-11-05"
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-10"
   },
   "283": {
     "slug": "galflu-vacuna-dosis-alta-influenza-reducir-hospitalizaciones",
@@ -9081,7 +9089,8 @@
       "answer": "Hospitalización por influenza o neumonía en el 0.26% con dosis alta frente al 0.34% con dosis estándar (174 de 67,093 frente a 227 de 66,789; efectividad relativa de la vacuna 23.7%; IC 95%, 6.6 a 37.7), sin valor p: con 401 eventos, por debajo de los 650 exigidos, solo hubo análisis descriptivo.",
       "population": "La población fueron adultos de 65 a 79 años que vivían en la comunidad en Galicia, España, y que por práctica habitual no tenían acceso a la vacuna de dosis alta. Quedaron fuera las personas de 80 años o más y las de 65 años o más que vivían en residencias, porque ya la recibían de rutina. Raza y etnia: No reportado, porque no constan en los registros sanitarios gallegos; según los autores, el 7.1% de la población gallega de…"
     },
-    "datePublished": "2026-11-05"
+    "datePublished": "2026-11-05",
+    "dateModified": "2026-12-10"
   },
   "284": {
     "slug": "retreat-frail-reduccion-tratamiento-antihipertensivo-residentes-residencias-ancianos",
@@ -9130,7 +9139,8 @@
       "answer": "El compuesto primario de taquicardia ventricular sostenida, terapia apropiada del DAI, hospitalización no planificada por arritmia o insuficiencia cardiaca y muerte ocurrió en el 22.7% con potasio alto-normal frente al 29.2% con atención estándar (hazard ratio 0.76 ; IC 95% 0.61 a 0.95 ; p=0.01).",
       "population": "La población fueron adultos de 18 años o más con un desfibrilador automático implantable (DAI) o un desfibrilador con resincronización (CRT-D), cualquiera que fuera su cardiopatía, y con un potasio plasmático basal de 4.3 mmol/l o menos; el DAI sirvió como marcador de alto riesgo de arritmias ventriculares. Procedían de tres centros daneses cercanos a la capital. La raza y la etnia no se reportan por grupo: según los autores…"
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-10"
   },
   "286": {
     "slug": "imasoy-ciprofloxacino-aminoglucosido-ciprofloxacino-peste-bubonica",
@@ -9157,7 +9167,8 @@
       "answer": "El ciprofloxacino oral cumplió el criterio preespecificado de no inferioridad: el fracaso terapéutico al día 11 fue del 9.0% frente al 8.1% con la pauta combinada (diferencia 0.9 puntos porcentuales; IC 95%, −6.0 a 7.8; margen de 15 puntos; valor p No reportado).",
       "population": "La población fueron personas de cualquier edad con sospecha clínica de peste bubónica atendidas en centros de salud y hospitales de distritos endémicos de Madagascar, con fiebre reciente o antecedente de fiebre, uno o más bubones (ganglios inflamados y dolorosos) y residencia o viaje a zona endémica en los 14 días previos a los síntomas. Raza o etnia: No reportado."
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-10"
   },
   "287": {
     "slug": "redefine-1-cagrilintida-semaglutida-coadministradas-adultos-sobrepeso-u-obesidad",
@@ -9217,9 +9228,10 @@
     "intent": {
       "question": "Evaluar si la cagrilintida–semaglutida subcutánea semanal (2.4 mg de cada fármaco), frente a placebo y junto con intervención en el estilo de vida, reduce el peso corporal a las 68 semanas en adultos con sobrepeso u obesidad y diabetes tipo 2.",
       "answer": "Con el estimando de política de tratamiento, la media estimada del cambio de peso a las 68 semanas fue de −13.7% con cagrilintida–semaglutida frente a −3.4% con placebo (diferencia −10.4 puntos porcentuales; IC 95% −11.2 a −9.5 ; p<0.001), y perdió al menos el 5% del peso el 83.6% frente al 30.8% (diferencia 52.8; IC 95% 46.7 a…",
-      "population": "La población fueron adultos con diabetes tipo 2 diagnosticada al menos 180 días antes, índice de masa corporal de 27 o más, hemoglobina glucosilada de 7 a 10% y al menos un intento fallido de adelgazar con dieta, tratados solo con estilo de vida o con hasta tres antidiabéticos orales estables durante 90 días. Procedían de 12 países de Europa, Norteamérica y Asia; según su propio informe, el 66.4% eran blancos y el 28.7%…"
+      "population": "La población fueron adultos con diabetes tipo 2 diagnosticada al menos 180 días antes, índice de masa corporal de 27 o más, hemoglobina glucosilada de 7 a 10% (rango fijado, junto con la exclusión por hipoglucemia, por la versión 5.0 del protocolo, del 19 de agosto de 2022, antes del reclutamiento, para no incluir a pacientes con alto riesgo de hipoglucemia) y al menos un intento fallido de adelgazar con dieta, tratados solo…"
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-10"
   },
   "289": {
     "slug": "achieve-1-orforglipron-agonista-oral-molecula-pequena-receptor-glp-1-diabetes",
@@ -9250,7 +9262,8 @@
       "answer": "Con orforglipron a 3, 12 y 36 mg, la HbA1c bajó a las 40 semanas 0.83, 1.06 y 1.07 puntos más que con placebo (IC 95% −1.10 a −0.56, −1.33 a −0.79 y −1.33 a −0.81; P<0.001 en las tres comparaciones).",
       "population": "La población fueron adultos de 18 años o más con diabetes tipo 2 mal controlada solo con dieta y ejercicio, sin hipoglucemiantes en los 3 meses previos ni insulina previa, con una hemoglobina glucosilada (HbA1c) de 7.0% a 9.5%, un índice de masa corporal de 23.0 o más y peso estable. Según su propio informe, el 43.8% eran asiáticos, el 25.9% blancos, el 25.6% indígenas americanos y el 4.3% negros, y el 39.9% se identificó como…"
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-10"
   },
   "290": {
     "slug": "promizing-ventilacion-asistida-proporcional-minimizar-duracion-ventilacion-mecanica",
@@ -9260,7 +9273,7 @@
     "relacionados": [
       8,
       171,
-      25
+      205
     ],
     "seo_title": "PROMIZING trial: ventilación asistida proporcional para minimizar la duración de la ventilación mecánica | Resúmenes Trials",
     "description": "PROMIZING: La mediana del tiempo hasta la liberación exitosa de la ventilación fue de 7.3 días con PAV+ y 6.8 días con PSV (IC 95%, 6.2 a 9.7 y 5.4 a 8.8…",
@@ -9278,10 +9291,11 @@
     ],
     "intent": {
       "question": "Determinar si la ventilación asistida proporcional con factores de ganancia ajustables a la carga (PAV+) acorta el tiempo hasta la liberación exitosa de la ventilación mecánica frente a la ventilación con presión de soporte, en adultos críticos que toleran soporte parcial pero aún no están listos para la extubación.",
-      "answer": "La mediana del tiempo hasta la liberación exitosa de la ventilación fue de 7.3 días con PAV+ y 6.8 días con PSV (IC 95%, 6.2 a 9.7 y 5.4 a 8.8; p=0.58 por la prueba de Gray; hazard ratio en el modelo multiestado, 0.96; IC 95%, 0.80 a 1.15), sin diferencia significativa, y el intervalo de la diferencia de medianas (−3.0 a 3.5…",
+      "answer": "La mediana del tiempo hasta la liberación exitosa de la ventilación fue de 7.3 días con PAV+ y 6.8 días con PSV (IC 95%, 6.2 a 9.7 y 5.4 a 8.8; p=0.58 por la prueba de Gray; hazard ratio de liberación con PAV+ frente a PSV en el modelo multiestado, 0.96; IC 95%, 0.80 a 1.15; como la liberación es un evento favorable, un valor…",
       "population": "La población fueron adultos en estado crítico con ventilación mecánica invasiva durante al menos 24 horas, capaces de tolerar presión de soporte al menos 30 minutos pero aún no listos para dejar el ventilador, atendidos en 23 hospitales de Argentina, Canadá, Francia, Grecia, Italia, Arabia Saudita y España. El 69.8% fue registrado como caucásico y en el 15.0% no constó la raza, dato que la ley francesa restringe."
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-10"
   },
   "291": {
     "slug": "confidence-finerenona-empagliflozina-enfermedad-renal-cronica-diabetes-tipo-2",
@@ -9312,7 +9326,8 @@
       "answer": "A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola (cociente de medias de mínimos cuadrados 0.71 ; IC 95% 0.61 a 0.82; P<0.001) y un 32% más que la empagliflozina sola ( 0.68 ; IC 95% 0.59 a 0.79; P<0.001).",
       "population": "La población fueron adultos con diabetes tipo 2 y enfermedad renal crónica con albuminuria: hemoglobina glucosilada menor de 11%, tasa de filtración glomerular estimada (TFGe) entre 30 y 90 ml/min/1.73 m² y cociente albúmina/creatinina en orina (CACu) entre 100 y 5000 mg/g. Se exigía tomar desde hacía más de 1 mes un inhibidor de la enzima convertidora de angiotensina (IECA) o un antagonista del receptor de angiotensina II…"
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-10"
   },
   "292": {
     "slug": "glory-1-mazdutida-vez-semana-adultos-chinos-obesidad-sobrepeso",
@@ -9340,10 +9355,11 @@
     ],
     "intent": {
       "question": "Evaluar si la mazdutida subcutánea una vez por semana, a 4 o 6 mg, reduce el peso corporal a la semana 32 frente a placebo en adultos chinos con obesidad o con sobrepeso y al menos una enfermedad relacionada con el peso.",
-      "answer": "A la semana 32, el peso cambió −10.09% con 4 mg, −12.55% con 6 mg y 0.45% con placebo: diferencias de −10.54 puntos porcentuales (IC 95% −11.83 a −9.26) y −13.00 puntos porcentuales (IC 95% −14.31 a −11.70) , con P<0.001 en ambas; perdieron al menos 5% del peso el 73.9% , el 82.0% y el 10.5% (P<0.001).",
+      "answer": "A la semana 32, el peso cambió −10.09% con 4 mg, −12.55% con 6 mg y 0.45% con placebo: diferencias de −10.54 puntos porcentuales (IC 95% −11.83 a −9.26) con 4 mg y −13.00 puntos porcentuales (IC 95% −14.31 a −11.70) con 6 mg frente a placebo, con P<0.001 en ambas; perdieron al menos 5% del peso el 73.9% con 4 mg, el 82.0% con 6…",
       "population": "La población fueron adultos chinos de 18 a 75 años con obesidad, definida según los criterios chinos como un índice de masa corporal (IMC) de 28 o más, o con sobrepeso, un IMC de 24 a menos de 28, más al menos una enfermedad relacionada con el peso, como prediabetes, hipertensión, dislipidemia, enfermedad hepática grasa asociada a disfunción metabólica (MAFLD) o apnea obstructiva del sueño. Procedían de 23 hospitales de 11…"
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-10"
   },
   "293": {
     "slug": "bridge-tnk-tenecteplasa-intravenosa-antes-trombectomia-ictus",
@@ -9994,11 +10010,11 @@
     ],
     "intent": {
       "question": "Determinar si, tras extirpar adenomas de alto riesgo, empezar la vigilancia con colonoscopia a los 5 años no es inferior a empezarla a los 3 años en la incidencia acumulada de cáncer colorrectal.",
-      "answer": "En este análisis interino a 5.5 años, la incidencia acumulada de cáncer colorrectal fue del 0.77% con la primera colonoscopia a los 5 años frente al 0.82% a los 3 años (diferencia de menos 0.05 puntos porcentuales; límite superior del intervalo de confianza unilateral del 99.12% de 0.68, por debajo del margen de no inferioridad…",
+      "answer": "En este análisis interino a 5.5 años, la incidencia acumulada de cáncer colorrectal fue del 0.77% con la primera colonoscopia a los 5 años frente al 0.82% a los 3 años (diferencia de menos 0.05 puntos porcentuales; límite superior del intervalo de confianza unilateral del 99.12%, 0.68 puntos, por debajo del margen de no…",
       "population": "La población fueron hombres y mujeres de 40 a 74 años, sin cáncer ni adenomas previos, a quienes se les había extirpado por completo en una colonoscopia de calidad al menos un adenoma de alto riesgo: un adenoma de 10 mm o más, con displasia de alto grado o con componente velloso, o de 3 a 10 adenomas de cualquier tipo. Procedían de 49 centros de endoscopia de ocho países europeos. Raza y etnia: No reportado, porque el ensayo…"
     },
     "datePublished": "2026-11-12",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-10"
   },
   "314": {
     "slug": "attain-osa-orforglipron-apnea-obstructiva-sueno-resultados-2-ensayos-clinicos-aleatorizados",
@@ -10008,7 +10024,7 @@
     "relacionados": [
       381,
       238,
-      289
+      272
     ],
     "seo_title": "ATTAIN-OSA trial: orforglipron para la apnea obstructiva del sueño, resultados de 2 ensayos clínicos aleatorizados | Resúmenes Trials",
     "description": "ATTAIN-OSA: En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y…",
@@ -10026,11 +10042,11 @@
     ],
     "intent": {
       "question": "Evaluar el efecto del orforglipron oral una vez al día frente a placebo sobre la apnea obstructiva del sueño moderada a grave en adultos con obesidad o sobrepeso, en pacientes sin presión positiva en la vía aérea (ensayo 1) y con ella (ensayo 2).",
-      "answer": "En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y placebo (diferencia −13.2; IC 95%, −17.7 a −8.7; P < .001); en el ensayo 2 (con presión positiva), 17.3 frente a 5.3 eventos/h (diferencia −12.0; IC 95%, −17.1 a −6.9; P < .001), a las…",
+      "answer": "En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y placebo (diferencia −13.2; IC 95%, −17.7 a −8.7; P < .001); en el ensayo 2 (usuarios de presión positiva, con el IAH medido tras 7 días sin ella), 17.3 frente a 5.3 eventos/h (diferencia…",
       "population": "Se estudió a adultos con apnea obstructiva del sueño (AOS) moderada a grave, es decir, un índice de apnea-hipopnea (IAH) de 15 eventos por hora o más en polisomnografía de lectura central, y un índice de masa corporal (IMC) de 27 o más. El ensayo 1 incluyó a quienes no podían o no querían usar presión positiva en la vía aérea (PAP); el ensayo 2, a usuarios de PAP desde hacía 3 meses o más. Se excluyó, entre otros, la diabetes…"
     },
     "datePublished": "2026-11-13",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-10"
   },
   "315": {
     "slug": "acacia-hcm-aficamten-miocardiopatia-hipertrofica-no-obstructiva-sintomatica",

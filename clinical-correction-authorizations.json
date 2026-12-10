@@ -1,89 +1,48 @@
 {
   "schema_version": 1,
-  "base_sha": "cb7f070907b70999e34040b1cae54a6972d5655f",
+  "base_sha": "520282169bb0d58605ca0ea79aeb6daac2e32fd5",
   "authorizations": [
     {
-      "id": 154,
+      "id": 282,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (9 hallazgos: 9 MENOR); equipo editorial y contrainteligencia APROBADA (COR-282-20261210)."
+    },
+    {
+      "id": 283,
       "fields": [
         "financiacion",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\154_RECOVERY\\contrainteligencia_3.md)."
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (7 hallazgos: 7 MENOR); equipo editorial y contrainteligencia APROBADA (COR-283-20261210-2)."
     },
     {
-      "id": 161,
+      "id": 289,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (12 hallazgos: 12 MENOR); equipo editorial y contrainteligencia APROBADA (COR-289-20261210-2)."
+    },
+    {
+      "id": 273,
       "fields": [
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\161_OPTIMAL\\contrainteligencia_2.md)."
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (10 hallazgos: 10 MENOR); equipo editorial y contrainteligencia APROBADA (COR-273-20261210-4)."
     },
     {
-      "id": 141,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\141_CULPRIT-SHOCK\\contrainteligencia_2.md)."
-    },
-    {
-      "id": 162,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\162_MAJESTY\\contrainteligencia_2.md)."
-    },
-    {
-      "id": 138,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\138_LIBREXIA_ACS\\contrainteligencia_2.md)."
-    },
-    {
-      "id": 122,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\122_COVACTA\\contrainteligencia_3.md)."
-    },
-    {
-      "id": 196,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\196_HERO-19\\contrainteligencia.md)."
-    },
-    {
-      "id": 186,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\186_SOAP_II\\contrainteligencia_2.md)."
-    },
-    {
-      "id": 193,
+      "id": 313,
       "fields": [
         "financiacion",
         "hallazgo",
@@ -91,73 +50,120 @@
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\193_ICRAKI\\contrainteligencia.md)."
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (10 hallazgos: 1 MAYOR, 9 MENOR), issue #486; equipo editorial y contrainteligencia APROBADA (COR-313-20261210)."
     },
     {
-      "id": 167,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\167_SINGLE-AF\\contrainteligencia_2.md)."
-    },
-    {
-      "id": 197,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\197_SAVE-O2_AI\\contrainteligencia_2.md)."
-    },
-    {
-      "id": 202,
+      "id": 288,
       "fields": [
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\202_IMPRESS_in_Severe_Shock\\contrainteligencia.md)."
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (11 hallazgos: 11 MENOR); equipo editorial y contrainteligencia APROBADA (COR-288-20261210)."
     },
     {
-      "id": 204,
+      "id": 285,
       "fields": [
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\204_ELAIN\\contrainteligencia.md)."
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (11 hallazgos: 11 MENOR); equipo editorial y contrainteligencia APROBADA (COR-285-20261210-2)."
     },
     {
-      "id": 168,
+      "id": 292,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (25 hallazgos: 25 MENOR); equipo editorial y contrainteligencia APROBADA (COR-292-20261210-4)."
+    },
+    {
+      "id": 290,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (17 hallazgos: 17 MENOR); equipo editorial y contrainteligencia APROBADA (COR-290-20261210-2)."
+    },
+    {
+      "id": 272,
       "fields": [
         "financiacion",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\168_TRICYCLE\\contrainteligencia_2.md)."
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (12 hallazgos: 12 MENOR); equipo editorial y contrainteligencia APROBADA (COR-272-20261210-2)."
     },
     {
-      "id": 175,
+      "id": 281,
       "fields": [
+        "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\175_CONNECT\\contrainteligencia.md)."
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (15 hallazgos: 15 MENOR); equipo editorial y contrainteligencia APROBADA (COR-281-20261210-2)."
     },
     {
-      "id": 149,
+      "id": 291,
       "fields": [
+        "financiacion",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de hallazgos de la revisión nocturna (Parte C) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\149_ProMISe\\contrainteligencia_3.md)."
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (16 hallazgos: 16 MENOR); equipo editorial y contrainteligencia APROBADA (COR-291-20261210-2)."
+    },
+    {
+      "id": 279,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (11 hallazgos: 11 MENOR); equipo editorial y contrainteligencia APROBADA (COR-279-20261210-3)."
+    },
+    {
+      "id": 280,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (14 hallazgos: 14 MENOR); equipo editorial y contrainteligencia APROBADA (COR-280-20261210-2)."
+    },
+    {
+      "id": 314,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (12 hallazgos: 12 MENOR), issue #485; equipo editorial y contrainteligencia APROBADA (COR-314-20261210-2)."
+    },
+    {
+      "id": 286,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de hallazgos de la auditoría del archivo y del equipo crítico (15 hallazgos: 15 MENOR); equipo editorial y contrainteligencia APROBADA (COR-286-20261210-3)."
     }
   ]
 }
