@@ -890,7 +890,7 @@
     "relacionados": [
       29,
       367,
-      167
+      114
     ],
     "seo_title": "CLOSURE-AF trial: cierre de la orejuela auricular izquierda o tratamiento médico en la fibrilación auricular | Resúmenes Trials",
     "description": "CLOSURE-AF: El cierre de la orejuela no demostró no inferioridad: 16.8 eventos por 100 pacientes-año con el cierre de la orejuela frente a 13.3 con el…",
@@ -1054,7 +1054,7 @@
     "relacionados": [
       328,
       254,
-      164
+      391
     ],
     "seo_title": "FAST III trial: fisiología basada en angiografía para guiar la revascularización coronaria | Resúmenes Trials",
     "description": "FAST III: El vFFR fue no inferior: el desenlace primario ocurrió en el 7.5% con vFFR frente al 7.5% con FFR (diferencia de riesgo -0.02 puntos porcentuales…",
@@ -1515,7 +1515,8 @@
     "title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea",
     "relacionados": [
       25,
-      46
+      46,
+      80
     ],
     "seo_title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea | Resúmenes Trials",
     "description": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea: El desenlace compuesto principal de complicaciones a las 24 horas de la…",
@@ -2651,8 +2652,8 @@
     "title": "APROCCHSS: hidrocortisona más fludrocortisona en adultos con shock séptico",
     "relacionados": [
       133,
-      181,
-      203
+      203,
+      181
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
     "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% vs 49.1%; razón de riesgo 0.88, IC 95%, 0.78 a…",
@@ -3988,11 +3989,11 @@
     ],
     "intent": {
       "question": "Determinar si una infusión intravenosa de tocilizumab mejora el estado clínico a los 28 días, frente a placebo, en pacientes hospitalizados con neumonía grave por covid-19.",
-      "answer": "El tocilizumab no mostró diferencia significativa frente al placebo en el estado clínico ni en la mortalidad a 28 días en la neumonía grave por covid-19 (diferencia de medianas en el estado clínico a 28 días, −1.0; IC 95%, −2.5 a 0.0; p=0.31; mortalidad 19.7% con tocilizumab frente a 19.4% con placebo, p nominal=0.94; el ensayo…",
+      "answer": "El tocilizumab no mostró diferencia significativa frente al placebo en el estado clínico ni en la mortalidad a 28 días en la neumonía grave por covid-19 (diferencia de medianas en el estado clínico a 28 días, −1.0; IC 95%, −2.5 a 0.0; p=0.31; mortalidad 19.7% con tocilizumab frente a 19.4% con placebo, p nominal=0.94; según los…",
       "population": "La población fueron adultos de 18 años o más hospitalizados por neumonía grave por covid-19, confirmada por reacción en cadena de la polimerasa (PCR) e infiltrados bilaterales en la imagen de tórax, con una saturación de oxígeno del 93% o menos o una relación entre la presión parcial arterial de oxígeno y la fracción inspirada de oxígeno (PaO2:FiO2) menor de 300 mmHg. El estudio se hizo en 62 hospitales de nueve países de…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-18"
+    "dateModified": "2026-12-09"
   },
   "123": {
     "slug": "partner-implante-percutaneo-valvula-aortica-tratamiento-estandar-estenosis-aortica-inoperable",
@@ -4407,7 +4408,7 @@
     "relacionados": [
       234,
       193,
-      211
+      12
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -4515,11 +4516,11 @@
     ],
     "intent": {
       "question": "Evaluar si milvexian, un inhibidor oral del factor XIa, añadido a la terapia antiplaquetaria estándar, reduce el riesgo del compuesto de muerte cardiovascular, infarto de miocardio o ictus isquémico en pacientes con un evento reciente de síndrome coronario agudo, en comparación con placebo.",
-      "answer": "Milvexian no mostró diferencia significativa frente a placebo en el desenlace primario compuesto, 5.4% con milvexian frente a 5.1% con placebo (hazard ratio, 1.05; intervalo de confianza del 95%, 0.91 a 1.21; p=0.50) , y el ensayo se detuvo de forma anticipada por futilidad tras un análisis interino preespecificado, sin que se…",
+      "answer": "Milvexian no mostró diferencia significativa frente a placebo en el desenlace primario compuesto, 5.4% con milvexian frente a 5.1% con placebo (hazard ratio, 1.05; intervalo de confianza del 95%, 0.91 a 1.21; p=0.50) , y el ensayo se detuvo de forma anticipada por futilidad tras un análisis interino preespecificado, sin…",
       "population": "La población fueron adultos de 18 años o más evaluados dentro de los 7 días posteriores a un evento de síndrome coronario agudo, definido como infarto con elevación del segmento ST, infarto sin elevación del segmento ST de tipo 1, o angina inestable con positividad de biomarcadores cardiacos, y que además tenían al menos dos factores de riesgo de eventos isquémicos recurrentes, entre ellos edad de 65 años o más, diabetes…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-18"
+    "dateModified": "2026-12-09"
   },
   "139": {
     "slug": "preoxi-ventilacion-no-invasiva-preoxigenacion-antes-intubacion-emergencia",
@@ -4603,11 +4604,11 @@
     ],
     "intent": {
       "question": "Determinar si la angioplastia limitada a la arteria culpable, comparada con la revascularización multivaso inmediata, reduce la muerte o la insuficiencia renal grave a 30 días en pacientes con infarto de miocardio y choque cardiogénico.",
-      "answer": "El desenlace compuesto de muerte o terapia de reemplazo renal a 30 días fue menor con angioplastia de la arteria culpable únicamente: 45.9% frente a 55.4% (riesgo relativo, 0.83; IC 95%, 0.71 a 0.96; p=0.01) .",
+      "answer": "El desenlace compuesto de muerte o terapia de reemplazo renal a 30 días fue menor con angioplastia de la arteria culpable únicamente: 45.9% frente a 55.4% con angioplastia multivaso (riesgo relativo, 0.83; IC 95%, 0.71 a 0.96; p=0.01) .",
       "population": "La población fueron pacientes con infarto de miocardio con elevación o sin elevación del segmento ST, complicado con choque cardiogénico, con enfermedad coronaria multivaso, definida como al menos dos vasos principales de 2 mm o más de diámetro con más de 70% de estenosis, y una lesión culpable identificable; el artículo no reporta datos de raza o etnia. El estudio se realizó en 83 centros europeos."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-12-09"
   },
   "142": {
     "slug": "pamper-plasma-prehospitalario-pacientes-traumaticos-riesgo-choque-hemorragico",
@@ -4674,7 +4675,7 @@
     "relacionados": [
       83,
       134,
-      23
+      90
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
     "description": "HYPERION: La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos…",
@@ -4850,7 +4851,7 @@
       "population": "La población fueron adultos de 18 años o más que, dentro de las 6 horas posteriores a su presentación en el servicio de urgencias, tenían una infección conocida o presunta, dos o más criterios del síndrome de respuesta inflamatoria sistémica, y además hipotensión refractaria, presión arterial sistólica menor de 90 mmHg o presión arterial media menor de 65 mmHg pese a al menos 1 litro de líquidos intravenosos en 60 minutos, o…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-09"
   },
   "150": {
     "slug": "device-videolaringoscopia-laringoscopia-directa-intubacion-traqueal-adultos-criticos",
@@ -5014,7 +5015,7 @@
       "population": "Se incluyeron pacientes adultos de entre 20 y 80 años, completamente asintomáticos, con estenosis aórtica muy severa, todos de origen coreano (asiático), reclutados en cuatro centros de Corea del Sur."
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-09"
   },
   "155": {
     "slug": "betabloqueadores-despues-de-un-infarto-de-miocardio-con-fraccion-de-eyeccion-normal",
@@ -5192,7 +5193,7 @@
       254
     ],
     "seo_title": "OPTIMAL trial: intervención coronaria percutánea guiada por ultrasonido intravascular frente a guiada por angiografía en la enfermedad del tronco coronario izquierdo no protegido | Resúmenes Trials",
-    "description": "OPTIMAL: Sin diferencia significativa en el compuesto primario ( 33.7% vs 30.9% ; hazard ratio [HR] 1.11; IC 95% 0.87 a 1.42; p=0.40). El accidente…",
+    "description": "OPTIMAL: Sin diferencia significativa en el compuesto primario ( 33.7% con ultrasonido vs 30.9% con angiografía ; hazard ratio [HR] 1.11; IC 95% 0.87 a 1.42…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5207,11 +5208,11 @@
     ],
     "intent": {
       "question": "Determinar si la guía con ultrasonido intravascular durante la intervención coronaria percutánea reduce, frente a la guía angiográfica sola, un compuesto de accidente cerebrovascular, infarto de miocardio, revascularización o muerte en pacientes con enfermedad de tronco coronario izquierdo no protegido.",
-      "answer": "Sin diferencia significativa en el compuesto primario ( 33.7% vs 30.9% ; hazard ratio [HR] 1.11; IC 95% 0.87 a 1.42; p=0.40).",
+      "answer": "Sin diferencia significativa en el compuesto primario ( 33.7% con ultrasonido vs 30.9% con angiografía ; hazard ratio [HR] 1.11; IC 95% 0.87 a 1.42; p=0.40).",
       "population": "Población. Adultos de 18 años o más con enfermedad de tronco coronario izquierdo no protegido, es decir, sin un puente coronario previo y permeable hacia la descendente anterior o la circunfleja, con una estenosis de al menos 50% considerada apta para intervención percutánea, y con isquemia moderada o severa demostrada por pruebas no invasivas o síntomas pese a tratamiento médico óptimo. Reclutados en 28 centros europeos de…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-09"
   },
   "162": {
     "slug": "majesty-obinutuzumab-tacrolimus-nefropatia-membranosa-primaria",
@@ -5224,7 +5225,7 @@
       322
     ],
     "seo_title": "MAJESTY trial: obinutuzumab o tacrolimus en la nefropatía membranosa primaria | Resúmenes Trials",
-    "description": "MAJESTY: Remisión completa mucho más frecuente con obinutuzumab ( 37% vs 6% ; diferencia 31 pp; p<0.001; NNT 3.2, que redondeado hacia arriba es 4), sin…",
+    "description": "MAJESTY: Remisión completa mucho más frecuente con obinutuzumab ( 37% vs 6% ; diferencia 31 pp; p<0.001; NNT 4), sin diferencia significativa en la reducción…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/majesty-obinutuzumab-tacrolimus-nefropatia-membranosa-primaria-16x9.jpg",
@@ -5233,11 +5234,11 @@
     ],
     "intent": {
       "question": "Determinar si obinutuzumab es superior a tacrolimus para inducir remisión completa en pacientes con nefropatía membranosa primaria a las 104 semanas.",
-      "answer": "Remisión completa mucho más frecuente con obinutuzumab ( 37% vs 6% ; diferencia 31 pp; p<0.001; NNT 3.2, que redondeado hacia arriba es 4), sin diferencia significativa en la reducción sostenida de la función renal.",
+      "answer": "Remisión completa mucho más frecuente con obinutuzumab ( 37% vs 6% ; diferencia 31 pp; p<0.001; NNT 4), sin diferencia significativa en la reducción sostenida de la función renal.",
       "population": "Población. Adultos de 18 a 75 años con nefropatía membranosa primaria confirmada por biopsia y proteinuria persistente pese al mejor tratamiento de soporte, con una tasa de filtración glomerular estimada de 40 ml/min/1.73 m² o más. Reclutados en 49 centros de 11 países; alrededor del 70% de los pacientes era de raza blanca, cerca de una cuarta parte asiática, y una minoría de raza negra. Intervención. Obinutuzumab intravenoso…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-09"
   },
   "163": {
     "slug": "epcat-iii-acido-acetilsalicilico-solo-rivaroxaban-seguido-acido-acetilsalicilico-tras",
@@ -5391,10 +5392,10 @@
     "intent": {
       "question": "Determinar si la anticoagulación oral directa reduce, frente a no anticoagular, el riesgo de accidente cerebrovascular, embolia sistémica, sangrado mayor o muerte cardiovascular en pacientes con fibrilación auricular de riesgo intermedio.",
       "answer": "El desenlace primario ocurrió en 0.5% de los pacientes con anticoagulación frente a 1.5% sin anticoagulación (hazard ratio de subdistribución, HR 0.31; p=0.03), con un sangrado mayor que pareció similar entre grupos.",
-      "population": "Población. Pacientes de 19 años o más con fibrilación auricular y riesgo intermedio de accidente cerebrovascular, definido como una puntuación de 1 en la escala CHA2DS2-VASc en hombres o de 2 en mujeres (escala de 0 a 9, donde puntuaciones más altas indican mayor riesgo). Reclutados en 18 centros de Corea del Sur. Intervención. Tratamiento con un anticoagulante oral directo, apixabán (5 mg dos veces al día) o rivaroxabán (20…"
+      "population": "Población. Pacientes de 19 a 80 años con fibrilación auricular y riesgo intermedio de accidente cerebrovascular, definido como una puntuación de 1 en la escala CHA2DS2-VASc en hombres o de 2 en mujeres (escala de 0 a 9, donde puntuaciones más altas indican mayor riesgo). Reclutados en 18 centros de Corea del Sur. Intervención. Tratamiento con un anticoagulante oral directo, apixabán (5 mg dos veces al día) o rivaroxabán (20 mg…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-09"
   },
   "168": {
     "slug": "tricycle-estrategia-multimodal-temprana-vasopresores-shock-septico",
@@ -5404,7 +5405,7 @@
     "relacionados": [
       188,
       195,
-      203
+      181
     ],
     "seo_title": "TRICYCLE trial: estrategia multimodal temprana de vasopresores en el shock séptico | Resúmenes Trials",
     "description": "TRICYCLE: La renina plasmática descendió más rápido con la estrategia multimodal ( 2.61%/h frente a 1.67%/h ; p=0.015), sin diferencias significativas en…",
@@ -5428,10 +5429,10 @@
     "intent": {
       "question": "Evaluar si una estrategia temprana con angiotensina II, vasopresina y noradrenalina administradas simultáneamente acelera el descenso de la renina plasmática y mejora desenlaces fisiológicos y clínicos frente al manejo escalonado clásico en shock séptico.",
       "answer": "La renina plasmática descendió más rápido con la estrategia multimodal ( 2.61%/h frente a 1.67%/h ; p=0.015), sin diferencias significativas en mortalidad.",
-      "population": "Población. Adultos con shock séptico que persistían con hipotensión pese a resucitación adecuada con volumen (20-30 ml/kg en 3 horas), que requerían al menos 0.15 µg/kg/min de noradrenalina base equivalente para mantener una presión arterial media ≥65 mmHg, con lactato sérico >2 mmol/l, acceso venoso central, línea arterial y catéter urinario, y un índice cardiaco >2.3 l/min/m². Reclutados en tres unidades de cuidados…"
+      "population": "Población. Adultos con shock séptico que persistían con hipotensión pese a resucitación adecuada con volumen (20-30 ml/kg en 3 horas), que requerían al menos 0.15 µg/kg/min de noradrenalina base equivalente para mantener una presión arterial media ≥65 mmHg, con lactato sérico >2 mmol/l, acceso venoso central, línea arterial y catéter urinario, y un índice cardiaco >2.3 l/min/m², incluidos en las primeras 12 horas tras el…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-09"
   },
   "169": {
     "slug": "tric-i-hf-dzhk24-reparacion-transcateter-valvula-tricuspide-mas-tratamiento-medico-tratamiento",
@@ -5635,7 +5636,7 @@
       "population": "La población fueron adultos con diabetes tipo 2 de al menos 6 meses de evolución, atendidos en atención primaria por un médico de atención primaria, una enfermera de práctica avanzada o un asistente médico, con una hemoglobina glucosilada de cribado de 7.5% o más, sin insulina en los 12 meses previos, sin sensor continuo personal en los 6 meses previos y con fármacos hipoglucemiantes o para bajar de peso estables durante el…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-09"
   },
   "177": {
     "slug": "patch-trauma-acido-tranexamico-prehospitalario-placebo-traumatismo-grave-riesgo-coagulopatia",
@@ -5964,11 +5965,11 @@
     ],
     "intent": {
       "question": "Determinar si usar noradrenalina en lugar de dopamina como primer vasopresor reduce la mortalidad a 28 días en los pacientes con shock.",
-      "answer": "Sin diferencia significativa en la mortalidad a 28 días ( 52.5% con dopamina frente a 48.5% con noradrenalina ; razón de momios 1.17; IC 95%, 0.97 a 1.42; p = 0.10 ), con casi el doble de arritmias con dopamina (24.1% frente a 12.4%; p menor de 0.001).",
+      "answer": "Sin diferencia significativa en la mortalidad a 28 días ( 52.5% con dopamina frente a 48.5% con noradrenalina ; razón de momios 1.17; IC 95%, 0.97 a 1.42; p = 0.10 ), con casi el doble de arritmias con dopamina (24.1% con dopamina frente a 12.4% con noradrenalina; p menor de 0.001).",
       "population": "Población. Adultos de 18 años o más con shock que necesitaban un vasopresor, atendidos en las unidades de cuidados intensivos de ocho centros de Bélgica, Austria y España. Se incluyeron todos los tipos de shock: séptico, cardiogénico, hipovolémico y otros. La raza y la etnia no se reportaron. Intervención. Dopamina como vasopresor de primera línea, en infusión intravenosa ajustada al peso. La preparación llevaba 800 mg de…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-09"
   },
   "187": {
     "slug": "epvent-peep-guiada-presion-esofagica-lesion-pulmonar-aguda-sdra",
@@ -6227,7 +6228,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados en la unidad de cuidados intensivos con lesión renal aguda e indicación clara de terapia de reemplazo renal, que recibían o habían recibido ventilación mecánica invasiva, catecolaminas o ambas durante el mismo episodio. Se reclutaron en Francia, y la raza o etnia fue No reportado por normativa, porque la ley francesa restringe estrictamente la recogida de ese dato."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-09"
   },
   "194": {
     "slug": "save-icu-sedacion-inhalada-isoflurano-sedacion-intravenosa-insuficiencia-respiratoria-hipoxemica",
@@ -6327,7 +6328,7 @@
       "population": "La población fueron adultos hospitalizados en 4 hospitales terciarios de distintas regiones de Estados Unidos por una enfermedad respiratoria aguda, un traumatismo, quemaduras o cirugía urgente, que recibían entre 1 y 10 L/min de oxígeno suplementario. La raza y la etnia fueron autodeclaradas: el 74% y el 71% eran blancos no hispanos, el 17% y el 19% negros no hispanos y el 6% y el 7% hispanos. La pigmentación de la piel se…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-09"
   },
   "198": {
     "slug": "65-hipotension-permisiva-atencion-habitual-mayores-65-anos-hipotension-vasodilatadora",
@@ -6450,7 +6451,7 @@
       193
     ],
     "seo_title": "ELAIN trial: efecto del inicio temprano frente a diferido de la terapia de reemplazo renal sobre la mortalidad en pacientes en estado crítico con lesión renal aguda | Resúmenes Trials",
-    "description": "ELAIN: El inicio temprano de la terapia de reemplazo renal redujo la mortalidad a 90 días, 39.3% frente a 54.7% (HR 0.66; IC 95%, 0.45 a 0.97; p = 0.03 ), con…",
+    "description": "ELAIN: El inicio temprano de la terapia de reemplazo renal redujo la mortalidad a 90 días frente al inicio diferido, 39.3% frente a 54.7% (HR 0.66; IC 95%…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -6465,11 +6466,11 @@
     ],
     "intent": {
       "question": "Determinar si el inicio temprano de la terapia de reemplazo renal reduce la mortalidad a 90 días en pacientes críticos con lesión renal aguda.",
-      "answer": "El inicio temprano de la terapia de reemplazo renal redujo la mortalidad a 90 días, 39.3% frente a 54.7% (HR 0.66; IC 95%, 0.45 a 0.97; p = 0.03 ), con una diferencia absoluta de −15.4% (IC 95%, −28.1% a −2.6%).",
-      "population": "La población fueron pacientes críticos de 18 a 90 años con lesión renal aguda en estadio 2 de la clasificación KDIGO, es decir, con la creatinina duplicada respecto a la basal o una diuresis menor de 0.5 mL/kg/h durante al menos 12 horas, pese a una reanimación optimizada, atendidos en un hospital universitario de Alemania. Además debían tener una lipocalina asociada a la gelatinasa de neutrófilos, la NGAL, por encima de 150…"
+      "answer": "El inicio temprano de la terapia de reemplazo renal redujo la mortalidad a 90 días frente al inicio diferido, 39.3% frente a 54.7% (HR 0.66; IC 95%, 0.45 a 0.97; p = 0.03 ), con una diferencia absoluta de −15.4% (IC 95%, −28.1% a −2.6%).",
+      "population": "La población fueron pacientes críticos de 18 a 90 años con lesión renal aguda en estadio 2 de la clasificación KDIGO (Kidney Disease: Improving Global Outcomes), es decir, con la creatinina duplicada respecto a la basal o una diuresis menor de 0.5 mL/kg/h durante al menos 12 horas, pese a una reanimación optimizada, atendidos en un hospital universitario de Alemania. Además debían tener una lipocalina asociada a la gelatinasa…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-09"
   },
   "205": {
     "slug": "ventilacion-de-pulmon-abierto-con-reclutamiento-y-peep-alta-frente-a-volumen-corriente",
@@ -6853,8 +6854,8 @@
     "url": "https://resumenestrials.com/trials/prevent-clot-aspirina-heparina-peso-molecular-tromboprofilaxis-despues-fractura/",
     "title": "PREVENT CLOT: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura",
     "relacionados": [
-      351,
       196,
+      351,
       27
     ],
     "seo_title": "PREVENT CLOT trial: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura | Resúmenes Trials",
@@ -7160,7 +7161,7 @@
       351
     ],
     "seo_title": "HERO-19 trial: anticoagulación profiláctica frente a terapéutica en pacientes hospitalizados con COVID-19 | Resúmenes Trials",
-    "description": "HERO-19: El desenlace primario ocurrió en el 21% con anticoagulación terapéutica frente al 29% con profiláctica , con un cociente de riesgos de 0.74 (IC 95%…",
+    "description": "HERO-19: El desenlace primario ocurrió en el 21% con anticoagulación terapéutica frente al 29% con profiláctica , con un hazard ratio (HR) de 0.74 (IC 95%…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/hero-19-anticoagulacion-profilactica-terapeutica-pacientes-hospitalizados-covid-19-16x9.jpg",
@@ -7169,10 +7170,11 @@
     ],
     "intent": {
       "question": "Determinar si la anticoagulación a dosis terapéutica, frente a la profilaxis habitual, reduce la combinación de muerte y eventos tromboembólicos a 42 días en pacientes hospitalizados con COVID-19.",
-      "answer": "El desenlace primario ocurrió en el 21% con anticoagulación terapéutica frente al 29% con profiláctica , con un cociente de riesgos de 0.74 (IC 95%, 0.38 a 1.48; p = 0.40) , sin diferencia significativa; ninguno de sus componentes difirió de forma significativa entre grupos.",
+      "answer": "El desenlace primario ocurrió en el 21% con anticoagulación terapéutica frente al 29% con profiláctica , con un hazard ratio (HR) de 0.74 (IC 95%, 0.38 a 1.48; p = 0.40) , sin diferencia significativa; ninguno de sus componentes difirió de forma significativa entre grupos.",
       "population": "La población fueron adultos con COVID-19 confirmada e ingresados en una unidad de cuidados intensivos o en una sala de hospitalización convencional de 10 hospitales universitarios de Alemania. La raza o etnia de los participantes no se reportó."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-09"
   },
   "200": {
     "slug": "optimacc-epinefrina-norepinefrina-shock-cardiogenico-tras-infarto-agudo-miocardio",
@@ -7254,7 +7256,7 @@
       34
     ],
     "seo_title": "IMPRESS in Severe Shock trial: soporte circulatorio mecánico percutáneo frente a balón de contrapulsación intraaórtico en el shock cardiogénico tras un infarto agudo de miocardio | Resúmenes Trials",
-    "description": "IMPRESS in Severe Shock: La mortalidad a 30 días fue similar con el Impella CP y con el balón de contrapulsación, 46% frente a 50% (HR 0.96; IC 95%, 0.42 a…",
+    "description": "IMPRESS in Severe Shock: La mortalidad a 30 días no difirió significativamente entre el Impella CP y el balón de contrapulsación, 46% frente a 50% (hazard…",
     "clusters": [
       {
         "name": "Hemodinámica y cardiovascular",
@@ -7269,10 +7271,11 @@
     ],
     "intent": {
       "question": "Determinar si el soporte circulatorio percutáneo con Impella CP reduce la mortalidad a 30 días frente al balón de contrapulsación intraaórtico en el shock cardiogénico grave por infarto agudo de miocardio.",
-      "answer": "La mortalidad a 30 días fue similar con el Impella CP y con el balón de contrapulsación, 46% frente a 50% (HR 0.96; IC 95%, 0.42 a 2.18; p = 0.92 ), y a los 6 meses fue del 50% en ambos grupos.",
+      "answer": "La mortalidad a 30 días no difirió significativamente entre el Impella CP y el balón de contrapulsación, 46% frente a 50% (hazard ratio, HR, 0.96; intervalo de confianza, IC, del 95%, 0.42 a 2.18; p = 0.92 ), con un intervalo compatible con un beneficio o un daño importantes, y a los 6 meses fue del 50% en ambos grupos.",
       "population": "La población fueron pacientes con infarto agudo de miocardio con elevación del ST complicado con shock cardiogénico grave, atendidos con angioplastia primaria inmediata en dos hospitales universitarios: el Academic Medical Center de Ámsterdam, en Países Bajos, y el Haukeland University Hospital de Bergen, en Noruega. La raza o etnia: No reportado."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-09"
   },
   "215": {
     "slug": "fiirst-2-factores-reanimacion-inicial-pacientes-traumatismo-grave",
