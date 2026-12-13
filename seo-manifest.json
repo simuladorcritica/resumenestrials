@@ -3614,8 +3614,7 @@
     "url": "https://resumenestrials.com/trials/padn-hf-ph-denervacion-arteria-pulmonar-hipertension-pulmonar-asociada-insuficiencia-cardiaca/",
     "title": "PADN-HF-PH: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca",
     "relacionados": [
-      66,
-      347
+      66
     ],
     "seo_title": "PADN-HF-PH trial: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca | Resúmenes Trials",
     "description": "PADN-HF-PH: El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (25.7% a 2 años) frente a 42 de 130…",
@@ -8420,7 +8419,8 @@
       "answer": "A las 68 semanas, el peso cambió −13.7% con semaglutida frente a −3.2% con placebo (diferencia −10.5 puntos porcentuales; IC 95% −12.3 a −8.6; P<0.001) y el dolor WOMAC bajó 41.7 frente a 27.5 puntos (diferencia −14.1 puntos; IC 95% −20.0 a −8.3; P<0.001).",
       "population": "La población fueron adultos de 18 años o más con obesidad, definida por un índice de masa corporal (IMC) de 30 o más, y osteoartritis de rodilla con diagnóstico clínico según los criterios del American College of Rheumatology y cambios radiográficos moderados, de grado 2 o 3 en la escala de Kellgren-Lawrence, en la rodilla índice y según lectura central. Además debían tener dolor al menos moderado, con una puntuación de dolor…"
     },
-    "datePublished": "2026-11-03"
+    "datePublished": "2026-11-03",
+    "dateModified": "2026-12-13"
   },
   "263": {
     "slug": "redox-oxigenoterapia-larga-duracion-24-15-horas-dia-hipoxemia-grave",
@@ -8582,7 +8582,7 @@
       347
     ],
     "seo_title": "HYPERION trial: sotatercept para la hipertensión arterial pulmonar dentro del primer año tras el diagnóstico | Resúmenes Trials",
-    "description": "HYPERION: El empeoramiento clínico ocurrió en el 10.6% frente al 36.9% (HR 0.24; IC 95% 0.14-0.41; P<0.001), con un número necesario a tratar de 5 a los 12…",
+    "description": "HYPERION: El empeoramiento clínico ocurrió, con sotatercept frente a placebo, en el 10.6% frente al 36.9% (hazard ratio [HR] 0.24; intervalo de confianza [IC]…",
     "clusters": [
       {
         "name": "Neumología",
@@ -8597,10 +8597,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir sotatercept subcutáneo al tratamiento de base doble o triple, frente a placebo, reduce el riesgo de empeoramiento clínico en adultos con hipertensión arterial pulmonar diagnosticada hace menos de un año y con riesgo intermedio o alto de muerte.",
-      "answer": "El empeoramiento clínico ocurrió en el 10.6% frente al 36.9% (HR 0.24; IC 95% 0.14-0.41; P<0.001), con un número necesario a tratar de 5 a los 12 meses según los autores.",
+      "answer": "El empeoramiento clínico ocurrió, con sotatercept frente a placebo, en el 10.6% frente al 36.9% (hazard ratio [HR] 0.24; intervalo de confianza [IC] 95% 0.14-0.41; P<0.001), con un número necesario a tratar de 5 a los 12 meses según los autores.",
       "population": "La población fueron adultos con hipertensión arterial pulmonar del grupo 1 en clase funcional II o III de la OMS, idiopática, hereditaria, por fármacos o tóxicos, asociada a enfermedad del tejido conectivo o a cortocircuitos congénitos corregidos, con resistencia vascular pulmonar de al menos 320 dyn·s·cm−5 (4 unidades Wood o más) y presión de enclavamiento de 15 mm Hg o menos. Lo distintivo del ensayo es el momento: el…"
     },
-    "datePublished": "2026-11-04"
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-13"
   },
   "269": {
     "slug": "clear-solucion-salina-hipertonica-carbocisteina-bronquiectasias",
@@ -8630,7 +8631,8 @@
       "answer": "Sin diferencia significativa en las exacerbaciones plenamente calificadas a 52 semanas con solución salina hipertónica (diferencia ajustada de medias −0.25; IC 95%, −0.57 a 0.07; p = 0.12 ) ni con carbocisteína ( −0.04; IC 95%, −0.36 a 0.28; p = 0.81 ).",
       "population": "Población. Adultos con bronquiectasias no debidas a fibrosis quística, confirmadas por tomografía, con exacerbaciones frecuentes y esputo diario, atendidos en 20 hospitales del Reino Unido. Raza o grupo étnico autodeclarado blanco: 97% con solución salina y 96% sin ella. Intervención. Dos mucoactivos de mecanismo distinto. La solución salina hipertónica es, según el artículo, un expectorante que favorece la expulsión del moco…"
     },
-    "datePublished": "2026-11-04"
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-13"
   },
   "271": {
     "slug": "pens-ensayo-aleatorizado-derivacion-hidrocefalia-normotensiva-idiopatica",
@@ -8639,7 +8641,7 @@
     "title": "PENS: ensayo aleatorizado de derivación en la hidrocefalia normotensiva idiopática",
     "relacionados": [],
     "seo_title": "PENS trial: ensayo aleatorizado de derivación en la hidrocefalia normotensiva idiopática | Resúmenes Trials",
-    "description": "PENS: La velocidad de marcha aumentó de media 0.23 frente a 0.03 m/s , una diferencia de 0.21 m/s (IC 95% 0.12 a 0.31; P<0.001) a favor de la derivación…",
+    "description": "PENS: De media, la velocidad de marcha aumentó 0.23 m/s con la derivación abierta y no cambió con placebo (0.03 m/s), una diferencia de 0.21 m/s (IC 95% 0.12…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/pens-ensayo-aleatorizado-derivacion-hidrocefalia-normotensiva-idiopatica-16x9.jpg",
@@ -8648,10 +8650,11 @@
     ],
     "intent": {
       "question": "Evaluar si la derivación ventriculoperitoneal con la válvula abierta, frente a la misma válvula cerrada como placebo, mejora la velocidad de marcha a los 3 meses en pacientes con hidrocefalia normotensiva idiopática seleccionados por su respuesta al drenaje temporal de líquido cefalorraquídeo.",
-      "answer": "La velocidad de marcha aumentó de media 0.23 frente a 0.03 m/s , una diferencia de 0.21 m/s (IC 95% 0.12 a 0.31; P<0.001) a favor de la derivación abierta.",
+      "answer": "De media, la velocidad de marcha aumentó 0.23 m/s con la derivación abierta y no cambió con placebo (0.03 m/s), una diferencia de 0.21 m/s (IC 95% 0.12 a 0.31; P<0.001) a favor de la derivación abierta.",
       "population": "La población fueron adultos de 60 años o más con hidrocefalia normotensiva idiopática, el trastorno del adulto mayor que combina alteración de la marcha y el equilibrio, deterioro cognitivo, incontinencia urinaria y ventriculomegalia. Todos tenían indicación de derivación ventriculoperitoneal según las guías internacionales porque su velocidad de marcha había mejorado tras un drenaje temporal de líquido cefalorraquídeo, por…"
     },
-    "datePublished": "2026-11-04"
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-13"
   },
   "272": {
     "slug": "attain-1-orforglipron-agonista-oral-molecula-pequena-receptor-glp-1-tratamiento",
@@ -9332,7 +9335,7 @@
       "population": "La población fueron adultos con diabetes tipo 2 y enfermedad renal crónica con albuminuria: hemoglobina glucosilada menor de 11%, tasa de filtración glomerular estimada (TFGe) entre 30 y 90 ml/min/1.73 m² y cociente albúmina/creatinina en orina (CACu) entre 100 y 5000 mg/g. Se exigía tomar desde hacía más de 1 mes un inhibidor de la enzima convertidora de angiotensina (IECA) o un antagonista del receptor de angiotensina II…"
     },
     "datePublished": "2026-11-08",
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-13"
   },
   "292": {
     "slug": "glory-1-mazdutida-vez-semana-adultos-chinos-obesidad-sobrepeso",
@@ -9364,7 +9367,7 @@
       "population": "La población fueron adultos chinos de 18 a 75 años con obesidad, definida según los criterios chinos como un índice de masa corporal (IMC) de 28 o más, o con sobrepeso, un IMC de 24 a menos de 28, más al menos una enfermedad relacionada con el peso, como prediabetes, hipertensión, dislipidemia, enfermedad hepática grasa asociada a disfunción metabólica (MAFLD) o apnea obstructiva del sueño. Procedían de 23 hospitales de 11…"
     },
     "datePublished": "2026-11-08",
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-13"
   },
   "293": {
     "slug": "bridge-tnk-tenecteplasa-intravenosa-antes-trombectomia-ictus",
@@ -11023,8 +11026,7 @@
     "url": "https://resumenestrials.com/trials/zenith-sotatercept-pacientes-hipertension-arterial-pulmonar-alto-riesgo-muerte/",
     "title": "ZENITH: sotatercept en pacientes con hipertensión arterial pulmonar con alto riesgo de muerte",
     "relacionados": [
-      268,
-      111
+      268
     ],
     "seo_title": "ZENITH trial: sotatercept en pacientes con hipertensión arterial pulmonar con alto riesgo de muerte | Resúmenes Trials",
     "description": "ZENITH: Añadir sotatercept al tratamiento de fondo redujo el compuesto de muerte, trasplante pulmonar u hospitalización por empeoramiento: 17.4% con…",
