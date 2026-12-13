@@ -6973,7 +6973,7 @@
       249
     ],
     "seo_title": "AVERT trial: eficacia y seguridad de la movilización muy precoz en las primeras 24 h tras el inicio del ictus | Resúmenes Trials",
-    "description": "AVERT: La movilización muy precoz redujo los resultados favorables a los 3 meses: 46% frente a 50%, con una odds ratio ajustada de 0.73 (IC 95%, 0.59 a 0.90…",
+    "description": "AVERT: La movilización muy precoz redujo los resultados favorables a los 3 meses: 46% con movilización muy precoz frente a 50% con atención habitual, con una…",
     "clusters": [
       {
         "name": "Neurología",
@@ -6988,11 +6988,11 @@
     ],
     "intent": {
       "question": "Comparar la movilización muy precoz, frecuente y de mayor dosis, iniciada en las primeras 24 horas tras el ictus, con la atención habitual en la unidad de ictus sobre el resultado funcional favorable a los 3 meses.",
-      "answer": "La movilización muy precoz redujo los resultados favorables a los 3 meses: 46% frente a 50%, con una odds ratio ajustada de 0.73 (IC 95%, 0.59 a 0.90; p=0.004) .",
+      "answer": "La movilización muy precoz redujo los resultados favorables a los 3 meses: 46% con movilización muy precoz frente a 50% con atención habitual, con una odds ratio ajustada de 0.73 (IC 95%, 0.59 a 0.90; p=0.004) .",
       "population": "La población fueron adultos de 18 años o más con un ictus confirmado, primero o recurrente, isquémico o por hemorragia intracerebral, ingresados en una unidad de ictus en las primeras 24 horas tras el inicio de los síntomas, en Australia, Nueva Zelanda, Malasia, Singapur y el Reino Unido. Se permitió la trombólisis con activador tisular del plasminógeno recombinante. La raza o etnia no se reporta."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-13"
   },
   "224": {
     "slug": "proppr-transfusion-plasma-plaquetas-globulos-rojos-proporcion-1-1-1",
@@ -7005,7 +7005,7 @@
       215
     ],
     "seo_title": "PROPPR trial: transfusión de plasma, plaquetas y glóbulos rojos en una proporción 1:1:1 frente a 1:1:2 y mortalidad en pacientes con traumatismo grave | Resúmenes Trials",
-    "description": "PROPPR: La mortalidad no difirió de forma significativa ni a las 24 horas, 12.7% frente a 17.0% (diferencia −4.2 puntos; IC 95%, −9.6 a 1.1; p = 0.12) , ni a…",
+    "description": "PROPPR: La mortalidad no difirió de forma significativa ni a las 24 horas, 12.7% con 1:1:1 frente a 17.0% con 1:1:2 (diferencia −4.2 puntos; IC 95%, −9.6 a…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/proppr-transfusion-plasma-plaquetas-globulos-rojos-proporcion-1-1-1-16x9.jpg",
@@ -7014,11 +7014,11 @@
     ],
     "intent": {
       "question": "Determinar si transfundir plasma, plaquetas y glóbulos rojos en proporción 1:1:1, frente a 1:1:2, reduce la mortalidad a 24 horas y a 30 días en pacientes con traumatismo grave y sangrado mayor que se prevé que necesitarán una transfusión masiva.",
-      "answer": "La mortalidad no difirió de forma significativa ni a las 24 horas, 12.7% frente a 17.0% (diferencia −4.2 puntos; IC 95%, −9.6 a 1.1; p = 0.12) , ni a los 30 días, 22.4% frente a 26.1% (diferencia −3.7 puntos; IC 95%, −10.2 a 2.7; p = 0.26) , sin diferencias detectadas en las complicaciones preespecificadas.",
-      "population": "La población fueron pacientes de 15 años o más con un traumatismo grave y un sangrado mayor, llegados directamente desde la escena a uno de 12 centros de trauma de nivel I de Norteamérica, con la activación de trauma de máximo nivel y la previsión de que necesitarían una transfusión masiva. El 62.1% y el 65.5% eran blancos, el 27.8% y el 27.2% negros, y el 18.0% y el 17.3% hispanos."
+      "answer": "La mortalidad no difirió de forma significativa ni a las 24 horas, 12.7% con 1:1:1 frente a 17.0% con 1:1:2 (diferencia −4.2 puntos; IC 95%, −9.6 a 1.1; p = 0.12) , ni a los 30 días, 22.4% con 1:1:1 frente a 26.1% con 1:1:2 (diferencia −3.7 puntos; IC 95%, −10.2 a 2.7; p = 0.26) , sin diferencias detectadas en las complicaciones…",
+      "population": "La población fueron pacientes de 15 años o más con un traumatismo grave y un sangrado mayor, llegados directamente desde la escena a uno de 12 centros de trauma de nivel I de Norteamérica, con la activación de trauma de máximo nivel y la previsión de que necesitarían una transfusión masiva. Eran blancos el 62.1% con 1:1:1 y el 65.5% con 1:1:2, negros el 27.8% y el 27.2%, e hispanos el 18.0% y el 17.3%, respectivamente."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-13"
   },
   "225": {
     "slug": "convint-efecto-terapia-reemplazo-renal-continua-intermitente-desenlace-pacientes-estado",
@@ -7049,7 +7049,8 @@
       "answer": "La supervivencia a los 14 días del final de la terapia fue del 39.5% con hemodiálisis intermitente frente al 43.9% con hemofiltración continua (razón de momios 0.84; IC 95%, 0.49 a 1.41; p = 0.50) , sin diferencias en la mortalidad a 30 días ni intrahospitalaria.",
       "population": "La población fueron adultos mayores de 18 años ingresados en las UCI médicas de un hospital universitario de Berlín, Alemania, con insuficiencia renal aguda que requería terapia de reemplazo renal. La raza o etnia no se reporta."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-13"
   },
   "227": {
     "slug": "citrato-de-sodio-frente-a-solucion-salina-para-el-sellado-de-cateteres-venosos-centrales",
@@ -7148,7 +7149,8 @@
       "answer": "La colonización del catéter fue de 40.8 frente a 35.7 por 1000 días-catéter con femoral y yugular (HR 0.85; IC 95%, 0.62 a 1.16; p = 0.31) , sin diferencias en la bacteriemia relacionada con el catéter; la yugular tuvo más hematomas (3.6% frente a 1.1%; p = 0.03).",
       "population": "La población fueron adultos de 18 años o más, críticamente enfermos y encamados, ingresados en UCI de 12 hospitales franceses, que iban a necesitar terapia de reemplazo renal aguda y recibían por primera vez un catéter venoso para ese fin. La raza o etnia no se reporta. La pregunta es de las que se plantean a diario junto a la cama: dónde colocar el catéter de diálisis temporal."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-13"
   },
   "196": {
     "slug": "hero-19-anticoagulacion-profilactica-terapeutica-pacientes-hospitalizados-covid-19",
@@ -7468,7 +7470,8 @@
       "answer": "La separación en la presión arterial media fue de 9 mmHg (IC 95%, 7 a 11) , por encima del umbral de viabilidad de 5 mmHg, sin valor p reportado.",
       "population": "La población fueron adultos de más de 16 años que recibían vasopresores en la UCI por un shock que se suponía vasodilatador, cualquiera que fuera el diagnóstico de ingreso, siempre que el médico tratante considerara que ya estaban bien reanimados con líquidos y esperara mantener el vasopresor al menos 6 horas; no se exigió un volumen mínimo de líquidos antes de la inclusión. La raza o etnia de los pacientes: No reportado…"
     },
-    "datePublished": "2026-10-21"
+    "datePublished": "2026-10-21",
+    "dateModified": "2026-12-13"
   },
   "234": {
     "slug": "atn-intensidad-soporte-renal-pacientes-estado-critico-lesion-renal-aguda",
@@ -7496,11 +7499,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia intensiva de reemplazo renal reduce la mortalidad a 60 días frente a una estrategia menos intensiva en adultos en estado crítico con lesión renal aguda.",
-      "answer": "La mortalidad a 60 días fue del 53.6% con la estrategia intensiva frente al 51.5% con la menos intensiva , sin diferencia significativa (razón de momios 1.09; IC 95%, 0.86 a 1.40; p = 0.47), y la recuperación renal al día 28 no difirió significativamente (p = 0.24).",
-      "population": "La población fueron adultos de 18 años o más, en estado crítico y atendidos en una unidad de cuidados críticos, con una lesión renal aguda compatible con necrosis tubular aguda en un contexto isquémico o nefrotóxico, para la que el equipo planeaba iniciar reemplazo renal, y con falla de al menos un órgano no renal, definida como una puntuación de la escala SOFA de 2 o más en ese órgano, o con sepsis. No podían haber recibido…"
+      "answer": "La mortalidad a 60 días fue del 53.6% con la estrategia intensiva frente al 51.5% con la menos intensiva , sin diferencia significativa (razón de momios 1.09; IC 95%, 0.86 a 1.40; p = 0.47), y la recuperación renal hasta el día 28 no difirió significativamente (p = 0.24).",
+      "population": "La población fueron adultos de 18 años o más, en estado crítico y atendidos en una unidad de cuidados críticos, con una lesión renal aguda compatible con necrosis tubular aguda en un contexto isquémico o nefrotóxico, para la que el equipo planeaba iniciar reemplazo renal, y con falla de al menos un órgano no renal, definida como una puntuación de la escala SOFA (evaluación secuencial de la falla orgánica) de 2 o más en ese…"
     },
     "datePublished": "2026-10-21",
-    "dateModified": "2026-11-25"
+    "dateModified": "2026-12-13"
   },
   "235": {
     "slug": "i-can-ravulizumab-nefropatia-iga-analisis-interino-ensayo-fase-3",
@@ -8658,7 +8661,7 @@
     "relacionados": [
       289,
       314,
-      310
+      287
     ],
     "seo_title": "ATTAIN-1 trial: orforglipron, un agonista oral de molécula pequeña del receptor de GLP-1 para el tratamiento de la obesidad | Resúmenes Trials",
     "description": "ATTAIN-1: Con 36 mg, el peso bajó un 11.2% frente al 2.1% con placebo (diferencia -9.1 puntos; IC 95%, -10.1 a -8.1; p<0.001) , y las dosis de 6 y 12 mg…",
@@ -9115,7 +9118,8 @@
       "answer": "La mortalidad por cualquier causa fue 61.7% frente a 60.2% con la reducción progresiva de antihipertensivos y con la atención habitual (hazard ratio ajustado 1.02; IC 95%, 0.86 a 1.21; P = 0.78), sin diferencia significativa; el intervalo excluye la reducción del 25% buscada, pero no un aumento de hasta un 21%.",
       "population": "La población fueron residentes de residencias de ancianos de Francia, de 80 años o más, tratados por hipertensión con más de un antihipertensivo y con una presión arterial sistólica (PAS) menor de 130 mm Hg. Raza y origen étnico: No reportado por normativa, porque la ley francesa prohíbe recogerlos de forma sistemática. En la intervención, un consultor experto dividía antes de aleatorizar la medicación en lista 1, retirable, y…"
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-13"
   },
   "285": {
     "slug": "potcast-aumentar-nivel-potasio-pacientes-alto-riesgo-arritmias-ventriculares",
@@ -9149,7 +9153,7 @@
     "title": "IMASOY: ciprofloxacino frente a aminoglucósido-ciprofloxacino para la peste bubónica",
     "relacionados": [],
     "seo_title": "IMASOY trial: ciprofloxacino frente a aminoglucósido-ciprofloxacino para la peste bubónica | Resúmenes Trials",
-    "description": "IMASOY: El ciprofloxacino oral cumplió el criterio preespecificado de no inferioridad: el fracaso terapéutico al día 11 fue del 9.0% frente al 8.1% con la…",
+    "description": "IMASOY: El ciprofloxacino oral cumplió el criterio preespecificado de no inferioridad: el fracaso terapéutico al día 11 fue del 9.0% con ciprofloxacino frente…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -9164,11 +9168,11 @@
     ],
     "intent": {
       "question": "Evaluar si diez días de ciprofloxacino oral en monoterapia son no inferiores a un antibiótico aminoglucósido inyectable durante 3 días seguido de ciprofloxacino oral durante 7 días en cuanto al fracaso terapéutico al día 11 en pacientes con peste bubónica en Madagascar.",
-      "answer": "El ciprofloxacino oral cumplió el criterio preespecificado de no inferioridad: el fracaso terapéutico al día 11 fue del 9.0% frente al 8.1% con la pauta combinada (diferencia 0.9 puntos porcentuales; IC 95%, −6.0 a 7.8; margen de 15 puntos; valor p No reportado).",
+      "answer": "El ciprofloxacino oral cumplió el criterio preespecificado de no inferioridad: el fracaso terapéutico al día 11 fue del 9.0% con ciprofloxacino frente al 8.1% con la pauta combinada (diferencia 0.9 puntos porcentuales; IC 95%, −6.0 a 7.8; margen de 15 puntos; valor p No reportado).",
       "population": "La población fueron personas de cualquier edad con sospecha clínica de peste bubónica atendidas en centros de salud y hospitales de distritos endémicos de Madagascar, con fiebre reciente o antecedente de fiebre, uno o más bubones (ganglios inflamados y dolorosos) y residencia o viaje a zona endémica en los 14 días previos a los síntomas. Raza o etnia: No reportado."
     },
     "datePublished": "2026-11-08",
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-13"
   },
   "287": {
     "slug": "redefine-1-cagrilintida-semaglutida-coadministradas-adultos-sobrepeso-u-obesidad",
@@ -9199,7 +9203,8 @@
       "answer": "Con cagrilintida-semaglutida semanal durante 68 semanas, el peso bajó en promedio un 20.4% frente al 3.0% con placebo (diferencia −17.3 puntos porcentuales ; IC 95% −18.1 a −16.6 ; p<0.001), según el estimando de tratamiento-política, el primario del artículo.",
       "population": "Participaron adultos sin diabetes con un IMC de 30 o más, o de 27 o más con al menos una complicación de la obesidad, y con al menos un intento fallido de perder peso con dieta según su relato, de 22 países de América, Europa, Asia, África y Oceanía. Por autodeclaración, el 72.0% era de raza blanca, el 18.5% asiática y el 5.5% negra, y el 10.9%, hispano o latino."
     },
-    "datePublished": "2026-11-08"
+    "datePublished": "2026-11-08",
+    "dateModified": "2026-12-13"
   },
   "288": {
     "slug": "redefine-2-cagrilintida-semaglutida-adultos-sobrepeso-u-obesidad-diabetes-tipo-2",
@@ -10399,7 +10404,8 @@
       "answer": "A los 18 meses, la presión sistólica bajó en promedio 15.5 mm Hg con la estrategia multifacética frente a 9.1 mm Hg con la atención habitual mejorada (diferencia de menos 6.4 mm Hg; IC 95% menos 9.0 a menos 3.8; P<0.001).",
       "population": "La población fueron adultos de 40 años o más con hipertensión no controlada atendidos en clínicas de centros de salud con calificación federal (FQHC, por sus siglas en inglés), centros comunitarios con fondos federales para población sobre todo de bajos ingresos, en Luisiana y Misisipi, Estados Unidos. No controlada significaba una sistólica de al menos 140 mm Hg sin antihipertensivos o de al menos 130 mm Hg con ellos…"
     },
-    "datePublished": "2026-11-16"
+    "datePublished": "2026-11-16",
+    "dateModified": "2026-12-13"
   },
   "327": {
     "slug": "ivus-chip-intervencion-coronaria-percutanea-compleja-alto-riesgo-guiada-ecografia-intravascular",
