@@ -6661,7 +6661,8 @@
       "answer": "La incidencia media por hospital de muerte o reingreso a 90 días fue del 20.3% con Ringer lactato frente al 21.4% con solución salina (diferencia ajustada −0.53 puntos; IC 95%, −1.85 a 0.79; p = 0.35) , con secundarios coherentes con ese resultado.",
       "population": "La población fueron todos los pacientes ingresados en siete hospitales académicos y comunitarios de Ontario, en Canadá, durante los periodos del ensayo, siempre que se tratara de un ingreso índice, es decir, sin otra hospitalización en los 90 días previos. No se reclutó a nadie de forma individual: los datos clínicos se obtuvieron de las bases administrativas de salud de la provincia, y se aprobó una dispensa del…"
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-14"
   },
   "211": {
     "slug": "protection-ensayo-aleatorizado-aminoacidos-intravenosos-proteccion-renal",
@@ -6735,7 +6736,7 @@
       "population": "La población fueron adultos ingresados en 19 unidades de cuidados intensivos de Francia que llevaban al menos 72 horas, y no más de 96, con ventilación mecánica invasiva a través de un tubo endotraqueal. La raza o etnia no se reporta por normativa: la ley francesa prohíbe recoger ese dato."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-14"
   },
   "213": {
     "slug": "uk-reboa-oclusion-endovascular-aortica-balon-reanimacion-servicio-urgencias-pacientes",
@@ -6903,7 +6904,7 @@
       "population": "La población fueron pacientes con trauma de 18 a 65 años en shock hemorrágico que habían recibido al menos 6 unidades de cualquier hemoderivado en las 12 horas siguientes a la lesión, atendidos en un único centro de trauma urbano de nivel 1 en Filadelfia, Estados Unidos. Se incluían en cuanto se terminaba de infundir la sexta unidad. La mayoría eran varones jóvenes negros con heridas penetrantes: el 86% del grupo de…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-14"
   },
   "214": {
     "slug": "crash-3-efectos-acido-tranexamico-muerte-discapacidad-eventos-vasculares-oclusivos-otras",
@@ -7398,10 +7399,11 @@
     ],
     "intent": {
       "question": "Determinar si un protocolo de reanimación hemodinámica personalizada dirigido a normalizar el tiempo de llenado capilar mejora un compuesto jerárquico de mortalidad, duración del soporte vital y estancia hospitalaria a 28 días frente a la atención habitual en el shock séptico temprano.",
-      "answer": "La reanimación personalizada guiada por el llenado capilar fue superior en el compuesto jerárquico a 28 días, con una razón de victorias de 1.16 (IC 95%, 1.02 a 1.33; p = 0.04) , sobre todo por menor duración del soporte vital; la mortalidad a 28 días no difirió, 26.5% frente a 26.6% .",
+      "answer": "La reanimación personalizada guiada por el llenado capilar fue superior en el compuesto jerárquico a 28 días, con una razón de victorias de 1.16 (IC 95%, 1.02 a 1.33; p = 0.04) , sobre todo por menor duración del soporte vital; la mortalidad a 28 días no difirió, 26.5% en el grupo personalizado frente a 26.6% en la atención…",
       "population": "La población fueron adultos con shock séptico en sus primeras 4 horas, definido como infección sospechada o confirmada, lactato de 2.0 mmol/l o más y necesidad de noradrenalina para mantener una presión arterial media de al menos 65 mmHg tras recibir como mínimo 1000 ml de líquidos intravenosos. Participaron 86 unidades de cuidados intensivos de 19 países; de los aleatorizados, 816 procedían de América, 609 de Europa y 76 de…"
     },
-    "datePublished": "2026-10-21"
+    "datePublished": "2026-10-21",
+    "dateModified": "2026-12-14"
   },
   "232": {
     "slug": "rest-efecto-ventilacion-volumen-corriente-mas-facilitada-extraccion-extracorporea-dioxido",
@@ -9730,10 +9732,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo de presión arterial sistólica menor de 120 mm Hg, frente a menor de 140 mm Hg, reduce los eventos cardiovasculares mayores en adultos con diabetes tipo 2, presión arterial elevada y alto riesgo cardiovascular.",
-      "answer": "Con una mediana de 4.0 años y una presión sistólica media 13.7 mm Hg más baja con el objetivo intensivo (IC 95% 13.3 a 14.1), el desenlace cardiovascular compuesto ocurrió en el 6.0% frente al 6.7% con el objetivo estándar, sin diferencia significativa ( HR 0.90; IC 95% 0.77 a 1.06; P = 0.20 ), un intervalo que incluye tanto la…",
+      "answer": "Con una mediana de 4.0 años y una presión sistólica media 13.7 mm Hg más baja con el objetivo intensivo (IC 95% 13.3 a 14.1), el desenlace cardiovascular compuesto ocurrió en el 6.0% frente al 6.7% con el objetivo estándar, sin diferencia significativa ( hazard ratio [HR] 0.90; IC 95% 0.77 a 1.06; P = 0.20 ), un intervalo que…",
       "population": "La población fueron adultos de 50 años o más con diabetes tipo 2, presión arterial sistólica (PAS) de 130 a 180 mm Hg y al menos un criterio de alto riesgo cardiovascular, atendidos en 33 centros de las cinco regiones de Brasil; la raza fue autodeclarada, con un 42.5% de mestizos, un 41.9% de blancos, un 14.5% de negros y un 1.0% de otras."
     },
-    "datePublished": "2026-11-11"
+    "datePublished": "2026-11-11",
+    "dateModified": "2026-12-14"
   },
   "304": {
     "slug": "optimal-stroke-control-intensivo-presion-arterial-pacientes-ictus-isquemico-previo",
@@ -10740,7 +10743,7 @@
     "relacionados": [
       384,
       398,
-      395
+      270
     ],
     "seo_title": "ESSENCE trial: ensayo de fase 3 de semaglutida en la esteatohepatitis asociada a disfunción metabólica | Resúmenes Trials",
     "description": "ESSENCE: A la semana 72, en los primeros 800 aleatorizados del análisis principal por intención de tratar, la resolución de la esteatohepatitis sin…",
@@ -10766,7 +10769,8 @@
       "answer": "A la semana 72, en los primeros 800 aleatorizados del análisis principal por intención de tratar, la resolución de la esteatohepatitis sin empeoramiento de la fibrosis se dio en el 62.9% con semaglutida frente al 34.3% con placebo (diferencia estimada 28.7 puntos porcentuales; IC 95% 21.1 a 36.2; P<0.001).",
       "population": "La población fueron adultos con esteatohepatitis asociada a disfunción metabólica (MASH, antes esteatohepatitis no alcohólica) confirmada por biopsia y fibrosis en estadio 2 o 3 de la escala de la Red de Investigación Clínica de la Esteatohepatitis No Alcohólica (NASH CRN), que va de 0 a 4, donde 4 es cirrosis. Debían tener una puntuación de actividad de la enfermedad por hígado graso (NAS) de 4 o más, con al menos 1 punto en…"
     },
-    "datePublished": "2026-11-17"
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-14"
   },
   "338": {
     "slug": "aspen-ensayo-fase-3-inhibidor-dpp-1-brensocatib-bronquiectasias",
@@ -11021,7 +11025,8 @@
       "answer": "Con upadacitinib 15 mg y reducción de glucocorticoides en 26 semanas, la remisión sostenida en la semana 52 fue del 46.4% , frente al 29.0% con placebo y reducción en 52 semanas (diferencia ajustada 17.1 puntos ; IC 95% 6.3 a 27.8; P=0.002).",
       "population": "Se incluyó a adultos de 50 años o más con arteritis de células gigantes (ACG) de debut, diagnosticada en las 8 semanas previas, o en recaída tras fracasar al menos una pauta de reducción de glucocorticoides, confirmada por biopsia temporal o por imagen. La enfermedad debía haber estado activa en las 8 semanas previas, con síntomas craneales inequívocos, polimialgia reumática o ambos, y velocidad de sedimentación globular (VSG)…"
     },
-    "datePublished": "2026-11-18"
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-12-14"
   },
   "347": {
     "slug": "zenith-sotatercept-pacientes-hipertension-arterial-pulmonar-alto-riesgo-muerte",
@@ -11749,7 +11754,8 @@
       "answer": "La tirzepatida redujo el compuesto de muerte cardiovascular o empeoramiento de la insuficiencia cardiaca: 9.9% con tirzepatida frente a 15.3% con placebo ( HR 0.62; IC 95% 0.41 a 0.95; P = 0.026 ), y mejoró el KCCQ-CSS ( diferencia de medianas 6.9; IC 95% 3.3 a 10.6; P<0.001 ).",
       "population": "Se incluyó a adultos de 40 años o más con insuficiencia cardiaca crónica en clase funcional II a IV de la New York Heart Association (NYHA), con fracción de eyección del ventrículo izquierdo del 50% o más, es decir, insuficiencia cardiaca con fracción de eyección preservada (ICFEp), e índice de masa corporal (IMC) de 30 o más. El 70.3% con tirzepatida y el 69.8% con placebo eran de raza blanca y el 15.9% y el 19.9%, asiáticos…"
     },
-    "datePublished": "2026-11-26"
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-12-14"
   },
   "370": {
     "slug": "triscend-ii-reemplazo-valvular-transcateter-insuficiencia-tricuspidea-grave",
@@ -12032,7 +12038,8 @@
       "answer": "En la población general, el vutrisirán redujo frente a placebo el compuesto de muerte por cualquier causa y eventos cardiovasculares recurrentes ( HR 0.72; IC 95% 0.56 a 0.93; P = 0.01 ), con al menos un evento en el 38% con vutrisirán frente al 48% con placebo ; en quienes no tomaban tafamidis al inicio, el HR fue de 0.67 (IC…",
       "population": "Se incluyó a adultos de 18 a 85 años con miocardiopatía por amiloidosis de transtiretina (ATTR-CM), hereditaria (por variantes del gen de la transtiretina, TTR) o de tipo salvaje, confirmada por biopsia o gammagrafía, con tabique interventricular de más de 12 mm e insuficiencia cardiaca (hospitalización previa o sobrecarga que requería diurético). Podían tomar tafamidis o no tomarlo ni planear iniciarlo en 12 meses. Eran de…"
     },
-    "datePublished": "2026-11-27"
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-12-14"
   },
   "380": {
     "slug": "salt-hf-eficacia-seguridad-tratamiento-suero-salino-hipertonico-pacientes-ambulatorios",
@@ -12320,7 +12327,8 @@
       "answer": "A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios generalizada 1.63; IC 95% 1.29 a 2.06; P<0.001 ).",
       "population": "La población fueron adultos con ictus isquémico agudo por oclusión de la carótida interna intracraneal o del primer segmento de la arteria cerebral media (M1) y un infarto extenso sin límite superior de tamaño. El tamaño se midió con la ASPECTS (Alberta Stroke Program Early Computed Tomography Score), de 0 a 10, más baja cuanto mayor el infarto; se exigió 5 o menos en tomografía computarizada (TC) o resonancia magnética (RM)…"
     },
-    "datePublished": "2026-11-30"
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-14"
   },
   "389": {
     "slug": "aegis-ii-infusiones-apolipoproteina-a1-desenlaces-cardiovasculares-despues-infarto-agudo",
