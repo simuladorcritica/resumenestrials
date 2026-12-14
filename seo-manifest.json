@@ -630,7 +630,7 @@
     "relacionados": [
       9,
       147,
-      195
+      2
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
     "description": "Tigris: La mortalidad a 28 días fue del 39% con polimixina B frente al 45% con el tratamiento estándar , con una probabilidad posterior de beneficio del…",
@@ -890,7 +890,7 @@
     "relacionados": [
       29,
       367,
-      114
+      37
     ],
     "seo_title": "CLOSURE-AF trial: cierre de la orejuela auricular izquierda o tratamiento médico en la fibrilación auricular | Resúmenes Trials",
     "description": "CLOSURE-AF: El cierre de la orejuela no demostró no inferioridad: 16.8 eventos por 100 pacientes-año con el cierre de la orejuela frente a 13.3 con el…",
@@ -2976,9 +2976,9 @@
     "url": "https://resumenestrials.com/trials/mr-clean-tratamiento-intraarterial-ictus-isquemico-agudo-oclusion-proximal/",
     "title": "MR CLEAN: ensayo aleatorizado de tratamiento intraarterial en el ictus isquémico agudo",
     "relacionados": [
+      404,
       118,
-      236,
-      237
+      236
     ],
     "seo_title": "MR CLEAN trial: ensayo aleatorizado de tratamiento intraarterial en el ictus isquémico agudo | Resúmenes Trials",
     "description": "MR CLEAN: El tratamiento intraarterial dentro de las 6 horas desplazó la escala de Rankin a los 90 días hacia mejores desenlaces (razón de momios común…",
@@ -4670,8 +4670,8 @@
     "title": "HYPERION: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable",
     "relacionados": [
       83,
-      134,
-      90
+      90,
+      23
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
     "description": "HYPERION: La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos…",
@@ -7536,8 +7536,8 @@
     "title": "MILD-MT: ensayo de terapia endovascular en el ictus leve por oclusión de un gran vaso",
     "relacionados": [
       237,
-      388,
-      383
+      404,
+      388
     ],
     "seo_title": "MILD-MT trial: ensayo de terapia endovascular en el ictus leve por oclusión de un gran vaso | Resúmenes Trials",
     "description": "MILD-MT: Una escala de Rankin de 0 o 1 a los 90 días se alcanzó en el 69.4% con trombectomía frente al 50.0% con tratamiento médico solo (razón de momios…",
@@ -9380,9 +9380,9 @@
     "url": "https://resumenestrials.com/trials/bridge-tnk-tenecteplasa-intravenosa-antes-trombectomia-ictus/",
     "title": "BRIDGE-TNK: tenecteplasa intravenosa antes de la trombectomía en el ictus",
     "relacionados": [
+      404,
       383,
-      19,
-      236
+      19
     ],
     "seo_title": "BRIDGE-TNK trial: tenecteplasa intravenosa antes de la trombectomía en el ictus | Resúmenes Trials",
     "description": "BRIDGE-TNK: La independencia funcional a 90 días (Rankin de 0 a 2) fue del 52.9% con tenecteplasa intravenosa más trombectomía frente al 44.1% con…",
@@ -10038,7 +10038,7 @@
     "relacionados": [
       381,
       238,
-      272
+      289
     ],
     "seo_title": "ATTAIN-OSA trial: orforglipron para la apnea obstructiva del sueño, resultados de 2 ensayos clínicos aleatorizados | Resúmenes Trials",
     "description": "ATTAIN-OSA: En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y…",
@@ -12299,9 +12299,9 @@
     "url": "https://resumenestrials.com/trials/laste-trombectomia-ictus-infarto-extenso-tamano-no-restringido/",
     "title": "LASTE: trombectomía para el ictus con un infarto extenso de tamaño no restringido",
     "relacionados": [
+      404,
       237,
-      236,
-      359
+      236
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
     "description": "LASTE: A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios…",
@@ -12686,7 +12686,7 @@
     "relacionados": [
       383,
       119,
-      388
+      237
     ],
     "seo_title": "TIMELESS trial: tenecteplasa para el ictus entre 4.5 y 24 horas con selección mediante imagen de perfusión | Resúmenes Trials",
     "description": "TIMELESS: Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45)…",
@@ -12828,5 +12828,36 @@
     },
     "datePublished": "2026-12-02",
     "dateModified": "2026-12-03"
+  },
+  "404": {
+    "slug": "focus-enfriamiento-intraarterial-selectivo-trombectomia-endovascular-ictus-isquemico-agudo",
+    "path": "/trials/focus-enfriamiento-intraarterial-selectivo-trombectomia-endovascular-ictus-isquemico-agudo/",
+    "url": "https://resumenestrials.com/trials/focus-enfriamiento-intraarterial-selectivo-trombectomia-endovascular-ictus-isquemico-agudo/",
+    "title": "FOCUS: enfriamiento intraarterial selectivo con trombectomía endovascular para el ictus isquémico agudo",
+    "relacionados": [
+      388,
+      293,
+      236
+    ],
+    "seo_title": "FOCUS trial: enfriamiento intraarterial selectivo con trombectomía endovascular para el ictus isquémico agudo | Resúmenes Trials",
+    "description": "FOCUS: La distribución del Rankin modificado a 90 días quedó sin diferencia significativa entre el enfriamiento intraarterial y la trombectomía sola, con…",
+    "clusters": [
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/focus-enfriamiento-intraarterial-selectivo-trombectomia-endovascular-ictus-isquemico-agudo-16x9.jpg",
+      "https://resumenestrials.com/images/trials/focus-enfriamiento-intraarterial-selectivo-trombectomia-endovascular-ictus-isquemico-agudo-4x3.jpg",
+      "https://resumenestrials.com/images/trials/focus-enfriamiento-intraarterial-selectivo-trombectomia-endovascular-ictus-isquemico-agudo-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si añadir una infusión intraarterial selectiva de solución salina fría durante la trombectomía mejora la distribución de la escala de Rankin modificada a 90 días, frente a la trombectomía sola, en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior.",
+      "answer": "La distribución del Rankin modificado a 90 días quedó sin diferencia significativa entre el enfriamiento intraarterial y la trombectomía sola, con medianas de 2 con enfriamiento frente a 3 con trombectomía sola y una OR común ajustada de 1.16 (IC 95% 0.75 a 1.79; p = 0.51) .",
+      "population": "La población fueron adultos de 18 a 80 años con ictus isquémico agudo por oclusión de la carótida interna intracraneal o del segmento M1 de la arteria cerebral media, con una NIHSS (National Institutes of Health Stroke Scale, de 0, sin déficit, a 42, el déficit más grave) de 6 a 25 y un Rankin previo de 0 o 1. La trombectomía debía empezar dentro de las 24 horas desde la última vez que se vio bien al paciente, incluidos los…"
+    },
+    "datePublished": "2026-12-14"
   }
 }

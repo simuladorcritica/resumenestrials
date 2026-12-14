@@ -2466,6 +2466,49 @@
           "frase": "Evaluar si la infusión intravenosa de levotiroxina, frente a solución salina, aumenta la proporción de corazones trasplantados desde donantes potenciales hemodinámicamente inestables en muerte encefálica, sin empeorar la supervivencia del injerto a 30 días"
         }
       }
+    },
+    {
+      "id": 404,
+      "fecha": "2026-12-14",
+      "huella": "af63bd2a342f261f",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "añadir una infusión intraarterial selectiva de solución salina fría durante la trombectomía mejora la distribución de la escala de Rankin modificada a 90 días, frente a la trombectomía sola"
+        }
+      }
     }
   ],
   "preguntas": [
