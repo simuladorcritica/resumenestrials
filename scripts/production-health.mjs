@@ -17,11 +17,11 @@ const clusters=JSON.parse(readFileSync('seo-cluster-manifest.json','utf8'));
 // A main push starts CI before Pages finishes. Wait for the requested bundle
 // and exact clinical bytes before evaluating the published-site contracts.
 if(process.env.RT_WAIT_FOR_DEPLOY==='1'){
- const version=JSON.parse(readFileSync('ui/runtime-version.json','utf8')).version,clinicalSHA=createHash('sha256').update(readFileSync('resumenes.json')).digest('hex');let deployed=false;
+ const version=JSON.parse(readFileSync('ui/runtime-version.json','utf8')).version,clinicalSHA=createHash('sha256').update(readFileSync('resumenes.json')).digest('hex');let deployed=false,stable=0;
  for(let attempt=1;attempt<=36;attempt++){
   try{const stamp=Date.now(),[home,clinical,config]=await Promise.all([fetch(BASE+'/?deploycheck='+stamp,{signal:AbortSignal.timeout(timeout),headers:{'cache-control':'no-cache'}}),fetch(BASE+'/resumenes.json?deploycheck='+stamp,{signal:AbortSignal.timeout(timeout),headers:{'cache-control':'no-cache'}}),fetch(BASE+'/supabase-config.js?deploycheck='+stamp,{signal:AbortSignal.timeout(timeout),headers:{'cache-control':'no-cache'}})]);
-   if(home.ok&&clinical.ok&&config.ok&&(await config.text()).replace(/\r\n/g,'\n')===readFileSync('supabase-config.js','utf8').replace(/\r\n/g,'\n')&&await home.text().then(b=>b.includes('/site-runtime.js?v='+version)&&b.replace(/\r\n/g,'\n').includes(expectedHomeDisclosure))&&createHash('sha256').update(Buffer.from(await clinical.arrayBuffer())).digest('hex')===clinicalSHA){deployed=true;break}
-  }catch{}
+   if(home.ok&&clinical.ok&&config.ok&&(await config.text()).replace(/\r\n/g,'\n')===readFileSync('supabase-config.js','utf8').replace(/\r\n/g,'\n')&&await home.text().then(b=>b.includes('/site-runtime.js?v='+version)&&b.replace(/\r\n/g,'\n').includes(expectedHomeDisclosure))&&createHash('sha256').update(Buffer.from(await clinical.arrayBuffer())).digest('hex')===clinicalSHA){if(++stable>=3){deployed=true;break}}else stable=0
+  }catch{stable=0}
   console.log('Waiting for Pages deployment '+attempt+'/36');if(attempt<36)await new Promise(resolve=>setTimeout(resolve,10000));
  }
  assert(deployed,'The requested Pages deployment did not become available');
