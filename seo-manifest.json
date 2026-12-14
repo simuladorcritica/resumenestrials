@@ -630,7 +630,7 @@
     "relacionados": [
       9,
       147,
-      2
+      195
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
     "description": "Tigris: La mortalidad a 28 días fue del 39% con polimixina B frente al 45% con el tratamiento estándar , con una probabilidad posterior de beneficio del…",
@@ -1451,8 +1451,7 @@
     "url": "https://resumenestrials.com/trials/titulacion-de-la-presion-ensayo-piloto-aleatorizado/",
     "title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: ensayo piloto controlado aleatorizado",
     "relacionados": [
-      12,
-      48
+      12
     ],
     "seo_title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis trial: ensayo piloto controlado aleatorizado | Resúmenes Trials",
     "description": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: El protocolo de titulación de la presión…",
@@ -1515,7 +1514,6 @@
     "title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea",
     "relacionados": [
       25,
-      46,
       80
     ],
     "seo_title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea | Resúmenes Trials",
@@ -1575,8 +1573,7 @@
     "url": "https://resumenestrials.com/trials/plasmar-plasma-convalesciente-no-mejora-estado-clinico-ni-reduce-mortalidad/",
     "title": "PlasmAr: ensayo aleatorizado de plasma de convalecientes en la neumonía grave por Covid-19",
     "relacionados": [
-      122,
-      133
+      122
     ],
     "seo_title": "PlasmAr trial: ensayo aleatorizado de plasma de convalecientes en la neumonía grave por Covid-19 | Resúmenes Trials",
     "description": "PlasmAr: El plasma convaleciente no mostró diferencia significativa frente al placebo en el estado clínico a los 30 días (razón de momios 0,83 ; IC 95%, 0,52…",
@@ -1965,8 +1962,8 @@
     "url": "https://resumenestrials.com/trials/declare-timi-58-dapagliflozina-no-reduce-eventos-cardiovasculares-mayores-pero-si-evita/",
     "title": "DECLARE-TIMI 58: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2",
     "relacionados": [
-      62,
       71,
+      62,
       125
     ],
     "seo_title": "DECLARE-TIMI 58 trial: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
@@ -2311,7 +2308,7 @@
       353
     ],
     "seo_title": "EXSCEL trial: efectos de la exenatida semanal sobre los desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
-    "description": "EXSCEL: El exenatide semanal fue no inferior a placebo en seguridad cardiovascular ( 11.4% frente a 12.2% de eventos; HR 0.91; IC 95%, 0.83-1.00; P<0.001 para…",
+    "description": "EXSCEL: La exenatida semanal fue no inferior a placebo en seguridad cardiovascular (eventos del desenlace primario en el 11.4% con exenatida frente al 12.2%…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2330,12 +2327,12 @@
       "https://resumenestrials.com/images/trials/exscel-exenatide-semanal-es-seguro-nivel-cardiovascular-pero-no-reduce-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si añadir exenatide de liberación prolongada semanal al tratamiento habitual, frente a placebo, es seguro y superior para reducir los eventos cardiovasculares mayores en pacientes con diabetes tipo 2 con o sin enfermedad cardiovascular previa.",
-      "answer": "El exenatide semanal fue no inferior a placebo en seguridad cardiovascular ( 11.4% frente a 12.2% de eventos; HR 0.91; IC 95%, 0.83-1.00; P<0.001 para no inferioridad), pero no demostró ser superior en eficacia (P=0.06 para superioridad).",
-      "population": "EXSCEL, acrónimo de Exenatide Study of Cardiovascular Event Lowering, buscó determinar si el exenatide de liberación prolongada, administrado una vez por semana, es seguro y superior a placebo para reducir los eventos cardiovasculares mayores en personas con diabetes tipo 2. Incluyó adultos con hemoglobina glucosilada entre 6.5% y 10%, con o sin enfermedad cardiovascular previa, procedentes de 35 países; el diseño buscó que…"
+      "question": "Determinar si añadir exenatida de liberación prolongada semanal al tratamiento habitual, frente a placebo, es seguro y superior para reducir los eventos cardiovasculares mayores en pacientes con diabetes tipo 2 con o sin enfermedad cardiovascular previa.",
+      "answer": "La exenatida semanal fue no inferior a placebo en seguridad cardiovascular (eventos del desenlace primario en el 11.4% con exenatida frente al 12.2% con placebo ; HR 0.91; IC 95%, 0.83-1.00; P<0.001 para no inferioridad), pero no demostró ser superior en eficacia (P=0.06 para superioridad).",
+      "population": "EXSCEL, acrónimo de Exenatide Study of Cardiovascular Event Lowering, buscó determinar si la exenatida de liberación prolongada, administrada una vez por semana, es segura y superior a placebo para reducir los eventos cardiovasculares mayores en personas con diabetes tipo 2. Incluyó adultos con hemoglobina glucosilada entre 6.5% y 10%, con o sin enfermedad cardiovascular previa, procedentes de 35 países; el diseño buscó que…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-14"
   },
   "72": {
     "slug": "empact-mi-empagliflozina-tras-infarto-agudo-no-reduce-insuficiencia-cardiaca-ni",
@@ -2343,9 +2340,9 @@
     "url": "https://resumenestrials.com/trials/empact-mi-empagliflozina-tras-infarto-agudo-no-reduce-insuficiencia-cardiaca-ni/",
     "title": "EMPACT-MI: empagliflozina tras un infarto agudo de miocardio",
     "relacionados": [
-      73,
       59,
-      71
+      73,
+      101
     ],
     "seo_title": "EMPACT-MI trial: empagliflozina tras un infarto agudo de miocardio | Resúmenes Trials",
     "description": "EMPACT-MI: La empagliflozina no redujo de forma significativa el compuesto de hospitalización por insuficiencia cardiaca o muerte por cualquier causa frente a…",
@@ -2367,12 +2364,12 @@
       "https://resumenestrials.com/images/trials/empact-mi-empagliflozina-tras-infarto-agudo-no-reduce-insuficiencia-cardiaca-ni-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si la empagliflozina, iniciada dentro de los 14 días posteriores a un infarto agudo de miocardio en pacientes con riesgo de insuficiencia cardiaca, reduce la hospitalización por insuficiencia cardiaca o la muerte por cualquier causa frente a placebo.",
-      "answer": "La empagliflozina no redujo de forma significativa el compuesto de hospitalización por insuficiencia cardiaca o muerte por cualquier causa frente a placebo ( 8.2% frente a 9.1% ; HR 0.90; IC 95%, 0.76-1.06; P=0.21), aunque sí redujo por separado la hospitalización por insuficiencia cardiaca (3.6% frente a 4.7%; HR 0.77; IC 95%…",
-      "population": "EMPACT-MI buscó responder si la empagliflozina, un inhibidor del cotransportador sodio-glucosa tipo 2 con beneficio ya demostrado en insuficiencia cardiaca y enfermedad renal crónica, también protege a los pacientes en el periodo posterior a un infarto agudo de miocardio, un momento de alto riesgo de desarrollar insuficiencia cardiaca. Incluyó hombres y mujeres de 18 años o más, hospitalizados por infarto agudo de miocardio en…"
+      "question": "Determinar si la empagliflozina, iniciada dentro de los 14 días posteriores al ingreso por un infarto agudo de miocardio en pacientes con riesgo de insuficiencia cardiaca, reduce la hospitalización por insuficiencia cardiaca o la muerte por cualquier causa frente a placebo.",
+      "answer": "La empagliflozina no redujo de forma significativa el compuesto de hospitalización por insuficiencia cardiaca o muerte por cualquier causa frente a placebo ( 8.2% frente a 9.1% ; HR 0.90; IC 95%, 0.76-1.06; P=0.21), aunque la primera hospitalización por insuficiencia cardiaca, analizada por separado y de forma exploratoria, fue…",
+      "population": "EMPACT-MI buscó responder si la empagliflozina, un inhibidor del cotransportador sodio-glucosa tipo 2 (SGLT-2) con beneficio ya demostrado en insuficiencia cardiaca y enfermedad renal crónica, también protege a los pacientes en el periodo posterior a un infarto agudo de miocardio, un momento de alto riesgo de desarrollar insuficiencia cardiaca. Incluyó hombres y mujeres de 18 años o más, hospitalizados por infarto agudo de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-14"
   },
   "73": {
     "slug": "emperor-preserved-empagliflozina-insuficiencia-cardiaca-fraccion-eyeccion-preservada",
@@ -6092,8 +6089,8 @@
     "url": "https://resumenestrials.com/trials/metilprednisolona-en-el-sindrome-de-dificultad-respiratoria-aguda-persistente/",
     "title": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente",
     "relacionados": [
-      192,
       191,
+      192,
       110
     ],
     "seo_title": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente | Resúmenes Trials",
@@ -7849,10 +7846,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir tarlatamab al mantenimiento con durvalumab prolonga la supervivencia global frente al durvalumab solo en pacientes con cáncer de pulmón de células pequeñas en estadio extendido sin progresión tras la quimioinmunoterapia de primera línea.",
-      "answer": "En un análisis interino preespecificado, sumar tarlatamab al mantenimiento con durvalumab prolongó la supervivencia global, con una mediana de 21.1 frente a 12.7 meses (HR de muerte 0.42; IC 95%, 0.32 a 0.54; P<0.001) , a costa de un síndrome de liberación de citocinas en el 49.6% de los pacientes, casi siempre de grado 1 o 2.",
-      "population": "La población fueron adultos con cáncer de pulmón de células pequeñas en estadio extendido, confirmado por histología o citología, sin progresión tras la quimioinmunoterapia de primera línea: cuatro ciclos de platino con etopósido, al menos tres de ellos junto con durvalumab. Debían tener un estado funcional ECOG de 0 o 1, y se admitieron metástasis cerebrales asintomáticas, tratadas o no. Por raza autodeclarada, el 38.7% y el…"
+      "answer": "En un análisis interino preespecificado, sumar tarlatamab al mantenimiento con durvalumab prolongó la supervivencia global, con una mediana de 21.1 meses con tarlatamab-durvalumab frente a 12.7 meses con durvalumab solo (hazard ratio [HR] de muerte 0.42; IC 95%, 0.32 a 0.54; P<0.001) , a costa de un síndrome de liberación de…",
+      "population": "La población fueron adultos con cáncer de pulmón de células pequeñas en estadio extendido, confirmado por histología o citología, sin progresión tras la quimioinmunoterapia de primera línea: cuatro ciclos de platino con etopósido, al menos tres de ellos junto con durvalumab. Debían tener un estado funcional según la escala del Eastern Cooperative Oncology Group (ECOG) de 0 o 1, y se admitieron metástasis cerebrales…"
     },
-    "datePublished": "2026-10-28"
+    "datePublished": "2026-10-28",
+    "dateModified": "2026-12-14"
   },
   "244": {
     "slug": "hemotion-estrategia-transfusion-liberal-restrictiva-pacientes-traumatismo-craneoencefalico",
@@ -7979,10 +7977,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de transfusión restrictiva, con transfusión solo ante hemoglobina de 8 g/dl o menos, es no inferior a una liberal, con transfusión ante hemoglobina de 10 g/dl o menos, en cuanto a eventos cardiovasculares mayores a 30 días en pacientes hospitalizados por infarto agudo de miocardio con hemoglobina entre 7 y 10 g/dl.",
-      "answer": "Según los autores, la estrategia restrictiva cumplió el criterio de no inferioridad para los eventos cardiovasculares mayores a 30 días en la población según tratamiento: 8.9% frente a 11.3% (riesgo relativo 0.79; IC unilateral 97.5%, 0 a 1.25; margen 1.25) .",
+      "answer": "Según los autores, la estrategia restrictiva cumplió el criterio de no inferioridad para los eventos cardiovasculares mayores a 30 días en la población según tratamiento: 8.9% con la estrategia restrictiva frente a 11.3% con la liberal (riesgo relativo 0.79; IC unilateral 97.5%, 0 a 1.25; margen 1.25) .",
       "population": "Se estudió a adultos hospitalizados por un infarto agudo de miocardio, con o sin elevación del segmento ST, que en algún momento del ingreso tuvieron una hemoglobina entre 7 y 10 g/dl, en hospitales de Francia y España. La raza se registró por autodeclaración: entre quienes tenían el dato, en el grupo restrictivo y en el liberal se declararon blancos el 88.7% y el 82.6%, y norteafricanos el 8.6% y el 11.2%."
     },
-    "datePublished": "2026-10-28"
+    "datePublished": "2026-10-28",
+    "dateModified": "2026-12-14"
   },
   "248": {
     "slug": "annexa-i-andexanet-hemorragia-intracerebral-aguda-asociada-inhibidores-factor-xa",
@@ -8039,11 +8038,12 @@
       "https://resumenestrials.com/images/trials/stand-movilizacion-estructurada-pacientes-estado-critico-ensayo-pragmatico-aleatorizado-1x1.jpg"
     ],
     "intent": {
-      "question": "Evaluar si un paquete de movilización estructurada de bajo costo, con metas diarias, comunicación de circuito cerrado y retroalimentación del desempeño, aumenta la puntuación máxima de movilidad antes del alta de la UCI en adultos con ventilación mecánica de 48 horas o más, frente a la atención habitual.",
+      "question": "Evaluar si un paquete de movilización estructurada de bajo costo, con metas diarias, comunicación de circuito cerrado y retroalimentación del desempeño, aumenta la puntuación máxima de movilidad antes del alta de la UCI en pacientes con ventilación mecánica de 48 horas o más, frente a la atención habitual.",
       "answer": "La puntuación máxima ajustada en la escala de movilidad IMS antes del alta de la UCI no difirió de forma significativa (diferencia de 0.16 puntos; IC 95%, −0.31 a 0.63; p = 0.51).",
-      "population": "La población fueron pacientes de 18 años o más ingresados en las unidades de cuidados intensivos participantes del Sistema de Salud de la Universidad de Pensilvania, en Estados Unidos. La muestra analítica principal la formaron quienes recibieron ventilación mecánica continua durante 48 horas o más y podían caminar, solos o con ayuda, antes del ingreso hospitalario. En esa muestra, el 55.5% se identificó como blanco, el 32.1%…"
+      "population": "La población fueron todos los pacientes, sin un límite de edad especificado en el artículo, ingresados en las unidades de cuidados intensivos participantes del Sistema de Salud de la Universidad de Pensilvania, en Estados Unidos. La muestra analítica principal la formaron quienes recibieron ventilación mecánica continua durante 48 horas o más y podían caminar, solos o con ayuda, antes del ingreso hospitalario. En esa muestra…"
     },
-    "datePublished": "2026-11-01"
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-12-14"
   },
   "250": {
     "slug": "aid-icu-haloperidol-tratamiento-delirium-pacientes-uci",
@@ -8659,7 +8659,7 @@
       "population": "La población fueron adultos de 60 años o más con hidrocefalia normotensiva idiopática, el trastorno del adulto mayor que combina alteración de la marcha y el equilibrio, deterioro cognitivo, incontinencia urinaria y ventriculomegalia. Todos tenían indicación de derivación ventriculoperitoneal según las guías internacionales porque su velocidad de marcha había mejorado tras un drenaje temporal de líquido cefalorraquídeo, por…"
     },
     "datePublished": "2026-11-04",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-14"
   },
   "272": {
     "slug": "attain-1-orforglipron-agonista-oral-molecula-pequena-receptor-glp-1-tratamiento",

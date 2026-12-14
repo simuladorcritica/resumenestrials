@@ -422,16 +422,16 @@
    "conflictos": "Sí: un coautor declaró honorarios personales de Baxter como consultor y conferencista; ni el primer autor ni la autora corresponsal declararon conflictos personales."
   },
   "71": {
-   "de": "56d148879ed7",
+   "de": "6b4f3e0f9907",
    "pago": "Amylin Pharmaceuticals, subsidiaria en su totalidad de AstraZeneca.",
-   "papel": "La empresa tuvo dos empleados en el comité directivo del ensayo.",
-   "conflictos": "Sí: el autor principal declaró una subvención institucional de AstraZeneca y honorarios de otras farmacéuticas ajenos al exenatide; ningún autor declaró vínculos personales con Amylin o AstraZeneca."
+   "papel": "La empresa tuvo dos empleados en el comité directivo; según el protocolo podía comentar las publicaciones, pero el control editorial final era del Comité Ejecutivo, que incluía representantes del patrocinador.",
+   "conflictos": "Sí: varios autores declaran vínculos con AstraZeneca o Amylin durante el estudio, y otros con AstraZeneca, Bristol-Myers Squibb o Eli Lilly fuera del trabajo presentado."
   },
   "72": {
-   "de": "4a472d34cb4a",
+   "de": "9784aac0f9ce",
    "pago": "Boehringer Ingelheim y Eli Lilly, fabricantes de la empagliflozina.",
-   "papel": "Empleados de los fabricantes formaron parte de los comités directivos y ejecutaron el análisis estadístico, con supervisión de un estadístico independiente y de un comité de monitoreo de datos independiente.",
-   "conflictos": "Sí: el autor principal declaró ser consultor remunerado de Boehringer Ingelheim y de Eli Lilly, y de otras compañías farmacéuticas."
+   "papel": "Empleados de Boehringer Ingelheim formaron parte de los comités ejecutivo y directivo y realizaron los análisis estadísticos; Boehringer Ingelheim fue responsable de la recolección, el almacenamiento y el análisis de los datos.",
+   "conflictos": "Sí: 32 de los 41 autores declararon vínculos con Boehringer Ingelheim o Eli Lilly, y seis son empleados de Boehringer Ingelheim."
   },
   "73": {
    "de": "0836751206f0",
@@ -1448,10 +1448,10 @@
    "conflictos": "No consta en el resumen."
   },
   "242": {
-   "de": "f1f99d36b169",
+   "de": "1497f03c84ee",
    "pago": "Amgen, fabricante del tarlatamab, y AstraZeneca, fabricante del durvalumab: ambos fármacos de la comparación pertenecen a los financiadores.",
-   "papel": "Amgen inició y supervisó el ensayo, pagó la redacción médica y aportó la asistencia bioestadística; el equipo de AstraZeneca aportó el concepto del diseño y colaboró durante todo el ensayo.",
-   "conflictos": "Sí: cuatro coautores figuran como personal de Amgen; el primer autor y el autor de correspondencia declaran consejos asesores o consultorías para ambas empresas; seis firmantes no declaran intereses."
+   "papel": "Amgen inició y supervisó el ensayo y su personal prestó la redacción médica y la asistencia bioestadística; el equipo de AstraZeneca aportó el concepto del diseño y colaboró durante todo el ensayo.",
+   "conflictos": "Sí: cuatro coautores figuran como personal de Amgen; el primer autor y el autor de correspondencia declaran vínculos con ambas empresas; seis firmantes no declaran intereses."
   },
   "243": {
    "de": "c3662c6b2aec",
@@ -1478,10 +1478,10 @@
    "conflictos": "Sí, uno: de los 10 autores, 9 no declaran intereses; Nick Freemantle declara consultoría estadística para Allergan, AstraZeneca, Grifols Biologicals, Ipsen Biopharm, Novo Nordisk y Sanofi US Services."
   },
   "247": {
-   "de": "a444694c1523",
+   "de": "81474fe4ec22",
    "pago": "Ministerio de Salud de Francia (Programme de Recherche Médico-Economique) e Instituto de Salud Carlos III de España.",
-   "papel": "Según el artículo, no hubo apoyo de la industria; ni el financiador ni el patrocinador intervinieron en el diseño, los datos, el manuscrito ni la decisión de publicar.",
-   "conflictos": "Sí: nueve autores declaran conflictos; varios refieren honorarios, becas, apoyo no económico o acciones de compañías farmacéuticas y de dispositivos."
+   "papel": "Según el artículo, no hubo apoyo de la industria ni papel del financiador o del patrocinador; según el protocolo, la AP-HP es la propietaria de los datos, aprueba las enmiendas sustanciales y puede detener el estudio.",
+   "conflictos": "Sí: nueve autores declaran conflictos; varios declaran honorarios, becas, apoyo no económico o acciones de compañías farmacéuticas y de dispositivos."
   },
   "248": {
    "de": "6b5f441efc17",
@@ -1622,7 +1622,7 @@
    "conflictos": "Sí: tres coautores declaran empleo en Novo Nordisk y acciones de la empresa; los otros seis, incluido el primer autor, declaran consultoría, asesoría, honorarios o becas de la compañía."
   },
   "271": {
-   "de": "eafb057ff7c0",
+   "de": "dd8865ef819c",
    "pago": "Fondos públicos: National Institute of Neurological Disorders and Stroke y Trial Innovation Network, financiada por los National Institutes of Health.",
    "papel": "La válvula es de Integra LifeSciences; su costo lo cubrió el seguro de los pacientes y, según el artículo, el fabricante no participó en el diseño ni en la conducción del ensayo.",
    "conflictos": "Sí: Hamilton declara ser consultor de Integra LifeSciences; Williams, Eklund y Malm, patentes o relaciones con empresas del campo de las derivaciones. El primer autor no declara intereses."
