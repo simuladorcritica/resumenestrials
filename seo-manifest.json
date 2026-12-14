@@ -7,7 +7,7 @@
     "relacionados": [
       79,
       88,
-      232
+      139
     ],
     "seo_title": "SOHO trial: oxígeno de alto flujo u oxígeno estándar en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "SOHO: La mortalidad a los 28 días fue del 14.6% con alto flujo frente al 14.6% con oxígeno estándar . Según los autores, el alto flujo pareció reducir las…",
@@ -794,7 +794,7 @@
     "relacionados": [
       205,
       174,
-      110
+      232
     ],
     "seo_title": "VentSetFib trial: ajustes del ventilador para la fibrobroncoscopia durante la ventilación mecánica | Resúmenes Trials",
     "description": "VentSetFib: Los ajustes optimizados casi eliminaron el evento adverso grave: ocurrió en 1 de 23 (4%) frente a 22 de 23 (96%) con los ajustes convencionales…",
@@ -7411,10 +7411,10 @@
     "relacionados": [
       174,
       78,
-      88
+      183
     ],
     "seo_title": "REST trial: efecto de la ventilación con volumen corriente más bajo facilitada por extracción extracorpórea de dióxido de carbono frente a la ventilación estándar sobre la mortalidad a 90 días en pacientes con insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
-    "description": "REST: La mortalidad a 90 días fue del 41.5% con ECCO2R frente al 39.5% con ventilación estándar , sin diferencia significativa (riesgo relativo 1.05; IC 95%…",
+    "description": "REST: La mortalidad a 90 días fue del 41.5% con extracción extracorpórea de dióxido de carbono (ECCO2R) frente al 39.5% con ventilación estándar , sin…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -7434,11 +7434,11 @@
     ],
     "intent": {
       "question": "Determinar si la ventilación con volumen corriente más bajo facilitada por extracción extracorpórea de dióxido de carbono reduce la mortalidad a 90 días frente a la ventilación protectora convencional en adultos con insuficiencia respiratoria hipoxémica aguda.",
-      "answer": "La mortalidad a 90 días fue del 41.5% con ECCO2R frente al 39.5% con ventilación estándar , sin diferencia significativa (riesgo relativo 1.05; IC 95%, 0.83 a 1.33; p = 0.68), con más eventos adversos graves en el grupo del dispositivo (30.7% frente a 8.6%, sin prueba estadística informada).",
-      "population": "La población fueron pacientes de 16 años o más ingresados en UCI con insuficiencia respiratoria hipoxémica aguda moderada a grave de causa potencialmente reversible, con ventilación mecánica invasiva y una PEEP de al menos 5 cmH2O, dentro de las 48 horas siguientes al inicio de una hipoxemia definida por una PaO2/FiO2 menor de 150 mmHg. Participaron 51 UCI generales del Servicio Nacional de Salud del Reino Unido. La raza o…"
+      "answer": "La mortalidad a 90 días fue del 41.5% con extracción extracorpórea de dióxido de carbono (ECCO2R) frente al 39.5% con ventilación estándar , sin diferencia significativa (riesgo relativo 1.05; IC 95%, 0.83 a 1.33; p = 0.68), con más eventos adversos graves en el grupo del dispositivo (30.7% frente a 8.6%, sin prueba estadística…",
+      "population": "La población fueron pacientes de 16 años o más ingresados en UCI con insuficiencia respiratoria hipoxémica aguda moderada a grave de causa potencialmente reversible, con ventilación mecánica invasiva y una presión positiva al final de la espiración (PEEP) de al menos 5 cmH2O, dentro de las 48 horas siguientes al inicio de una hipoxemia definida por una PaO2/FiO2 menor de 150 mmHg. Participaron 51 UCI generales del Servicio…"
     },
     "datePublished": "2026-10-21",
-    "dateModified": "2026-11-25"
+    "dateModified": "2026-12-14"
   },
   "233": {
     "slug": "ovation-objetivos-presion-arterial-mas-altos-mas-bajos-tratamiento-vasopresor",
@@ -8388,7 +8388,8 @@
       "answer": "A los 6 meses, el Oxford Hip Score mejoró en promedio 15.9 puntos con el reemplazo frente a 4.5 con el entrenamiento (diferencia media 11.4 puntos ; IC 95% 8.9 a 14.0; P<0.001), por encima de la diferencia mínima clínicamente importante de 5 puntos.",
       "population": "La población fueron adultos de 50 años o más con artrosis grave de cadera e indicación de reemplazo total, establecida por un cirujano ortopedista según el dolor, la exploración y la radiografía, en cuatro departamentos públicos de ortopedia de Dinamarca. La raza y el origen étnico no se reportaron."
     },
-    "datePublished": "2026-11-03"
+    "datePublished": "2026-11-03",
+    "dateModified": "2026-12-14"
   },
   "262": {
     "slug": "step-9-semaglutida-vez-semana-personas-obesidad-osteoartritis-rodilla",
@@ -8431,7 +8432,7 @@
       197
     ],
     "seo_title": "REDOX trial: oxigenoterapia de larga duración durante 24 o 15 horas al día en la hipoxemia grave | Resúmenes Trials",
-    "description": "REDOX: La hospitalización o muerte al año fue de 64.1% con 24 horas frente a 63.7% con 15 horas (HR 0.99; IC 95%, 0.72 a 1.36; IC 90%, 0.76 a 1.29; p = 0.007…",
+    "description": "REDOX: La hospitalización o muerte al año fue de 64.1% con 24 horas frente a 63.7% con 15 horas (hazard ratio [HR] 0.99; IC 95%, 0.72 a 1.36; IC 90%, 0.76 a…",
     "clusters": [
       {
         "name": "Neumología",
@@ -8446,10 +8447,11 @@
     ],
     "intent": {
       "question": "Determinar si la oxigenoterapia de larga duración prescrita 24 horas al día es superior a la prescrita 15 horas al día para evitar la hospitalización o la muerte por cualquier causa en 1 año en adultos con hipoxemia crónica grave.",
-      "answer": "La hospitalización o muerte al año fue de 64.1% con 24 horas frente a 63.7% con 15 horas (HR 0.99; IC 95%, 0.72 a 1.36; IC 90%, 0.76 a 1.29; p = 0.007 para no superioridad): se confirmó la no superioridad del oxígeno continuo, sin diferencia significativa entre ambas pautas.",
+      "answer": "La hospitalización o muerte al año fue de 64.1% con 24 horas frente a 63.7% con 15 horas (hazard ratio [HR] 0.99; IC 95%, 0.72 a 1.36; IC 90%, 0.76 a 1.29; p = 0.007 para no superioridad): se confirmó la no superioridad del oxígeno continuo, sin diferencia significativa entre ambas pautas.",
       "population": "Población: adultos que acababan de iniciar oxigenoterapia domiciliaria de larga duración, cribados dentro de los 28 días siguientes, por hipoxemia crónica grave en reposo. El artículo la define como una PaO2 menor de 55 mm Hg o una SpO2 menor de 88% respirando aire ambiente, o una PaO2 menor de 60 mm Hg con signos de insuficiencia cardiaca o policitemia (hematocrito mayor de 0.54). Todos procedían de Suecia. Raza o etnia: No…"
     },
-    "datePublished": "2026-11-03"
+    "datePublished": "2026-11-03",
+    "dateModified": "2026-12-14"
   },
   "264": {
     "slug": "qwint-2-insulina-efsitora-degludec-diabetes-tipo-2-tratamiento-previo-insulina",
@@ -8571,7 +8573,8 @@
       "answer": "Con la dosis alta de mosnodenvir, la carga de ARN del dengue serotipo 3 entre los días 1 y 29 fue menor que con placebo: diferencia de -2.02 log10 copias/ml en 28 días (IC 90%, -2.88 a -1.17; p<0.001) ; el artículo no reporta IC 95%.",
       "population": "La población fueron adultos sanos de 18 a 55 años, que debían ser seronegativos para el virus del dengue y para el virus Zika, no haber viajado a zonas endémicas ni recibido vacunas vivas atenuadas en las 4 semanas previas, y se reclutaron en el área metropolitana de Baltimore y Washington y en Burlington, Vermont, en Estados Unidos. El 47% se identificó como de raza negra, el 33% como blanca y solo 1 participante como hispano…"
     },
-    "datePublished": "2026-11-04"
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-14"
   },
   "268": {
     "slug": "hyperion-sotatercept-hipertension-arterial-pulmonar-dentro-primer-ano-tras-diagnostico",
@@ -11804,7 +11807,7 @@
       "population": "La población fueron adultos de 65 años o más con estenosis aórtica grave asintomática, fracción de eyección del ventrículo izquierdo (FEVI) conservada y anatomía apta para un reemplazo valvular aórtico transcatéter (TAVR, por sus siglas en inglés) por vía transfemoral, en 75 centros de Estados Unidos y Canadá; se identificaron como blancos el 95.8% del grupo TAVR y el 94.6% del de vigilancia."
     },
     "datePublished": "2026-11-26",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-14"
   },
   "372": {
     "slug": "finearts-hf-finerenona-insuficiencia-cardiaca-fraccion-eyeccion-levemente-reducida-conservada",
@@ -11998,7 +12001,8 @@
       "answer": "El compuesto de muerte, infarto, ictus u hospitalización cardiovascular ocurrió en el 23.8% del grupo de interrupción frente al 21.1% del de continuación (diferencia de riesgo 2.8 puntos; IC 95% menos de 0.1 a 5.5; HR 1.16; IC 95% 1.01 a 1.33; P=0.44 para no inferioridad).",
       "population": "La población fueron adultos con un infarto de miocardio de al menos 6 meses de antigüedad, en tratamiento prolongado con un betabloqueador, con una fracción de eyección del ventrículo izquierdo (FEVI) de al menos 40% y sin eventos cardiovasculares en los 6 meses previos; la raza o el origen étnico no se recogieron porque la ley francesa lo impide."
     },
-    "datePublished": "2026-11-27"
+    "datePublished": "2026-11-27",
+    "dateModified": "2026-12-14"
   },
   "379": {
     "slug": "helios-b-vutrisiran-pacientes-amiloidosis-transtiretina-miocardiopatia",
