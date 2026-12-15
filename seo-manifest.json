@@ -2276,7 +2276,7 @@
     "title": "EPaNIC: nutrición parenteral temprana frente a tardía en adultos en estado crítico",
     "relacionados": [],
     "seo_title": "EPaNIC trial: nutrición parenteral temprana frente a tardía en adultos en estado crítico | Resúmenes Trials",
-    "description": "EPaNIC: Retrasar la nutrición parenteral hasta el octavo día redujo la estancia en cuidados intensivos (mediana de 3 frente a 4 días ; HR 1.06; IC 95%…",
+    "description": "EPaNIC: Retrasar la nutrición parenteral hasta el octavo día acortó la estancia en cuidados intensivos (mediana de 3 frente a 4 días con inicio tardío frente…",
     "clusters": [
       {
         "name": "Infecciones y antibióticos",
@@ -2291,11 +2291,11 @@
     ],
     "intent": {
       "question": "Determinar si iniciar la nutrición parenteral de forma tardía, a partir del octavo día de estancia en la unidad de cuidados intensivos, es clínicamente superior a iniciarla de forma temprana dentro de las primeras 48 horas, en adultos críticamente enfermos con riesgo nutricional que no cubren sus necesidades calóricas solo con nutrición enteral.",
-      "answer": "Retrasar la nutrición parenteral hasta el octavo día redujo la estancia en cuidados intensivos (mediana de 3 frente a 4 días ; HR 1.06; IC 95%, 1.00-1.13; P=0.04) y las infecciones adquiridas en la unidad ( 22.8% frente a 26.2% ; P=0.008), sin diferencias en la mortalidad.",
+      "answer": "Retrasar la nutrición parenteral hasta el octavo día acortó la estancia en cuidados intensivos (mediana de 3 frente a 4 días con inicio tardío frente a temprano; hazard ratio ajustado para el alta con vida, 1.06; IC 95%, 1.00-1.13; P=0.04; un valor mayor de 1 indica alta más temprana) y se asoció a menos infecciones adquiridas…",
       "population": "La población fueron adultos ingresados en siete unidades de cuidados intensivos de dos centros belgas, con riesgo nutricional significativo según el puntaje de tamizaje de riesgo nutricional, una escala de 1 a 7 en la que una puntuación de 3 o más indica riesgo nutricional relevante, y que no estaban crónicamente desnutridos, definido como un índice de masa corporal de al menos 17. La raza o el grupo étnico de los…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-15"
   },
   "71": {
     "slug": "exscel-exenatide-semanal-es-seguro-nivel-cardiovascular-pero-no-reduce",
@@ -3705,8 +3705,8 @@
     "title": "ROCKET AF: rivaroxabán frente a warfarina en la fibrilación auricular no valvular",
     "relacionados": [
       93,
-      362,
-      37
+      37,
+      362
     ],
     "seo_title": "ROCKET AF trial: rivaroxabán frente a warfarina en la fibrilación auricular no valvular | Resúmenes Trials",
     "description": "ROCKET AF: Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica ( HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin…",
@@ -4404,7 +4404,7 @@
     "relacionados": [
       234,
       193,
-      12
+      211
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -8040,10 +8040,10 @@
     "intent": {
       "question": "Evaluar si un paquete de movilización estructurada de bajo costo, con metas diarias, comunicación de circuito cerrado y retroalimentación del desempeño, aumenta la puntuación máxima de movilidad antes del alta de la UCI en pacientes con ventilación mecánica de 48 horas o más, frente a la atención habitual.",
       "answer": "La puntuación máxima ajustada en la escala de movilidad IMS antes del alta de la UCI no difirió de forma significativa (diferencia de 0.16 puntos; IC 95%, −0.31 a 0.63; p = 0.51).",
-      "population": "La población fueron todos los pacientes, sin un límite de edad especificado en el artículo, ingresados en las unidades de cuidados intensivos participantes del Sistema de Salud de la Universidad de Pensilvania, en Estados Unidos. La muestra analítica principal la formaron quienes recibieron ventilación mecánica continua durante 48 horas o más y podían caminar, solos o con ayuda, antes del ingreso hospitalario. En esa muestra…"
+      "population": "La población fueron todos los pacientes de 18 años o más ingresados en las unidades de cuidados intensivos participantes del Sistema de Salud de la Universidad de Pensilvania, en Estados Unidos. La muestra analítica principal la formaron quienes recibieron ventilación mecánica continua durante 48 horas o más y podían caminar, solos o con ayuda, antes del ingreso hospitalario. En esa muestra, el 55.5% se identificó como blanco…"
     },
     "datePublished": "2026-11-01",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-15"
   },
   "250": {
     "slug": "aid-icu-haloperidol-tratamiento-delirium-pacientes-uci",
