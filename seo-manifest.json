@@ -8200,7 +8200,8 @@
       "answer": "La mortalidad a 90 días fue del 24.9% con infusión continua frente al 26.8% con intermitente (diferencia absoluta −1.9%; IC 95%, −4.9% a 1.1%; razón de momios 0.91; IC 95%, 0.81 a 1.01; p = 0.08) , sin diferencia significativa.",
       "population": "Se incluyó a adultos ingresados en la UCI con sepsis, es decir, con un foco de infección documentado o muy sospechado, que habían empezado piperacilina-tazobactam o meropenem en las 24 horas previas y tenían al menos un criterio de disfunción orgánica en ese periodo: presión arterial media menor de 60 mmHg durante al menos 1 hora, vasopresores durante más de 4 horas, soporte respiratorio con cánula nasal de alto flujo, presión…"
     },
-    "datePublished": "2026-11-02"
+    "datePublished": "2026-11-02",
+    "dateModified": "2026-12-15"
   },
   "256": {
     "slug": "mercy-administracion-continua-intermitente-meropenem-pacientes-estado-critico-sepsis",
@@ -8276,7 +8277,8 @@
       "answer": "La mediana de días libres de ventilador y vasopresores a 30 días fue de 25 con la combinación frente a 26 con placebo (diferencia de medianas −1 día; IC 95%, −4 a 2; p = 0.85) , sin diferencia significativa; el ensayo se detuvo de forma administrativa tras 501 pacientes al retirarse el financiamiento.",
       "population": "La población fueron adultos con disfunción respiratoria o cardiovascular aguda por una infección sospechada y con ingreso previsto en la unidad de cuidados intensivos (UCI), reclutados en urgencias o en la UCI de 43 hospitales de Estados Unidos. Entre quienes tenían el dato, el 64.2% y el 58.2% eran blancos, el 30.2% y el 34.5% negros, y el 13.2% y el 10.0% hispanos o latinos, en el grupo de intervención y en el de placebo."
     },
-    "datePublished": "2026-11-02"
+    "datePublished": "2026-11-02",
+    "dateModified": "2026-12-15"
   },
   "258": {
     "slug": "ischemia-estrategia-inicial-invasiva-conservadora-enfermedad-coronaria-estable",
@@ -8633,11 +8635,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir solución salina hipertónica, carbocisteína o ambas al cuidado estándar disminuye las exacerbaciones pulmonares en adultos con bronquiectasias.",
-      "answer": "Sin diferencia significativa en las exacerbaciones plenamente calificadas a 52 semanas con solución salina hipertónica (diferencia ajustada de medias −0.25; IC 95%, −0.57 a 0.07; p = 0.12 ) ni con carbocisteína ( −0.04; IC 95%, −0.36 a 0.28; p = 0.81 ).",
+      "answer": "Sin diferencia significativa en las exacerbaciones plenamente calificadas a 52 semanas con solución salina hipertónica (diferencia ajustada de medias −0.25; IC 95%, −0.57 a 0.07; p = 0.12 ) ni con carbocisteína ( −0.04; IC 95%, −0.36 a 0.28; p = 0.81 ); el intervalo de la solución salina no descarta la diferencia buscada de 0.4.",
       "population": "Población. Adultos con bronquiectasias no debidas a fibrosis quística, confirmadas por tomografía, con exacerbaciones frecuentes y esputo diario, atendidos en 20 hospitales del Reino Unido. Raza o grupo étnico autodeclarado blanco: 97% con solución salina y 96% sin ella. Intervención. Dos mucoactivos de mecanismo distinto. La solución salina hipertónica es, según el artículo, un expectorante que favorece la expulsión del moco…"
     },
     "datePublished": "2026-11-04",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-15"
   },
   "271": {
     "slug": "pens-ensayo-aleatorizado-derivacion-hidrocefalia-normotensiva-idiopatica",
@@ -12479,7 +12481,8 @@
       "answer": "La muerte por cualquier causa o el nuevo infarto ocurrieron en el 7.9% con betabloqueante frente al 8.3% sin betabloqueante (hazard ratio 0.96; IC 95% 0.79 a 1.16; P = 0.64) , sin diferencia significativa.",
       "population": "Se incluyó a adultos de 1 a 7 días después de un infarto de miocardio tipo 1, con o sin elevación del ST, con coronariografía durante el ingreso, enfermedad coronaria obstructiva (estenosis de 50% o más, reserva fraccional de flujo de 0.80 o menos o cociente instantáneo sin ondas de 0.89 o menos) y fracción de eyección del ventrículo izquierdo (FEVI) de 50% o más en la ecocardiografía, reclutados en Suecia, Estonia y Nueva…"
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-15"
   },
   "376": {
     "slug": "pitstop-fluids-reanimacion-prehospitalaria-liquidos-pacientes-sospecha-sepsis",
@@ -12686,7 +12689,7 @@
     "relacionados": [
       383,
       119,
-      237
+      359
     ],
     "seo_title": "TIMELESS trial: tenecteplasa para el ictus entre 4.5 y 24 horas con selección mediante imagen de perfusión | Resúmenes Trials",
     "description": "TIMELESS: Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45)…",
@@ -12707,7 +12710,8 @@
       "answer": "Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45) , con mediana de 3 en ambos grupos.",
       "population": "La población fueron adultos independientes antes del ictus (escala de Rankin modificada de 0 a 2) con un ictus isquémico tratable entre 4.5 y 24 horas desde la última vez que se les vio bien y una puntuación de al menos 5 en la escala de ictus de los Institutos Nacionales de Salud (NIHSS), que va de 0 a 42 y donde más es peor, por oclusión de la carótida interna o de los segmentos M1 o M2 de la arteria cerebral media en la…"
     },
-    "datePublished": "2026-12-02"
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-15"
   },
   "400": {
     "slug": "inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico",
@@ -12743,7 +12747,8 @@
       "answer": "El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008).",
       "population": "La población fueron adultos de 35 a 80 años de 222 hospitales de China, el 98.5% de etnia Han, con un ictus isquémico leve o un ataque isquémico transitorio (AIT) de alto riesgo de presunto origen aterosclerótico, sin trombólisis ni trombectomía. La NIHSS (escala de ictus de los Institutos Nacionales de Salud, de 0 a 42) mide la gravedad y la ABCD2 (edad, presión arterial, rasgos clínicos, duración y diabetes; de 0 a 7) el…"
     },
-    "datePublished": "2026-12-02"
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-15"
   },
   "401": {
     "slug": "dpep-profilaxis-doxiciclina-prevenir-infecciones-transmision-sexual-mujeres",
