@@ -1,0 +1,571 @@
+[
+ {
+  "seccion": "Apertura",
+  "voz": "emilio",
+  "texto": "Hola, soy Emilio, y esto es EMEICRÍTICA. Hoy revisamos FOCUS, un ensayo clínico publicado en JAMA. La pregunta es directa: en adultos con ictus isquémico agudo tratados con trombectomía, ¿añadir enfriamiento con suero frío dentro de la arteria mejora el resultado funcional?",
+  "origen": "",
+  "ajustes": [
+   "nueva"
+  ],
+  "visual": "emilio",
+  "n": 1
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "La población fueron adultos de 18 a 80 años con ictus isquémico agudo por oclusión de la carótida interna intracraneal o del segmento M1 de la arteria cerebral media, con una NIHSS (National Institutes of Health Stroke Scale, de 0, sin déficit, a 42, el déficit más grave) de 6 a 25 y un Rankin previo de 0 o 1.",
+  "origen": "La población fueron adultos de 18 a 80 años con ictus isquémico agudo por oclusión de la carótida interna intracraneal o del segmento M1 de la arteria cerebral media, con una NIHSS (National Institutes of Health Stroke Scale, de 0, sin déficit, a 42, el déficit más grave) de 6 a 25 y un Rankin previo de 0 o 1.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 2
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "La trombectomía debía empezar dentro de las 24 horas desde la última vez que se vio bien al paciente, incluidos los ictus al despertar.",
+  "origen": "La trombectomía debía empezar dentro de las 24 horas desde la última vez que se vio bien al paciente, incluidos los ictus al despertar.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 3
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "Los pacientes procedían de 12 centros de ictus de alto volumen de China; raza o etnia: No reportado.",
+  "origen": "Los pacientes procedían de 12 centros de ictus de alto volumen de China; raza o etnia: No reportado.",
+  "ajustes": [],
+  "visual": "imagen",
+  "n": 4
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "La intervención fue la infusión intraarterial selectiva de solución salina al 0.9% a 4 °C, en tres fases.",
+  "origen": "La intervención fue la infusión intraarterial selectiva de solución salina al 0.9% a 4 °C, en tres fases.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 5
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "Con el catéter guía en la carótida cervical, un microcatéter cruzaba el trombo y por él se infundía un bolo de 50 mL distal a la oclusión, a 10 mL por minuto, antes de reperfundir.",
+  "origen": "Con el catéter guía en la carótida cervical, un microcatéter cruzaba el trombo y por él se infundía un bolo de 50 mL distal a la oclusión, a 10 mL por minuto, antes de reperfundir.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 6
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "Si se lograba la reperfusión exitosa, un grado 2b o 3 en la escala TICI modificada, de 0, sin perfusión, a 3, completa, seguían dos infusiones de 220 mL por el catéter intermedio, a 22 mL por minuto durante 10 minutos cada una y con 10 minutos de pausa, hasta 490 mL.",
+  "origen": "Si se lograba la reperfusión exitosa, un grado 2b o 3 en la escala TICI modificada (modified Thrombolysis in Cerebral Infarction, de 0, sin perfusión, a 3, completa), seguían dos infusiones de 220 mL por el catéter intermedio, a 22 mL por minuto durante 10 minutos cada una y con 10 minutos de pausa, hasta 490 mL.",
+  "ajustes": [
+   "sin_parentesis"
+  ],
+  "visual": "placa",
+  "n": 7
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "Sin reperfusión exitosa, no se enfriaba después.",
+  "origen": "Sin reperfusión exitosa, no se enfriaba después.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 8
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "El comparador fue la trombectomía sola.",
+  "origen": "El comparador fue la trombectomía sola.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 9
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "Ningún paciente del grupo control recibió enfriamiento.",
+  "origen": "Ningún paciente del grupo control recibió enfriamiento.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 10
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "El desenlace primario fue la distribución de la escala de Rankin modificada a 90 días, y la hipótesis, que el enfriamiento mejoraría el resultado funcional.",
+  "origen": "El desenlace primario fue la distribución de la escala de Rankin modificada a 90 días, y la hipótesis, que el enfriamiento mejoraría el resultado funcional.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 11
+ },
+ {
+  "seccion": "Pregunta de investigación",
+  "voz": "narracion",
+  "texto": "Fue un ensayo clínico aleatorizado multicéntrico, abierto con evaluación ciega de los desenlaces, de superioridad y de grupos paralelos: en varios centros, lo que mejora la representatividad; con pacientes y médicos que conocían el tratamiento y evaluadores que no; y buscando demostrar que añadir el enfriamiento era mejor.",
+  "origen": "Fue un ECA multicéntrico, abierto con evaluación ciega de los desenlaces, de superioridad y de grupos paralelos: en varios centros, lo que mejora la representatividad; con pacientes y médicos que conocían el tratamiento y evaluadores que no; y buscando demostrar que añadir el enfriamiento era mejor.",
+  "ajustes": [
+   "abreviatura"
+  ],
+  "visual": "placa",
+  "n": 12
+ },
+ {
+  "seccion": "Diseño metodológico",
+  "voz": "narracion",
+  "texto": "Cada paciente recibió una sola estrategia, asignada 1:1 por un sistema centralizado por internet, en bloques permutados de 4 y estratificada por edad, de 18 a 69 frente a 70 a 80 años, y por NIHSS, de 6 a 10 frente a 11 a 25.",
+  "origen": "Cada paciente recibió una sola estrategia, asignada 1:1 por un sistema centralizado por internet, en bloques permutados de 4 y estratificada por edad (18 a 69 frente a 70 a 80 años) y NIHSS (6 a 10 frente a 11 a 25).",
+  "ajustes": [
+   "sin_parentesis"
+  ],
+  "visual": "placa",
+  "n": 13
+ },
+ {
+  "seccion": "Diseño metodológico",
+  "voz": "narracion",
+  "texto": "La asignación se revelaba tras confirmar la elegibilidad y el consentimiento, así que el riesgo de sesgo de selección es bajo.",
+  "origen": "La asignación se revelaba tras confirmar la elegibilidad y el consentimiento, así que el riesgo de sesgo de selección es bajo.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 14
+ },
+ {
+  "seccion": "Diseño metodológico",
+  "voz": "narracion",
+  "texto": "Al no estar cegados pacientes ni médicos, el manejo pudo diferir entre grupos. Lo atenúa que el Rankin lo evaluara personal ciego y entrenado, con una guía estructurada, en persona o por teléfono, y que también fueran ciegos el laboratorio central de imagen, el comité de adjudicación y el estadístico.",
+  "origen": "Al no estar cegados pacientes ni médicos, el manejo pudo diferir entre grupos; lo atenúa que el Rankin lo evaluara personal ciego y entrenado, con una guía estructurada, en persona o por teléfono, y que también fueran ciegos el laboratorio central de imagen, el comité de adjudicación y el estadístico.",
+  "ajustes": [
+   "partida"
+  ],
+  "visual": "placa",
+  "n": 15
+ },
+ {
+  "seccion": "Diseño metodológico",
+  "voz": "narracion",
+  "texto": "La muestra se calculó con la distribución del Rankin del grupo control de DEFUSE 3 y una OR común de 1.9 tomada de datos piloto. Con 244 pacientes, el poder era del 80%, es decir, un 80% de probabilidad de detectar ese efecto si existía, con alfa bilateral de 0.05, y la meta subió a 258 para cubrir un 5% de pérdidas.",
+  "origen": "La muestra se calculó con la distribución del Rankin del grupo control de DEFUSE 3 y una OR (odds ratio, razón de odds) común de 1.9 tomada de datos piloto: 244 pacientes daban un poder del 80%, es decir, un 80% de probabilidad de detectar ese efecto si existía, con alfa bilateral de 0.05, y la meta subió a 258 para cubrir un 5% de pérdidas.",
+  "ajustes": [
+   "sin_parentesis",
+   "partida",
+   "conector"
+  ],
+  "visual": "placa",
+  "n": 16
+ },
+ {
+  "seccion": "Diseño metodológico",
+  "voz": "narracion",
+  "texto": "Se alcanzó y no hubo pérdidas, pero el poder solo cubría un efecto grande.",
+  "origen": "Se alcanzó y no hubo pérdidas, pero el poder solo cubría un efecto grande.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 17
+ },
+ {
+  "seccion": "Diseño metodológico",
+  "voz": "narracion",
+  "texto": "El análisis principal fue por intención de tratar, con regresión logística ordinal ajustada por edad, NIHSS, fibrilación auricular y tiempo hasta la aleatorización; el supuesto de odds proporcionales se comprobó con la prueba de Brant.",
+  "origen": "El análisis principal fue por intención de tratar, con regresión logística ordinal ajustada por edad, NIHSS, fibrilación auricular y tiempo hasta la aleatorización; el supuesto de odds proporcionales se comprobó con la prueba de Brant.",
+  "ajustes": [],
+  "visual": "imagen",
+  "n": 18
+ },
+ {
+  "seccion": "Diseño metodológico",
+  "voz": "narracion",
+  "texto": "No hubo análisis interinos, y los secundarios, subgrupos y análisis post hoc, sin ajuste por multiplicidad, son exploratorios.",
+  "origen": "No hubo análisis interinos, y los secundarios, subgrupos y análisis post hoc, sin ajuste por multiplicidad, son exploratorios.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 19
+ },
+ {
+  "seccion": "Población estudiada",
+  "voz": "narracion",
+  "texto": "De 270 pacientes evaluados se excluyeron 12.",
+  "origen": "De 270 pacientes evaluados se excluyeron 12.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 20
+ },
+ {
+  "seccion": "Población estudiada",
+  "voz": "narracion",
+  "texto": "Entre el 3 de julio de 2024 y el 7 de noviembre de 2025 se aleatorizaron 258: 130 al enfriamiento y 128 a la trombectomía sola.",
+  "origen": "Entre el 3 de julio de 2024 y el 7 de noviembre de 2025 se aleatorizaron 258: 130 al enfriamiento y 128 a la trombectomía sola.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 21
+ },
+ {
+  "seccion": "Población estudiada",
+  "voz": "narracion",
+  "texto": "Todos completaron los 90 días y entraron al análisis por intención de tratar.",
+  "origen": "Todos completaron los 90 días y entraron al análisis por intención de tratar.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 22
+ },
+ {
+  "seccion": "Población estudiada",
+  "voz": "narracion",
+  "texto": "La mediana de edad (RIC) fue de 65 años (58 a 72) y el 34.1% eran mujeres.",
+  "origen": "La mediana de edad (RIC) fue de 65 años (58 a 72) y el 34.1% eran mujeres.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 23
+ },
+ {
+  "seccion": "Población estudiada",
+  "voz": "narracion",
+  "texto": "La mediana de NIHSS (RIC) fue de 15.0 (11.0 a 18.0) con enfriamiento frente a 13.0 (11.0 a 17.0) con trombectomía sola, un ictus algo más grave con enfriamiento.",
+  "origen": "La mediana de NIHSS (RIC) fue de 15.0 (11.0 a 18.0) con enfriamiento frente a 13.0 (11.0 a 17.0) con trombectomía sola, un ictus algo más grave con enfriamiento.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 24
+ },
+ {
+  "seccion": "Población estudiada",
+  "voz": "narracion",
+  "texto": "La fibrilación auricular fue del 25.4% con enfriamiento frente al 32.8% con trombectomía sola, y la diabetes, del 23.1% frente al 16.4%.",
+  "origen": "La fibrilación auricular fue del 25.4% con enfriamiento frente al 32.8% con trombectomía sola, y la diabetes, del 23.1% frente al 16.4%.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 25
+ },
+ {
+  "seccion": "Población estudiada",
+  "voz": "narracion",
+  "texto": "Recibieron trombólisis intravenosa el 57.7% con enfriamiento y el 52.3% con trombectomía sola.",
+  "origen": "Recibieron trombólisis intravenosa el 57.7% con enfriamiento y el 52.3% con trombectomía sola.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 26
+ },
+ {
+  "seccion": "Desenlaces",
+  "voz": "narracion",
+  "texto": "El primario fue la distribución de la escala de Rankin modificada a los 90±7 días, evaluada por personal ciego.",
+  "origen": "El primario fue la distribución de la escala de Rankin modificada a los 90±7 días, evaluada por personal ciego.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 27
+ },
+ {
+  "seccion": "Desenlaces",
+  "voz": "narracion",
+  "texto": "La escala va de 0, sin síntomas, a 6, muerte.",
+  "origen": "La escala va de 0, sin síntomas, a 6, muerte.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 28
+ },
+ {
+  "seccion": "Desenlaces",
+  "voz": "narracion",
+  "texto": "Es un desenlace clínicamente importante, porque reúne independencia y muerte, y el análisis ordinal aprovecha los cambios entre todos sus niveles.",
+  "origen": "Es un desenlace clínicamente importante, porque reúne independencia y muerte, y el análisis ordinal aprovecha los cambios entre todos sus niveles.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 29
+ },
+ {
+  "seccion": "Transición",
+  "voz": "emilio",
+  "texto": "Veamos qué encontraron.",
+  "origen": "",
+  "ajustes": [
+   "nueva"
+  ],
+  "visual": "emilio",
+  "n": 30
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "La reperfusión exitosa se logró en 120 de 130 con enfriamiento (92.3%) frente a 126 de 128 con trombectomía sola (98.4%; riesgo relativo ajustado 0.94; IC 95% 0.88 a 0.99).",
+  "origen": "La reperfusión exitosa se logró en 120 de 130 con enfriamiento (92.3%) frente a 126 de 128 con trombectomía sola (98.4%; riesgo relativo ajustado 0.94; IC 95% 0.88 a 0.99).",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 31
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "De los enfriados con reperfusión, 2 suspendieron la infusión por bradicardia e hipotensión.",
+  "origen": "De los enfriados con reperfusión, 2 suspendieron la infusión por bradicardia e hipotensión.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 32
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "La temperatura timpánica del lado del ictus tuvo su mayor descenso al final de la última infusión: un cambio mediano de −0.7 °C (IC 95% −0.9 a −0.6), de 36.5 °C a 35.8 °C; el de la timpánica contralateral y la rectal, −0.2 °C.",
+  "origen": "La temperatura timpánica del lado del ictus tuvo su mayor descenso al final de la última infusión: un cambio mediano de −0.7 °C (IC 95% −0.9 a −0.6), de 36.5 °C a 35.8 °C; el de la timpánica contralateral y la rectal, −0.2 °C.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 33
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "En el primario, la mediana del Rankin a 90 días (RIC) fue de 2 (1 a 4) con enfriamiento y de 3 (1 a 4) con trombectomía sola, sin diferencia significativa: OR común sin ajustar de 1.15 (IC 95% 0.75 a 1.77; p = 0.52) y ajustada de 1.16 (IC 95% 0.75 a 1.79; p = 0.51).",
+  "origen": "En el primario, la mediana del Rankin a 90 días (RIC) fue de 2 (1 a 4) con enfriamiento y de 3 (1 a 4) con trombectomía sola, sin diferencia significativa: OR común sin ajustar de 1.15 (IC 95% 0.75 a 1.77; p = 0.52) y ajustada de 1.16 (IC 95% 0.75 a 1.79; p = 0.51).",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 34
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "Una OR común mayor de 1 favorece al enfriamiento.",
+  "origen": "Una OR común mayor de 1 favorece al enfriamiento.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 35
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "El extremo superior del IC, 1.79, queda por debajo de la OR de 1.9 con que se calculó la muestra: un beneficio tan grande como el previsto es improbable, pero el IC no descarta uno moderado ni un perjuicio leve.",
+  "origen": "El extremo superior del IC, 1.79, queda por debajo de la OR de 1.9 con que se calculó la muestra: un beneficio tan grande como el previsto es improbable, pero el IC no descarta uno moderado ni un perjuicio leve.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 36
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "Los secundarios, todos exploratorios, no mostraron diferencias claras.",
+  "origen": "Los secundarios, todos exploratorios, no mostraron diferencias claras.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 37
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "La independencia funcional fue del 50.8% con enfriamiento frente al 46.9% con trombectomía sola (riesgo relativo 1.07; IC 95% 0.84 a 1.37), y el resultado excelente, del 37.7% frente al 34.4% (riesgo relativo 1.08; IC 95% 0.78 a 1.49).",
+  "origen": "La independencia funcional fue del 50.8% con enfriamiento frente al 46.9% con trombectomía sola (riesgo relativo 1.07; IC 95% 0.84 a 1.37), y el resultado excelente, del 37.7% frente al 34.4% (riesgo relativo 1.08; IC 95% 0.78 a 1.49).",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 38
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "En los 10 subgrupos preespecificados no se observó heterogeneidad del efecto.",
+  "origen": "En los 10 subgrupos preespecificados no se observó heterogeneidad del efecto.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 39
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "En seguridad, la hemorragia intracraneal sintomática afectó a 4 enfriados (3.1%) frente a 8 controles (6.2%), con una diferencia de −3.1 puntos porcentuales (IC 95% −8.4 a 2.2) y un riesgo relativo de 0.50 (IC 95% 0.15 a 1.69), sin diferencia significativa.",
+  "origen": "En seguridad, la hemorragia intracraneal sintomática afectó a 4 enfriados (3.1%) frente a 8 controles (6.2%), con una diferencia de −3.1 puntos porcentuales (IC 95% −8.4 a 2.2) y un riesgo relativo de 0.50 (IC 95% 0.15 a 1.69), sin diferencia significativa.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 40
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "Cualquier hemorragia intracraneal pareció menos frecuente con enfriamiento, 26.9% frente a 45.3% con trombectomía sola (riesgo relativo 0.61; IC 95% 0.44 a 0.86), con IC no ajustado por multiplicidad: alrededor de 1 de cada 4 enfriados frente a casi 1 de cada 2 controles.",
+  "origen": "Cualquier hemorragia intracraneal pareció menos frecuente con enfriamiento, 26.9% frente a 45.3% con trombectomía sola (riesgo relativo 0.61; IC 95% 0.44 a 0.86), con IC no ajustado por multiplicidad: alrededor de 1 de cada 4 enfriados frente a casi 1 de cada 2 controles.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 41
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "Las complicaciones del procedimiento fueron del 8.5% con enfriamiento, 11 de 130, frente al 4.7% con trombectomía sola, 6 de 128 (riesgo relativo 1.77; IC 95% 0.64 a 4.90), sin diferencia significativa.",
+  "origen": "Las complicaciones del procedimiento fueron del 8.5% con enfriamiento, 11 de 130, frente al 4.7% con trombectomía sola, 6 de 128 (riesgo relativo 1.77; IC 95% 0.64 a 4.90), sin diferencia significativa.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 42
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "La muerte a 90 días fue del 12.3% con enfriamiento frente al 13.3% con trombectomía sola (riesgo relativo 0.94; IC 95% 0.49 a 1.78).",
+  "origen": "La muerte a 90 días fue del 12.3% con enfriamiento frente al 13.3% con trombectomía sola (riesgo relativo 0.94; IC 95% 0.49 a 1.78).",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 43
+ },
+ {
+  "seccion": "Resultados",
+  "voz": "narracion",
+  "texto": "Tuvo algún evento adverso el 69.2% con enfriamiento frente al 76.6% con trombectomía sola, y uno grave el 12.3% frente al 13.3%; los eventos graves cardiacos fueron del 2.3% frente al 3.1%, sin prueba estadística.",
+  "origen": "Tuvo algún evento adverso el 69.2% con enfriamiento frente al 76.6% con trombectomía sola, y uno grave el 12.3% frente al 13.3%; los eventos graves cardiacos fueron del 2.3% frente al 3.1%, sin prueba estadística.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 44
+ },
+ {
+  "seccion": "Transición",
+  "voz": "emilio",
+  "texto": "¿Qué tan confiables son estos resultados?",
+  "origen": "",
+  "ajustes": [
+   "nueva"
+  ],
+  "visual": "emilio",
+  "n": 45
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "El ensayo tiene tres fortalezas, y cada una trae su matiz.",
+  "origen": "El ensayo tiene tres fortalezas, y cada una trae su matiz.",
+  "ajustes": [],
+  "visual": "imagen",
+  "n": 46
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "La aleatorización central oculta y la evaluación ciega del Rankin limitan los sesgos de selección y de detección, aunque el tratamiento fue abierto y el Rankin pudo evaluarse por teléfono.",
+  "origen": "La aleatorización central oculta y la evaluación ciega del Rankin limitan los sesgos de selección y de detección, aunque el tratamiento fue abierto y el Rankin pudo evaluarse por teléfono.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 47
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "El seguimiento fue completo, aunque la muestra se diseñó para un efecto grande y, como reconocen los autores, el IC es amplio.",
+  "origen": "El seguimiento fue completo, aunque la muestra se diseñó para un efecto grande y, como reconocen los autores, el IC es amplio.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 48
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "Y la temperatura se midió en tres sitios, aunque la cerebral se infirió de la timpánica, limitación que los autores declaran.",
+  "origen": "Y la temperatura se midió en tres sitios, aunque la cerebral se infirió de la timpánica, limitación que los autores declaran.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 49
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "Las limitaciones de más peso también son tres.",
+  "origen": "Las limitaciones de más peso también son tres.",
+  "ajustes": [],
+  "visual": "imagen",
+  "n": 50
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "Primera, según los autores, la caída de 0.7 °C sugiere un enfriamiento cerebral más modesto que el previsto por los modelos y quizá insuficiente, y solo se probó un protocolo de enfriamiento.",
+  "origen": "Primera, según los autores, la caída de 0.7 °C sugiere un enfriamiento cerebral más modesto que el previsto por los modelos y quizá insuficiente, y solo se probó un protocolo de enfriamiento.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 51
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "Segunda, la reperfusión fue menos frecuente con enfriamiento; los autores plantean la complejidad del procedimiento o efectos del frío sobre el flujo, pero admiten que no se demostró una relación causal y que el azar no se descarta.",
+  "origen": "Segunda, la reperfusión fue menos frecuente con enfriamiento; los autores plantean la complejidad del procedimiento o efectos del frío sobre el flujo, pero admiten que no se demostró una relación causal y que el azar no se descarta.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 52
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "Tercera, los infartos iniciales eran mínimos y los centros, expertos y de China, lo que según los autores limita el margen de beneficio y la generalización.",
+  "origen": "Tercera, los infartos iniciales eran mínimos y los centros, expertos y de China, lo que según los autores limita el margen de beneficio y la generalización.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 53
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "A esto se añaden el desequilibrio de NIHSS, fibrilación auricular y diabetes, que el ajuste corrige solo en parte, y la menor hemorragia con enfriamiento, que los autores atribuyen como hipótesis a una menor rotura de la barrera hematoencefálica y que, como secundario sin ajuste, solo genera hipótesis.",
+  "origen": "A esto se añaden el desequilibrio de NIHSS, fibrilación auricular y diabetes, que el ajuste corrige solo en parte, y la menor hemorragia con enfriamiento, que los autores atribuyen como hipótesis a una menor rotura de la barrera hematoencefálica y que, como secundario sin ajuste, solo genera hipótesis.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 54
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "La enmienda que amplió el vasoespasmo a complicaciones del procedimiento se hizo con el reclutamiento cerrado, aunque antes de desvelar la asignación según los autores, y toca justo el desenlace de seguridad que fue más frecuente con enfriamiento.",
+  "origen": "La enmienda que amplió el vasoespasmo a complicaciones del procedimiento se hizo con el reclutamiento cerrado, aunque antes de desvelar la asignación según los autores, y toca justo el desenlace de seguridad que fue más frecuente con enfriamiento.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 55
+ },
+ {
+  "seccion": "Evaluación crítica del riesgo de sesgo",
+  "voz": "narracion",
+  "texto": "La validez interna es buena para el primario; la externa se limita a pacientes de hasta 80 años, sin cardiopatía ni insuficiencia renal relevantes, con infartos iniciales pequeños, en centros expertos.",
+  "origen": "La validez interna es buena para el primario; la externa se limita a pacientes de hasta 80 años, sin cardiopatía ni insuficiencia renal relevantes, con infartos iniciales pequeños, en centros expertos.",
+  "ajustes": [],
+  "visual": "placa",
+  "n": 56
+ },
+ {
+  "seccion": "Conclusión",
+  "voz": "emilio",
+  "texto": "Infundir suero frío en la arteria durante la trombectomía dejó la discapacidad a 90 días sin diferencia significativa frente a la trombectomía sola.",
+  "origen": "Infundir suero frío en la arteria durante la trombectomía dejó la discapacidad a 90 días sin diferencia significativa frente a la trombectomía sola.",
+  "ajustes": [],
+  "visual": "emilio",
+  "n": 57
+ },
+ {
+  "seccion": "Conclusión",
+  "voz": "emilio",
+  "texto": "El IC hace improbable el beneficio buscado, pero no descarta uno moderado ni un perjuicio leve.",
+  "origen": "El IC hace improbable el beneficio buscado, pero no descarta uno moderado ni un perjuicio leve.",
+  "ajustes": [],
+  "visual": "emilio",
+  "n": 58
+ },
+ {
+  "seccion": "Conclusión",
+  "voz": "emilio",
+  "texto": "La hemorragia sintomática y la mortalidad tampoco difirieron de forma significativa.",
+  "origen": "La hemorragia sintomática y la mortalidad tampoco difirieron de forma significativa.",
+  "ajustes": [],
+  "visual": "emilio",
+  "n": 59
+ },
+ {
+  "seccion": "Conclusión",
+  "voz": "emilio",
+  "texto": "El estudio no permite concluir que el enfriamiento reduzca la hemorragia intracraneal, que es un hallazgo exploratorio, ni informa sobre infartos iniciales grandes u otros protocolos de enfriamiento.",
+  "origen": "El estudio no permite concluir que el enfriamiento reduzca la hemorragia intracraneal, que es un hallazgo exploratorio, ni informa sobre infartos iniciales grandes u otros protocolos de enfriamiento.",
+  "ajustes": [],
+  "visual": "emilio",
+  "n": 60
+ },
+ {
+  "seccion": "Cierre",
+  "voz": "emilio",
+  "texto": "Si quieres el análisis completo, con todos los detalles del ensayo, lo encuentras en resumenestrials.com. Suscríbete a EMEICRÍTICA para no perderte el próximo ensayo. Nos vemos.",
+  "origen": "",
+  "ajustes": [
+   "nueva"
+  ],
+  "visual": "emilio",
+  "n": 61
+ }
+]
