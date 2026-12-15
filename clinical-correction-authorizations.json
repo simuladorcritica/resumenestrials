@@ -1,61 +1,29 @@
 {
   "schema_version": 1,
-  "base_sha": "a8a8b6a446cd627746a05a3cc8f37f62207e4cff",
+  "base_sha": "c5a48fea3ab7c24d9cae45555fedd79a3f98e08e",
   "authorizations": [
     {
-      "id": 400,
+      "id": 249,
       "fields": [
-        "cuerpo",
-        "fecha_revision"
-      ],
-      "reason": "Corrección (nocturna 2026-12-14) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\400_INSPIRES\\contrainteligencia_20261214n.md)."
-    },
-    {
-      "id": 393,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección (nocturna 2026-12-14) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\393_REDUCE-AMI\\contrainteligencia_20261214n.md)."
-    },
-    {
-      "id": 257,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección (nocturna 2026-12-14) (12 hallazgos: 12 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\257_VICTAS\\contrainteligencia_20261214n.md)."
-    },
-    {
-      "id": 399,
-      "fields": [
+        "financiacion",
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección (nocturna 2026-12-14 · 3c) (3 hallazgos: 3 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\399_TIMELESS\\contrainteligencia_20261214n.md)."
+      "reason": "Corrección del equipo crítico, issue #507 (EC-249-20261215-H1 a H10: 1 MAYOR, 9 MENOR); equipo editorial (2 rondas) y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\249_STAND\\contrainteligencia_20261215c.md)."
     },
     {
-      "id": 255,
+      "id": 70,
       "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección (nocturna 2026-12-14 · 3c) (5 hallazgos: 5 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\255_BLING_III\\contrainteligencia_20261214n.md)."
-    },
-    {
-      "id": 269,
-      "fields": [
+        "autor",
+        "financiacion",
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección (nocturna 2026-12-14 · 3c), issue #500 (13 hallazgos: 13 MENOR); equipo editorial y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\269_CLEAR\\contrainteligencia_20261214n.md)."
+      "reason": "Corrección (correcciones de la rutina de día 2026-12-15) de 31 hallazgos de la auditoría del archivo (RN-70-20261215-H1 a H31: 8 CRÍTICO, 3 MAYOR, 20 MENOR); equipo editorial (2 rondas), contrainteligencia y Resolución obligatoria APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\70_EPaNIC\\contrainteligencia_20261215c.md)."
     }
   ]
 }
