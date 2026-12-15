@@ -3,26 +3,116 @@
   "actualizado": "2026-12-15",
   "estandar": "noviembre de 2026",
   "archivo": {
-    "total": 404,
-    "auditados": 403,
-    "sin_auditar": 1
+    "total": 405,
+    "auditados": 405,
+    "sin_auditar": 0
   },
   "en_revision": [
     70,
     249
   ],
-  "sin_auditar": [
-    70
-  ],
+  "sin_auditar": [],
   "con_errores_abiertos": [
+    70,
     249
   ],
   "errores_abiertos": {
-    "CRÍTICO": 0,
-    "MAYOR": 1,
-    "MENOR": 312
+    "CRÍTICO": 8,
+    "MAYOR": 4,
+    "MENOR": 293
   },
   "correcciones": [
+    {
+      "id": 400,
+      "fecha": "2026-12-15",
+      "pr": 508,
+      "campos": [
+        "cuerpo"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 3
+      },
+      "texto": "Corregimos 3 errores (3 menores) que encontró nuestro equipo crítico: poblacion y redaccion. Cambió: resumen completo."
+    },
+    {
+      "id": 399,
+      "fecha": "2026-12-15",
+      "pr": 508,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 3
+      },
+      "texto": "Corregimos 3 errores (3 menores) que encontró nuestro equipo crítico: poblacion. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 393,
+      "fecha": "2026-12-15",
+      "pr": 508,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 3
+      },
+      "texto": "Corregimos 3 errores (3 menores) que encontró nuestro equipo crítico: cifras, interpretación de resultados y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 269,
+      "fecha": "2026-12-15",
+      "pr": 508,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 13
+      },
+      "texto": "Corregimos 13 errores (13 menores) que encontró nuestro equipo crítico: cifras, estadística, omisiones y redacción clínica. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 257,
+      "fecha": "2026-12-15",
+      "pr": 508,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 12
+      },
+      "texto": "Corregimos 12 errores (12 menores) que encontró nuestro equipo crítico: cifras, estilo, omisiones, redaccion y seguridad. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 255,
+      "fecha": "2026-12-15",
+      "pr": 508,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 5
+      },
+      "texto": "Corregimos 5 errores (5 menores) que encontró nuestro equipo crítico: cifras, interpretación de resultados, omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
     {
       "id": 388,
       "fecha": "2026-12-14",
