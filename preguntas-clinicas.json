@@ -2509,6 +2509,49 @@
           "frase": "añadir una infusión intraarterial selectiva de solución salina fría durante la trombectomía mejora la distribución de la escala de Rankin modificada a 90 días, frente a la trombectomía sola"
         }
       }
+    },
+    {
+      "id": 405,
+      "fecha": "2026-12-15",
+      "huella": "1e612c79a3695a9d",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "El comparador fue la misma pauta con salina a temperatura ambiente, de 22 a 25 °C"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si añadir una infusión intraarterial de solución salina a 4 °C durante la trombectomía endovascular, frente a salina a temperatura ambiente"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si añadir una infusión intraarterial de solución salina a 4 °C durante la trombectomía endovascular, frente a salina a temperatura ambiente"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si añadir una infusión intraarterial de solución salina a 4 °C durante la trombectomía endovascular, frente a salina a temperatura ambiente"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si añadir una infusión intraarterial de solución salina a 4 °C durante la trombectomía endovascular, frente a salina a temperatura ambiente"
+        }
+      }
     }
   ],
   "preguntas": [
