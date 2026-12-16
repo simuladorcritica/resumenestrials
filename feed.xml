@@ -4,8 +4,15 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>DKAT: tiamina como tratamiento coadyuvante en la cetoacidosis diabética</title>
+    <id>https://resumenestrials.com/trials/dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica/</id>
+    <link href="https://resumenestrials.com/trials/dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica/"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética.</summary>
+  </entry>
   <entry>
     <title>EPaNIC: nutrición parenteral temprana frente a tardía en adultos en estado crítico</title>
     <id>https://resumenestrials.com/trials/epanic-retrasar-nutricion-parenteral-octavo-dia-reduce-infecciones-acorta-estancia/</id>
@@ -348,12 +355,5 @@
     <link href="https://resumenestrials.com/trials/betami-danblock-betabloqueadores-tras-infarto-miocardio-pacientes-insuficiencia-cardiaca/"/>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>Evaluar si el tratamiento oral prolongado con betabloqueadores, iniciado en los 14 días posteriores a un infarto de miocardio en pacientes con fracción de eyección del ventrículo izquierdo de al menos 40% y sin insuficiencia cardiaca, reduce un compuesto de muerte por cualquier causa o eventos…</summary>
-  </entry>
-  <entry>
-    <title>BaxHTN: eficacia y seguridad del baxdrostat en la hipertensión no controlada y resistente</title>
-    <id>https://resumenestrials.com/trials/baxhtn-eficacia-seguridad-baxdrostat-hipertension-no-controlada-resistente/</id>
-    <link href="https://resumenestrials.com/trials/baxhtn-eficacia-seguridad-baxdrostat-hipertension-no-controlada-resistente/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>Evaluar si añadir baxdrostat de 1 mg o 2 mg al tratamiento de base reduce la presión sistólica sentada a las 12 semanas, frente a placebo, en adultos con hipertensión no controlada o resistente.</summary>
   </entry>
 </feed>

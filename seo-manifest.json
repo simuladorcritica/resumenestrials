@@ -2775,8 +2775,8 @@
     "url": "https://resumenestrials.com/trials/interact4-reduccion-intensiva-presion-arterial-ambulancia-accidente-cerebrovascular-hiperagudo/",
     "title": "INTERACT4: reducción intensiva de la presión arterial en la ambulancia en el ictus hiperagudo",
     "relacionados": [
-      239,
       303,
+      239,
       376
     ],
     "seo_title": "INTERACT4 trial: reducción intensiva de la presión arterial en la ambulancia en el ictus hiperagudo | Resúmenes Trials",
@@ -3705,8 +3705,8 @@
     "title": "ROCKET AF: rivaroxabán frente a warfarina en la fibrilación auricular no valvular",
     "relacionados": [
       93,
-      37,
-      362
+      362,
+      37
     ],
     "seo_title": "ROCKET AF trial: rivaroxabán frente a warfarina en la fibrilación auricular no valvular | Resúmenes Trials",
     "description": "ROCKET AF: Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica ( HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin…",
@@ -8245,8 +8245,8 @@
     "title": "VICTAS: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis",
     "relacionados": [
       87,
-      195,
-      52
+      406,
+      195
     ],
     "seo_title": "VICTAS trial: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis | Resúmenes Trials",
     "description": "VICTAS: La mediana de días libres de ventilador y vasopresores a 30 días fue de 25 con la combinación frente a 26 con placebo (diferencia de medianas −1 día…",
@@ -11137,7 +11137,7 @@
     "relacionados": [
       305,
       301,
-      394
+      379
     ],
     "seo_title": "ALPACA trial: lepodisiran, un ARN pequeño de interferencia de larga duración dirigido contra la lipoproteína(a) | Resúmenes Trials",
     "description": "ALPACA: Entre los días 60 y 180, el cambio porcentual de la lipoproteína(a) promediado en el tiempo frente a placebo fue de −93.9 puntos porcentuales con 400…",
@@ -12208,8 +12208,8 @@
     "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
     "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
     "relacionados": [
-      291,
       353,
+      291,
       395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
@@ -12895,5 +12895,34 @@
       "population": "La población fueron adultos de 18 a 85 años con ictus isquémico agudo por oclusión de la arteria carótida interna o del segmento M1 de la arteria cerebral media, aleatorizables en las 24 horas desde la última vez que se les vio bien, con una puntuación de 6 o más en la NIHSS (escala de ictus de los Institutos Nacionales de Salud de Estados Unidos, de 0 a 42, donde más puntos indican un déficit más grave) y un Rankin previo de…"
     },
     "datePublished": "2026-12-15"
+  },
+  "406": {
+    "slug": "dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica",
+    "path": "/trials/dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica/",
+    "url": "https://resumenestrials.com/trials/dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica/",
+    "title": "DKAT: tiamina como tratamiento coadyuvante en la cetoacidosis diabética",
+    "relacionados": [
+      257
+    ],
+    "seo_title": "DKAT trial: tiamina como tratamiento coadyuvante en la cetoacidosis diabética | Resúmenes Trials",
+    "description": "DKAT: El bicarbonato a lo largo de 24 horas no mostró diferencia significativa entre tiamina y placebo ( p = 0.343 ; diferencia ajustada a las 24 horas de…",
+    "clusters": [
+      {
+        "name": "Renal y ácido-base",
+        "path": "/medicina-critica/renal-acido-base/",
+        "url": "https://resumenestrials.com/medicina-critica/renal-acido-base/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica-16x9.jpg",
+      "https://resumenestrials.com/images/trials/dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica-4x3.jpg",
+      "https://resumenestrials.com/images/trials/dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética.",
+      "answer": "El bicarbonato a lo largo de 24 horas no mostró diferencia significativa entre tiamina y placebo ( p = 0.343 ; diferencia ajustada a las 24 horas de −0.34 mEq/L, IC 95% −1.74 a 1.05).",
+      "population": "La población fueron adultos de 18 años o más ingresados en el hospital con cetoacidosis diabética, definida por un bicarbonato sérico de 15 mEq/L o menos, una brecha aniónica mayor de 12 mEq/L, cetonas en orina o beta-hidroxibutirato sérico mayor de 3 mmol/L y, si el equipo había hecho gasometría, un pH de 7.24 o menos. Debían incluirse en las 6 horas siguientes a cumplir esos criterios. El 54% era de raza blanca y el 31% de…"
+    },
+    "datePublished": "2026-12-16"
   }
 }
