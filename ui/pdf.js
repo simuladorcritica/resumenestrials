@@ -154,7 +154,7 @@ export async function generatePDF(item,{brief=false,format='a4',download=true}={
   para([{t:'Vancouver: ',k:'readB'},{t:'Editorial EMEICRÍTICA. '+t+' [Internet]. Resúmenes Trials; '+(vanDate?vanDate+' ':'')+'[citado '+cited+']. Disponible en: '},{t:canonical,c:C.accent,link:canonical}],{size:cs,lh:clh,fonts:{r:'read',b:'readI'}})
  },close);
  section('Aviso',C.muted,()=>{para([{t:'Resumen crítico independiente; no sustituye la lectura del artículo original y puede contener errores; las correcciones se publican en la web.'}],{size:cs,lh:clh})},close);
- section('Contacto',C.muted,()=>{para([{t:'X: @resumenestrials · Telegram: @ResumenesTrials · '},{t:'resumenestrials@outlook.com',c:C.accent,link:'mailto:resumenestrials@outlook.com'}],{size:cs,lh:clh})},close);
+ section('Contacto',C.muted,()=>{para([{t:'X: @resumenestrials · Telegram: @ResumenesTrials · Instagram: @resumenestrials · LinkedIn: Resúmenes Trials · '},{t:'resumenestrials@outlook.com',c:C.accent,link:'mailto:resumenestrials@outlook.com'}],{size:cs,lh:clh})},close);
  // Footer on every page: sand hairline, imprint, page count and the canonical URL.
  const count=doc.getNumberOfPages();
  for(let i=1;i<=count;i++){doc.setPage(i);const fy=mobile?H-36:H-50;doc.setDrawColor(...C.line);doc.setLineWidth(.6);doc.line(M,fy,W-M,fy);const fsz=mobile?6.4:7;put('ui',fsz,'Resúmenes Trials · Editorial EMEICRÍTICA',M,fy+(mobile?9:10),C.muted);put('ui',fsz,'Página '+i+' de '+count,W-M,fy+(mobile?9:10),C.muted,{right:true});put('ui',mobile?6:6.8,mobile?'resumenestrials.com · Resumen N.º '+item.id:canonical,M,fy+(mobile?18:21),C.accent,{link:canonical})}

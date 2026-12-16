@@ -563,7 +563,7 @@ def tone(area):return {"Medicina Crítica":"critica","Medicina Interna":"interna
 NAV=[("/","Edición actual"),("/medicina-critica/","Medicina Crítica"),("/medicina-interna/","Medicina Interna"),("/mapa/","Mapa de evidencia"),("/archivo/","Archivo")]
 MEMBER=[("/biblioteca.html","Mi biblioteca"),("/cuenta.html","Cuenta")]
 INFO=[("/metodologia/","Metodología"),("/correcciones/","Correcciones"),("/equipo-editorial/","Editorial"),("/privacidad/","Privacidad"),("/terminos/","Términos")]
-SOCIAL=[("https://t.me/ResumenesTrials","Telegram"),("https://x.com/resumenestrials","X"+SEP+"@resumenestrials")]
+SOCIAL=[("https://t.me/ResumenesTrials","Telegram"),("https://x.com/resumenestrials","X"+SEP+"@resumenestrials"),("https://www.instagram.com/resumenestrials/","Instagram"),("https://www.linkedin.com/in/resumenes-trials-aa88a0456/","LinkedIn")]
 def brand(small=False):return '<a class="ev-brand" href="/" aria-label="Resúmenes Trials, ir al inicio"><span class="ev-brand-mark"><img src="/logo.png" width="40" height="40" alt=""></span><span class="ev-brand-name" aria-hidden="true">Resúmenes <b>Trials</b></span></a>'
 def header(home=False):
  search=('<form class="ev-search" role="search" action="/archivo/" method="get" data-ev-search-form>'
