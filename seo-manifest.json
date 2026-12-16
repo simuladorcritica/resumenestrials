@@ -3269,7 +3269,7 @@
     "relacionados": [
       101,
       35,
-      291
+      58
     ],
     "seo_title": "DAPA-CKD trial: dapagliflozina en pacientes con enfermedad renal crónica | Resúmenes Trials",
     "description": "DAPA-CKD: La dapagliflozina redujo el compuesto de descenso sostenido del 50% o más en la tasa de filtrado glomerular, enfermedad renal terminal, o muerte de…",
@@ -10955,6 +10955,7 @@
     "url": "https://resumenestrials.com/trials/mint-ensayo-fase-3-inebilizumab-miastenia-gravis-generalizada/",
     "title": "MINT: ensayo de fase 3 de inebilizumab en la miastenia gravis generalizada",
     "relacionados": [
+      407,
       330
     ],
     "seo_title": "MINT trial: ensayo de fase 3 de inebilizumab en la miastenia gravis generalizada | Resúmenes Trials",
@@ -12208,8 +12209,8 @@
     "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
     "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
     "relacionados": [
-      353,
       291,
+      353,
       395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
@@ -12922,6 +12923,30 @@
       "question": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética.",
       "answer": "El bicarbonato a lo largo de 24 horas no mostró diferencia significativa entre tiamina y placebo ( p = 0.343 ; diferencia ajustada a las 24 horas de −0.34 mEq/L, IC 95% −1.74 a 1.05).",
       "population": "La población fueron adultos de 18 años o más ingresados en el hospital con cetoacidosis diabética, definida por un bicarbonato sérico de 15 mEq/L o menos, una brecha aniónica mayor de 12 mEq/L, cetonas en orina o beta-hidroxibutirato sérico mayor de 3 mmol/L y, si el equipo había hecho gasometría, un pH de 7.24 o menos. Debían incluirse en las 6 horas siguientes a cumplir esos criterios. El 54% era de raza blanca y el 31% de…"
+    },
+    "datePublished": "2026-12-16"
+  },
+  "407": {
+    "slug": "prevail-eficacia-seguridad-gefurulimab-miastenia-gravis-generalizada",
+    "path": "/trials/prevail-eficacia-seguridad-gefurulimab-miastenia-gravis-generalizada/",
+    "url": "https://resumenestrials.com/trials/prevail-eficacia-seguridad-gefurulimab-miastenia-gravis-generalizada/",
+    "title": "PREVAIL: eficacia y seguridad del gefurulimab en la miastenia gravis generalizada",
+    "relacionados": [
+      344,
+      235
+    ],
+    "seo_title": "PREVAIL trial: eficacia y seguridad del gefurulimab en la miastenia gravis generalizada | Resúmenes Trials",
+    "description": "PREVAIL: A las 26 semanas, el MG-ADL cambió en media por mínimos cuadrados −4.2 puntos con gefurulimab frente a −2.6 con placebo (diferencia −1.6 ; IC 95%…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/prevail-eficacia-seguridad-gefurulimab-miastenia-gravis-generalizada-16x9.jpg",
+      "https://resumenestrials.com/images/trials/prevail-eficacia-seguridad-gefurulimab-miastenia-gravis-generalizada-4x3.jpg",
+      "https://resumenestrials.com/images/trials/prevail-eficacia-seguridad-gefurulimab-miastenia-gravis-generalizada-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar la eficacia y la seguridad del gefurulimab subcutáneo semanal frente a placebo sobre el cambio de la escala de actividades de la vida diaria en miastenia gravis (MG-ADL) a las 26 semanas en adultos con miastenia gravis generalizada y anticuerpos contra el receptor de acetilcolina.",
+      "answer": "A las 26 semanas, el MG-ADL cambió en media por mínimos cuadrados −4.2 puntos con gefurulimab frente a −2.6 con placebo (diferencia −1.6 ; IC 95%, −2.4 a −0.8; P < .001), y la puntuación cuantitativa de miastenia gravis (QMG), −4.5 con gefurulimab frente a −2.4 con placebo (diferencia −2.1; IC 95%, −3.1 a −1.1; P < .001).",
+      "population": "La población fueron adultos con miastenia gravis generalizada y anticuerpos contra el receptor de acetilcolina (AChR, por sus siglas en inglés), con al menos 90 días desde el diagnóstico, una clase II a IV de la clasificación de la Fundación Americana de Miastenia Gravis (MGFA, por sus siglas en inglés), es decir, con síntomas de leves o moderados a graves según los autores, y al menos 5 puntos en la escala de actividades de…"
     },
     "datePublished": "2026-12-16"
   }

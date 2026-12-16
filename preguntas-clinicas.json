@@ -2595,6 +2595,49 @@
           "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
         }
       }
+    },
+    {
+      "id": 407,
+      "fecha": "2026-12-16",
+      "huella": "8e6f8bb0880041bf",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del gefurulimab subcutáneo semanal frente a placebo"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del gefurulimab subcutáneo semanal frente a placebo"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "en adultos con miastenia gravis generalizada y anticuerpos contra el receptor de acetilcolina"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del gefurulimab subcutáneo semanal frente a placebo"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "sobre el cambio de la escala de actividades de la vida diaria en miastenia gravis (MG-ADL) a las 26 semanas"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "en adultos con miastenia gravis generalizada y anticuerpos contra el receptor de acetilcolina"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del gefurulimab subcutáneo semanal frente a placebo"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "en adultos con miastenia gravis generalizada y anticuerpos contra el receptor de acetilcolina"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "en adultos con miastenia gravis generalizada y anticuerpos contra el receptor de acetilcolina"
+        }
+      }
     }
   ],
   "preguntas": [
