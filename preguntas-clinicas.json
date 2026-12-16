@@ -2552,6 +2552,49 @@
           "frase": "Determinar si añadir una infusión intraarterial de solución salina a 4 °C durante la trombectomía endovascular, frente a salina a temperatura ambiente"
         }
       }
+    },
+    {
+      "id": 406,
+      "fecha": "2026-12-16",
+      "huella": "1b6a952cd649de36",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si la tiamina intravenosa añadida al tratamiento habitual acelera la corrección del bicarbonato en las primeras 24 horas en adultos con cetoacidosis diabética."
+        }
+      }
     }
   ],
   "preguntas": [
