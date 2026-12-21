@@ -4,8 +4,15 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>ImmunoSep: inmunoterapia de precisión para mejorar los desenlaces de la sepsis</title>
+    <id>https://resumenestrials.com/trials/immunosep-inmunoterapia-precision-mejorar-desenlaces-sepsis/</id>
+    <link href="https://resumenestrials.com/trials/immunosep-inmunoterapia-precision-mejorar-desenlaces-sepsis/"/>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Evaluar si la inmunoterapia de precisión, con anakinra para el síndrome similar a la activación macrofágica o interferón gamma para la inmunoparálisis, mejora la disfunción orgánica hasta el día 9 frente a placebo en adultos con sepsis por neumonía o bacteriemia.</summary>
+  </entry>
   <entry>
     <title>DKAT: tiamina como tratamiento coadyuvante en la cetoacidosis diabética</title>
     <id>https://resumenestrials.com/trials/dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica/</id>
@@ -348,12 +355,5 @@
     <link href="https://resumenestrials.com/trials/una-dosis-frente-a-tres-dosis-de-penicilina-g-benzatina-en-la-sifilis-temprana/"/>
     <updated>2026-12-10T00:00:00Z</updated>
     <summary>Determinar si, en la sífilis temprana, una sola dosis de 2.4 millones de unidades de penicilina G benzatina no es inferior a tres dosis semanales en la respuesta serológica a los 6 meses.</summary>
-  </entry>
-  <entry>
-    <title>REBOOT: betabloqueadores tras un infarto de miocardio sin fracción de eyección reducida</title>
-    <id>https://resumenestrials.com/trials/reboot-betabloqueadores-tras-infarto-miocardio-fraccion-eyeccion-reducida/</id>
-    <link href="https://resumenestrials.com/trials/reboot-betabloqueadores-tras-infarto-miocardio-fraccion-eyeccion-reducida/"/>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <summary>Determinar si iniciar un betabloqueador oral al alta, frente a no darlo, reduce el compuesto de muerte por cualquier causa, reinfarto u hospitalización por insuficiencia cardiaca en pacientes con infarto agudo de miocardio, manejo invasivo y fracción de eyección del ventrículo izquierdo mayor de…</summary>
   </entry>
 </feed>
