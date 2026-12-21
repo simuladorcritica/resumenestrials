@@ -2681,6 +2681,49 @@
           "frase": "mejora la disfunción orgánica hasta el día 9 frente a placebo en adultos con sepsis por neumonía o bacteriemia"
         }
       }
+    },
+    {
+      "id": 409,
+      "fecha": "2026-12-21",
+      "huella": "3e07e709a7208cab",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "oxígeno nasal de alto flujo frente a ventilación no invasiva en pacientes con insuficiencia respiratoria aguda"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el oxígeno nasal de alto flujo es no inferior a la ventilación no invasiva en la tasa de intubación endotraqueal o muerte a 7 días en cinco grupos de adultos con insuficiencia respiratoria aguda"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si el oxígeno nasal de alto flujo es no inferior a la ventilación no invasiva en la tasa de intubación endotraqueal o muerte a 7 días en cinco grupos de adultos con insuficiencia respiratoria aguda"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si el oxígeno nasal de alto flujo es no inferior a la ventilación no invasiva en la tasa de intubación endotraqueal o muerte a 7 días en cinco grupos de adultos con insuficiencia respiratoria aguda"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "edema pulmonar agudo cardiogénico con SpO2 menor de 95%"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "oxígeno nasal de alto flujo frente a ventilación no invasiva en pacientes con insuficiencia respiratoria aguda"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Incluyó a adultos ingresados en la unidad de cuidados intensivos (UCI), urgencias o planta por insuficiencia respiratoria aguda"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "tenía inestabilidad hemodinámica, shock cardiogénico o síndrome coronario agudo con coronariografía en 24 horas"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "oxígeno nasal de alto flujo frente a ventilación no invasiva en pacientes con insuficiencia respiratoria aguda"
+        }
+      }
     }
   ],
   "preguntas": [
