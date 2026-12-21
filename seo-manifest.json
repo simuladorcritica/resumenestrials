@@ -4119,8 +4119,8 @@
     "title": "REMAP-CAP: simvastatina en pacientes en estado crítico con Covid-19",
     "relacionados": [
       136,
-      145,
-      64
+      410,
+      145
     ],
     "seo_title": "REMAP-CAP trial: simvastatina en pacientes en estado crítico con Covid-19 | Resúmenes Trials",
     "description": "REMAP-CAP: La simvastatina alcanzó una probabilidad posterior de superioridad del 95,9% sobre no recibir estatinas en días libres de soporte orgánico, pero no…",
@@ -4436,7 +4436,7 @@
     "relacionados": [
       127,
       145,
-      122
+      410
     ],
     "seo_title": "REMAP-CAP trial: antagonistas del receptor de interleucina-6 en pacientes en estado crítico con Covid-19 | Resúmenes Trials",
     "description": "REMAP-CAP: Tanto tocilizumab como sarilumab aumentaron los días libres de soporte de órganos frente a la atención estándar, con razones de posibilidades…",
@@ -13014,6 +13014,30 @@
       "question": "Evaluar si el oxígeno nasal de alto flujo es no inferior a la ventilación no invasiva en la tasa de intubación endotraqueal o muerte a 7 días en cinco grupos de adultos con insuficiencia respiratoria aguda.",
       "answer": "En el modelo bayesiano jerárquico, el alto flujo cumplió el criterio de no inferioridad (margen de odds ratio 1.55) en cuatro de cinco grupos; en los hipoxémicos no inmunodeprimidos, la intubación o muerte a 7 días fue del 32.5% con alto flujo frente al 33.1% con ventilación no invasiva (OR 1.02; ICr 95%, 0.81 a 1.26…",
       "population": "Incluyó a adultos ingresados en la unidad de cuidados intensivos (UCI), urgencias o planta por insuficiencia respiratoria aguda: saturación periférica de oxígeno (SpO2) menor de 90% o presión arterial de oxígeno (PaO2) menor de 60 mm Hg con aire ambiente, más trabajo respiratorio o frecuencia respiratoria mayor de 25 por minuto. Formaron grupos excluyentes: hipoxémicos no inmunodeprimidos; hipoxémicos inmunodeprimidos…"
+    },
+    "datePublished": "2026-12-21"
+  },
+  "410": {
+    "slug": "remap-cap-oseltamivir-pacientes-estado-critico-gripe",
+    "path": "/trials/remap-cap-oseltamivir-pacientes-estado-critico-gripe/",
+    "url": "https://resumenestrials.com/trials/remap-cap-oseltamivir-pacientes-estado-critico-gripe/",
+    "title": "REMAP-CAP: oseltamivir en pacientes en estado crítico con gripe",
+    "relacionados": [
+      127,
+      136
+    ],
+    "seo_title": "REMAP-CAP trial: oseltamivir en pacientes en estado crítico con gripe | Resúmenes Trials",
+    "description": "REMAP-CAP: La mortalidad a 90 días fue del 20% con 5 días de oseltamivir y del 19% con 10 días frente al 14% sin antiviral, con razones de momios (OR)…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/remap-cap-oseltamivir-pacientes-estado-critico-gripe-16x9.jpg",
+      "https://resumenestrials.com/images/trials/remap-cap-oseltamivir-pacientes-estado-critico-gripe-4x3.jpg",
+      "https://resumenestrials.com/images/trials/remap-cap-oseltamivir-pacientes-estado-critico-gripe-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si el oseltamivir durante 5 o 10 días, frente a no dar antiviral, reduce la mortalidad a 90 días en pacientes críticos con gripe confirmada que reciben soporte orgánico.",
+      "answer": "La mortalidad a 90 días fue del 20% con 5 días de oseltamivir y del 19% con 10 días frente al 14% sin antiviral, con razones de momios (OR) ajustadas de 2.13 (intervalo de credibilidad del 95%, ICr 95%, 1.03 a 4.52) y 2.17 (ICr 95%, 1.05 a 4.64) frente a no dar antiviral (análisis bayesiano, sin valor p) y una probabilidad…",
+      "population": "El estudio se preguntó si, en pacientes críticos con gripe confirmada, el oseltamivir durante 5 o 10 días reduce la mortalidad a 90 días frente a no dar ningún antiviral. La población fueron pacientes de 12 años o más hospitalizados con gripe confirmada en laboratorio que recibían soporte orgánico: respiratorio (oxígeno nasal de alto flujo con al menos 30 L por minuto y una fracción inspirada de oxígeno, FiO2, de 0.4 o más…"
     },
     "datePublished": "2026-12-21"
   }
