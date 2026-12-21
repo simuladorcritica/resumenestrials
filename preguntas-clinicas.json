@@ -2638,6 +2638,49 @@
           "frase": "en adultos con miastenia gravis generalizada y anticuerpos contra el receptor de acetilcolina"
         }
       }
+    },
+    {
+      "id": 408,
+      "fecha": "2026-12-21",
+      "huella": "4779717a2ce6aa04",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Recibieron hidrocortisona a dosis bajas, que también modula la inflamación"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "con anakinra para el síndrome similar a la activación macrofágica o interferón gamma para la inmunoparálisis"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "con anakinra para el síndrome similar a la activación macrofágica o interferón gamma para la inmunoparálisis"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "mejora la disfunción orgánica hasta el día 9 frente a placebo en adultos con sepsis por neumonía o bacteriemia"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "mejora la disfunción orgánica hasta el día 9 frente a placebo en adultos con sepsis por neumonía o bacteriemia"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "con anakinra para el síndrome similar a la activación macrofágica o interferón gamma para la inmunoparálisis"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "con anakinra para el síndrome similar a la activación macrofágica o interferón gamma para la inmunoparálisis"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "mejora la disfunción orgánica hasta el día 9 frente a placebo en adultos con sepsis por neumonía o bacteriemia"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "mejora la disfunción orgánica hasta el día 9 frente a placebo en adultos con sepsis por neumonía o bacteriemia"
+        }
+      }
     }
   ],
   "preguntas": [
