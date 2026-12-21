@@ -7,7 +7,7 @@
     "relacionados": [
       79,
       88,
-      139
+      409
     ],
     "seo_title": "SOHO trial: oxígeno de alto flujo u oxígeno estándar en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "SOHO: La mortalidad a los 28 días fue del 14.6% con alto flujo frente al 14.6% con oxígeno estándar . Según los autores, el alto flujo pareció reducir las…",
@@ -2157,7 +2157,7 @@
     "relacionados": [
       56,
       90,
-      251
+      83
     ],
     "seo_title": "BOX trial: duración de la prevención de la fiebre con dispositivo tras un paro cardiaco | Resúmenes Trials",
     "description": "BOX: Prolongar la prevención de la fiebre con dispositivo hasta 72 horas, frente a 36 horas, no produjo una diferencia significativa en la muerte o la…",
@@ -2585,8 +2585,8 @@
     "title": "FLORALI: oxígeno de alto flujo por cánula nasal en la insuficiencia respiratoria hipoxémica aguda",
     "relacionados": [
       1,
-      139,
-      80
+      409,
+      139
     ],
     "seo_title": "FLORALI trial: oxígeno de alto flujo por cánula nasal en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "FLORALI: Sin diferencia significativa en la intubación entre las tres estrategias ( 38% alto flujo vs 47% oxígeno estándar vs 50% ventilación no invasiva…",
@@ -2775,8 +2775,8 @@
     "url": "https://resumenestrials.com/trials/interact4-reduccion-intensiva-presion-arterial-ambulancia-accidente-cerebrovascular-hiperagudo/",
     "title": "INTERACT4: reducción intensiva de la presión arterial en la ambulancia en el ictus hiperagudo",
     "relacionados": [
-      303,
       239,
+      303,
       376
     ],
     "seo_title": "INTERACT4 trial: reducción intensiva de la presión arterial en la ambulancia en el ictus hiperagudo | Resúmenes Trials",
@@ -4526,7 +4526,7 @@
     "relacionados": [
       180,
       150,
-      79
+      3
     ],
     "seo_title": "PREOXI trial: ventilación no invasiva para la preoxigenación durante la intubación de urgencia | Resúmenes Trials",
     "description": "PREOXI: La hipoxemia durante la intubación fue menos frecuente con ventilación no invasiva que con mascarilla de oxígeno: 9.1% frente a 18.5% (diferencia de…",
@@ -4582,7 +4582,7 @@
     "relacionados": [
       26,
       391,
-      184
+      164
     ],
     "seo_title": "CULPRIT-SHOCK trial: estrategias de intervención coronaria percutánea en pacientes con infarto agudo de miocardio y shock cardiogénico | Resúmenes Trials",
     "description": "CULPRIT-SHOCK: El desenlace compuesto de muerte o terapia de reemplazo renal a 30 días fue menor con angioplastia de la arteria culpable únicamente: 45.9%…",
@@ -6233,8 +6233,8 @@
     "title": "SAVE-ICU: sedación inhalada con isoflurano en adultos con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica",
     "relacionados": [
       232,
-      79,
-      88
+      88,
+      79
     ],
     "seo_title": "SAVE-ICU trial: sedación inhalada con isoflurano en adultos con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica | Resúmenes Trials",
     "description": "SAVE-ICU: La mortalidad hospitalaria fue del 42.5% con la sedación inhalada frente al 43.8% con la intravenosa , con un riesgo relativo de 0.98 (IC 95%, 0.84…",
@@ -6850,8 +6850,8 @@
     "url": "https://resumenestrials.com/trials/prevent-clot-aspirina-heparina-peso-molecular-tromboprofilaxis-despues-fractura/",
     "title": "PREVENT CLOT: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura",
     "relacionados": [
-      351,
       196,
+      351,
       27
     ],
     "seo_title": "PREVENT CLOT trial: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura | Resúmenes Trials",
@@ -10711,7 +10711,7 @@
     "relacionados": [
       165,
       338,
-      386
+      356
     ],
     "seo_title": "MATINEE trial: mepolizumab para prevenir las exacerbaciones de la EPOC con fenotipo eosinofílico | Resúmenes Trials",
     "description": "MATINEE: En pacientes con EPOC, exacerbaciones frecuentes y al menos 300 eosinófilos por microlitro que recibían triple terapia inhalada, la tasa anualizada…",
@@ -12983,6 +12983,37 @@
       "question": "Evaluar si la inmunoterapia de precisión, con anakinra para el síndrome similar a la activación macrofágica o interferón gamma para la inmunoparálisis, mejora la disfunción orgánica hasta el día 9 frente a placebo en adultos con sepsis por neumonía o bacteriemia.",
       "answer": "El descenso de al menos 1.4 puntos del SOFA medio hasta el día 9 lo alcanzaron 35.1% con inmunoterapia de precisión frente a 17.9% con placebo (diferencia 17.2 puntos porcentuales; IC 95%, 6.8 a 27.2; P = .002), sin diferencia significativa en la mortalidad a 28 días (43.5% con inmunoterapia frente a 49.7% con placebo; OR 0.78…",
       "population": "La población fueron adultos con sepsis según la definición Sepsis-3, causada por neumonía adquirida en la comunidad, neumonía hospitalaria, neumonía asociada a ventilador (NAV) o bacteriemia primaria, con menos de 72 horas entre el diagnóstico de sepsis y el inicio del tratamiento ciego. Debían tener uno de dos estados inmunes medidos en un laboratorio central por país. El síndrome similar a la activación macrofágica (MALS…"
+    },
+    "datePublished": "2026-12-21"
+  },
+  "409": {
+    "slug": "renovate-oxigeno-nasal-alto-flujo-ventilacion-no-invasiva-pacientes-insuficiencia",
+    "path": "/trials/renovate-oxigeno-nasal-alto-flujo-ventilacion-no-invasiva-pacientes-insuficiencia/",
+    "url": "https://resumenestrials.com/trials/renovate-oxigeno-nasal-alto-flujo-ventilacion-no-invasiva-pacientes-insuficiencia/",
+    "title": "RENOVATE: oxígeno nasal de alto flujo frente a ventilación no invasiva en pacientes con insuficiencia respiratoria aguda",
+    "relacionados": [
+      79,
+      1,
+      139
+    ],
+    "seo_title": "RENOVATE trial: oxígeno nasal de alto flujo frente a ventilación no invasiva en pacientes con insuficiencia respiratoria aguda | Resúmenes Trials",
+    "description": "RENOVATE: En el modelo bayesiano jerárquico, el alto flujo cumplió el criterio de no inferioridad (margen de odds ratio 1.55) en cuatro de cinco grupos; en…",
+    "clusters": [
+      {
+        "name": "Ventilación e insuficiencia respiratoria",
+        "path": "/medicina-critica/ventilacion-respiratoria/",
+        "url": "https://resumenestrials.com/medicina-critica/ventilacion-respiratoria/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/renovate-oxigeno-nasal-alto-flujo-ventilacion-no-invasiva-pacientes-insuficiencia-16x9.jpg",
+      "https://resumenestrials.com/images/trials/renovate-oxigeno-nasal-alto-flujo-ventilacion-no-invasiva-pacientes-insuficiencia-4x3.jpg",
+      "https://resumenestrials.com/images/trials/renovate-oxigeno-nasal-alto-flujo-ventilacion-no-invasiva-pacientes-insuficiencia-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si el oxígeno nasal de alto flujo es no inferior a la ventilación no invasiva en la tasa de intubación endotraqueal o muerte a 7 días en cinco grupos de adultos con insuficiencia respiratoria aguda.",
+      "answer": "En el modelo bayesiano jerárquico, el alto flujo cumplió el criterio de no inferioridad (margen de odds ratio 1.55) en cuatro de cinco grupos; en los hipoxémicos no inmunodeprimidos, la intubación o muerte a 7 días fue del 32.5% con alto flujo frente al 33.1% con ventilación no invasiva (OR 1.02; ICr 95%, 0.81 a 1.26…",
+      "population": "Incluyó a adultos ingresados en la unidad de cuidados intensivos (UCI), urgencias o planta por insuficiencia respiratoria aguda: saturación periférica de oxígeno (SpO2) menor de 90% o presión arterial de oxígeno (PaO2) menor de 60 mm Hg con aire ambiente, más trabajo respiratorio o frecuencia respiratoria mayor de 25 por minuto. Formaron grupos excluyentes: hipoxémicos no inmunodeprimidos; hipoxémicos inmunodeprimidos…"
     },
     "datePublished": "2026-12-21"
   }
