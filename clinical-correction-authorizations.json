@@ -1,29 +1,183 @@
 {
   "schema_version": 1,
-  "base_sha": "c5a48fea3ab7c24d9cae45555fedd79a3f98e08e",
+  "base_sha": "78fac9c3b825db54d79e2b5a0cf869f8823d1d43",
   "authorizations": [
     {
-      "id": 249,
+      "id": 252,
       "fields": [
         "financiacion",
-        "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección del equipo crítico, issue #507 (EC-249-20261215-H1 a H10: 1 MAYOR, 9 MENOR); equipo editorial (2 rondas) y contrainteligencia APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\249_STAND\\contrainteligencia_20261215c.md)."
+      "reason": "Corrección de TOMAHAWK (12 hallazgos: RN-252-20261214-H1, RN-252-20261214-H2, RN-252-20261214-H3…); equipo editorial y contrainteligencia APROBADA."
     },
     {
-      "id": 70,
+      "id": 250,
       "fields": [
-        "autor",
         "financiacion",
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección (correcciones de la rutina de día 2026-12-15) de 31 hallazgos de la auditoría del archivo (RN-70-20261215-H1 a H31: 8 CRÍTICO, 3 MAYOR, 20 MENOR); equipo editorial (2 rondas), contrainteligencia y Resolución obligatoria APROBADA (D:\\OneDrive\\Escritorio\\PAGINA ECA\\ARTICULOS\\_ORGANIZADOR_DIARIO\\revision_nocturna\\equipo\\70_EPaNIC\\contrainteligencia_20261215c.md)."
+      "reason": "Corrección de AID-ICU (9 hallazgos: RN-250-20261203-H501, RN-250-20261214-H1, RN-250-20261214-H2…); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 245,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de MINT (13 hallazgos: RN-245-20261214-H1, RN-245-20261214-H2, RN-245-20261214-H3…); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 243,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de ANH (16 hallazgos: RN-243-20261214-H1, RN-243-20261214-H2, RN-243-20261214-H3…); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 251,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de BOX (10 hallazgos: RN-251-20261214-H1, RN-251-20261214-H2, RN-251-20261214-H3…); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 244,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de HEMOTION (17 hallazgos: RN-244-20261214-H1, RN-244-20261214-H2, RN-244-20261214-H3…); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 246,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de ATTIRE (16 hallazgos: RN-246-20261214-H1, RN-246-20261214-H2, RN-246-20261214-H3…); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 260,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de EMBOLISE (11 hallazgos: RN-260-20261214-H1, RN-260-20261214-H2, RN-260-20261214-H3…); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 23,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de VITaCCA (2 hallazgos: CI-23-20261124-H1, CI-23-20261124-H2); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 6,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de SODa-BIC, issue #209 (2 hallazgos: EC-6-20261104-CI1, EC-6-20261104-CI2); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 32,
+      "fields": [
+        "registro",
+        "financiacion",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de PANORAMIC y CanTreatCOVID (1 hallazgos: RN-32-20261210-H1); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 40,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de Aceleración de la decanulación de la traqueostomía con alimentación oroesofágica intermitente en la disfagia neurogénica (2 hallazgos: CI-40-20261201-H1, CI-40-20261201-H2); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 357,
+      "fields": [
+        "financiacion",
+        "cuerpo",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de CLEAR, issue #517 (5 hallazgos: EC-357-20261221-H1, EC-357-20261221-H2, EC-357-20261221-H3…); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 27,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de COBRRA (2 hallazgos: CI-27-20261126-H1, CI-27-20261126-H2); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 36,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de ADAPT AF-DES (2 hallazgos: CI-36-20261130-H1, CI-36-20261130-H2); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 69,
+      "fields": [
+        "financiacion",
+        "objetivo",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de CLOVERS (2 hallazgos: CI-69-20261204-H1, CI-69-20261204-H2); equipo editorial y contrainteligencia APROBADA."
+    },
+    {
+      "id": 59,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de EMPEROR-Reduced (2 hallazgos: CI-59-20261201-H1, CI-59-20261201-H2); equipo editorial y contrainteligencia APROBADA."
     }
   ]
 }

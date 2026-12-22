@@ -134,10 +134,10 @@
    "conflictos": "Sí: dos autores son empleados de la compañía; el primer autor y el autor principal recibieron fármacos gratuitos de la misma empresa para estudios propios."
   },
   "23": {
-   "de": "d2b8d0f3f580",
+   "de": "ddf66cecc251",
    "pago": "Organización Neerlandesa para la Investigación y el Desarrollo en Salud (ZonMW), con contrato al Amsterdam UMC como promotor.",
    "papel": "Ninguna empresa figura entre los financiadores; el financiador no tuvo papel en el diseño, la recogida, el análisis, la interpretación ni la redacción.",
-   "conflictos": "Sí: ocho autores declararon financiación de ZonMW; Angélique de Man recibió un honorario de Pascoe y otro autor declaró honorarios de numerosas compañías."
+   "conflictos": "Sí: ocho autores declararon financiación de ZonMW para este ensayo; Angélique de Man recibió un honorario de Pascoe y Arthur van Zanten declaró honorarios de varias compañías."
   },
   "24": {
    "de": "986eecfac8c6",
@@ -158,10 +158,10 @@
    "conflictos": "Sí: varios coautores declararon vínculos con Philips o Biotronik; el primer autor y el autor principal no refirieron relaciones con ellos."
   },
   "27": {
-   "de": "1a7f237918c1",
-   "pago": "Institutos Canadienses de Investigación en Salud, Medical Research Future Fund de Australia, Royal College of Surgeons de Irlanda y la Red Internacional de Investigación Clínica en Tromboembolismo Venoso.",
-   "papel": "Ninguna empresa figura entre los financiadores; según el artículo, los financiadores no participaron en el diseño, la conducción, el análisis ni la comunicación.",
-   "conflictos": "Sí: la autora correspondiente declaró honorarios de Bayer y de Bristol-Myers Squibb/Pfizer, y Côté, Ni Ainle y Schulman, vínculos con Pfizer o Bayer; 20 de los 30 autores con formulario no declararon ningún interés."
+   "de": "5fc819011042",
+   "pago": "Institutos Canadienses de Investigación en Salud, Medical Research Future Fund de Australia, Royal College of Surgeons de Irlanda (en especie) y una red internacional de investigación en tromboembolismo venoso.",
+   "papel": "Ningún financiador fabrica los anticoagulantes; según el artículo, no tuvieron papel en el diseño, la conducción, el análisis ni el manuscrito.",
+   "conflictos": "Sí: Castellucci declaró honorarios de Bayer y de Bristol-Myers Squibb/Pfizer; Côté, Ni Ainle y Schulman, vínculos con Pfizer o Bayer. De los 30 autores con formulario, 20 no declararon ningún interés."
   },
   "28": {
    "de": "9d62ddb649a0",
@@ -188,10 +188,10 @@
    "conflictos": "Sí: unos pocos autores declararon vínculos con farmacéuticas (entre ellas Pfizer, Merck, Gilead, Shionogi y Sandoz); Lewis y McGlothlin son empleados de Berry Consultants."
   },
   "32": {
-   "de": "4f2b4fe6037e",
+   "de": "a42c8bd3e2e5",
    "pago": "NIHR del Reino Unido para PANORAMIC, e Institutos Canadienses de Investigación en Salud con Health Canada para CanTreatCOVID; el antiviral de CanTreatCOVID lo aportó la Agencia de Salud Pública de Canadá.",
    "papel": "Ninguna empresa figura entre los financiadores; los documentos no describen el papel de los financiadores ni del fabricante.",
-   "conflictos": "Sí: Nguyen-Van-Tam, Khoo y Standing declararon vínculos con Pfizer, y Berry Consultants, que cobró por el diseño estadístico, emplea a cuatro coautores."
+   "conflictos": "Sí: Nguyen-Van-Tam, Khoo y Standing declararon vínculos con Pfizer, y Berry Consultants, que cobró por el diseño estadístico de PANORAMIC, emplea a cuatro coautores."
   },
   "33": {
    "de": "6941b0fb71f0",
@@ -212,10 +212,10 @@
    "conflictos": "Sí: siete coautores son empleados de Bayer, tres con acciones, y dos declararon solicitudes de patente pendientes; otros autores declararon vínculos con Bayer."
   },
   "36": {
-   "de": "5d21f49b046e",
-   "pago": "Beca del Cardiovascular Research Center de Corea del Sur bajo contrato con Samjin Pharmaceutical, una farmacéutica coreana.",
+   "de": "0eeca5661837",
+   "pago": "Beca del Cardiovascular Research Center de Corea del Sur bajo contrato con Samjin Pharmaceutical.",
    "papel": "Los financiadores no participaron en el diseño, la recogida ni el análisis de los datos, en la interpretación ni en la redacción del manuscrito.",
-   "conflictos": "Sí: uno de los autores correspondientes y un coautor refirieron becas de Samjin Pharmaceutical, el financiador; la mayoría de los autores no refirió conflictos."
+   "conflictos": "Sí: uno de los autores correspondientes (Kim) y un coautor (Hong) declararon becas de Samjin Pharmaceutical, el financiador; la mayoría de los autores no refirió conflictos."
   },
   "37": {
    "de": "85c83e004685",
@@ -350,10 +350,10 @@
    "conflictos": "Sí: cuatro de los once autores son empleados de Bayer y los demás, incluido el primer autor, Pitt B, declararon vínculos con Bayer."
   },
   "59": {
-   "de": "529e9aaf9119",
-   "pago": "Boehringer Ingelheim y Eli Lilly, fabricantes del producto estudiado.",
-   "papel": "Ejecutaron los análisis estadísticos con su propio personal, bajo supervisión de un comité ejecutivo con miembros académicos y con verificación independiente por un bioestadístico externo.",
-   "conflictos": "Sí: el primer autor y 12 autores académicos declararon pagos de Boehringer Ingelheim durante el estudio, y varios coautores son empleados de Boehringer Ingelheim."
+   "de": "26acfde814be",
+   "pago": "Boehringer Ingelheim y Eli Lilly, patrocinadores del ensayo.",
+   "papel": "Empleados del patrocinador hicieron los análisis estadísticos, con supervisión de la dirección académica; un estadístico independiente los replicó y verificó.",
+   "conflictos": "Sí: el primer autor y otros 12 autores académicos declararon pagos de Boehringer Ingelheim durante el estudio; seis coautores declararon empleo en Boehringer Ingelheim."
   },
   "60": {
    "de": "d4f73c74907d",
@@ -410,10 +410,10 @@
    "conflictos": "No consta en el resumen."
   },
   "69": {
-   "de": "3fb9401ed73d",
-   "pago": "Fondos exclusivamente públicos: trece subvenciones del National Heart, Lung, and Blood Institute (NHLBI) a los centros de la red PETAL.",
-   "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "Sí: tres coautores declararon vínculos con Baxter Healthcare, fabricante de soluciones intravenosas; el primer autor, consultoría y subvenciones de empresas de diagnóstico."
+   "de": "1756f89d3f90",
+   "pago": "National Heart, Lung, and Blood Institute (NHLBI), con trece subvenciones U01 dentro de la red PETAL.",
+   "papel": "Ninguna empresa figura entre los financiadores; el NHLBI nombró el comité de monitoreo y recogió su recomendación de detener el reclutamiento y la intervención activa.",
+   "conflictos": "Sí: Douglas, Self y Semler declararon vínculos con Baxter Healthcare; el primer autor, consultoría y opciones sobre acciones de Diagnostic Robotics y Prenosis; otros, varias compañías."
   },
   "70": {
    "de": "8e23df4fc85b",
@@ -1460,10 +1460,10 @@
    "conflictos": "Sí, uno: de los 54 formularios disponibles, 53 no declaran intereses; Kenichi Tanaka declara consultorías con CSL Behring y Octapharma USA y becas institucionales de Grifols USA y Octapharma USA."
   },
   "244": {
-   "de": "ac04a3c0287b",
+   "de": "13f4d8911808",
    "pago": "Institutos Canadienses de Investigación en Salud y Canadian Accelerating Clinical Trials Consortium.",
    "papel": "Los agradecimientos no mencionan compañías; el papel de los financiadores en el diseño, el análisis o la redacción no se reporta.",
-   "conflictos": "Sí: declaran intereses 13 autores, entre ellos Boyd (oxímetros cerebrales donados por Edwards Lifesciences) y Tinmouth (becas de Canadian Blood Services y consultoría de Bristol Myers Squibb); 42 no declaran intereses."
+   "conflictos": "Sí: declaran intereses 13 autores, entre ellos Boyd (oxímetros cerebrales donados por Edwards Lifesciences) y Tinmouth (consultoría de Bristol Myers Squibb); 42 no los declaran en el resumen."
   },
   "245": {
    "de": "cc4a6ce00f51",
@@ -1472,10 +1472,10 @@
    "conflictos": "Sí: de 44 formularios, 20 no declaran intereses; Carson y Brooks declaran vínculos con Cerus Corporation, y Alexander, White, Strom y otros autores, con compañías como Bayer, Pfizer, Sanofi y Fresenius Kabi."
   },
   "246": {
-   "de": "e729ad0b39a7",
+   "de": "8a4756837b91",
    "pago": "Health Innovation Challenge Fund, asociación entre el Wellcome Trust y el Department of Health and Social Care del Reino Unido.",
-   "papel": "Ninguna compañía aportó producto: la albúmina salió de las existencias habituales de los hospitales y se pagó íntegramente con la beca.",
-   "conflictos": "Sí, uno: de los 10 autores, 9 no declaran intereses; Nick Freemantle declara consultoría estadística para Allergan, AstraZeneca, Grifols Biologicals, Ipsen Biopharm, Novo Nordisk y Sanofi US Services."
+   "papel": "Ninguna compañía aportó producto: la albúmina salió de las existencias de los hospitales y se pagó con la beca. El papel del financiador en el diseño, el análisis y la redacción no se reporta.",
+   "conflictos": "Sí: Nick Freemantle declara consultoría estadística para Allergan, AstraZeneca, Grifols Biologicals, Ipsen Biopharm, Novo Nordisk y Sanofi US Services; los otros 9 autores no declaran intereses."
   },
   "247": {
    "de": "81474fe4ec22",
@@ -1496,9 +1496,9 @@
    "conflictos": "Sí: una coautora trabaja como bioestadística en Bristol Myers Squibb desde mayo de 2022; otro coautor anota que el PAIR Center financió el trabajo del personal de investigación."
   },
   "250": {
-   "de": "2b6fb5168ac8",
+   "de": "ef0a3a85902e",
    "pago": "Innovation Fund Denmark, Regional Medicines Fund, Zealand Region Research Fund, Intensive Care Symposium Hindsgavl y Foghts Foundation.",
-   "papel": "El fabricante no figura entre los financiadores: la farmacia hospitalaria compró el haloperidol a Janssen-Cilag; los financiadores no influyeron en el diseño, la conducción ni los datos.",
+   "papel": "El fabricante no figura entre los financiadores: una farmacia hospitalaria compró el haloperidol a Janssen-Cilag. Los financiadores no influyeron en el diseño, la conducción ni los datos.",
    "conflictos": "No consta en el resumen."
   },
   "251": {
@@ -1508,9 +1508,9 @@
    "conflictos": "No consta en el resumen."
   },
   "252": {
-   "de": "dbd5d2596294",
+   "de": "876d34fc3e23",
    "pago": "German Center for Cardiovascular Research (DZHK), que financió el ensayo por completo.",
-   "papel": "Ensayo iniciado por los investigadores, con el Hospital Universitario de Schleswig-Holstein como promotor; el papel del financiador no se reporta.",
+   "papel": "Ninguna empresa figura entre los financiadores. El artículo no describe el papel del DZHK; según el protocolo, la gestión central de datos correspondía a subproyectos del propio DZHK.",
    "conflictos": "No consta en el resumen."
   },
   "253": {
@@ -2138,8 +2138,8 @@
    "conflictos": "Sí: once de los 19 autores son empleados de AstraZeneca y una de Amgen; los siete autores académicos declaran vínculos con AstraZeneca."
   },
   "357": {
-   "de": "c949b0ebba25",
-   "pago": "Canadian Institutes of Health Research (CIHR), Population Health Research Institute (PHRI) y Boston Scientific, con una beca de investigación patrocinada por el investigador.",
+   "de": "eccf3de34dcb",
+   "pago": "Canadian Institutes of Health Research (CIHR), Population Health Research Institute (PHRI) y Boston Scientific (beca para un estudio iniciado por el investigador, según el protocolo).",
    "papel": "Según el artículo, los financiadores no tuvieron papel en el diseño ni en la conducción; Tiofarma suministró los fármacos y placebos y donó parte de ellos.",
    "conflictos": "Sí: Jolly, Moreno y Kala declaran vínculos con Boston Scientific (y Montalescot, según el apéndice); ningún autor declara vínculos con Tiofarma ni con Indena."
   },

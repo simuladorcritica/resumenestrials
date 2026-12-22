@@ -174,7 +174,7 @@
     "title": "SODa-BIC: bicarbonato de sodio en adultos en estado crítico con acidosis metabólica y shock",
     "relacionados": [],
     "seo_title": "SODa-BIC trial: bicarbonato de sodio en adultos en estado crítico con acidosis metabólica y shock | Resúmenes Trials",
-    "description": "SODa-BIC: Sin diferencia significativa: el evento renal adverso mayor ocurrió en 40.2% frente a 39.4% a los 30 días (diferencia ajustada 1.2 puntos; IC 95%…",
+    "description": "SODa-BIC: Sin diferencia significativa: el evento renal adverso mayor ocurrió en 40.2% frente a 39.4% con bicarbonato frente a placebo a los 30 días…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -189,11 +189,11 @@
     ],
     "intent": {
       "question": "Determinar si una infusión de bicarbonato de sodio, frente a placebo, reduce los eventos renales adversos mayores a 30 días en adultos críticos con acidosis metabólica que reciben vasopresores.",
-      "answer": "Sin diferencia significativa: el evento renal adverso mayor ocurrió en 40.2% frente a 39.4% a los 30 días (diferencia ajustada 1.2 puntos; IC 95%, −7.1 a 9.4; p = 0.78).",
-      "population": "La población fueron adultos de dieciocho años o más ingresados en cuidados intensivos que recibían una infusión continua de vasopresores para corregir la hipotensión y que además cursaban con acidosis metabólica, definida por tres criterios simultáneos: un pH por debajo de 7.30, un exceso de base no mayor de −4 mmol por litro y una presión parcial de dióxido de carbono arterial no mayor de 45 mm Hg sin intubación, o no mayor…"
+      "answer": "Sin diferencia significativa: el evento renal adverso mayor ocurrió en 40.2% frente a 39.4% con bicarbonato frente a placebo a los 30 días (diferencia ajustada 1.2 puntos; IC 95%, −7.1 a 9.4; p = 0.78), sin descartar diferencias menores clínicamente relevantes.",
+      "population": "La población fueron adultos de dieciocho años o más ingresados en cuidados intensivos que recibían una infusión continua de vasopresores para corregir la hipotensión y que además cursaban con acidosis metabólica, definida por tres criterios simultáneos: un pH por debajo de 7.30, un exceso de base no mayor de −4 mmol por litro y una presión parcial de dióxido de carbono arterial (PaCO2) no mayor de 45 mm Hg sin intubación, o no…"
     },
     "datePublished": "2026-08-15",
-    "dateModified": "2026-11-05"
+    "dateModified": "2026-12-22"
   },
   "7": {
     "slug": "suddicu-descontaminacion-selectiva-tubo-digestivo-ventilacion-mecanica-cuidados-intensivos",
@@ -752,7 +752,7 @@
       "population": "La población fueron adultos en coma tras un paro cardiaco extrahospitalario con ritmo inicial desfibrilable y una puntuación en la escala de coma de Glasgow igual o menor de 8, reclutados en dos centros académicos y cuatro hospitales generales de los Países Bajos; no se reportó la raza ni la etnia. Se excluyó a quienes tenían insuficiencia renal terminal, déficit conocido de glucosa-6-fosfato deshidrogenasa, urolitiasis…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-22"
   },
   "24": {
     "slug": "reboarrest-oclusion-aortica-balon-reboa-prehospitalaria-paro-cardiaco-extrahospitalario-no",
@@ -858,10 +858,10 @@
     "relacionados": [
       351,
       282,
-      17
+      362
     ],
     "seo_title": "COBRRA trial: riesgo de hemorragia con apixabán frente a rivaroxabán en la tromboembolia venosa aguda | Resúmenes Trials",
-    "description": "COBRRA: Apixabán fue superior: la hemorragia clínicamente relevante ocurrió en 3.3% frente a 7.1% con rivaroxabán (riesgo relativo 0.46; IC 95%, 0.33 a 0.65…",
+    "description": "COBRRA: Apixabán fue superior: la hemorragia clínicamente relevante ocurrió en 3.3% con apixabán frente a 7.1% con rivaroxabán (riesgo relativo 0.46; IC 95%…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -876,11 +876,11 @@
     ],
     "intent": {
       "question": "Determinar si apixabán es superior a rivaroxabán en seguridad, medida como hemorragia clínicamente relevante, durante 3 meses de tratamiento de la enfermedad tromboembólica venosa aguda.",
-      "answer": "Apixabán fue superior: la hemorragia clínicamente relevante ocurrió en 3.3% frente a 7.1% con rivaroxabán (riesgo relativo 0.46; IC 95%, 0.33 a 0.65; p<0.001) , con una recurrencia trombótica que pareció similar (1.1% con apixabán frente a 1.0% con rivaroxabán), aunque el ensayo no tenía potencia para ella.",
+      "answer": "Apixabán fue superior: la hemorragia clínicamente relevante ocurrió en 3.3% con apixabán frente a 7.1% con rivaroxabán (riesgo relativo 0.46; IC 95%, 0.33 a 0.65; p<0.001) , con una recurrencia trombótica que pareció similar (1.1% con apixabán frente a 1.0% con rivaroxabán), aunque el ensayo no tenía potencia para ella.",
       "population": "La población fueron adultos de 18 años o más con enfermedad tromboembólica venosa aguda sintomática, definida como trombosis venosa profunda proximal de la extremidad inferior o embolia pulmonar segmentaria o más proximal. Se excluyeron quienes habían recibido anticoagulación terapéutica durante más de 72 horas antes de la inclusión, la insuficiencia renal con aclaramiento de creatinina menor de 30 ml por minuto, cualquier…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-26"
+    "dateModified": "2026-12-22"
   },
   "28": {
     "slug": "closure-af-cierre-percutaneo-orejuela-izquierda-mejor-tratamiento-medico-fibrilacion-auricular",
@@ -1041,10 +1041,10 @@
     "intent": {
       "question": "Determinar si el nirmatrelvir-ritonavir precoz reduce la hospitalización o la muerte por cualquier causa a 28 días en adultos comunitarios, mayoritariamente vacunados, con mayor riesgo de Covid-19 grave.",
       "answer": "Sin diferencia significativa en la hospitalización o la muerte, con intervalos amplios que no descartan un efecto: 0.8% con el antiviral frente a 0.7% con el cuidado habitual en PANORAMIC (razón de probabilidades ajustada 1.18; intervalo de credibilidad del 95%, 0.55 a 2.62; probabilidad de superioridad 0.334) y 0.6% con el…",
-      "population": "La población fueron adultos de la comunidad con mayor riesgo, definidos por tener 50 años o más, o 18 o más con enfermedades concomitantes relevantes, con prueba positiva para SARS-CoV-2 y síntomas de 5 días o menos. La gran mayoría estaba vacunada, cerca del 98%. Se excluyeron el embarazo, la lactancia, la falta de anticoncepción eficaz no hormonal en personas en edad fértil, el tratamiento en curso con el antiviral y las…"
+      "population": "La población fueron adultos de la comunidad con mayor riesgo, definidos por tener 50 años o más, o 18 o más con enfermedades concomitantes relevantes, con prueba positiva para SARS-CoV-2 y síntomas de 5 días o menos. La gran mayoría estaba vacunada, más del 98%. Se excluyeron el embarazo, la lactancia, la falta de anticoncepción eficaz no hormonal en personas en edad fértil, el tratamiento en curso con el antiviral y las…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-22"
   },
   "33": {
     "slug": "fast-iii-vffr-obtenido-angiografia-ffr-guia-presion-guiar-revascularizacion-coronaria",
@@ -1168,11 +1168,11 @@
     ],
     "intent": {
       "question": "Determinar si, más de un año después de implantar un stent liberador de fármaco, la monoterapia con un anticoagulante oral directo no es inferior a la combinación de ese anticoagulante con clopidogrel para los eventos adversos clínicos netos a un año, en pacientes con fibrilación auricular.",
-      "answer": "La monoterapia fue no inferior y superior: los eventos adversos netos ocurrieron en el 9.6% frente al 17.2% con la combinación (hazard ratio [HR] 0.54; IC 95.2%, 0.37 a 0.77; p<0.001 para superioridad) , una diferencia que pareció deberse sobre todo a menos hemorragias.",
+      "answer": "La monoterapia fue no inferior y superior: los eventos adversos netos ocurrieron en el 9.6% frente al 17.2% con la combinación (hazard ratio [HR] 0.54; IC 95.2%, 0.37 a 0.77; p<0.001 para superioridad) ; en los secundarios, con IC no ajustados por multiplicidad, hubo menos hemorragias con monoterapia.",
       "population": "La población fueron pacientes con fibrilación auricular a quienes se había implantado un stent liberador de fármaco de segunda o tercera generación al menos un año antes, con enfermedad coronaria estable y alto riesgo tromboembólico, definido por una puntuación CHA2DS2-VASc de 2 o más. La CHA2DS2-VASc estima el riesgo de ictus en la fibrilación auricular en una escala de 0 a 9, donde las puntuaciones altas indican mayor…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-22"
   },
   "37": {
     "slug": "ocean-rivaroxaban-aspirina-tras-ablacion-exitosa-fibrilacion-auricular",
@@ -1285,11 +1285,11 @@
     ],
     "intent": {
       "question": "Determinar si la alimentación intermitente por sonda oroesofágica, frente a la sonda nasogástrica, acorta el tiempo hasta la decanulación en pacientes traqueostomizados con disfagia neurogénica manejados bajo un protocolo estandarizado de decanulación.",
-      "answer": "El tiempo hasta la decanulación fue significativamente más corto con la sonda oroesofágica intermitente que con la nasogástrica ( 22.16 frente a 26.33 días ; diferencia 4.17 días; IC 95%, 1.90 a 6.44; p menor de 0.001), y la decanulación a los 30 días, desenlace secundario sin ajuste por multiplicidad, pareció más frecuente…",
-      "population": "La población fueron adultos traqueostomizados con disfagia neurogénica confirmada por videoendoscopia de la deglución con una puntuación en la escala de penetración-aspiración mayor de 3; además debían estar clínicamente estables, con capacidad cognitiva conservada para cooperar, con motilidad gastrointestinal adecuada, definida como tolerancia a nutrición enteral a 150 mL por hora o más, y con el objetivo clínico de lograr la…"
+      "answer": "El tiempo hasta la decanulación fue significativamente más corto con la sonda oroesofágica intermitente que con la nasogástrica (media de 22.16 frente a 26.33 días ; diferencia 4.17 días; IC 95%, 1.90 a 6.44; p menor de 0.001; media según el artículo, aunque sus métodos describen medianas con censura al día 30), y la…",
+      "population": "La población fueron adultos traqueostomizados con disfagia neurogénica confirmada por videoendoscopia de la deglución con una puntuación en la escala de penetración-aspiración mayor de 3; además debían estar clínicamente estables (resolución del daño neurológico agudo, destete de la ventilación mecánica invasiva desde hacía más de 48 horas y traqueostomía colocada desde hacía más de 1 semana), con capacidad cognitiva…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-22"
   },
   "41": {
     "slug": "posicion-en-sillon-fuera-de-la-cama-frente-a-posicion-semiincorporada-en-la-cama-para",
@@ -1896,8 +1896,8 @@
     "title": "EMPEROR-Reduced: desenlaces cardiovasculares y renales con empagliflozina en la insuficiencia cardiaca",
     "relacionados": [
       66,
-      92,
-      72
+      72,
+      92
     ],
     "seo_title": "EMPEROR-Reduced trial: desenlaces cardiovasculares y renales con empagliflozina en la insuficiencia cardiaca | Resúmenes Trials",
     "description": "EMPEROR-Reduced: La empagliflozina redujo el desenlace compuesto de muerte cardiovascular u hospitalización por insuficiencia cardíaca frente a placebo (…",
@@ -1920,11 +1920,11 @@
     ],
     "intent": {
       "question": "Determinar si la empagliflozina, añadida al tratamiento estándar, reduce el riesgo combinado de muerte cardiovascular u hospitalización por insuficiencia cardíaca, frente a placebo, en pacientes con insuficiencia cardíaca crónica y fracción de eyección del 40% o menos, con o sin diabetes.",
-      "answer": "La empagliflozina redujo el desenlace compuesto de muerte cardiovascular u hospitalización por insuficiencia cardíaca frente a placebo ( 19.4% frente a 24.7% ; HR 0.75; IC 95%, 0.65-0.86; P<0.001), un beneficio explicado sobre todo por menos hospitalizaciones, sin diferencia significativa en la mortalidad cardiovascular aislada…",
-      "population": "La población reclutada fueron adultos con insuficiencia cardíaca crónica en clase funcional II, III o IV de la New York Heart Association y fracción de eyección del ventrículo izquierdo del 40% o menos, con o sin diabetes, procedentes de centros de Norteamérica, Latinoamérica, Europa y Asia; en cuanto a la raza, siete de cada diez pacientes se identificaron como blancos, cerca de uno de cada seis como asiáticos y una minoría…"
+      "answer": "La empagliflozina redujo el desenlace compuesto de muerte cardiovascular u hospitalización por insuficiencia cardíaca frente a placebo ( 19.4% con empagliflozina frente a 24.7% con placebo ; HR 0.75; IC 95%, 0.65-0.86; P<0.001), una diferencia que, según los autores, se relacionó sobre todo con menos hospitalizaciones, sin…",
+      "population": "La población reclutada fueron adultos con insuficiencia cardíaca crónica en clase funcional II, III o IV de la New York Heart Association y fracción de eyección del ventrículo izquierdo del 40% o menos, con o sin diabetes, procedentes de centros de Norteamérica, Latinoamérica, Europa, Asia y otra región (Australia e India); en cuanto a la raza, siete de cada diez pacientes se identificaron como blancos, cerca de uno de cada…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-22"
   },
   "60": {
     "slug": "icu-rox-oxigenoterapia-conservadora-no-mejora-dias-libres-ventilador",
@@ -2262,12 +2262,12 @@
       "https://resumenestrials.com/images/trials/clovers-restringir-fluidos-priorizar-vasopresores-no-cambia-mortalidad-hipotension-septica-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si una estrategia restrictiva de fluidos con vasopresores tempranos reduce la mortalidad por cualquier causa antes del alta a domicilio a los 90 días, en comparación con una estrategia liberal de fluidos, en pacientes con hipotensión inducida por sepsis.",
-      "answer": "La estrategia restrictiva de fluidos con vasopresores tempranos no mostró una diferencia significativa en la muerte antes del alta a domicilio hasta el día 90 frente a la estrategia liberal (restrictiva frente a liberal, 14.0% frente a 14.9% ; diferencia -0.9 puntos porcentuales; IC 95%, -4.4 a 2.6; P=0.61), pese a lograr una…",
+      "question": "Determinar si una estrategia restrictiva de fluidos con vasopresores tempranos reduce la mortalidad por cualquier causa antes del alta a domicilio hasta el día 90, en comparación con una estrategia liberal de fluidos, en pacientes con hipotensión inducida por sepsis.",
+      "answer": "La estrategia restrictiva de fluidos con vasopresores tempranos no mostró una diferencia significativa en la muerte antes del alta a domicilio hasta el día 90 frente a la estrategia liberal (restrictiva frente a liberal, 14.0% frente a 14.9% ; diferencia -0.9 puntos porcentuales; IC 95%, -4.4 a 2.6; P=0.61), pese a que los…",
       "population": "La población fueron adultos de 18 años o más, con infección sospechada o confirmada e hipotensión inducida por sepsis, definida como presión arterial sistólica menor de 100 mmHg, presión arterial media menor de 65 mmHg o infusión de vasopresor en curso tras recibir al menos 1 litro de fluido intravenoso, siempre que la hipotensión persistiera pese a haber recibido entre 1 y 3 litros de fluido y hubiera transcurrido menos de 4…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-22"
   },
   "70": {
     "slug": "epanic-retrasar-nutricion-parenteral-octavo-dia-reduce-infecciones-acorta-estancia",
@@ -2649,8 +2649,8 @@
     "title": "APROCCHSS: hidrocortisona más fludrocortisona en adultos con shock séptico",
     "relacionados": [
       133,
-      181,
-      203
+      203,
+      181
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
     "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% vs 49.1%; razón de riesgo 0.88, IC 95%, 0.78 a…",
@@ -3269,7 +3269,7 @@
     "relacionados": [
       101,
       35,
-      58
+      291
     ],
     "seo_title": "DAPA-CKD trial: dapagliflozina en pacientes con enfermedad renal crónica | Resúmenes Trials",
     "description": "DAPA-CKD: La dapagliflozina redujo el compuesto de descenso sostenido del 50% o más en la tasa de filtrado glomerular, enfermedad renal terminal, o muerte de…",
@@ -3705,8 +3705,8 @@
     "title": "ROCKET AF: rivaroxabán frente a warfarina en la fibrilación auricular no valvular",
     "relacionados": [
       93,
-      362,
-      37
+      37,
+      362
     ],
     "seo_title": "ROCKET AF trial: rivaroxabán frente a warfarina en la fibrilación auricular no valvular | Resúmenes Trials",
     "description": "ROCKET AF: Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica ( HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin…",
@@ -5363,8 +5363,8 @@
     "title": "SINGLE-AF: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus",
     "relacionados": [
       37,
-      36,
-      375
+      375,
+      36
     ],
     "seo_title": "SINGLE-AF trial: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus | Resúmenes Trials",
     "description": "SINGLE-AF: El desenlace primario ocurrió en 0.5% de los pacientes con anticoagulación frente a 1.5% sin anticoagulación (hazard ratio de subdistribución, HR…",
@@ -7811,7 +7811,7 @@
       224
     ],
     "seo_title": "ANH trial: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca | Resúmenes Trials",
-    "description": "ANH: La hemodilución normovolémica aguda no redujo de forma significativa la transfusión de glóbulos rojos alogénicos durante la hospitalización: 27.3% frente…",
+    "description": "ANH: La hemodilución normovolémica aguda no redujo de forma significativa la transfusión de glóbulos rojos alogénicos durante la hospitalización: 27.3% con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/anh-ensayo-aleatorizado-hemodilucion-normovolemica-aguda-cirugia-cardiaca-16x9.jpg",
@@ -7820,10 +7820,11 @@
     ],
     "intent": {
       "question": "Determinar si la hemodilución normovolémica aguda, frente al cuidado habitual, reduce la proporción de adultos sometidos a cirugía cardiaca con circulación extracorpórea que reciben al menos una unidad de glóbulos rojos alogénicos durante la hospitalización.",
-      "answer": "La hemodilución normovolémica aguda no redujo de forma significativa la transfusión de glóbulos rojos alogénicos durante la hospitalización: 27.3% frente a 29.2% (riesgo relativo 0.93; IC 95%, 0.81 a 1.07; p = 0.34) , sin diferencia significativa frente al cuidado habitual ni en la mortalidad a 30 días o durante la…",
+      "answer": "La hemodilución normovolémica aguda no redujo de forma significativa la transfusión de glóbulos rojos alogénicos durante la hospitalización: 27.3% con hemodilución frente a 29.2% con cuidado habitual (riesgo relativo 0.93; IC 95%, 0.81 a 1.07; p = 0.34) , sin diferencia significativa frente al cuidado habitual ni en la…",
       "population": "La población fueron adultos programados para cirugía cardiaca electiva con circulación extracorpórea (CEC) de cualquier tipo: revascularización coronaria, cirugía valvular o de aorta ascendente, implante de asistencia ventricular, cierre de comunicación interauricular o combinaciones. La raza fue autorreportada: eran blancos el 78.4% y el 77.8% de cada grupo, y asiáticos el 19.3% y el 19.8%. Procedían de centros de Europa…"
     },
-    "datePublished": "2026-10-28"
+    "datePublished": "2026-10-28",
+    "dateModified": "2026-12-22"
   },
   "242": {
     "slug": "dellphi-305-mantenimiento-tarlatamab-durvalumab-cancer-pulmon-celulas-pequenas-estadio-extendido",
@@ -7862,7 +7863,7 @@
       247
     ],
     "seo_title": "HEMOTION trial: estrategia de transfusión liberal o restrictiva en pacientes con traumatismo craneoencefálico | Resúmenes Trials",
-    "description": "HEMOTION: La estrategia liberal no redujo de forma significativa el resultado neurológico desfavorable a los 6 meses: 68.4% frente a 73.5% (riesgo relativo…",
+    "description": "HEMOTION: La estrategia liberal no redujo de forma significativa el resultado neurológico desfavorable a los 6 meses: 68.4% con la estrategia liberal frente a…",
     "clusters": [
       {
         "name": "SDRA y ECMO",
@@ -7882,10 +7883,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de transfusión liberal, con umbral de hemoglobina de 10 g/dl o menos, frente a una restrictiva, con umbral de 7 g/dl o menos, reduce el resultado neurológico desfavorable a los 6 meses en adultos críticos con traumatismo craneoencefálico moderado o grave y anemia.",
-      "answer": "La estrategia liberal no redujo de forma significativa el resultado neurológico desfavorable a los 6 meses: 68.4% frente a 73.5% (riesgo relativo 0.93; IC 95%, 0.83 a 1.04; valor p no reportado) , con una diferencia absoluta ajustada de 5.4 puntos porcentuales (IC 95%, −2.9 a 13.7) y sin diferencia significativa en la mortalidad…",
-      "population": "La población fueron adultos en cuidados intensivos con traumatismo craneoencefálico cerrado agudo, moderado o grave, con 12 o menos puntos en la escala de coma de Glasgow (de 3 a 15; menos puntos, menor conciencia), y anemia, definida como hemoglobina de 10 g/dl o menos. La raza la informaron pacientes o representantes: eran blancos el 70.7% y el 74.9% de cada grupo."
+      "answer": "La estrategia liberal no redujo de forma significativa el resultado neurológico desfavorable a los 6 meses: 68.4% con la estrategia liberal frente a 73.5% con la restrictiva (riesgo relativo 0.93; IC 95%, 0.83 a 1.04; valor p no reportado) , con una diferencia absoluta ajustada, restrictiva frente a liberal, de 5.4 puntos…",
+      "population": "La población fueron adultos en cuidados intensivos con traumatismo craneoencefálico cerrado agudo, moderado o grave, con 12 o menos puntos en la escala de coma de Glasgow (de 3 a 15; menos puntos, menor conciencia), y anemia, definida como hemoglobina de 10 g/dl o menos. La raza la informaron pacientes o representantes: eran blancos el 70.7% con la estrategia liberal y el 74.9% con la restrictiva."
     },
-    "datePublished": "2026-10-28"
+    "datePublished": "2026-10-28",
+    "dateModified": "2026-12-22"
   },
   "245": {
     "slug": "mint-estrategia-transfusion-restrictiva-liberal-infarto-miocardio-anemia",
@@ -7913,10 +7915,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de transfusión liberal, con umbral de hemoglobina menor de 10 g/dl, frente a una restrictiva, con umbral de 7 a 8 g/dl, modifica el riesgo de infarto de miocardio o muerte a 30 días en adultos con infarto agudo de miocardio y anemia.",
-      "answer": "La estrategia liberal no redujo de forma significativa el infarto o la muerte a 30 días: 16.9% con la restrictiva frente a 14.5% con la liberal (riesgo relativo 1.15; IC 95%, 0.99 a 1.34; p = 0.07) , sin diferencia significativa tampoco en la muerte a 30 días (9.9% frente a 8.3%).",
+      "answer": "La estrategia liberal no redujo de forma significativa el infarto o la muerte a 30 días: 16.9% con la restrictiva frente a 14.5% con la liberal (riesgo relativo 1.15; IC 95%, 0.99 a 1.34; p = 0.07) , sin diferencia significativa tampoco en la muerte a 30 días (9.9% con la restrictiva frente a 8.3% con la liberal).",
       "population": "La población fueron adultos hospitalizados con un infarto agudo de miocardio con o sin elevación del ST, de tipo 1, 2, 4b o 4c según la Tercera Definición Universal, y hemoglobina menor de 10 g/dl en las 24 horas previas, procedentes de seis países de América, Europa y Oceanía. La raza fue blanca en el 70.6%, negra en el 12.6% y otra en el 7.0%; faltó en el 9.9%, incluidos los 323 pacientes de Francia, donde según el artículo…"
     },
-    "datePublished": "2026-10-28"
+    "datePublished": "2026-10-28",
+    "dateModified": "2026-12-22"
   },
   "246": {
     "slug": "attire-ensayo-aleatorizado-infusiones-albumina-pacientes-hospitalizados-cirrosis",
@@ -7925,7 +7928,7 @@
     "title": "ATTIRE: ensayo aleatorizado de infusiones de albúmina en pacientes hospitalizados con cirrosis",
     "relacionados": [],
     "seo_title": "ATTIRE trial: ensayo aleatorizado de infusiones de albúmina en pacientes hospitalizados con cirrosis | Resúmenes Trials",
-    "description": "ATTIRE: La albúmina dirigida no redujo de forma significativa el compuesto de infección nueva, disfunción renal o muerte entre los días 3 y 15: 29.7% frente a…",
+    "description": "ATTIRE: La albúmina dirigida no mostró diferencia significativa en el compuesto de infección nueva, disfunción renal o muerte entre los días 3 y 15: 29.7% con…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -7945,10 +7948,11 @@
     ],
     "intent": {
       "question": "Determinar si las infusiones diarias de albúmina humana al 20% para llevar la albúmina sérica a 30 g/l o más, frente a la atención estándar, reducen el compuesto de infección nueva, disfunción renal o muerte entre los días 3 y 15 en adultos hospitalizados con cirrosis descompensada y albúmina menor de 30 g/l.",
-      "answer": "La albúmina dirigida no redujo de forma significativa el compuesto de infección nueva, disfunción renal o muerte entre los días 3 y 15: 29.7% frente a 30.2% con atención estándar (razón de momios ajustada 0.98; IC 95%, 0.71 a 1.33; p = 0.87) .",
+      "answer": "La albúmina dirigida no mostró diferencia significativa en el compuesto de infección nueva, disfunción renal o muerte entre los días 3 y 15: 29.7% con albúmina frente a 30.2% con atención estándar (razón de momios ajustada 0.98; IC 95%, 0.71 a 1.33; p = 0.87) .",
       "population": "La población fueron adultos hospitalizados en el Reino Unido por complicaciones agudas de una cirrosis descompensada, con albúmina sérica menor de 30 g/l en las primeras 72 horas del ingreso. La raza o etnia: No reportado."
     },
-    "datePublished": "2026-10-28"
+    "datePublished": "2026-10-28",
+    "dateModified": "2026-12-22"
   },
   "247": {
     "slug": "reality-efecto-estrategia-transfusion-sanguinea-restrictiva-liberal-eventos-cardiovasculares",
@@ -8054,7 +8058,7 @@
       259
     ],
     "seo_title": "AID-ICU trial: haloperidol para el tratamiento del delirium en pacientes de la UCI | Resúmenes Trials",
-    "description": "AID-ICU: Sin diferencia significativa en el primario: los días vivos y fuera del hospital a 90 días fueron 35.8 frente a 32.9 (diferencia ajustada 2.9 días…",
+    "description": "AID-ICU: Sin diferencia significativa en el primario: los días vivos y fuera del hospital a 90 días fueron, en media, 35.8 con haloperidol frente a 32.9 con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/aid-icu-haloperidol-tratamiento-delirium-pacientes-uci-16x9.jpg",
@@ -8063,10 +8067,11 @@
     ],
     "intent": {
       "question": "Determinar si el haloperidol intravenoso, frente a placebo, aumenta los días vivos y fuera del hospital a 90 días en adultos con delirium ingresados en la UCI.",
-      "answer": "Sin diferencia significativa en el primario: los días vivos y fuera del hospital a 90 días fueron 35.8 frente a 32.9 (diferencia ajustada 2.9 días; IC 95%, −1.2 a 7.0; p = 0.22).",
+      "answer": "Sin diferencia significativa en el primario: los días vivos y fuera del hospital a 90 días fueron, en media, 35.8 con haloperidol frente a 32.9 con placebo (diferencia ajustada 2.9 días; IC 95%, −1.2 a 7.0; p = 0.22).",
       "population": "La población fueron adultos de 18 años o más ingresados en una unidad de cuidados intensivos (UCI) por una condición aguda, no programada, y con delirium confirmado por una de dos herramientas de cribado validadas: el CAM-ICU, que da un resultado positivo o negativo, o la ICDSC, una lista de síntomas que va de 0 a 8 puntos, en la que 4 o más indican delirium. La raza o etnia es un dato No reportado: no se recogió porque, según…"
     },
-    "datePublished": "2026-11-01"
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-12-22"
   },
   "251": {
     "slug": "box-objetivos-oxigeno-supervivientes-comatosos-paro-cardiaco",
@@ -8076,7 +8081,7 @@
     "relacionados": [
       56,
       67,
-      4
+      90
     ],
     "seo_title": "BOX trial: objetivos de oxígeno en supervivientes comatosos de un paro cardiaco | Resúmenes Trials",
     "description": "BOX: Sin diferencia significativa en muerte o alta con discapacidad grave o coma a 90 días: 32.0% con la meta restrictiva frente a 33.9% con la liberal…",
@@ -8102,7 +8107,8 @@
       "answer": "Sin diferencia significativa en muerte o alta con discapacidad grave o coma a 90 días: 32.0% con la meta restrictiva frente a 33.9% con la liberal (hazard ratio 0.95; IC 95%, 0.75 a 1.21; p = 0.69).",
       "population": "La población fueron adultos de 18 años o más en coma tras un paro cardiaco extrahospitalario de presunta causa cardiaca, con recuperación sostenida de la circulación espontánea, atendidos en dos centros terciarios de Dinamarca. La raza o etnia no se reportó: no formaba parte de la base de datos del ensayo."
     },
-    "datePublished": "2026-11-01"
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-12-22"
   },
   "252": {
     "slug": "tomahawk-angiografia-tras-paro-cardiaco-extrahospitalario-elevacion-segmento-st",
@@ -8111,8 +8117,8 @@
     "title": "TOMAHAWK: angiografía tras un paro cardiaco extrahospitalario sin elevación del segmento ST",
     "relacionados": [
       130,
-      251,
-      117
+      117,
+      251
     ],
     "seo_title": "TOMAHAWK trial: angiografía tras un paro cardiaco extrahospitalario sin elevación del segmento ST | Resúmenes Trials",
     "description": "TOMAHAWK: Sin diferencia significativa en la mortalidad a 30 días: 54.0% con angiografía inmediata frente a 46.0% con angiografía diferida o selectiva (hazard…",
@@ -8133,7 +8139,8 @@
       "answer": "Sin diferencia significativa en la mortalidad a 30 días: 54.0% con angiografía inmediata frente a 46.0% con angiografía diferida o selectiva (hazard ratio 1.28; IC 95%, 1.00 a 1.63; p = 0.06).",
       "population": "La población fueron adultos de 30 años o más reanimados con éxito de un paro cardiaco extrahospitalario de posible origen cardiaco y sin elevación del segmento ST en el electrocardiograma posterior a la reanimación, con ritmo inicial desfibrilable o no desfibrilable, atendidos en hospitales de Alemania y Dinamarca. La raza o etnia no se reportó."
     },
-    "datePublished": "2026-11-01"
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-12-22"
   },
   "253": {
     "slug": "basics-efecto-tratamiento-liquidos-intravenosos-solucion-balanceada-solucion-salina-0",
@@ -8368,7 +8375,8 @@
       "answer": "La reoperación por recurrencia o progresión del hematoma a 90 días fue del 4.1% con embolización más cirugía frente al 11.3% con cirugía sola (RR 0.36; IC 95%, 0.11 a 0.80; p = 0.008).",
       "population": "La población fueron adultos de 18 a 90 años, de 39 centros de Estados Unidos, con un hematoma subdural subagudo o crónico en la tomografía e indicación de cirugía según el neurocirujano. Debían tener además al menos uno de estos hallazgos: síntomas neurológicos más allá de cefalea, inestabilidad o confusión; un déficit motor focal atribuible al hematoma; un espesor mayor de 15 mm; o una desviación de la línea media de 5 mm o…"
     },
-    "datePublished": "2026-11-03"
+    "datePublished": "2026-11-03",
+    "dateModified": "2026-12-22"
   },
   "261": {
     "slug": "prohip-reemplazo-total-cadera-entrenamiento-resistencia-artrosis-grave-cadera",
@@ -9319,7 +9327,7 @@
     "relacionados": [
       385,
       35,
-      157
+      58
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -11378,7 +11386,7 @@
       "population": "La población fueron adultos con infarto agudo de miocardio tratados con intervención coronaria percutánea (ICP), casi todos con elevación del segmento ST (IAMCEST); desde abril de 2020 entraron también infartos extensos sin elevación del ST (IAMSEST) con algún factor de riesgo. Se declararon blancos el 91.6% del grupo de colchicina y el 91.9% del de placebo. Procedían de 104 centros de 14 países, con el 66.8% de cada brazo en…"
     },
     "datePublished": "2026-11-24",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-22"
   },
   "358": {
     "slug": "regency-eficacia-seguridad-obinutuzumab-nefritis-lupica-activa",
@@ -11852,8 +11860,8 @@
     "url": "https://resumenestrials.com/trials/epic-cad-tratamiento-antitrombotico-edoxaban-fibrilacion-auricular-enfermedad-coronaria-estable/",
     "title": "EPIC-CAD: tratamiento antitrombótico con edoxabán en la fibrilación auricular y la enfermedad coronaria estable",
     "relacionados": [
-      275,
       36,
+      275,
       99
     ],
     "seo_title": "EPIC-CAD trial: tratamiento antitrombótico con edoxabán en la fibrilación auricular y la enfermedad coronaria estable | Resúmenes Trials",
@@ -12206,8 +12214,8 @@
     "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
     "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
     "relacionados": [
-      353,
       291,
+      353,
       395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
