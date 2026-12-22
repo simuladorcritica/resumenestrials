@@ -5363,8 +5363,8 @@
     "title": "SINGLE-AF: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus",
     "relacionados": [
       37,
-      375,
-      36
+      36,
+      375
     ],
     "seo_title": "SINGLE-AF trial: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus | Resúmenes Trials",
     "description": "SINGLE-AF: El desenlace primario ocurrió en 0.5% de los pacientes con anticoagulación frente a 1.5% sin anticoagulación (hazard ratio de subdistribución, HR…",
@@ -7056,7 +7056,7 @@
     "relacionados": [
       221,
       229,
-      225
+      193
     ],
     "seo_title": "Citrato de sodio frente a solución salina para el sellado de catéteres venosos centrales de hemodiálisis no tunelizados en adultos en estado crítico | Resúmenes Trials",
     "description": "Citrato de sodio frente a solución salina para el sellado de catéteres venosos centrales de hemodiálisis no tunelizados en adultos en estado crítico: La vida…",
@@ -7074,10 +7074,11 @@
     ],
     "intent": {
       "question": "Comparar el sellado con citrato de sodio frente al sellado con solución salina en la vida sin complicaciones de los catéteres de hemodiálisis no tunelizados en adultos críticos con insuficiencia renal aguda.",
-      "answer": "La vida mediana del catéter sin complicaciones fue de 12 días con citrato frente a 6 días con solución salina (HR 2.12; IC 95%, 1.32 a 3.4; p = 0.0019) , sin diferencias significativas en la tasa de bacteriemia relacionada con el catéter ni en la mortalidad.",
+      "answer": "La vida mediana del catéter sin complicaciones fue de 12 días con citrato frente a 6 días con solución salina (hazard ratio [HR] 2.12; IC 95%, 1.32 a 3.4; p = 0.0019) (el artículo no precisa la referencia del HR; por las medianas, corresponde a salino respecto a citrato), sin diferencias significativas en la tasa de bacteriemia…",
       "population": "La población fueron adultos mayores de 18 años, ingresados en cuidados intensivos con insuficiencia renal aguda, que necesitaban hemodiálisis continua o intermitente por un catéter venoso central no tunelizado. La raza o etnia no se reporta, y todos procedían de dos UCI de un hospital universitario francés."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-22"
   },
   "228": {
     "slug": "renal-intensidad-terapia-reemplazo-renal-continua-pacientes-estado-critico",
@@ -7362,7 +7363,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados en la UCI quirúrgica de un hospital universitario de Heidelberg, Alemania, con lesión renal aguda que requería terapia de reemplazo renal. La raza o etnia no se reporta. La sepsis fue la principal causa de la lesión renal, y cerca de 1 de cada 5 pacientes era un trasplantado hepático."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-22"
   },
   "230": {
     "slug": "andromeda-shock-2-reanimacion-hemodinamica-personalizada-dirigida-tiempo-llenado-capilar-shock",
@@ -8240,9 +8241,10 @@
     "intent": {
       "question": "Determinar si la administración continua de meropenem, frente a la intermitente, reduce un desenlace compuesto de mortalidad por cualquier causa y aparición de bacterias panresistentes o extensamente resistentes a los 28 días en pacientes críticos con sepsis.",
       "answer": "El compuesto de muerte o aparición de bacterias panresistentes o extensamente resistentes a los 28 días ocurrió en el 47% con infusión continua frente al 49% con administración intermitente (riesgo relativo 0.96; IC 95%, 0.81 a 1.13; p = 0.60) , sin diferencia significativa.",
-      "population": "La población fueron adultos en unidades de cuidados intensivos (UCI) de Croacia, Italia, Kazajistán y Rusia, con sepsis o shock séptico, a quienes el médico tratante había decidido iniciar meropenem. La raza la asignaron los clínicos: el 94% y el 95% eran blancos, el 2.7% asiáticos y el 2.4% y el 2.7% hispanos. Todos recibieron primero una carga de 1 g de meropenem, con independencia de la función renal, tras tomar, si…"
+      "population": "La población fueron adultos en unidades de cuidados intensivos (UCI) de Croacia, Italia, Kazajistán y Rusia, con sepsis o shock séptico, a quienes el médico tratante había decidido iniciar meropenem. La raza la asignaron los clínicos: con infusión continua y con administración intermitente, respectivamente, el 94% y el 95% eran blancos, el 2.7% de cada grupo asiáticos y el 2.4% y el 2.7% hispanos. Todos recibieron primero una…"
     },
-    "datePublished": "2026-11-02"
+    "datePublished": "2026-11-02",
+    "dateModified": "2026-12-22"
   },
   "257": {
     "slug": "victas-efecto-vitamina-c-tiamina-hidrocortisona-dias-libres-ventilador-vasopresores",
@@ -8348,7 +8350,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados en cuidados intensivos, intubados en las 24 horas previas a la selección y con una ventilación mecánica prevista de más de 24 horas, procedentes de ocho unidades de Dinamarca, Noruega y Suecia. Raza o etnia: No reportado."
     },
     "datePublished": "2026-11-02",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-22"
   },
   "260": {
     "slug": "embolise-embolizacion-adyuvante-arteria-meningea-media-hematoma-subdural",
@@ -8557,7 +8559,8 @@
       "answer": "Sin diferencia significativa en la mortalidad a 6 meses: murieron 109 de 249 participantes con dosis alta (estimación de Kaplan-Meier, 44.6% ) y 100 de 250 con dosis estándar ( 40.7% ), con un HR de 1.17 (IC 95%, 0.89 a 1.54; p = 0.25) .",
       "population": "Población. Adultos de 18 años o más con meningitis tuberculosa, con y sin infección por el virus de la inmunodeficiencia humana (VIH), en hospitales de Indonesia, Sudáfrica y Uganda. Raza o etnia: No reportado; según los autores, cerca de dos tercios eran ugandeses o sudafricanos y un tercio indonesios. Intervención. Rifampicina oral en dosis alta, de unos 35 mg/kg al día durante las primeras 8 semanas. A la combinación fija…"
     },
-    "datePublished": "2026-11-04"
+    "datePublished": "2026-11-04",
+    "dateModified": "2026-12-22"
   },
   "267": {
     "slug": "mosnodenvir-diario-como-profilaxis-del-dengue-en-un-modelo-de-infeccion-humana",
@@ -9327,7 +9330,7 @@
     "relacionados": [
       385,
       35,
-      58
+      157
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -10677,7 +10680,8 @@
       "answer": "El metotrexato no fue inferior a la prednisona: el cambio medio sin ajustar del porcentaje de la capacidad vital forzada (FVC) predicha a la semana 24 fue de 6.11 puntos con metotrexato y de 6.75 con prednisona, con una diferencia ajustada de -1.17 puntos porcentuales (IC 95%, -4.27 a 1.93; sin valor p informado) , dentro del…",
       "population": "La población fueron adultos con sarcoidosis pulmonar nunca tratada y con indicación pulmonar de tratarla, es decir, síntomas moderados o graves y riesgo de deterioro o de muerte. Todos se reclutaron en hospitales de Países Bajos, con el requisito de leer y entender neerlandés, y el 85% se declaró blanco, el 7% negro y el 7% de otro origen."
     },
-    "datePublished": "2026-11-17"
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-22"
   },
   "335": {
     "slug": "surmount-5-tirzepatida-comparacion-semaglutida-tratamiento-obesidad",
@@ -11164,7 +11168,8 @@
       "answer": "Entre los días 60 y 180, el cambio porcentual de la lipoproteína(a) promediado en el tiempo frente a placebo fue de −93.9 puntos porcentuales con 400 mg de lepodisiran (IC 95% −95.1 a −92.5), −75.2 con 96 mg (IC 95% −80.4 a −68.5) y −40.8 con 16 mg (IC 95% −55.8 a −20.6); el artículo no informa el valor p.",
       "population": "La población fueron adultos de 40 años o más con una lipoproteína(a) [Lp(a)] sérica de al menos 175 nmol/L, medida en un laboratorio central, de 66 centros de Argentina, China, Dinamarca, Alemania, Japón, México, Países Bajos, Rumanía, España y Estados Unidos. Por autoinforme, el 81.3% eran blancos, el 14.7% asiáticos y el 2.2% negros, y el 13.8% hispanos o latinos."
     },
-    "datePublished": "2026-11-23"
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-12-22"
   },
   "351": {
     "slug": "api-cat-apixaban-extendido-dosis-reducida-tromboembolia-venosa-asociada-cancer",
@@ -11330,7 +11335,8 @@
       "answer": "Tratar también a la pareja masculina redujo la recurrencia de la vaginosis bacteriana en las 12 semanas: en el análisis por intención de tratar modificada recurrió en 24 de 69 mujeres (35%) con el tratamiento de la pareja frente a 43 de 68 (63%) en el grupo control, con 1.6 frente a 4.2 recurrencias por persona-año y una…",
       "population": "La población fueron parejas heterosexuales monógamas en las que la mujer, premenopáusica y de 18 años o más, tenía una vaginosis bacteriana sintomática y una pareja masculina estable desde hacía al menos 8 semanas. El diagnóstico exigía al menos tres de los cuatro criterios de Amsel (flujo homogéneo característico, pH vaginal mayor de 4.5, prueba de aminas positiva u olor a pescado y células clave al microscopio) y una…"
     },
-    "datePublished": "2026-11-23"
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-12-22"
   },
   "356": {
     "slug": "waypoint-tezepelumab-adultos-rinosinusitis-cronica-grave-polipos-nasales",
@@ -11663,7 +11669,8 @@
       "answer": "A los 90 días murió el 14.5% con 7 días frente al 16.1% con 14 días (diferencia de menos 1.6 puntos porcentuales; IC 95.7% menos 4.0 a 0.8; P no reportado), dentro del margen de no inferioridad de 4 puntos, con resultado concordante por protocolo (menos 2.0; IC 95% menos 4.5 a 0.6).",
       "population": "La población fueron pacientes hospitalizados, en la unidad de cuidados intensivos (UCI) o en planta, con un hemocultivo positivo para una bacteria patógena, en 74 hospitales de siete países de ingresos altos: Canadá aportó el 75.2%, y el resto, Australia, Nueva Zelanda, Arabia Saudita, Israel, Suiza y Estados Unidos. Raza y etnia: No reportado, porque el ensayo no recogió la raza."
     },
-    "datePublished": "2026-11-25"
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-12-22"
   },
   "367": {
     "slug": "option-cierre-orejuela-auricular-izquierda-tras-ablacion-fibrilacion-auricular",
@@ -11694,7 +11701,8 @@
       "answer": "El sangrado no relacionado con el procedimiento ocurrió en el 8.5% con el cierre de la orejuela frente al 18.1% con anticoagulación oral (hazard ratio [HR] 0.44; IC 95% 0.33 a 0.59; P<0.001 para superioridad), y el compuesto de muerte, ictus o embolia sistémica a 36 meses, en el 5.3% con el cierre frente al 5.8% con…",
       "population": "La población fueron adultos con fibrilación auricular no valvular tratados con ablación con catéter y con una puntuación CHA2DS2-VASc, de 0 a 9 (a más puntos, más riesgo de ictus), de al menos 2 en hombres o 3 en mujeres. La ablación podía haberse hecho entre 90 y 180 días antes de aleatorizar o estar programada en los 10 días siguientes, y el médico debía considerarlos aptos para los tratamientos del protocolo. Procedían de…"
     },
-    "datePublished": "2026-11-25"
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-12-22"
   },
   "368": {
     "slug": "vanish2-ablacion-cateter-farmacos-antiarritmicos-taquicardia-ventricular",
@@ -11795,7 +11803,7 @@
       "population": "La población fueron adultos con insuficiencia tricuspídea grave, masiva o torrencial (grados 3 a 5 de una escala de 0 a 5 graduada por un laboratorio central), sintomática o con hospitalización por insuficiencia cardiaca pese al tratamiento médico, y candidatos al reemplazo según el equipo cardiaco. Entre otras exclusiones figuraron: disfunción sistólica grave del ventrículo derecho, fracción de eyección del ventrículo…"
     },
     "datePublished": "2026-11-26",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-22"
   },
   "371": {
     "slug": "early-tavr-reemplazo-valvular-aortico-transcateter-estenosis-aortica-grave-asintomatica",
@@ -11952,7 +11960,8 @@
       "answer": "El ictus o la embolia sistémica ocurrió en el 1.3% con asundexián frente al 0.4% con apixabán (hazard ratio [HR] 3.79; IC 95% 2.46 a 5.83; sin valor p, porque el ensayo se detuvo antes de tiempo y no hubo pruebas formales).",
       "population": "La población fueron adultos con fibrilación auricular, indicación de anticoagulación oral indefinida y riesgo de ictus; la raza autodeclarada fue blanca en el 70.4%, asiática en el 27.3%, negra en el 1.2% y otra en el 1.0%."
     },
-    "datePublished": "2026-11-26"
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-12-22"
   },
   "377": {
     "slug": "popular-pause-tavi-continuacion-interrupcion-anticoagulacion-oral-implante-transcateter-valvula",
@@ -12206,7 +12215,8 @@
       "answer": "A las 52 semanas, la resolución de la esteatohepatitis asociada a disfunción metabólica (MASH) sin empeoramiento de la fibrosis se dio en el 44% con 5 mg, el 56% con 10 mg y el 62% con 15 mg de tirzepatida, frente al 10% con placebo (diferencias de 34 , 46 y 53 puntos porcentuales ; IC 95% 17 a 50, 29 a 62 y 37 a 69; P<0.001 en…",
       "population": "La población fueron adultos de 18 a 80 años con índice de masa corporal (IMC) de 27 a 50 y esteatohepatitis asociada a disfunción metabólica (MASH, antes NASH) confirmada en una biopsia del tamizaje o de hasta 6 meses antes, con fibrosis F2 (moderada) o F3 (grave). La puntuación de actividad de hígado graso no alcohólico (NAS) debía ser de al menos 4, con al menos 1 punto en cada componente: esteatosis, inflamación lobulillar…"
     },
-    "datePublished": "2026-11-30"
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-22"
   },
   "385": {
     "slug": "flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2",
@@ -12237,7 +12247,8 @@
       "answer": "La semaglutida semanal redujo el compuesto de insuficiencia renal, descenso del filtrado glomerular de 50% o más o muerte renal o cardiovascular: 18.7% con semaglutida frente a 23.2% con placebo ( HR 0.76; IC 95% 0.66 a 0.88; P=0.0003 ).",
       "population": "Se incluyó a adultos con diabetes tipo 2, hemoglobina glucosilada (HbA1c) de 10% o menos y enfermedad renal crónica (ERC) de alto riesgo, definida por el filtrado glomerular estimado (FGe, con la ecuación CKD-EPI de 2009, de la Chronic Kidney Disease Epidemiology Collaboration) y el cociente albúmina/creatinina en orina (CACu, en mg/g): FGe de 50 a 75 ml/min/1.73 m2 con CACu mayor de 300 y menor de 5000, o FGe de 25 a menos de…"
     },
-    "datePublished": "2026-11-30"
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-22"
   },
   "386": {
     "slug": "ucap-diagnostico-tratamiento-tempranos-epoc-asma",
@@ -12650,7 +12661,8 @@
       "answer": "En el análisis principal, una intención de tratar modificada con 436 de los 661 aleatorizados, el éxito compuesto clínico y microbiológico a los días 19 a 23 fue del 70.6% con cefepima-taniborbactam frente al 58.0% con meropenem (diferencia 12.6 puntos porcentuales; IC 95% 3.1 a 22.2 ; P=0.009): se cumplió la no inferioridad…",
       "population": "La población fueron adultos hospitalizados con infección complicada del tracto urinario (IU complicada) o pielonefritis aguda que requerían antibiótico intravenoso. En la población del análisis principal, el 87.7% del grupo de cefepima-taniborbactam y el 91.6% del de meropenem eran blancos, según su propia declaración, y el 80.5% y el 84.6% procedían de Europa del Este."
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-22"
   },
   "398": {
     "slug": "maestro-nash-ensayo-fase-3-aleatorizado-controlado-resmetirom-esteatohepatitis-no-alcoholica",
@@ -12785,7 +12797,8 @@
       "answer": "Las infecciones de transmisión sexual incidentes fueron 50 con doxiciclina (25.1 por 100 personas-año) frente a 59 con atención estándar (29.0 por 100 personas-año) , sin diferencia significativa (riesgo relativo 0.88; IC 95% 0.60 a 1.29; P = 0.51).",
       "population": "La población fueron mujeres de 18 a 30 años de Kisumu, en Kenia, no embarazadas, que recibían profilaxis preexposición (PrEP) frente al virus de la inmunodeficiencia humana (VIH) con tenofovir disoproxilo fumarato (300 mg al día) y emtricitabina (200 mg al día). Todas se identificaron como negras. Según los autores, la profilaxis posexposición (PEP) con doxiciclina ya había reducido las infecciones de transmisión sexual (ITS)…"
     },
-    "datePublished": "2026-12-02"
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-22"
   },
   "402": {
     "slug": "bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente",
