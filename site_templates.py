@@ -632,23 +632,45 @@ FACTS=[("revista","Revista"),("anio","Año"),("fecha","Fecha"),("tipo_estudio","
 LONG_FACTS=("tipo_estudio","temas","financiacion")
 def facts(r):
  return '<dl class="ev-study-facts">'+''.join(f'<div{' class="ev-fact-long"' if key in LONG_FACTS else ''}><dt>{label}</dt><dd data-ev-field="{key}">{SEP.join(esc(x) for x in r[key]) if isinstance(r.get(key),list) else esc(r.get(key))}</dd></div>' for key,label in FACTS if r.get(key) not in ("",None,[]))+'</dl>'
+def graph(r):
+ """Gráfico del resultado principal, ya dibujado por scripts/build-data-index.mjs a partir de resultados.json (datos/graficos.json)."""
+ global _GRAPHS
+ if _GRAPHS is None:
+  p=ROOT/"datos/graficos.json";_GRAPHS=json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+ return _GRAPHS.get(trial_id(r["id"]),"")
+_GRAPHS=None
+CONCLUSION_LEAD=re.compile(r"^(?:Dicho en pocas palabras,|En pocas palabras,|En resumen,|En una frase,|Lo esencial:|La idea para recordar:|Recuerde esto:|Así,)\s*")
+def conclusion(r):
+ """Frase de cierre de la versión breve, literal: la oración completa que contiene la negrita de «Conclusión», con el matiz que
+ a veces sigue a la negrita. Solo se quita la muletilla inicial («En pocas palabras,»), y la frase abre con mayúscula.
+ La misma regla está en scripts/build-data-index.mjs (campo `_concl` del índice); tools/test_conclusion.py las compara."""
+ m=re.search(r"<h2[^>]*>\s*Conclusi[oó]n[^<]*</h2>\s*<p[^>]*>(.*?)</p>",str(r.get("corto") or ""),re.S)
+ if not m or "<strong>" not in m[1]:return ""
+ before,bold,after=m[1].split("<strong>",1)[0],*m[1].split("<strong>",1)[1].split("</strong>",1)
+ before,bold,after=(html.unescape(plain(x)) for x in (before,bold,after))
+ lead=CONCLUSION_LEAD.sub("",re.split(r"(?<=\.)\s+",before)[-1]);tail="" if bold.rstrip().endswith(".") else re.match(r".*?(?:\.(?=\s|$)|$)",after,re.S)[0]
+ text=re.sub(r"\s+"," ",lead+bold+tail).strip()
+ return text[:1].upper()+text[1:]
 def card(r,manifest,sub="",hidden=False):
  """Tarjeta de un resumen. `sub` (portada y ediciones) deja ya en el HTML la etiqueta de subespecialidad que en el
  archivo añade ui/archive.js; `hidden` la deja oculta hasta que «Ver más» la muestra."""
  id=trial_id(r["id"]);path=esc(manifest[id]["path"]);area=area_of(r);t=esc(r["titulo"]);topics=" · ".join(r.get("temas") or [])
  topics_attr=f' data-ev-topics="{esc(topics)}"' if topics else ''
+ # La conclusión es lo que más se ve; del título se ve la sigla y el resto queda para el lector de pantalla (en la vista
+ # compacta se ve el título entero y no la conclusión).
+ acronym,rest=title_parts(r["titulo"]);name=f'{esc(acronym)}<span class="ev-card-rest">{esc(str(r["titulo"])[len(acronym):])}</span>' if acronym and conclusion(r) else t
+ closing=f'<span class="ev-card-concl">{esc(conclusion(r))}</span>' if conclusion(r) else ''
  tag=f'<span class="ev-tag" data-ev-subspecialty="true" data-sub="{SUB_TONE.get(sub,"otra")}">{esc(sub)}</span>' if sub else ''
- return (f'<li class="ev-card" data-id="{id}" data-tone="{tone(area)}"{topics_attr}{" hidden" if hidden else ""}><a class="ev-card-title" href="{path}" data-ev-read="{id}"><h2>{t}</h2></a>'
-  f'<p class="ev-card-meta"><span>{esc(r["revista"])}</span><span>{esc(human_date(r["fecha"]))}</span></p>'
+ return (f'<li class="ev-card" data-id="{id}" data-tone="{tone(area)}"{topics_attr}{" hidden" if hidden else ""}><a class="ev-card-title" href="{path}" data-ev-read="{id}"><h2>{name}</h2>{closing}</a>'
+  f'{graph(r)}<p class="ev-card-meta"><span>{esc(r["revista"])}</span><span>{esc(human_date(r["fecha"]))}</span></p>'
   f'<div class="ev-card-tags"><span class="ev-area" data-tone="{tone(area)}">{esc(area)}</span>{tag}</div>'
-  # La ficha de cada tarjeta se rellena al abrirla (ui/core.js): ~9,000 elementos menos en la portada.
-  +f'<details class="ev-card-facts" data-ev-facts="{id}"><summary>Ficha del estudio</summary></details>'+
-  # Cuatro botones iguales. «Escuchar» sale oculto: ui/core.js lo muestra si el resumen tiene audio (lista del almacén de
-  # audio); lleva al resumen con #escuchar, y allí reader-audio.js abre el reproductor y empieza a sonar.
+  # Accesos en una fila: Completo y Breve (leer) y, con icono y nombre, Ficha, PDF y Escuchar. La ficha se rellena al abrirla
+  # (ui/core.js): ~9,000 elementos menos en la portada. «Escuchar» sale oculto: ui/core.js lo muestra si el resumen tiene
+  # audio (lista del almacén de audio); lleva al resumen con #escuchar, y allí reader-audio.js abre el reproductor.
   f'<div class="ev-card-foot"><div class="ev-card-actions"><a class="ev-btn ev-btn-primary" href="{path}" data-ev-read="{id}" aria-label="Leer el resumen completo: {t}">Completo</a>'
   +(f'<a class="ev-btn" href="/resumen.html?id={id}&amp;v=corto" data-ev-read="{id}" aria-label="Leer el resumen breve: {t}">Breve</a>' if r.get("corto") else '')+
-  f'<details class="ev-pdf-menu"><summary class="ev-btn" aria-label="Descargar PDF de {t}">PDF</summary><div class="ev-pdf-pop"><button type="button" data-ev-card-pdf="{id}" data-ev-version="completo" aria-label="Descargar resumen completo PDF de {t}">PDF completo</button><button type="button" data-ev-card-pdf="{id}" data-ev-version="breve" aria-label="Descargar resumen breve PDF de {t}">PDF breve</button></div></details>'
-  f'<a class="ev-btn" href="{path}#escuchar" data-ev-read="{id}" data-ev-card-listen="{id}" aria-label="Escuchar el resumen: {t}" hidden>Escuchar</a></div></div></li>')
+  f'<button type="button" class="ev-acc ev-acc-ficha" data-ev-facts="{id}" aria-expanded="false" aria-label="Ficha del estudio: {t}">Ficha</button><details class="ev-pdf-menu"><summary class="ev-acc ev-acc-pdf" aria-label="Descargar PDF de {t}">PDF</summary><div class="ev-pdf-pop"><button type="button" data-ev-card-pdf="{id}" data-ev-version="completo" aria-label="Descargar resumen completo PDF de {t}">PDF completo</button><button type="button" data-ev-card-pdf="{id}" data-ev-version="breve" aria-label="Descargar resumen breve PDF de {t}">PDF breve</button></div></details>'
+  f'<a class="ev-acc ev-acc-audio" href="{path}#escuchar" data-ev-read="{id}" data-ev-card-listen="{id}" aria-label="Escuchar el resumen: {t}" hidden>Escuchar</a></div></div></li>')
 def by_date(items):
  """Mismo orden inicial que el archivo en el navegador (más recientes primero, empates estables).
 
@@ -750,16 +772,17 @@ def edition_lead(r,manifest,label):
  sub=next((s for s in (plain(r.get("especialidad_principal")).strip(),plain(r.get("especialidad_secundaria")).strip()) if s and s!=area and s not in ("Medicina Crítica","Medicina Interna")),"")
  tags=('<div class="ev-card-tags"><span class="ev-type">Ensayo destacado</span>'+f'<span class="ev-area" data-tone="{tone(area)}">{esc(area)}</span>'
   +(f'<span class="ev-tag" data-sub="{SUB_TONE.get(sub,"otra")}">{esc(sub)}</span>' if sub else '')+'</div>')
- # La sigla va como titular grande y el resto del título como bajada; el texto del h2 sigue siendo el título completo.
- title=(f'<h2 class="ev-ed-title"><span class="ev-ed-acr">{esc(acronym)}<span class="ev-sr">: </span></span><span class="ev-ed-deck">{esc(rest)}</span></h2>' if acronym
-  else f'<h2 class="ev-ed-title ev-ed-title-long">{esc(r["titulo"])}</h2>')
+ # Primero la respuesta: el título del ensayo va pequeño y la conclusión, como titular. Sin conclusión, el título es el titular.
+ answer=conclusion(r);name=f'<b>{esc(acronym)}</b>: {esc(rest)}' if acronym else esc(r["titulo"])
+ title=(f'<h2 class="ev-ed-title">{name}</h2><div class="ev-ed-concl{" ev-ed-concl-long" if len(answer)>170 else ""}">{esc(answer)}</div>' if answer
+  else f'<h2 class="ev-ed-concl">{name}</h2>')
  author=plain(r.get("autor")).strip()
  if author and not re.search(r"(?i)\b(group|investigators|team|collaborat\w*|network|consortium|grupo|investigadores)\b",author):author+=" et al."
  source='<p class="ev-byline">'+''.join(f'<span>{esc(x)}</span>' for x in (author,r.get("revista"),human_date(r.get("fecha"))) if x)+'</p>'
  finding=((f'<h3>Pregunta</h3><p class="ev-intro">{esc(r["objetivo"])}</p>' if r.get("objetivo") else '')
   +(f'<h3>Hallazgo principal</h3><p class="ev-intro ev-ed-answer">{r["hallazgo"]}</p>' if r.get("hallazgo") else ''))
  brief=f'<a class="ev-btn" href="/resumen.html?id={id}&amp;v=corto">En breve</a>' if r.get("corto") else ''
- return (f'<article class="ev-ed-lead">{label}{tags}{title}{source}'+(f'<div class="ev-ed-finding">{finding}</div>' if finding else '')
+ return (f'<article class="ev-ed-lead">{label}{tags}{title}{source}{graph(r)}'+(f'<div class="ev-ed-finding">{finding}</div>' if finding else '')
   +f'<div class="ev-actions-row"><a class="ev-btn ev-btn-primary" href="{path}" data-ev-read="{id}">Leer el resumen</a>{brief}</div></article>')
 def edition_item(r,manifest):
  id=trial_id(r["id"]);acronym,rest=title_parts(r["titulo"]);d=iso_date(r.get("fecha"));area=area_of(r)
@@ -885,6 +908,11 @@ def map_script():
 def map_page(items,manifest,clusters):
  head=simple_head("Mapa de evidencia | Resúmenes Trials","Mapa de evidencia de Resúmenes Trials: todos los ensayos clínicos resumidos, un punto por ensayo, ordenados por año de publicación y agrupados por tema de Medicina Crítica, subespecialidad de Medicina Interna o revista.","/mapa/",collection_schema("Mapa de evidencia","/mapa/"))
  return document(head,evidence_map(items,manifest,clusters),"/mapa/",scripts=map_script())
+def reading_title(r):
+ """El título (h1), pequeño, y debajo la conclusión como titular. Sin conclusión, el título va en grande. Mismo marcado en ui/reader.js."""
+ answer=conclusion(r)
+ return (f'<h1 class="ev-ed-title" data-ev-field="titulo">{esc(r["titulo"])}</h1><div class="ev-ed-concl{" ev-ed-concl-long" if len(answer)>170 else ""}">{esc(answer)}</div>' if answer
+  else f'<h1 data-ev-field="titulo">{esc(r["titulo"])}</h1>')
 def reading(r,manifest,brief=False,legacy=False):
  id=trial_id(r["id"]);body=r["corto" if brief else "cuerpo"];body=re.sub(r"<(?=\d)","&lt;",body)
  route=manifest[id]["path"];full=f"/resumen.html?id={id}" if legacy else route;short=f"/resumen.html?id={id}&amp;v=corto"
@@ -897,8 +925,8 @@ def reading(r,manifest,brief=False,legacy=False):
  article='<article class="ev-body">'+body+'</article>' if brief or legacy else '<article class="articulo">'+body+'</article>'
  original=(f'<a href="{esc(r["original"])}" target="_blank" rel="noopener noreferrer">{esc(r["original"])}{icon("external")}</a>' if str(r["original"]).startswith("https://") else esc(r["original"]))
  return (f'<section class="ev-reading" data-ev-reader="{id}" data-ev-brief="{str(brief).lower()}"><nav class="ev-breadcrumb" aria-label="Ruta"><a href="/" data-ev-return>{icon("arrow-left")}Volver a la lista</a><a href="/metodologia/">Metodología</a></nav>'
-  f'<header class="ev-reading-head">{SIGNAL}<h1 data-ev-field="titulo">{esc(r["titulo"])}</h1>'
-  f'<p class="ev-byline"><span data-ev-field="autor">{esc(r["autor"])}</span><span data-ev-field="revista">{esc(r["revista"])}</span><span data-ev-field="fecha">{esc(human_date(r["fecha"]))}</span></p>{"" if brief else LISTEN_SLOT}'
+  f'<header class="ev-reading-head">{SIGNAL}{reading_title(r)}'
+  f'<p class="ev-byline"><span data-ev-field="autor">{esc(r["autor"])}</span><span data-ev-field="revista">{esc(r["revista"])}</span><span data-ev-field="fecha">{esc(human_date(r["fecha"]))}</span></p>{"" if brief else LISTEN_SLOT}{graph(r)}'
   f'<div class="ev-keyfinding"><p class="ev-keyfinding-label">{icon("spark")}Hallazgo principal</p><p data-ev-field="hallazgo" class="ev-lead">{r["hallazgo"]}</p></div>'
   f'{editorial_dates(r)}{audit_notice(id,audit())}</header>'
   '<details class="ev-facts" open><summary>Ficha técnica del estudio</summary>'+facts(r)+'</details>'+toolbar+'<progress class="ev-progress" max="100" value="0" aria-label="Progreso de lectura"></progress>'

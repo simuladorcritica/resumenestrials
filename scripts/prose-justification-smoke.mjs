@@ -13,7 +13,7 @@ const questions=fs.existsSync('preguntas-clinicas.json')?JSON.parse(fs.readFileS
 const paths=['/','/archivo/','/mapa/',...questions,...editionSample(clinical).map(e=>e.route),'/medicina-critica/','/medicina-interna/',...Object.values(clusters).map(c=>c.path),'/medicina-interna/hematologia-oncologia/',routes['168'].path,'/resumen.html?id=168','/resumen.html?id=168&v=corto','/resumen/168.html','/metodologia/','/correcciones/','/equipo-editorial/','/privacidad.html','/privacidad/','/terminos/','/404.html','/cuenta.html','/biblioteca.html','/registro.html','/login.html','/recuperar.html'];
 // Metadata lines, labels and status messages keep start alignment; every other paragraph is prose.
 // Prose outside plain paragraphs (lead paragraphs, the three funding lines of the study sheet, method notes, errata, the map sentence on the home page)
-// is justified with whole words by its own rule (editor decision, Dec 2026).
+// is justified with whole words by its own rule (editor decision, Dec 2026). Up to 480 px all prose is start-aligned (editor decision, 21 Dec 2026).
 const BLOCKS='.ev-intro,.ev-fin span,.ev-method,.ev-community,.ev-errata li,.ev-band .ev-count';
 // A probe per block keeps this contract covered on every page, whatever the data shows (a card without a funding sheet, a summary without errata).
 const PROBES=['<p class="ev-intro">x</p>','<dl class="ev-study-facts"><div><dt>x</dt><dd class="ev-fin"><span><b>x</b>x</span></dd></div></dl>','<div class="ev-method"><span>x</span></div>','<div class="ev-community">x</div>','<section class="ev-errata"><ul><li>x</li></ul></section>','<section class="ev-band"><p class="ev-count">x</p></section>'];
@@ -49,31 +49,34 @@ for(const engine of [chromium,webkit]){
    }
    const m=await page.evaluate(({excluded,blocks,probes})=>{
     const visible=n=>n.getClientRects().length&&n.textContent.trim();
+    const small=[...new Set([...document.querySelectorAll('body *')].filter(n=>n.getClientRects().length&&!n.closest('.ev-sr,svg,iframe')&&[...n.childNodes].some(c=>c.nodeType===3&&c.textContent.trim())).filter(n=>{const f=parseFloat(getComputedStyle(n).fontSize);return f>0&&f<13&&!['SUP','SUB'].includes(n.tagName)}).map(n=>n.tagName+'.'+n.className+' '+getComputedStyle(n).fontSize))];
     const prose=[...document.querySelectorAll(`p:not(${excluded}),:where(.ev-prose,.ev-body,article.articulo) li`)].filter(visible);
     const controls=[...document.querySelectorAll('a,h1,h2,h3,.ev-meta,.ev-tag,.ev-chip,button,input,select,textarea,label,th,td,summary,nav,.ev-rail')].filter(visible);
     const probe=document.createElement('div');probe.innerHTML=probes.join('');document.body.append(probe);
     const style=n=>{const s=getComputedStyle(n);return {text:n.textContent.slice(0,60),align:s.textAlign,last:s.textAlignLast,hyphens:s.hyphens,breaks:n.querySelectorAll('.ev-prose-break').length,probe:probe.contains(n)}};
     const blockList=[...document.querySelectorAll(blocks)].filter(n=>probe.contains(n)||visible(n)).map(style);probe.remove();
-    return {lang:document.documentElement.lang,prose:prose.map(n=>{const s=getComputedStyle(n);return {text:n.textContent.slice(0,80),align:s.textAlign,last:s.textAlignLast,hyphens:s.hyphens,doc:!!n.closest('.ev-doc-text,body.ev-reader,.ev-topic-intro'),breaks:n.querySelectorAll('.ev-prose-break').length}}),controls:controls.filter(n=>getComputedStyle(n).textAlign==='justify').map(n=>n.outerHTML.slice(0,140)),topTags:[...document.querySelectorAll('.ev-card>div:first-child>.ev-tag')].length,blocks:blockList,activeBreaks:[...document.querySelectorAll('.ev-prose-break')].filter(n=>getComputedStyle(n,'::after').content!=='none').length};
+    return {small,lang:document.documentElement.lang,prose:prose.map(n=>{const s=getComputedStyle(n);return {text:n.textContent.slice(0,80),align:s.textAlign,last:s.textAlignLast,hyphens:s.hyphens,doc:!!n.closest('.ev-doc-text,body.ev-reader,.ev-topic-intro'),breaks:n.querySelectorAll('.ev-prose-break').length}}),controls:controls.filter(n=>getComputedStyle(n).textAlign==='justify').map(n=>n.outerHTML.slice(0,140)),topTags:[...document.querySelectorAll('.ev-card>div:first-child>.ev-tag')].length,blocks:blockList,activeBreaks:[...document.querySelectorAll('.ev-prose-break')].filter(n=>getComputedStyle(n,'::after').content!=='none').length};
    },{excluded,blocks:BLOCKS,probes:PROBES});
-   assert.equal(m.lang,'es-MX',path);assert.ok(m.prose.length,path+' missing prose coverage');if(TEXT_PAGES.has(path))assert.ok(m.prose.some(p=>p.doc),path+' must use the institutional text layout');for(const p of m.prose){assert.equal(p.align,'justify',path+JSON.stringify(p));assert.equal(p.hyphens,p.doc||width<=480?'manual':'auto',path+JSON.stringify(p));if(p.doc)assert.equal(p.breaks,0,'Institutional and summary text must keep whole words '+path+JSON.stringify(p));assert.equal(p.last,'start',path+JSON.stringify(p))}assert.deepEqual(m.controls,[],path);assert.equal(m.topTags,0,path);
-   // Phones keep whole words: no syllable break stays active (editor decision, Dec 2026).
+   assert.equal(m.lang,'es-MX',path);assert.deepEqual(m.small,[],path+' minimum text size is 13 px');const prose=width<=480?'start':'justify';assert.ok(m.prose.length,path+' missing prose coverage');if(TEXT_PAGES.has(path))assert.ok(m.prose.some(p=>p.doc),path+' must use the institutional text layout');for(const p of m.prose){assert.equal(p.align,prose,path+JSON.stringify(p));assert.equal(p.hyphens,p.doc||width<=480?'manual':'auto',path+JSON.stringify(p));if(p.doc)assert.equal(p.breaks,0,'Institutional and summary text must keep whole words '+path+JSON.stringify(p));assert.equal(p.last,'start',path+JSON.stringify(p))}assert.deepEqual(m.controls,[],path);assert.equal(m.topTags,0,path);
+   // Phones: start-aligned with whole words, no syllable break stays active (editor decision, 21 Dec 2026).
    if(width<=480)assert.equal(m.activeBreaks,0,path+' keeps whole words on phones');
    assert.equal(m.blocks.filter(b=>b.probe).length,PROBES.length,path+' block probes');
-   for(const b of m.blocks){assert.equal(b.align,'justify',path+JSON.stringify(b));assert.equal(b.last,'start',path+JSON.stringify(b));assert.equal(b.hyphens,'manual',path+JSON.stringify(b));assert.equal(b.breaks,0,'Justified blocks keep whole words '+path+JSON.stringify(b))}
-   if(path==='/')assert.ok(m.blocks.some(b=>!b.probe),'/ must show its lead paragraphs justified');
+   for(const b of m.blocks){assert.equal(b.align,prose,path+JSON.stringify(b));assert.equal(b.last,'start',path+JSON.stringify(b));assert.equal(b.hyphens,'manual',path+JSON.stringify(b));assert.equal(b.breaks,0,'Justified blocks keep whole words '+path+JSON.stringify(b))}
+   if(path==='/')assert.ok(m.blocks.some(b=>!b.probe),'/ must show its lead paragraphs');
    results.push({path,width,theme,engine:engine.name(),paragraphs:m.prose.length,status:'OK'});
    if(await page.locator('[data-ev-reader]').count()){
     await page.waitForFunction(()=>document.querySelector('[data-ev-font]')?.onclick);
     const readerId=await page.locator('[data-ev-reader]').getAttribute('data-ev-reader'),record=clinical.find(r=>String(r.id)===readerId),brief=await page.locator('[data-ev-reader]').getAttribute('data-ev-brief')==='true';
     const expected=await page.evaluate(html=>new DOMParser().parseFromString(html,'text/html').body.textContent,record[brief?'corto':'cuerpo']);
     assert.equal((await page.locator('article').textContent()).replace(/\s+/g,' ').trim(),expected.replace(/\s+/g,' ').trim(),'Visual breaks changed clinical text');
+    // On phones the summary starts folded: open it as a reader would before copying and measuring it.
+    const unfold=async w=>{if(w>480||brief)return;const all=page.locator('.ev-fold-all');if(/Abrir/.test(await all.textContent()))await all.click();assert.equal(await page.locator('article>p:visible').count(),await page.locator('article>p').count())};await unfold(width);
     const selection=await page.evaluate(()=>{const range=document.createRange();range.selectNodeContents(document.querySelector('article'));const selection=getSelection();selection.removeAllRanges();selection.addRange(range);const text=selection.toString();selection.removeAllRanges();return text;});
     assert.equal(selection.replace(/\s+/g,' ').trim(),expected.replace(/\s+/g,' ').trim(),'Visual breaks changed copied text');
 
     for(const readingWidth of [360,390,768,1440]){
-     await page.setViewportSize({width:readingWidth,height:readingWidth<720?844:900});
-     const sizes=new Set();
+     await page.setViewportSize({width:readingWidth,height:readingWidth<720?844:900});await unfold(readingWidth);
+     const sizes=new Set(),steps=readingWidth<=480?[16,18,20]:[18,20,22];
      for(let step=0;step<3;step++){
       for(const focus of [false,true]){
        const button=page.locator('[data-ev-focus]');if((await button.getAttribute('aria-pressed')==='true')!==focus)await button.click();
@@ -81,20 +84,19 @@ for(const engine of [chromium,webkit]){
 
        let gap;
        if(readingWidth<720){
-        // Phones (editor decision, Dec 2026): justified with whole words. Wide gaps between words come with that choice, so the widest one is
-        // reported instead of capped; what is required is real justification: every line with two or more words, except the last one of its
-        // paragraph, reaches the right edge of the column. A superscript or subscript stays on the line of the word it belongs to.
-        const fit=await page.evaluate(()=>{let max=0,lines=0,short=0;for(const paragraph of document.querySelectorAll('article p')){const words=[],walker=document.createTreeWalker(paragraph,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const node=walker.currentNode;for(const match of node.data.matchAll(/\S+/g)){const range=document.createRange();range.setStart(node,match.index);range.setEnd(node,match.index+match[0].length);for(const rect of range.getClientRects())if(rect.width>0)words.push({x:rect.x,right:rect.right,y:rect.y,bottom:rect.bottom});}}for(let i=1;i<words.length;i++){const a=words[i-1],b=words[i];if(Math.abs(a.y-b.y)<2&&b.x>=a.right)max=Math.max(max,b.x-a.right);}const box=paragraph.getBoundingClientRect(),style=getComputedStyle(paragraph),edge=box.right-parseFloat(style.paddingRight)-parseFloat(style.borderRightWidth),rows=[];for(const word of words){const middle=(word.y+word.bottom)/2,row=rows.find(r=>middle>r.top-2&&middle<r.bottom+2);if(row){row.count++;row.right=Math.max(row.right,word.right)}else rows.push({top:word.y,bottom:word.bottom,count:1,right:word.right})}rows.sort((a,b)=>a.top-b.top);for(const row of rows.slice(0,-1))if(row.count>1){lines++;if(edge-row.right>2)short++}}return {max,lines,short};});
-        assert(fit.lines>20,`${path} ${engine.name()} ${readingWidth}px: justified lines measured ${fit.lines}`);
-        assert.equal(fit.short,0,`${path} ${engine.name()} ${readingWidth}px font ${reading.size} focus ${focus}: ${fit.short} of ${fit.lines} lines do not reach the right edge`);
+        // Phones (editor decision, 21 Dec 2026): start-aligned with whole words, so the space between words never grows. The widest gap
+        // between two words of a line stays under one em (a normal space is about a quarter of it).
+        const fit=await page.evaluate(()=>{let max=0,pairs=0;for(const paragraph of document.querySelectorAll('article p')){const words=[],walker=document.createTreeWalker(paragraph,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const node=walker.currentNode;for(const match of node.data.matchAll(/\S+/g)){const range=document.createRange();range.setStart(node,match.index);range.setEnd(node,match.index+match[0].length);for(const rect of range.getClientRects())if(rect.width>0)words.push({x:rect.x,right:rect.right,y:rect.y});}}for(let i=1;i<words.length;i++){const a=words[i-1],b=words[i];if(Math.abs(a.y-b.y)<2&&b.x>=a.right){pairs++;max=Math.max(max,b.x-a.right)}}}return {max,pairs};});
+        assert(fit.pairs>20,`${path} ${engine.name()} ${readingWidth}px: word gaps measured ${fit.pairs}`);
+        assert(fit.max<reading.size,`${path} ${engine.name()} ${readingWidth}px font ${reading.size} focus ${focus}: ${fit.max}px gap between words`);
         gap=Math.round(fit.max);
        }
-       assert.equal(reading.align,'justify');assert.equal(reading.hyphens,'manual');assert.equal(reading.breaks,0,'Summary text must keep whole words');assert.equal(reading.last,'start');assert(reading.scroll<=reading.viewport&&reading.body<=reading.viewport,JSON.stringify(reading));assert([18,20,22].includes(reading.size));sizes.add(reading.size);
+       assert.equal(reading.align,readingWidth<=480?'start':'justify');assert.equal(reading.hyphens,'manual');assert.equal(reading.breaks,0,'Summary text must keep whole words');assert.equal(reading.last,'start');assert(reading.scroll<=reading.viewport&&reading.body<=reading.viewport,JSON.stringify(reading));assert(steps.includes(reading.size));sizes.add(reading.size);
        results.push({path,width:readingWidth,theme,engine:engine.name(),focus,size:reading.size,...(gap===undefined?{}:{widestGapPx:gap}),status:'OK'});
       }
       if(!(await page.locator('[data-ev-font]').isVisible()))await page.locator('[data-ev-more]').click();await page.locator('[data-ev-font]').click();
      }
-     assert.deepEqual([...sizes].sort((a,b)=>a-b),[18,20,22]);
+     assert.deepEqual([...sizes].sort((a,b)=>a-b),steps);
     }
     if(await page.locator('[data-ev-focus]').getAttribute('aria-pressed')==='true')await page.locator('[data-ev-focus]').click();
     await page.setViewportSize({width,height:width===390?844:900});

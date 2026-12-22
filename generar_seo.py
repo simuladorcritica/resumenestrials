@@ -477,12 +477,16 @@ def generar_datos_por_ensayo(items: list[dict]) -> None:
     """
     DATOS_ENSAYOS_DIR.mkdir(parents=True, exist_ok=True)
     esperados = set()
+    from site_templates import conclusion, graph
     for item in items:
         trial_id = id_texto(item.get("id"))
         nombre = f"{trial_id}.json"
         esperados.add(nombre)
         registro = dict(item)
         registro["ruta"] = ruta_trial(item)
+        registro["_concl"] = conclusion(item)
+        if graph(item):
+            registro["_graf"] = graph(item)
         contenido = json.dumps(registro, ensure_ascii=False, separators=(",", ":")) + "\n"
         destino = DATOS_ENSAYOS_DIR / nombre
         if not destino.exists() or destino.read_text(encoding="utf-8") != contenido:

@@ -1,0 +1,414 @@
+[
+ {
+  "id": 410,
+  "tipo": "razon",
+  "desenlace": "Muerte a 90 días",
+  "medida": "OR ajustada",
+  "intervalo": "ICr 95%",
+  "sentido": [
+   "Menos muertes con oseltamivir",
+   "Más muertes con oseltamivir"
+  ],
+  "filas": [
+   {
+    "grupo": "5 días",
+    "valor": "2.13",
+    "inferior": "1.03",
+    "superior": "4.52",
+    "cita": "2.13 (intervalo de credibilidad del 95%, ICr 95%, 1.03 a 4.52)",
+    "pdf": {
+     "archivo": "REMAP-CAP - Oseltamivir for critically ill patients with influenza.pdf",
+     "pagina": 1,
+     "texto": "odds ratio for 90-day mortality was 2.13 (95% credible interval 1.03-4.52)"
+    }
+   },
+   {
+    "grupo": "10 días",
+    "valor": "2.17",
+    "inferior": "1.05",
+    "superior": "4.64",
+    "cita": "2.17 (ICr 95%, 1.05 a 4.64)",
+    "pdf": {
+     "archivo": "REMAP-CAP - Oseltamivir for critically ill patients with influenza.pdf",
+     "pagina": 8,
+     "texto": "2.13 (1.03-4.52) 2.17 (1.05-4.64)"
+    }
+   }
+  ],
+  "nota": "Los análisis de sensibilidad apuntaron al mismo lado, aunque en varios el intervalo cruza el 1.",
+  "desenlace_pdf": {
+   "archivo": "REMAP-CAP - Oseltamivir for critically ill patients with influenza.pdf",
+   "pagina": 3,
+   "texto": "The primary outcome was all-cause mortality at 90 days"
+  }
+ },
+ {
+  "id": 406,
+  "tipo": "diferencia",
+  "desenlace": "Bicarbonato a las 24 horas, en mEq/L",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Más alto con placebo",
+   "Más alto con tiamina"
+  ],
+  "filas": [
+   {
+    "valor": "-0.34",
+    "inferior": "-1.74",
+    "superior": "1.05",
+    "cita": "diferencia ajustada a las 24 horas de −0.34 mEq/L, IC 95% −1.74 a 1.05",
+    "pdf": {
+     "archivo": "DKAT - Thiamine as adjunct therapy in diabetic ketoacidosis.pdf",
+     "pagina": 7,
+     "texto": "-0.34 (-1.74-1.05)"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "DKAT - Thiamine as adjunct therapy in diabetic ketoacidosis.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the change in bicarbonate level over 24 h"
+  },
+  "nota": "En el desenlace primario no hubo diferencia significativa en la evolución del bicarbonato entre los grupos (p = 0.343)."
+ },
+ {
+  "id": 405,
+  "tipo": "razon",
+  "desenlace": "Independencia funcional a 90 días",
+  "medida": "RR ajustado",
+  "sentido": [
+   "Más con salina a temperatura ambiente",
+   "Más con salina fría"
+  ],
+  "filas": [
+   {
+    "valor": "1.36",
+    "inferior": "1.05",
+    "superior": "1.76",
+    "cita": "RR ajustado 1.36; IC 95% 1.05 a 1.76",
+    "pdf": {
+     "archivo": "CHILL-ART - Intra-Arterial Cooled Saline During Endovascular Thrombectomy.pdf",
+     "pagina": 5,
+     "texto": "adjusted risk ratio, 1.36 [95% CI, 1.05-1.76]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "CHILL-ART - Intra-Arterial Cooled Saline During Endovascular Thrombectomy.pdf",
+   "pagina": 3,
+   "texto": "The primary efficacy outcome was functional independence (mRS score 0-2) at 90 days"
+  }
+ },
+ {
+  "id": 404,
+  "tipo": "razon",
+  "desenlace": "Función a 90 días (Rankin modificado)",
+  "medida": "OR común ajustada",
+  "sentido": [
+   "Mejor con trombectomía sola",
+   "Mejor con enfriamiento"
+  ],
+  "filas": [
+   {
+    "valor": "1.16",
+    "inferior": "0.75",
+    "superior": "1.79",
+    "cita": "OR común ajustada de 1.16 (IC 95% 0.75 a 1.79",
+    "pdf": {
+     "archivo": "FOCUS - Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke.pdf",
+     "pagina": 1,
+     "texto": "adjusted common odds ratio, 1.16 [95% CI, 0.75-1.79]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "FOCUS - Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was 90-day modified Rankin Scale (mRS) score distribution"
+  }
+ },
+ {
+  "id": 376,
+  "tipo": "razon",
+  "desenlace": "Muerte en el hospital hasta el día 90",
+  "medida": "Riesgo relativo",
+  "sentido": [
+   "Menos muertes con la estrategia liberal",
+   "Más muertes con la estrategia liberal"
+  ],
+  "filas": [
+   {
+    "valor": "0.98",
+    "inferior": "0.80",
+    "superior": "1.20",
+    "cita": "riesgo relativo 0.98; IC 95%, 0.80 a 1.20",
+    "pdf": {
+     "archivo": "PITSTOP-Fluids - Prehospital Fluid Resuscitation for Patients With Suspected Sepsis.pdf",
+     "pagina": 6,
+     "texto": "risk ratio, 0.98 [95% CI, 0.80-1.20]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "PITSTOP-Fluids - Prehospital Fluid Resuscitation for Patients With Suspected Sepsis.pdf",
+   "pagina": 3,
+   "texto": "hospital mortality, defined as death prior to hospital discharge up to day 90"
+  }
+ },
+ {
+  "id": 363,
+  "tipo": "razon",
+  "desenlace": "Muerte en el hospital hasta el día 90",
+  "medida": "Riesgo relativo",
+  "sentido": [
+   "Menos muertes con ceftriaxona",
+   "Más muertes con ceftriaxona"
+  ],
+  "filas": [
+   {
+    "valor": "0.97",
+    "inferior": "0.81",
+    "superior": "1.17",
+    "cita": "riesgo relativo 0.97; IC 95%, 0.81 a 1.17",
+    "pdf": {
+     "archivo": "PITSTOP-Antibiotics - Prehospital Antibiotics for Patients With Suspected Sepsis.pdf",
+     "pagina": 1,
+     "texto": "risk ratio, 0.97 [95% CI, 0.81-1.17]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "PITSTOP-Antibiotics - Prehospital Antibiotics for Patients With Suspected Sepsis.pdf",
+   "pagina": 3,
+   "texto": "hospital mortality, defined as death prior to hospital discharge to day 90"
+  }
+ },
+ {
+  "id": 341,
+  "tipo": "diferencia",
+  "desenlace": "Cambio del peso a 48 semanas frente a placebo, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Más pérdida con ribupatida",
+   "Más pérdida con placebo"
+  ],
+  "filas": [
+   {
+    "grupo": "2 mg",
+    "valor": "-9.3",
+    "inferior": "-11.4",
+    "superior": "-7.3",
+    "cita": "-9.3 [IC 95% -11.4 a -7.3]",
+    "pdf": {
+     "archivo": "GEMINI-1 - Once-Weekly Ribupatide for Weight Loss in Adults in China With Overweight or Obesity.pdf",
+     "pagina": 1,
+     "texto": "-9.3 (95% CI, -11.4 to -7.3) percentage points"
+    }
+   },
+   {
+    "grupo": "4 mg",
+    "valor": "-15.0",
+    "inferior": "-17.1",
+    "superior": "-12.9",
+    "cita": "-15.0 [IC 95% -17.1 a -12.9]",
+    "pdf": {
+     "archivo": "GEMINI-1 - Once-Weekly Ribupatide for Weight Loss in Adults in China With Overweight or Obesity.pdf",
+     "pagina": 1,
+     "texto": "-15.0 (95% CI, -17.1 to -12.9) percentage points"
+    }
+   },
+   {
+    "grupo": "6 mg",
+    "valor": "-16.3",
+    "inferior": "-18.4",
+    "superior": "-14.2",
+    "cita": "-16.3 [IC 95% -18.4 a -14.2]",
+    "pdf": {
+     "archivo": "GEMINI-1 - Once-Weekly Ribupatide for Weight Loss in Adults in China With Overweight or Obesity.pdf",
+     "pagina": 1,
+     "texto": "-16.3 (95% CI, -18.4 to -14.2) percentage points"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "GEMINI-1 - Once-Weekly Ribupatide for Weight Loss in Adults in China With Overweight or Obesity.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was change in body weight from baseline to week 48"
+  }
+ },
+ {
+  "id": 314,
+  "tipo": "diferencia",
+  "desenlace": "Cambio del índice de apnea-hipopnea a 52 semanas, en eventos/h",
+  "medida": "Diferencia",
+  "sentido": [
+   "Más descenso con orforglipron",
+   "Más descenso con placebo"
+  ],
+  "filas": [
+   {
+    "grupo": "Ensayo 1, sin presión positiva",
+    "valor": "-13.2",
+    "inferior": "-17.7",
+    "superior": "-8.7",
+    "cita": "diferencia −13.2; IC 95%, −17.7 a −8.7",
+    "pdf": {
+     "archivo": "ATTAIN-OSA - Orforglipron for Obstructive Sleep Apnea.pdf",
+     "pagina": 1,
+     "texto": "difference, -13.2 [95% CI, -17.7 to -8.7]"
+    }
+   },
+   {
+    "grupo": "Ensayo 2, con presión positiva",
+    "valor": "-12.0",
+    "inferior": "-17.1",
+    "superior": "-6.9",
+    "cita": "diferencia −12.0; IC 95%, −17.1 a −6.9",
+    "pdf": {
+     "archivo": "ATTAIN-OSA - Orforglipron for Obstructive Sleep Apnea.pdf",
+     "pagina": 1,
+     "texto": "difference, -12.0 [95% CI, -17.1 to -6.9]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ATTAIN-OSA - Orforglipron for Obstructive Sleep Apnea.pdf",
+   "pagina": 3,
+   "texto": "The primary end point was the change in AHI from baseline to week 52"
+  }
+ },
+ {
+  "id": 308,
+  "tipo": "diferencia",
+  "desenlace": "Muerte o tromboembolia venosa a 6 meses con ácido acetilsalicílico, en puntos porcentuales",
+  "medida": "Diferencia",
+  "margen": {
+   "valor": "0.69",
+   "cita": "con un margen de 0.69 puntos porcentuales",
+   "pdf": {
+    "archivo": "PEPPER - Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.pdf",
+    "pagina": 1,
+    "texto": "The noninferiority margin for the risk difference was 0.69 percentage points"
+   }
+  },
+  "sentido": [
+   "Menos eventos con ácido acetilsalicílico",
+   "Más eventos con ácido acetilsalicílico"
+  ],
+  "filas": [
+   {
+    "grupo": "Frente a rivaroxabán",
+    "valor": "0.30",
+    "inferior": "-0.20",
+    "superior": "0.81",
+    "cita": "diferencia 0.30 puntos porcentuales; IC 95%, -0.20 a 0.81",
+    "pdf": {
+     "archivo": "PEPPER - Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.pdf",
+     "pagina": 6,
+     "texto": "risk difference, 0.30 percentage points; 95% CI, -0.20 to 0.81"
+    }
+   },
+   {
+    "grupo": "Frente a warfarina",
+    "valor": "0.23",
+    "inferior": "-0.34",
+    "superior": "0.81",
+    "cita": "diferencia 0.23; IC 95%, -0.34 a 0.81",
+    "pdf": {
+     "archivo": "PEPPER - Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.pdf",
+     "pagina": 6,
+     "texto": "risk difference, 0.23 percent- age points; 95% CI, -0.34 to 0.81"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "PEPPER - Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.pdf",
+   "pagina": 8,
+   "texto": "a composite of death from any cause or symptomatic VTE"
+  }
+ },
+ {
+  "id": 299,
+  "tipo": "razon",
+  "desenlace": "Recurrencia de arritmia auricular",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menos recurrencias con la ablación ampliada",
+   "Más recurrencias con la ablación ampliada"
+  ],
+  "filas": [
+   {
+    "valor": "0.82",
+    "inferior": "0.65",
+    "superior": "1.04",
+    "cita": "hazard ratio 0.82; IC 95%, 0.65 a 1.04",
+    "pdf": {
+     "archivo": "COAST-AF - Low-Voltage Area Ablation for Persistent Atrial Fibrillation.pdf",
+     "pagina": 3,
+     "texto": "HR, 0.82; 95% CI, 0.65-1.04"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "COAST-AF - Low-Voltage Area Ablation for Persistent Atrial Fibrillation.pdf",
+   "pagina": 3,
+   "texto": "The primary outcome was time to first recurrence of atrial arrhythmia"
+  }
+ },
+ {
+  "id": 298,
+  "tipo": "diferencia",
+  "desenlace": "Cambio de la presión sistólica a 18 meses, en mm Hg",
+  "medida": "Diferencia",
+  "sentido": [
+   "Más descenso con la intervención",
+   "Más descenso con la atención estándar"
+  ],
+  "filas": [
+   {
+    "valor": "-10.1",
+    "inferior": "-13.3",
+    "superior": "-6.9",
+    "cita": "diferencia de menos 10.1 mm Hg (IC 95% menos 13.3 a menos 6.9",
+    "pdf": {
+     "archivo": "CATCH - Implementation of Single-Pill Combination.pdf",
+     "pagina": 4,
+     "texto": "-10.1 mm Hg (95% CI, -13.3 to -6.9 mm Hg"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "CATCH - Implementation of Single-Pill Combination.pdf",
+   "pagina": 3,
+   "texto": "between-group difference in mean change in systolic blood pressure from baseline to 18 months"
+  }
+ },
+ {
+  "id": 297,
+  "tipo": "razon",
+  "desenlace": "Supervivencia al alta con buena función neurológica",
+  "medida": "OR ajustado",
+  "sentido": [
+   "Más con la atención habitual",
+   "Más con la intervención"
+  ],
+  "filas": [
+   {
+    "valor": "0.97",
+    "inferior": "0.75",
+    "superior": "1.26",
+    "cita": "OR ajustado 0.97; IC 95%, 0.75 a 1.26",
+    "pdf": {
+     "archivo": "RACE-CARS - Community and EMS Interventions to Improve Survival in Cardiac Arrest.pdf",
+     "pagina": 5,
+     "texto": "adjusted odds ratio, 0.97; 95% confidence interval [CI], 0.75 to 1.26"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "RACE-CARS - Community and EMS Interventions to Improve Survival in Cardiac Arrest.pdf",
+   "pagina": 1,
+   "texto": "survival to hospital discharge with a good neurologic outcome"
+  }
+ }
+]

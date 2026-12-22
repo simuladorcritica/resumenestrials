@@ -12,7 +12,8 @@ assert archive.count('class="ev-card" data-id=')==len(data),"Prerender must incl
 assert 'id="ev-archivo"' in archive and '<link rel="canonical" href="https://resumenestrials.com/archivo/">' in archive
 assert (ROOT/"index.html").read_text(encoding="utf8")==home
 # Portada = edición actual (última semana con datos); cada edición anterior tiene página propia con todos sus ensayos enlazados.
-from site_templates import editions,edition_route,area_of,tone
+from html import unescape
+from site_templates import editions,edition_route,area_of,tone,conclusion,esc,graph
 by_id={str(r["id"]):r for r in data}
 weeks=editions(data);assert weeks,"At least one edition"
 # Desde el 16-nov-2026 (decisión del editor) la portada lleva, debajo del bloque de la edición (ensayo destacado y «En esta
@@ -53,15 +54,18 @@ for monday,rows,path in pages:
  assert [bool(c[1]) for c in cards]==[i>=12 for i in range(len(expected))],f"{path}: only the first 12 cards are visible"
  assert s.count("data-ev-feed-more")==(1 if len(expected)>12 else 0)==s.count('</ul><a class="ev-btn ev-more" href="/archivo/" data-ev-feed-more>Ver más</a>'),f"{path}: «Ver más» only when there are more than 12 cards, right after the list"
  for r in expected:assert feed[1].count('<a class="ev-card-title" href="'+manifest[str(r["id"])]["path"]+'" data-ev-read="'+str(r["id"])+'">')==1,f"{path}: card of trial {r['id']}"
- # Pie de cada tarjeta: cuatro botones iguales —Completo, Breve (si el resumen lo tiene), PDF y Escuchar— y ningún tiempo de
- # lectura. «Escuchar» sale oculto y lleva al resumen con #escuchar: el sitio lo muestra solo si ese resumen tiene audio.
+ # Pie de cada tarjeta (decisión del editor, 21-dic-2026): los cinco accesos en una fila —Completo y Breve (si el resumen lo
+ # tiene) como botones; Ficha, PDF y Escuchar con icono y nombre— y ningún tiempo de lectura. Arriba, la conclusión literal. «Escuchar» sale oculto y lleva al resumen con #escuchar: el sitio lo muestra solo si ese resumen tiene audio.
  for r in expected:
   id=str(r["id"]);route=manifest[id]["path"];card=re.search(r'<li class="ev-card" data-id="'+id+r'".*?</li>',feed[1],re.S)[0]
   foot=re.search(r'<div class="ev-card-foot"><div class="ev-card-actions">(.*)</div></div></li>$',card,re.S)
-  assert foot and re.findall(r'<(?:a|summary) class="ev-btn(?: ev-btn-primary)?"[^>]*>([^<]+)</(?:a|summary)>',foot[1])==["Completo"]+(["Breve"] if r.get("corto") else [])+["PDF","Escuchar"],f"{path}: buttons of card {id}"
+  assert foot and re.findall(r'<(?:a|summary|button type="button") class="ev-(?:btn(?: ev-btn-primary)?|acc ev-acc-[a-z]+)"[^>]*>([^<]+)</(?:a|summary|button)>',foot[1])==["Completo"]+(["Breve"] if r.get("corto") else [])+["Ficha","PDF","Escuchar"],f"{path}: buttons of card {id}"
   assert f'<a class="ev-btn ev-btn-primary" href="{route}" data-ev-read="{id}"' in foot[1] and (not r.get("corto") or f'<a class="ev-btn" href="/resumen.html?id={id}&amp;v=corto" data-ev-read="{id}"' in foot[1]),f"{path}: card {id} opens the full and the brief summary"
-  assert re.search(r'<a class="ev-btn" href="'+re.escape(route)+r'#escuchar" data-ev-read="'+id+r'" data-ev-card-listen="'+id+r'" aria-label="Escuchar el resumen: [^"]+" hidden>Escuchar</a>$',foot[1]),f"{path}: card {id} keeps its listen button hidden until the site knows it has audio"
-  assert '<details class="ev-card-facts" data-ev-facts="'+id+'"><summary>Ficha del estudio</summary></details><div class="ev-card-foot">' in card,f"{path}: card {id} keeps the study sheet above its buttons"
+  assert re.search(r'<a class="ev-acc ev-acc-audio" href="'+re.escape(route)+r'#escuchar" data-ev-read="'+id+r'" data-ev-card-listen="'+id+r'" aria-label="Escuchar el resumen: [^"]+" hidden>Escuchar</a>$',foot[1]),f"{path}: card {id} keeps its listen button hidden until the site knows it has audio"
+  assert card.count('data-ev-facts="'+id+'" aria-expanded="false"')==1,f"{path}: card {id} opens its study sheet from the button row"
+  assert unescape(re.sub(r"<[^>]+>","",re.search(r"<h2>(.*?)</h2>",card)[1]))==str(r["titulo"]),f"{path}: card {id} keeps the whole title"
+  assert not conclusion(r) or f'<span class="ev-card-concl">{esc(conclusion(r))}</span>' in card,f"{path}: card {id} shows the literal conclusion"
+  assert card.count('class="ev-graf"')==bool(graph(r)) and graph(r) in card,f"{path}: card {id} shows its result graph, and only if it has one"
 assert sorted(d.name for d in (ROOT/"ediciones").iterdir())==[monday for monday,_ in weeks[:-1]] if len(weeks)>1 else not (ROOT/"ediciones").exists(),"Stale or missing edition pages"
 # Mapa de evidencia: un punto por resumen ya en el HTML, las rutas incrustadas iguales a las del manifiesto y su módulo con la huella vigente.
 import hashlib
@@ -225,5 +229,6 @@ for p in future.candidates():
  assert s.index('rel="preload" href="/fonts/')<s.index('rel="stylesheet" href="/site-runtime.css'),f"{rel}: las fuentes se piden antes que la hoja de estilos"
 generated=sorted(p.parent.name for p in (ROOT/"preguntas").glob("*/index.html")) if (ROOT/"preguntas").exists() else []
 assert generated==sorted(q["slug"] for q in questions),"preguntas/: sobran o faltan páginas"
+import runpy;runpy.run_path(str(ROOT/"tools/test_conclusion.py"))  # la conclusión es literal y la misma en Python y en JavaScript
 print(f"DESIGN CONTRACT PASS {len(data)} trials / {len(clusters)} active collections / evidence map / {version}")
 
