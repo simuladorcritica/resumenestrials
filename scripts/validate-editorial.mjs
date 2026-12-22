@@ -20,7 +20,7 @@ if(/'Sora'|aurora\(|backdrop-filter:blur|linear-gradient\(1[0-9]0deg,#|--ev-grad
 // El ocre es el punto de la casa: el de la línea de señal y el que separa datos de una misma línea (decisión del editor,
 // 17-nov-2026). Lo dibuja una sola regla de la hoja de estilo; ningún otro elemento usa ese color.
 const SEP='\u00a0<span class="ev-sep">·</span> ';
-if(!/--ev-dot:#c8892a/.test(css)||(css.match(/var\(--ev-dot\)/g)||[]).length!==2||!/\.ev-signal circle\{fill:var\(--ev-dot\)\}/.test(css)||!/\.ev-sep::before,[^{}]*\{width:4px;height:4px;border-radius:50%;background:var\(--ev-dot\)\}/.test(css))fail('El ocre debe usarse solo en el punto de la línea de señal y en el punto que separa datos');
+if(!/--ev-dot:#c8892a/.test(css)||(css.match(/var\(--ev-dot\)/g)||[]).length!==2||!/\.ev-signal circle,\.ev-graf circle\{fill:var\(--ev-dot\)\}/.test(css)||!/\.ev-sep::before,[^{}]*\{width:4px;height:4px;border-radius:50%;background:var\(--ev-dot\)\}/.test(css))fail('El ocre debe usarse solo en el punto de la línea de señal, en el del gráfico de resultados y en el punto que separa datos');
 // Ningún «·» suelto como separador en lo que se lee: siempre el punto de la casa (.ev-sep).
 const looseDots=html=>(html.split('<body')[1]||html).replace(/<(script|style|template)\b[\s\S]*?<\/\1>/g,'').replaceAll(SEP,'').replace(/<[^>]+>/g,'\n').split('\n').filter(t=>/(^|\s)·(\s|$)/.test(t));
 if((index.match(/class="ev-signal"/g)||[]).length!==1)fail('La portada debe tener la línea de señal una sola vez');

@@ -20,15 +20,30 @@ for (const record of audit.records) {
 
 // Derived data the reader and lists load instead of the full archive: one file per trial
 // and the light index must exist and match resumenes.json (the routine must commit datos/).
-const { buildIndex } = await import('./build-data-index.mjs');
+const { buildIndex, conclusion, buildGraphs, loadResults, citedNumbers } = await import('./build-data-index.mjs');
+const graphs = buildGraphs(audit.records);
+if (!fs.existsSync('datos/graficos.json') || fs.readFileSync('datos/graficos.json', 'utf8') !== JSON.stringify(graphs, null, 1) + '\n') errors.push('datos/graficos.json desactualizado (ejecuta node scripts/build-site-runtime.mjs)');
+// resultados.json: la forma se exige; una cita que ya no está en el resumen solo retira el gráfico y se avisa.
+for (const r of loadResults()) {
+  const zero = r.tipo === 'razon' ? 1 : 0;
+  if (!['razon', 'diferencia'].includes(r.tipo) || !r.desenlace || !r.medida || r.sentido?.length !== 2 || !r.filas?.length || (r.filas.length > 1 && r.filas.some((f) => !f.grupo))) errors.push(`resultados.json: ficha ${r.id} incompleta`);
+  for (const f of r.filas || []) if (!(+f.inferior <= +f.valor && +f.valor <= +f.superior) || (zero && +f.inferior <= 0) || citedNumbers(f.cita).length < 3) errors.push(`resultados.json: ficha ${r.id}: cifras o cita no válidas`);
+  // Decisión del editor, 22-dic-2026: cada cifra lleva la frase literal del PDF del artículo de donde sale, con su página.
+  // El cotejo con el PDF lo hace la rutina (el PDF no está en el repositorio); aquí se exige la prueba y que sus cifras coincidan.
+  for (const [proof, numbers] of [[r.desenlace_pdf, []], ...(r.filas || []).map((f) => [f.pdf, [f.valor, f.inferior, f.superior]]), ...(r.margen ? [[r.margen.pdf, [r.margen.valor]]] : [])]) {
+    const quote = String(proof?.texto || '').replace(/[‐-―−]/g, '-').replace(/·/g, '.');
+    if (!/\.pdf$/i.test(proof?.archivo || '') || !(proof.pagina > 0) || !quote || numbers.some((n) => !new RegExp(`(?<![\\d.])${n.startsWith('-') ? '' : '(?<!(?<!\\d)-)'}${n.replace('.', '\\.')}(?![\\d]|\\.\\d)`).test(quote))) errors.push(`resultados.json: ficha ${r.id}: falta la frase del PDF (archivo, página y texto) o sus cifras no coinciden`);
+  }
+  if (!graphs[r.id]) console.warn(`AVISO resultados.json: la cita del ensayo ${r.id} ya no está en su resumen; su gráfico no se muestra`);
+}
 const missingTrialFiles = [], staleTrialFiles = [];
 for (const record of audit.records) {
   const path = `datos/ensayos/${record.id}.json`;
   if (!fs.existsSync(path)) { missingTrialFiles.push(record.id); continue; }
   try {
     const stored = JSON.parse(fs.readFileSync(path, 'utf8'));
-    const { ruta, ...rest } = stored;
-    if (JSON.stringify(rest) !== JSON.stringify(record) || !String(ruta || '').startsWith('/trials/')) staleTrialFiles.push(record.id);
+    const { ruta, _concl, _graf, ...rest } = stored;
+    if (JSON.stringify(rest) !== JSON.stringify(record) || _concl !== conclusion(record) || _graf !== graphs[record.id] || !String(ruta || '').startsWith('/trials/')) staleTrialFiles.push(record.id);
   } catch { staleTrialFiles.push(record.id); }
 }
 if (missingTrialFiles.length) errors.push(`faltan datos/ensayos/<id>.json (ejecuta generar_seo.py y versiona datos/): ${missingTrialFiles.join(',')}`);

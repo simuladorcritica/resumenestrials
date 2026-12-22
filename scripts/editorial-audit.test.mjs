@@ -83,7 +83,11 @@ test('cada página canónica y legada refleja el estado de auditoría de su ID',
     if (expected) notices += 1;
     if (fixes.has(id)) errata += 1;
   }
-  if (audit) assert(notices > 0 && errata > 0, 'los datos versionados deben producir avisos y fe de erratas');
+  // Con el archivo ya auditado y sin errores graves no hay avisos: se exige que salgan los que dicen los datos, ni uno más ni uno menos.
+  const ids = new Set(records.map((record) => String(record.id)));
+  assert.equal(notices, [...new Set([...sinAuditar, ...conErrores])].filter((id) => ids.has(id)).length, 'un aviso por cada resumen sin auditar o con errores abiertos');
+  assert.equal(errata, [...fixes.keys()].filter((id) => ids.has(id)).length, 'una fe de erratas por cada resumen corregido');
+  if (audit) assert(errata > 0, 'los datos versionados deben producir fe de erratas');
 });
 
 test('el lector dinámico produce el mismo aviso y la misma fe de erratas que las páginas estáticas', () => {

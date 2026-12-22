@@ -1,3 +1,14 @@
+## 2026-12-21 · Letra más grande y texto a la izquierda en celular
+
+- **Letra.** El tamaño mínimo pasa de 9 a 13 px y los tamaños se reducen a nueve (13, 14, 15, 16, 17, 18, 20, 24 y 30 px), más los titulares que se adaptan a la pantalla.
+- **Celular.** El texto corrido va alineado a la izquierda, con las palabras enteras y letra de 18 px (el botón Letra da 16 y 20). Así desaparecen los huecos entre palabras. Decisión del editor; sustituye a la del 2-dic-2026.
+- **Títulos sin número.** Se quitan los números (01, 02…) que iban junto a los títulos de sección de cada resumen y en su índice. Decisión del editor.
+- **Tarjetas.** Lo primero que se lee es la conclusión del ensayo, tomada tal cual de su versión breve. Los cinco accesos (Completo, Breve, Ficha, PDF y Escuchar) quedan en una sola fila. El ensayo destacado usa la conclusión como titular.
+- **Resumen en el celular.** El resumen completo se abre con las secciones plegadas (hasta 480 px): se ve el título de cada una y cómo empieza. «Abrir todas las secciones» las despliega de una vez. El índice y los enlaces a una sección la abren solos; al imprimir y en pantallas mayores sale todo abierto. La ficha técnica también llega plegada.
+- **Título y conclusión.** En la página del resumen el título va pequeño y la conclusión, como titular.
+- **Gráfico del resultado.** La estimación (punto ocre) y su intervalo, con la línea de «sin efecto» en 1 o en 0. Las cifras están en `resultados.json`, cada una con la frase literal del resumen de donde sale y con la frase y la página del PDF del artículo donde se comprobó; si el resumen cambia y la frase ya no está, el gráfico deja de mostrarse. Empieza con los 12 ensayos más recientes; los demás muestran solo la conclusión.
+- **Qué no cambia.** Ninguna palabra, los colores, las fuentes ni los PDF. En tableta y computadora el texto sigue justificado, a 20 px.
+
 ## 2026-12-03 · PDF en formato Celular, justificado
 
 - **Qué cambia.** El PDF para celular justifica el texto igual que el de computadora (A4): los «Puntos clave», la financiación y el cuerpo del resumen, con las palabras enteras y la última línea de cada párrafo al inicio. Antes iba alineado a la izquierda. Decisión del editor, tras justificar la web en celular.
