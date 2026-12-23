@@ -29,7 +29,7 @@
       "population": "La población fueron adultos ingresados en cuidados intensivos por insuficiencia respiratoria hipoxémica aguda, definida por tres criterios simultáneos: frecuencia respiratoria mayor de 25 por minuto, infiltrados pulmonares en la imagen de tórax y una relación PaO2:FiO2 de 200 o menos mientras recibían oxígeno a 10 litros por minuto o más con mascarilla con reservorio. El estudio se hizo en 42 unidades de cuidados intensivos de…"
     },
     "datePublished": "2026-08-14",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-22"
   },
   "2": {
     "slug": "arise-fluids-vasopresores-liquidos-shock-septico-temprano",
@@ -202,10 +202,11 @@
     "title": "SuDDICU: descontaminación selectiva del tubo digestivo durante la ventilación en la UCI",
     "relacionados": [
       143,
-      212
+      212,
+      182
     ],
     "seo_title": "SuDDICU trial: descontaminación selectiva del tubo digestivo durante la ventilación en la UCI | Resúmenes Trials",
-    "description": "SuDDICU: La mortalidad intrahospitalaria a 90 días fue del 27.9% frente al 29.5% , sin diferencia significativa. La descontaminación pareció reducir las…",
+    "description": "SuDDICU: La mortalidad intrahospitalaria a 90 días fue del 27.9% con descontaminación frente al 29.5% con cuidados habituales , sin diferencia significativa…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -225,21 +226,21 @@
     ],
     "intent": {
       "question": "Determinar si la descontaminación selectiva del tubo digestivo reduce la mortalidad intrahospitalaria a 90 días frente a los cuidados habituales en adultos que reciben ventilación mecánica en cuidados intensivos.",
-      "answer": "La mortalidad intrahospitalaria a 90 días fue del 27.9% frente al 29.5% , sin diferencia significativa.",
-      "population": "La población fueron adultos ingresados en unidades de cuidados intensivos médico-quirúrgicas de Australia y Canadá que recibían ventilación mecánica invasiva a través de un tubo endotraqueal y en quienes se preveía que la necesitarían más allá del día siguiente a su ingreso. La raza o etnia no se reporta."
+      "answer": "La mortalidad intrahospitalaria a 90 días fue del 27.9% con descontaminación frente al 29.5% con cuidados habituales , sin diferencia significativa (razón de momios 0.94; IC 95%, 0.84 a 1.05), aunque el intervalo no descarta un efecto clínicamente importante.",
+      "population": "La población fueron adultos ingresados en unidades de cuidados intensivos médico-quirúrgicas de Australia y Canadá que recibían ventilación mecánica invasiva a través de un tubo endotraqueal y en quienes se preveía que la necesitarían más allá del día siguiente a su ingreso o, si se intubaron ya en la unidad, más allá del día siguiente a la intubación; también se incluyó a quienes acabaron necesitando ventilación durante más…"
     },
     "datePublished": "2026-08-15",
-    "dateModified": "2026-11-10"
+    "dateModified": "2026-12-22"
   },
   "8": {
     "slug": "expres-puntaje-predictivo-extubacion-reducir-reintubacion-cuidados-intensivos",
     "path": "/trials/expres-puntaje-predictivo-extubacion-reducir-reintubacion-cuidados-intensivos/",
     "url": "https://resumenestrials.com/trials/expres-puntaje-predictivo-extubacion-reducir-reintubacion-cuidados-intensivos/",
-    "title": "ExPreS: efecto de la puntuación predictiva de extubación sobre la reintubación en la UCI: ensayo clínico aleatorizado",
+    "title": "ExPreS: efecto de la puntuación predictiva de extubación sobre la reintubación en la UCI",
     "relacionados": [
       290
     ],
-    "seo_title": "ExPreS trial: efecto de la puntuación predictiva de extubación sobre la reintubación en la UCI: ensayo clínico aleatorizado | Resúmenes Trials",
+    "seo_title": "ExPreS trial: efecto de la puntuación predictiva de extubación sobre la reintubación en la UCI | Resúmenes Trials",
     "description": "ExPreS: El fracaso de la extubación a 48 horas fue del 13.0% con el protocolo habitual frente al 8.0% con el ExPreS , sin diferencia significativa en el…",
     "clusters": [
       {
@@ -254,24 +255,24 @@
       "https://resumenestrials.com/images/trials/expres-puntaje-predictivo-extubacion-reducir-reintubacion-cuidados-intensivos-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si guiar la decisión de extubar con el Extubation Predictive Score (ExPreS) reduce la reintubación dentro de las 48 horas frente al protocolo habitual en adultos ventilados que superan una prueba de respiración espontánea.",
+      "question": "Determinar si guiar la decisión de extubar con el Extubation Predictive Score (ExPreS) reduce la reintubación dentro de las 48 horas frente al protocolo habitual en adultos ventilados que cumplen los criterios para una prueba de respiración espontánea.",
       "answer": "El fracaso de la extubación a 48 horas fue del 13.0% con el protocolo habitual frente al 8.0% con el ExPreS , sin diferencia significativa en el análisis principal (p=0.070; en la regresión logística, razón de momios 0.585, IC 95% 0.326 a 1.050).",
       "population": "La población fueron adultos, de 18 años o más, sin COVID-19, que llevaban al menos 24 horas con ventilación mecánica invasiva y que cumplían los criterios para iniciar una prueba de respiración espontánea; según los métodos, se aleatorizaban en ese momento, antes de la prueba, aunque el resumen del artículo habla de pacientes que ya la habían superado. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-22"
   },
   "9": {
     "slug": "cleanse-hemoadsorcion-ha-330-shock-septico-requiere-dosis-altas-noradrenalina",
     "path": "/trials/cleanse-hemoadsorcion-ha-330-shock-septico-requiere-dosis-altas-noradrenalina/",
     "url": "https://resumenestrials.com/trials/cleanse-hemoadsorcion-ha-330-shock-septico-requiere-dosis-altas-noradrenalina/",
-    "title": "CLEANSE: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina: ensayo multicéntrico aleatorizado y controlado",
+    "title": "CLEANSE: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina",
     "relacionados": [
       20,
       181,
       2
     ],
-    "seo_title": "CLEANSE trial: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina: ensayo multicéntrico aleatorizado y controlado | Resúmenes Trials",
+    "seo_title": "CLEANSE trial: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina | Resúmenes Trials",
     "description": "CLEANSE: La mortalidad a 28 días fue del 44% con hemoadsorción frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR]…",
     "clusters": [
       {
@@ -301,7 +302,7 @@
       "population": "La población fueron adultos, de 18 años o más, con shock séptico según los criterios Sepsis-3 que requerían dosis altas de vasopresores, definidas como noradrenalina a 0.2 mcg/kg/min o más, o una dosis equipotente de otro vasopresor. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-22"
   },
   "10": {
     "slug": "digisep-secuenciacion-metagenomica-anadida-microbiologia-estandar-sepsis-shock-septico",
@@ -783,7 +784,7 @@
       "population": "La población fueron adultos de 18 a 80 años con un paro cardiaco extrahospitalario de origen no traumático, en los que habían pasado menos de 10 minutos desde el inicio del paro hasta el comienzo del soporte vital y en los que este podía continuarse tras la aleatorización; no se recogieron datos de raza ni etnia. Se excluyeron el paro traumático, la hipotermia accidental, la sospecha de hemorragia cerebral o de otra causa…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-22"
   },
   "25": {
     "slug": "ventsetfib-ajustes-ventilador-optimizados-broncoscopia-flexible-ventilacion-mecanica",
@@ -956,7 +957,7 @@
       103
     ],
     "seo_title": "Ez-PAVE trial: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica | Resúmenes Trials",
-    "description": "Ez-PAVE: El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (hazard ratio [HR] 0.67; IC 95%…",
+    "description": "Ez-PAVE: El objetivo intensivo de colesterol LDL (menor de 55 mg/dl) fue superior al convencional (menor de 70 mg/dl): el compuesto primario ocurrió en 6.6%…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -971,11 +972,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo de colesterol LDL menor de 55 mg/dl es superior a uno menor de 70 mg/dl para prevenir eventos cardiovasculares a 3 años en pacientes con enfermedad cardiovascular aterosclerótica.",
-      "answer": "El objetivo intensivo fue superior: el compuesto primario ocurrió en 6.6% frente a 9.7% con el objetivo convencional (hazard ratio [HR] 0.67; IC 95%, 0.52 a 0.86; p=0.002) , a expensas sobre todo de la revascularización.",
+      "answer": "El objetivo intensivo de colesterol LDL (menor de 55 mg/dl) fue superior al convencional (menor de 70 mg/dl): el compuesto primario ocurrió en 6.6% con el objetivo intensivo frente a 9.7% con el convencional (hazard ratio [HR] 0.67; IC 95%, 0.52 a 0.86; p=0.002) .",
       "population": "La población fueron adultos de 19 a 80 años con enfermedad cardiovascular aterosclerótica documentada, definida por antecedente de síndrome coronario agudo, angina estable con estudios de imagen o funcionales, revascularización coronaria o arterial, ictus o accidente isquémico transitorio, o enfermedad arterial periférica. Entre los criterios de exclusión figuraban un colesterol LDL (de lipoproteínas de baja densidad) menor de…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-22"
   },
   "31": {
     "slug": "snap-cefazolina-penicilinas-antiestafilococicas-bacteriemia-staphylococcus-aureus-sensible",
@@ -1012,7 +1013,7 @@
       "population": "La población fueron adultos hospitalizados con bacteriemia por Staphylococcus aureus sensible a meticilina y resistente a penicilina, incluidos en las 72 horas siguientes al primer hemocultivo positivo. Se restringió a las cepas resistentes a penicilina, productoras de penicilinasa, precisamente para no favorecer de forma artificial la no inferioridad de la cefazolina a través del llamado efecto inóculo. Se excluyeron, entre…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-22"
   },
   "32": {
     "slug": "panoramic-y-cantreatcovid-nirmatrelvir-ritonavir-oral-pacientes-ambulatorios-vacunados-mayor",
@@ -1088,7 +1089,7 @@
       169
     ],
     "seo_title": "CHIP-BCIS3 trial: descarga del ventrículo izquierdo en la intervención coronaria percutánea de alto riesgo | Resúmenes Trials",
-    "description": "CHIP-BCIS3: Sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) , y una muerte…",
+    "description": "CHIP-BCIS3: Sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) , donde un valor menor de…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1103,11 +1104,11 @@
     ],
     "intent": {
       "question": "Determinar si la descarga electiva del ventrículo izquierdo con una bomba de flujo microaxial reduce la muerte y las complicaciones mayores, frente al cuidado estándar, en pacientes con disfunción ventricular grave sometidos a intervención coronaria percutánea compleja.",
-      "answer": "Sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) , y una muerte cardiovascular que pareció mayor con la bomba (hazard ratio [HR] 1.91; IC 95%, 1.11 a 3.30; no ajustado por multiplicidad).",
+      "answer": "Sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) , donde un valor menor de 1 favorece al cuidado estándar, y una muerte cardiovascular que pareció mayor con la bomba (hazard ratio [HR] 1.91; IC 95%, 1.11 a 3.30; no ajustado por multiplicidad); en la muerte…",
       "population": "La población fueron pacientes con disfunción sistólica grave del ventrículo izquierdo, definida por una fracción de eyección del 35% o menos, o del 45% o menos si había insuficiencia mitral grave, y enfermedad coronaria extensa, que iban a someterse a una intervención coronaria percutánea compleja. Entre los criterios de exclusión estaban el shock cardiogénico o el infarto agudo con elevación del ST en el momento de la…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-11-30"
+    "dateModified": "2026-12-22"
   },
   "35": {
     "slug": "find-ckd-finerenona-placebo-enfermedad-renal-cronica-diabetes",
@@ -2588,7 +2589,7 @@
     "relacionados": [
       1,
       409,
-      139
+      80
     ],
     "seo_title": "FLORALI trial: oxígeno de alto flujo por cánula nasal en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "FLORALI: Sin diferencia significativa en la intubación entre las tres estrategias ( 38% alto flujo vs 47% oxígeno estándar vs 50% ventilación no invasiva…",
@@ -5816,6 +5817,7 @@
     "url": "https://resumenestrials.com/trials/bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes/",
     "title": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital",
     "relacionados": [
+      7,
       31
     ],
     "seo_title": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital | Resúmenes Trials",
