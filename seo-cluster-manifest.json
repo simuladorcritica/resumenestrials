@@ -287,7 +287,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/cardiovascular/",
     "url": "https://resumenestrials.com/medicina-interna/cardiovascular/",
-    "count": 113,
+    "count": 119,
     "trial_ids": [
       "15",
       "18",
@@ -401,7 +401,13 @@
       "416",
       "417",
       "418",
-      "424"
+      "424",
+      "425",
+      "426",
+      "427",
+      "428",
+      "429",
+      "430"
     ]
   },
   "infecciosas": {
@@ -409,7 +415,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/infecciosas/",
     "url": "https://resumenestrials.com/medicina-interna/infecciosas/",
-    "count": 27,
+    "count": 28,
     "trial_ids": [
       "31",
       "32",
@@ -437,7 +443,8 @@
       "397",
       "401",
       "419",
-      "423"
+      "423",
+      "430"
     ]
   },
   "renal-metabolica": {
@@ -445,7 +452,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/renal-metabolica/",
     "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/",
-    "count": 61,
+    "count": 63,
     "trial_ids": [
       "35",
       "46",
@@ -507,7 +514,9 @@
       "395",
       "402",
       "417",
-      "420"
+      "420",
+      "429",
+      "432"
     ]
   },
   "neurologia": {
@@ -515,7 +524,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/neurologia/",
     "url": "https://resumenestrials.com/medicina-interna/neurologia/",
-    "count": 34,
+    "count": 36,
     "trial_ids": [
       "16",
       "19",
@@ -550,7 +559,9 @@
       "400",
       "404",
       "405",
-      "416"
+      "416",
+      "428",
+      "431"
     ]
   },
   "neumologia": {
