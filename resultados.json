@@ -1,5 +1,145 @@
 [
  {
+  "id": 415,
+  "tipo": "diferencia",
+  "desenlace": "Carga media diaria de fiebre hasta 14 días o el alta de UCI, en °C-hora",
+  "medida": "Diferencia de medias",
+  "sentido": [
+   "Menos fiebre con prevención",
+   "Más fiebre con prevención"
+  ],
+  "filas": [
+   {
+    "valor": "-0.35",
+    "inferior": "-0.51",
+    "superior": "-0.20",
+    "cita": "diferencia de medias, −0.35; IC 95%, −0.51 a −0.20",
+    "pdf": {
+     "archivo": "INTREPID - Fever Prevention in Patients With Acute Vascular Brain Injury.pdf",
+     "pagina": 1,
+     "texto": "difference,−0.35[95%CI,−0.51to−0.20]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "INTREPID - Fever Prevention in Patients With Acute Vascular Brain Injury.pdf",
+   "pagina": 1,
+   "texto": "Primaryoutcomewasdailymeanfeverburden"
+  }
+ },
+ {
+  "id": 414,
+  "tipo": "diferencia",
+  "desenlace": "Cambio de la relación PaO2:FiO2 entre el inicio y las 6 horas",
+  "medida": "Diferencia mediana (Hodges-Lehmann)",
+  "sentido": [
+   "Mejor cambio con la atención estándar",
+   "Mejor cambio con el límite por señales"
+  ],
+  "filas": [
+   {
+    "valor": "78.3",
+    "inferior": "50.5",
+    "superior": "110.0",
+    "cita": "diferencia, 78.3; IC 95%, 50.5 a 110.0",
+    "pdf": {
+     "archivo": "Fluid-intolerance signals as bedside safety limits during early septic shock resuscitation - a multicenter randomized trial.pdf",
+     "pagina": 1,
+     "texto": "between-group median difference + 78.3 points; 95% CI 50.5 to 110.0"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Fluid-intolerance signals as bedside safety limits during early septic shock resuscitation - a multicenter randomized trial.pdf",
+   "pagina": 1,
+   "texto": "primary outcome was the change in PaO2:FiO2 from baseline to 6 h"
+  }
+ },
+ {
+  "id": 413,
+  "tipo": "razon",
+  "desenlace": "Resultado neurológico desfavorable a 180 días",
+  "medida": "RR ajustado",
+  "sentido": [
+   "Menos con la estrategia liberal",
+   "Más con la estrategia liberal"
+  ],
+  "filas": [
+   {
+    "valor": "0.86",
+    "inferior": "0.79",
+    "superior": "0.94",
+    "cita": "riesgo relativo ajustado, 0.86; IC 95%, 0.79 a 0.94",
+    "pdf": {
+     "archivo": "TRAIN - Restrictive vs Liberal Transfusion Strategy in Patients With Acute Brain Injury.pdf",
+     "pagina": 1,
+     "texto": "adjusted relative risk, 0.86 [95% CI, 0.79-0.94]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "TRAIN - Restrictive vs Liberal Transfusion Strategy in Patients With Acute Brain Injury.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was occurrence of an unfavorable neurological outcome"
+  }
+ },
+ {
+  "id": 412,
+  "tipo": "razon",
+  "desenlace": "Fracaso del tratamiento (desenlace compuesto) a 180 días",
+  "medida": "OR",
+  "sentido": [
+   "Menos fracasos con embolización",
+   "Más fracasos con embolización"
+  ],
+  "filas": [
+   {
+    "valor": "0.36",
+    "inferior": "0.20",
+    "superior": "0.66",
+    "cita": "0.36 tras imputar los datos ausentes; IC 95% 0.20 a 0.66",
+    "pdf": {
+     "archivo": "STEM - Embolization of the Middle Meningeal Artery for Chronic Subdural Hematoma.pdf",
+     "pagina": 1,
+     "texto": "odds ratio, 0.36; 95% confidence interval, 0.20 to 0.66"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "STEM - Embolization of the Middle Meningeal Artery for Chronic Subdural Hematoma.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy outcome was a composite of the following events"
+  }
+ },
+ {
+  "id": 411,
+  "tipo": "diferencia",
+  "desenlace": "Recurrencia o progresión sintomática en los primeros 90 días, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Menos con embolización",
+   "Más con embolización"
+  ],
+  "filas": [
+   {
+    "valor": "-3.3",
+    "inferior": "-7.4",
+    "superior": "0.8",
+    "cita": "−3.3 puntos porcentuales; IC 95%, −7.4 a 0.8",
+    "pdf": {
+     "archivo": "MAGIC-MT - Middle Meningeal Artery Embolization for Nonacute Subdural Hematoma.pdf",
+     "pagina": 1,
+     "texto": "−3.3 percentage points; 95% confidence interval, −7.4 to 0.8"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "MAGIC-MT - Middle Meningeal Artery Embolization for Nonacute Subdural Hematoma.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was symptomatic recurrence or progression of subdural hematoma within 90 days"
+  }
+ },
+ {
   "id": 410,
   "tipo": "razon",
   "desenlace": "Muerte a 90 días",

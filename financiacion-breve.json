@@ -2460,6 +2460,36 @@
    "pago": "Sobre todo financiación pública y filantrópica (Institutos Canadienses de Investigación en Salud, programa Horizon 2020 de la Unión Europea y otros); Shionogi financió centros en Japón.",
    "papel": "Roche suministró baloxavir marboxilo y tocilizumab, sin otro apoyo; según el artículo, los financiadores no participaron en el diseño, la recogida, el análisis o la interpretación de los datos ni en la redacción.",
    "conflictos": "No consta en el resumen."
+  },
+  "411": {
+   "de": "0f25ec8620bf",
+   "pago": "Centro de Desarrollo Hospitalario Shenkang de Shanghái, Hospital Changhai, Comisión Municipal de Salud de Shanghái y Covidien/Medtronic, fabricante del agente embólico Onyx evaluado.",
+   "papel": "Según el artículo, los patrocinadores no participaron en el diseño, la conducción ni el manuscrito.",
+   "conflictos": "Sí: Goyal es el único con vínculos con Medtronic (una beca a su universidad para otro ensayo y una consultoría personal); 61 de los 64 autores no declaran intereses."
+  },
+  "412": {
+   "de": "7b6886732959",
+   "pago": "Balt USA, fabricante del agente embólico Squid evaluado.",
+   "papel": "La empresa condujo todos los aspectos operativos del ensayo y ayudó en el análisis estadístico y en la preparación de los datos para publicar.",
+   "conflictos": "Sí: 7 de los 15 autores declaran vínculos con Balt, entre ellos apoyo salarial pagado a la universidad, consultoría y viajes."
+  },
+  "413": {
+   "de": "913236992007",
+   "pago": "Beca NeXT de la European Society of Intensive Care Medicine (ESICM) y La Fondation des Gueules Cassées.",
+   "papel": "Ningún documento menciona financiación de una empresa. Según el artículo, los financiadores no intervinieron en el diseño, la conducción, el análisis ni la decisión de publicar.",
+   "conflictos": "Sí: fuera del trabajo presentado, Chabanne declara honorarios personales de SOPHYSA y Gouvêa Bogossian, becas y un premio de la ESICM."
+  },
+  "414": {
+   "de": "9192bd3d0fef",
+   "pago": "Becas FONDECYT 1230475 y Avanza UC AV25329, con apoyo de la Agencia Nacional de Investigación y Desarrollo de Chile (ANID SENTINET CIN250062).",
+   "papel": "El artículo no describe el papel de los financiadores ni menciona financiación de una empresa.",
+   "conflictos": "No: los autores declaran que no tienen conflictos de interés."
+  },
+  "415": {
+   "de": "1b73fa44fa7d",
+   "pago": "Becton, Dickinson and Company (BD), la empresa del dispositivo estudiado (Arctic Sun).",
+   "papel": "Aportó fondos, dispositivos, supervisión operativa y análisis estadístico, e intervino en el diseño, la conducción y la interpretación.",
+   "conflictos": "Sí: Helbok declara honorarios por docencia y viajes de BD y Zoll Medical, y Sheth, subvenciones de Bard a Yale."
   }
  }
 }
