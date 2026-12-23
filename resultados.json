@@ -28,6 +28,35 @@
   }
  },
  {
+  "id": 423,
+  "tipo": "diferencia",
+  "desenlace": "Éxito global del tratamiento a los 70 días, en puntos porcentuales",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Más éxito con daptomicina",
+   "Más éxito con ceftobiprol"
+  ],
+  "filas": [
+   {
+    "valor": "2.0",
+    "inferior": "-7.1",
+    "superior": "11.1",
+    "cita": "2.0 puntos; IC 95% menos 7.1 a 11.1",
+    "pdf": {
+     "archivo": "ERADICATE - Ceftobiprole for Treatment of Complicated Staphylococcus aureus Bacteremia.pdf",
+     "pagina": 1,
+     "texto": "adjusted difference, 2.0 percentage points; 95% confidence interval [CI], −7.1 to 11.1"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ERADICATE - Ceftobiprole for Treatment of Complicated Staphylococcus aureus Bacteremia.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome, overall treatment success 70 days after randomization"
+  },
+  "nota": "con el límite inferior por encima del margen de menos 15 puntos"
+ },
+ {
   "id": 422,
   "tipo": "razon",
   "desenlace": "Tiempo de necesidad de UCI, medido como alta con vida más temprana",
@@ -53,6 +82,34 @@
    "archivo": "TGC-Fast - Tight Blood-Glucose Control without Early Parenteral Nutrition in the ICU.pdf",
    "pagina": 1,
    "texto": "The primary outcome was the length of time that ICU care was needed"
+  }
+ },
+ {
+  "id": 421,
+  "tipo": "razon",
+  "desenlace": "Remisión en la semana 8",
+  "medida": "RR ajustado",
+  "sentido": [
+   "Más remisiones con quetiapina",
+   "Más remisiones con esketamina"
+  ],
+  "filas": [
+   {
+    "valor": "1.54",
+    "inferior": "1.15",
+    "superior": "2.06",
+    "cita": "1.54; IC 95% 1.15 a 2.06",
+    "pdf": {
+     "archivo": "ESCAPE-TRD - Esketamine Nasal Spray versus Quetiapine for Treatment-Resistant Depression.pdf",
+     "pagina": 6,
+     "texto": "The adjusted relative risk was 1.54 (95% CI, 1.15 to 2.06)"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ESCAPE-TRD - Esketamine Nasal Spray versus Quetiapine for Treatment-Resistant Depression.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was remission"
   }
  },
  {

@@ -8,7 +8,7 @@
     'Cardiolog\u00eda', 'Cirug\u00eda', 'Endocrinolog\u00eda', 'Enfermedades Infecciosas',
     'Gastroenterolog\u00eda', 'Geriatr\u00eda', 'Hematolog\u00eda', 'Infectolog\u00eda',
     'Medicina de Urgencias', 'Medicina F\u00edsica y Rehabilitaci\u00f3n', 'Nefrolog\u00eda',
-    'Neumolog\u00eda', 'Neurolog\u00eda', 'Oncolog\u00eda', 'Oftalmolog\u00eda', 'Reumatolog\u00eda', 'VIH'
+    'Neumolog\u00eda', 'Neurolog\u00eda', 'Oncolog\u00eda', 'Oftalmolog\u00eda', 'Psiquiatr\u00eda', 'Reumatolog\u00eda', 'VIH'
   ]);
   const REVIEW = 'REVISAR_ESPECIALIDAD';
 
@@ -65,6 +65,9 @@
     ['Infectolog\u00eda', [
       /\b(?:vih|tuberculosis|covid-?19|bacteriemia)\b/,
       /\b(?:infeccion|antibiotico|antimicrobiano|vacuna)\w*\b/
+    ]],
+    ['Psiquiatr\u00eda', [
+      /\b(?:depresion (?:mayor|resistente)|trastorno (?:depresivo|bipolar)|esquizofrenia)\b/
     ]],
     ['Reumatolog\u00eda', [
       /\b(?:artritis reumatoide|lupus|vasculitis|espondilitis|espondiloartritis)\b/
@@ -192,7 +195,7 @@ const dialogOpeners=new WeakMap();
 E.open=id=>{const d=document.getElementById(id);if(d&&!d.open){if(!dialogOpeners.has(d))d.addEventListener('close',()=>{const opener=dialogOpeners.get(d);if(!d.open&&opener?.isConnected&&opener.getClientRects().length)opener.focus()});const active=document.activeElement;dialogOpeners.set(d,active&&!['BODY','HTML'].includes(active.tagName)&&active.getClientRects().length?active:null);d.showModal()}return d};
 E.status=(node,text)=>{if(node)node.textContent=text};
 E.searchable=r=>E.norm([r.titulo,r.autor,r.revista,r.anio,r.doi,r.registro,r.especialidad_principal,r.especialidad_secundaria,...(r.temas||[])].join(' '));
-const INTERNAL=['Cardiología','Cirugía','Endocrinología','Enfermedades Infecciosas','Gastroenterología','Geriatría','Hematología','Infectología','Medicina de Urgencias','Medicina Física y Rehabilitación','Nefrología','Neumología','Neurología','Oncología','Oftalmología','Reumatología','VIH'],MAIN=['Medicina Crítica','Medicina Interna'];
+const INTERNAL=['Cardiología','Cirugía','Endocrinología','Enfermedades Infecciosas','Gastroenterología','Geriatría','Hematología','Infectología','Medicina de Urgencias','Medicina Física y Rehabilitación','Nefrología','Neumología','Neurología','Oncología','Oftalmología','Psiquiatría','Reumatología','VIH'],MAIN=['Medicina Crítica','Medicina Interna'];
 E.MAIN=MAIN;
 E.areas=r=>{const a=[r.especialidad_principal,r.especialidad_secundaria,E.inferSubspecialty(r)].filter(Boolean);if(INTERNAL.includes(r.especialidad_principal))a.push('Medicina Interna');return [...new Set(a)]};
 E.area=r=>{const p=E.plain(r.especialidad_principal).trim(),s=E.plain(r.especialidad_secundaria).trim();return MAIN.includes(p)?p:INTERNAL.includes(p)?'Medicina Interna':MAIN.includes(s)?s:p||'Evidencia clínica'};

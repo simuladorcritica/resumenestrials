@@ -3199,6 +3199,49 @@
       }
     },
     {
+      "id": 421,
+      "fecha": "2026-12-23",
+      "huella": "4afc282e0255b8b0",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "si la esketamina en aerosol nasal logra más remisiones a las 8 semanas que la quetiapina de liberación prolongada, ambas junto con el antidepresivo en curso, en"
+        }
+      }
+    },
+    {
       "id": 422,
       "fecha": "2026-12-23",
       "huella": "acde886c5e330cb7",
@@ -3238,6 +3281,49 @@
         "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
           "rol": "nada",
           "frase": "si el control estricto de la glucemia (80 a 110 mg/dl), guiado por un algoritmo informático, acorta el tiempo de necesidad de cuidados intensivos frente a un"
+        }
+      }
+    },
+    {
+      "id": 423,
+      "fecha": "2026-12-23",
+      "huella": "12fa432c0303531a",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "si ceftobiprol es no inferior a daptomicina, con o sin aztreonam, en el éxito global del tratamiento a los 70 días en adultos con bacteriemia complicada por"
         }
       }
     },
