@@ -287,7 +287,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/cardiovascular/",
     "url": "https://resumenestrials.com/medicina-interna/cardiovascular/",
-    "count": 109,
+    "count": 111,
     "trial_ids": [
       "15",
       "18",
@@ -397,7 +397,9 @@
       "394",
       "395",
       "398",
-      "400"
+      "400",
+      "417",
+      "418"
     ]
   },
   "infecciosas": {
@@ -439,7 +441,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/renal-metabolica/",
     "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/",
-    "count": 59,
+    "count": 60,
     "trial_ids": [
       "35",
       "46",
@@ -499,7 +501,8 @@
       "384",
       "385",
       "395",
-      "402"
+      "402",
+      "417"
     ]
   },
   "neurologia": {

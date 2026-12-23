@@ -2982,6 +2982,92 @@
           "frase": "prevenir la fiebre con un dispositivo automático de control de temperatura de superficie, frente a tratarla cuando aparece"
         }
       }
+    },
+    {
+      "id": 417,
+      "fecha": "2026-12-23",
+      "huella": "723a644f9582279e",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores"
+        }
+      }
+    },
+    {
+      "id": 418,
+      "fecha": "2026-12-23",
+      "huella": "7c2e604259f57b9d",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas"
+        }
+      }
     }
   ],
   "preguntas": [

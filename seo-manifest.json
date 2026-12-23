@@ -1966,8 +1966,8 @@
     "url": "https://resumenestrials.com/trials/declare-timi-58-dapagliflozina-no-reduce-eventos-cardiovasculares-mayores-pero-si-evita/",
     "title": "DECLARE-TIMI 58: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2",
     "relacionados": [
-      71,
       62,
+      71,
       125
     ],
     "seo_title": "DECLARE-TIMI 58 trial: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
@@ -2059,7 +2059,8 @@
     "url": "https://resumenestrials.com/trials/recovery-dexametasona-reduce-mortalidad-covid-19-grave-pero-no-oxigeno/",
     "title": "RECOVERY: dexametasona en pacientes hospitalizados con Covid-19",
     "relacionados": [
-      136
+      136,
+      127
     ],
     "seo_title": "RECOVERY trial: dexametasona en pacientes hospitalizados con Covid-19 | Resúmenes Trials",
     "description": "RECOVERY: La dexametasona redujo la mortalidad a 28 días frente al tratamiento habitual ( 22.9% frente a 25.7% ; razón de tasas ajustada por edad, 0.83; IC…",
@@ -2090,8 +2091,8 @@
     "title": "MENDS2: dexmedetomidina o propofol para la sedación de adultos con sepsis en ventilación mecánica",
     "relacionados": [
       22,
-      259,
-      132
+      132,
+      259
     ],
     "seo_title": "MENDS2 trial: dexmedetomidina o propofol para la sedación de adultos con sepsis en ventilación mecánica | Resúmenes Trials",
     "description": "MENDS2: Sin diferencia significativa entre dexmedetomidina y propofol en los días vivos sin delirio ni coma (mediana ajustada de 10.7 frente a 10.8 días…",
@@ -7420,7 +7421,7 @@
     "relacionados": [
       174,
       78,
-      88
+      171
     ],
     "seo_title": "REST trial: efecto de la ventilación con volumen corriente más bajo facilitada por extracción extracorpórea de dióxido de carbono frente a la ventilación estándar sobre la mortalidad a 90 días en pacientes con insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "REST: La mortalidad a 90 días fue del 41.5% con extracción extracorpórea de dióxido de carbono (ECCO2R) frente al 39.5% con ventilación estándar , sin…",
@@ -8425,7 +8426,7 @@
     "relacionados": [
       296,
       395,
-      106
+      311
     ],
     "seo_title": "STEP 9 trial: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla | Resúmenes Trials",
     "description": "STEP 9: A las 68 semanas, el peso cambió −13.7% con semaglutida frente a −3.2% con placebo (diferencia −10.5 puntos porcentuales; IC 95% −12.3 a −8.6…",
@@ -10064,7 +10065,7 @@
     "relacionados": [
       381,
       238,
-      272
+      289
     ],
     "seo_title": "ATTAIN-OSA trial: orforglipron para la apnea obstructiva del sueño, resultados de 2 ensayos clínicos aleatorizados | Resúmenes Trials",
     "description": "ATTAIN-OSA: En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y…",
@@ -10450,7 +10451,7 @@
     "relacionados": [
       254,
       161,
-      33
+      418
     ],
     "seo_title": "IVUS-CHIP trial: intervención coronaria percutánea compleja de alto riesgo guiada por ecografía intravascular o por angiografía | Resúmenes Trials",
     "description": "IVUS-CHIP: Con una mediana de seguimiento de 19.0 meses, el fracaso del vaso diana ocurrió en el 13.9% con la guía por ecografía intravascular frente al 11.1%…",
@@ -11261,9 +11262,9 @@
     "url": "https://resumenestrials.com/trials/soul-semaglutida-oral-desenlaces-cardiovasculares-diabetes-tipo-2-alto-riesgo/",
     "title": "SOUL: semaglutida oral y desenlaces cardiovasculares en la diabetes tipo 2 de alto riesgo",
     "relacionados": [
+      417,
       385,
-      71,
-      125
+      71
     ],
     "seo_title": "SOUL trial: semaglutida oral y desenlaces cardiovasculares en la diabetes tipo 2 de alto riesgo | Resúmenes Trials",
     "description": "SOUL: El MACE de tres puntos ocurrió en el 12.0% con semaglutida oral frente al 13.8% con placebo (HR 0.86; IC 95% 0.77-0.96; P=0.006) en una mediana de…",
@@ -11924,7 +11925,7 @@
     "relacionados": [
       258,
       164,
-      327
+      105
     ],
     "seo_title": "BHF SENIOR-RITA trial: estrategia de tratamiento invasivo en pacientes mayores con infarto de miocardio | Resúmenes Trials",
     "description": "BHF SENIOR-RITA: Con una mediana de seguimiento de 4.1 años, la muerte cardiovascular o el infarto no mortal ocurrió en el 25.6% con la estrategia invasiva…",
@@ -12247,8 +12248,8 @@
     "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
     "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
     "relacionados": [
-      353,
       291,
+      353,
       395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
@@ -13237,6 +13238,73 @@
       "question": "Determinar si prevenir la fiebre con un dispositivo automático de control de temperatura de superficie, frente a tratarla cuando aparece, reduce la carga de fiebre y mejora la función a 3 meses en pacientes críticos con ictus isquémico o hemorrágico.",
       "answer": "La carga media diaria de fiebre fue de 0.37 °C-hora con prevención frente a 0.73 con atención estándar (diferencia de medias, −0.35; IC 95%, −0.51 a −0.20; P < .001), sin diferencia significativa en la función a 3 meses (mediana del Rankin de 4.0 en ambos grupos; razón de momios de toda la escala, 1.09; IC 95%, 0.81 a 1.46; P =…",
       "population": "Se estudió a adultos de 18 a 85 años ingresados en la unidad de cuidados intensivos (UCI) por ictus isquémico, hemorragia intracerebral o hemorragia subaracnoidea. El 60.2% del grupo de prevención y el 55.9% del de atención estándar eran blancos; el 20.1% y el 19.5%, asiáticos; y el 16.5% y el 20.1%, negros o afroamericanos."
+    },
+    "datePublished": "2026-12-23"
+  },
+  "417": {
+    "slug": "select-semaglutida-desenlaces-cardiovasculares-obesidad-diabetes",
+    "path": "/trials/select-semaglutida-desenlaces-cardiovasculares-obesidad-diabetes/",
+    "url": "https://resumenestrials.com/trials/select-semaglutida-desenlaces-cardiovasculares-obesidad-diabetes/",
+    "title": "SELECT: semaglutida y desenlaces cardiovasculares en la obesidad sin diabetes",
+    "relacionados": [
+      353,
+      106,
+      270
+    ],
+    "seo_title": "SELECT trial: semaglutida y desenlaces cardiovasculares en la obesidad sin diabetes | Resúmenes Trials",
+    "description": "SELECT: Un evento cardiovascular mayor (muerte cardiovascular, infarto no mortal o ictus no mortal) ocurrió en el 6.5% con semaglutida frente al 8.0% con…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/select-semaglutida-desenlaces-cardiovasculares-obesidad-diabetes-16x9.jpg",
+      "https://resumenestrials.com/images/trials/select-semaglutida-desenlaces-cardiovasculares-obesidad-diabetes-4x3.jpg",
+      "https://resumenestrials.com/images/trials/select-semaglutida-desenlaces-cardiovasculares-obesidad-diabetes-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la semaglutida subcutánea semanal, añadida al tratamiento habitual, es superior al placebo para reducir los eventos cardiovasculares mayores en personas con sobrepeso u obesidad y enfermedad cardiovascular establecida, sin diabetes.",
+      "answer": "Un evento cardiovascular mayor (muerte cardiovascular, infarto no mortal o ictus no mortal) ocurrió en el 6.5% con semaglutida frente al 8.0% con placebo (HR 0.80; IC 95%, 0.72 a 0.90; P<0.001) en un seguimiento medio de 39.8 meses.",
+      "population": "Participaron personas de 45 años o más, sin diabetes, con un índice de masa corporal de 27 o más y enfermedad cardiovascular establecida: infarto de miocardio previo, ictus previo (isquémico o hemorrágico) o arteriopatía periférica sintomática. Esta última exigía claudicación con un índice tobillo-brazo menor de 0.85, una revascularización periférica o una amputación por aterosclerosis."
+    },
+    "datePublished": "2026-12-23"
+  },
+  "418": {
+    "slug": "orbita-2-ensayo-controlado-placebo-intervencion-coronaria-percutanea-angina-estable",
+    "path": "/trials/orbita-2-ensayo-controlado-placebo-intervencion-coronaria-percutanea-angina-estable/",
+    "url": "https://resumenestrials.com/trials/orbita-2-ensayo-controlado-placebo-intervencion-coronaria-percutanea-angina-estable/",
+    "title": "ORBITA-2: ensayo controlado con placebo de la intervención coronaria percutánea en la angina estable",
+    "relacionados": [
+      327,
+      254,
+      258
+    ],
+    "seo_title": "ORBITA-2 trial: ensayo controlado con placebo de la intervención coronaria percutánea en la angina estable | Resúmenes Trials",
+    "description": "ORBITA-2: La puntuación media de síntomas de angina a las 12 semanas (0 a 79; menos es mejor; combina episodios de angina, antianginosos prescritos y eventos…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/orbita-2-ensayo-controlado-placebo-intervencion-coronaria-percutanea-angina-estable-16x9.jpg",
+      "https://resumenestrials.com/images/trials/orbita-2-ensayo-controlado-placebo-intervencion-coronaria-percutanea-angina-estable-4x3.jpg",
+      "https://resumenestrials.com/images/trials/orbita-2-ensayo-controlado-placebo-intervencion-coronaria-percutanea-angina-estable-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas en pacientes con angina estable e isquemia que no reciben antianginosos de fondo.",
+      "answer": "La puntuación media de síntomas de angina a las 12 semanas (0 a 79; menos es mejor; combina episodios de angina, antianginosos prescritos y eventos clínicos) fue de 2.9 con intervención coronaria percutánea frente a 5.6 con placebo (razón de momios a favor de la intervención, 2.21; IC 95%, 1.41 a 3.47; P < 0.001), entre 301…",
+      "population": "Se estudió a adultos del Reino Unido con angina estable o síntomas equivalentes, al menos una estenosis coronaria grave e isquemia comprobada. El 76% eran blancos, el 23% asiáticos y el 1% negros. La pregunta era si la intervención coronaria percutánea (ICP) alivia la angina más que un procedimiento placebo cuando no hay medicación de fondo."
     },
     "datePublished": "2026-12-23"
   }
