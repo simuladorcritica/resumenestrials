@@ -1,5 +1,117 @@
 [
  {
+  "id": 424,
+  "tipo": "razon",
+  "desenlace": "Muerte, asistencia ventricular izquierda o trasplante urgente",
+  "medida": "HR",
+  "sentido": [
+   "Menos eventos con ablación",
+   "Más eventos con ablación"
+  ],
+  "filas": [
+   {
+    "valor": "0.24",
+    "inferior": "0.11",
+    "superior": "0.52",
+    "cita": "0.24; IC 95% 0.11 a 0.52",
+    "pdf": {
+     "archivo": "CASTLE-HTx - Catheter Ablation in End-Stage Heart Failure with Atrial Fibrillation.pdf",
+     "pagina": 1,
+     "texto": "0.24; 95% confidence interval [CI], 0.11 to 0.52"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "CASTLE-HTx - Catheter Ablation in End-Stage Heart Failure with Atrial Fibrillation.pdf",
+   "pagina": 1,
+   "texto": "primary end point was a composite of death from any cause, implantation of a left ventricular assist device, or urgent heart transplantation"
+  }
+ },
+ {
+  "id": 422,
+  "tipo": "razon",
+  "desenlace": "Tiempo de necesidad de UCI, medido como alta con vida más temprana",
+  "medida": "HR",
+  "sentido": [
+   "Alta más temprana con control liberal",
+   "Alta más temprana con control estricto"
+  ],
+  "filas": [
+   {
+    "valor": "1.00",
+    "inferior": "0.96",
+    "superior": "1.04",
+    "cita": "con control estricto fue de 1.00 (IC 95%, 0.96 a 1.04",
+    "pdf": {
+     "archivo": "TGC-Fast - Tight Blood-Glucose Control without Early Parenteral Nutrition in the ICU.pdf",
+     "pagina": 1,
+     "texto": "1.00; 95% confidence interval, 0.96 to 1.04"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "TGC-Fast - Tight Blood-Glucose Control without Early Parenteral Nutrition in the ICU.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the length of time that ICU care was needed"
+  }
+ },
+ {
+  "id": 420,
+  "tipo": "diferencia",
+  "desenlace": "Tiempo con la glucosa entre 63 y 140 mg/dl, de la semana 16 al parto, en puntos porcentuales",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Más tiempo con atención habitual",
+   "Más tiempo con circuito cerrado"
+  ],
+  "filas": [
+   {
+    "valor": "10.5",
+    "inferior": "7.0",
+    "superior": "14.0",
+    "cita": "10.5 puntos porcentuales (IC 95%, 7.0 a 14.0",
+    "pdf": {
+     "archivo": "AiDAPT - Automated Insulin Delivery in Women with Pregnancy Complicated by Type 1 Diabetes.pdf",
+     "pagina": 1,
+     "texto": "10.5 percentage points; 95% confidence interval [CI], 7.0 to 14.0"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "AiDAPT - Automated Insulin Delivery in Women with Pregnancy Complicated by Type 1 Diabetes.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the percentage of time in the pregnancy-specific target glucose range"
+  }
+ },
+ {
+  "id": 419,
+  "tipo": "razon",
+  "desenlace": "Muerte por cualquier causa a 12 meses",
+  "medida": "HR",
+  "sentido": [
+   "Menos muertes con dexametasona",
+   "Más muertes con dexametasona"
+  ],
+  "filas": [
+   {
+    "valor": "0.85",
+    "inferior": "0.66",
+    "superior": "1.10",
+    "cita": "0.85; IC 95% 0.66 a 1.10",
+    "pdf": {
+     "archivo": "ACT HIV - Adjunctive Dexamethasone for Tuberculous Meningitis in HIV-Positive Adults.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.85; 95% confidence interval, 0.66 to 1.10"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ACT HIV - Adjunctive Dexamethasone for Tuberculous Meningitis in HIV-Positive Adults.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was death from any cause during the"
+  }
+ },
+ {
   "id": 418,
   "tipo": "razon",
   "desenlace": "Puntuación de síntomas de angina a las 12 semanas",

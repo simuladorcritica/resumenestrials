@@ -1242,9 +1242,7 @@
     "path": "/trials/latitude-cabotegravir-rilpivirina-inyectable-mensual-tratamiento-oral-personas-vih-dificultades/",
     "url": "https://resumenestrials.com/trials/latitude-cabotegravir-rilpivirina-inyectable-mensual-tratamiento-oral-personas-vih-dificultades/",
     "title": "LATITUDE: cabotegravir más rilpivirina en personas con VIH y dificultades de adherencia",
-    "relacionados": [
-      109
-    ],
+    "relacionados": [],
     "seo_title": "LATITUDE trial: cabotegravir más rilpivirina en personas con VIH y dificultades de adherencia | Resúmenes Trials",
     "description": "LATITUDE: El inyectable mensual fue superior: el fracaso del régimen a la semana 48 fue del 22.8% frente al 41.2% con el tratamiento oral (diferencia -18.4…",
     "clusters": [],
@@ -2278,7 +2276,9 @@
     "path": "/trials/epanic-retrasar-nutricion-parenteral-octavo-dia-reduce-infecciones-acorta-estancia/",
     "url": "https://resumenestrials.com/trials/epanic-retrasar-nutricion-parenteral-octavo-dia-reduce-infecciones-acorta-estancia/",
     "title": "EPaNIC: nutrición parenteral temprana frente a tardía en adultos en estado crítico",
-    "relacionados": [],
+    "relacionados": [
+      422
+    ],
     "seo_title": "EPaNIC trial: nutrición parenteral temprana frente a tardía en adultos en estado crítico | Resúmenes Trials",
     "description": "EPaNIC: Retrasar la nutrición parenteral hasta el octavo día acortó la estancia en cuidados intensivos (mediana de 3 frente a 4 días con inicio tardío frente…",
     "clusters": [
@@ -3547,8 +3547,7 @@
     "title": "HPTN 052: prevención de la infección por VIH-1 con tratamiento antirretroviral temprano",
     "relacionados": [
       355,
-      108,
-      39
+      108
     ],
     "seo_title": "HPTN 052 trial: prevención de la infección por VIH-1 con tratamiento antirretroviral temprano | Resúmenes Trials",
     "description": "HPTN 052: La transmisión del VIH-1 vinculada genéticamente a la pareja infectada fue mucho menor con el tratamiento temprano: 1 transmisión vinculada entre…",
@@ -3615,7 +3614,8 @@
     "url": "https://resumenestrials.com/trials/padn-hf-ph-denervacion-arteria-pulmonar-hipertension-pulmonar-asociada-insuficiencia-cardiaca/",
     "title": "PADN-HF-PH: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca",
     "relacionados": [
-      66
+      66,
+      424
     ],
     "seo_title": "PADN-HF-PH trial: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca | Resúmenes Trials",
     "description": "PADN-HF-PH: El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (25.7% a 2 años) frente a 42 de 130…",
@@ -4091,8 +4091,7 @@
     "title": "PILOT: objetivos de saturación de oxígeno en adultos en estado crítico que reciben ventilación mecánica",
     "relacionados": [
       139,
-      145,
-      150
+      145
     ],
     "seo_title": "PILOT trial: objetivos de saturación de oxígeno en adultos en estado crítico que reciben ventilación mecánica | Resúmenes Trials",
     "description": "PILOT: El número de días libres de ventilador no difirió significativamente entre los tres objetivos de saturación: mediana de 20 días con el objetivo bajo…",
@@ -4150,7 +4149,7 @@
     "relacionados": [
       131,
       297,
-      24
+      130
     ],
     "seo_title": "PARAMEDIC2 trial: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días frente a placebo ( 3.2% frente a 2.4%; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), pero no hubo…",
@@ -5621,6 +5620,7 @@
     "title": "CONNECT: monitorización continua de glucosa en la diabetes tipo 2 no tratada con insulina",
     "relacionados": [
       354,
+      420,
       289
     ],
     "seo_title": "CONNECT trial: monitorización continua de glucosa en la diabetes tipo 2 no tratada con insulina | Resúmenes Trials",
@@ -7643,8 +7643,8 @@
     "title": "TICH-2: ácido tranexámico para la hemorragia intracerebral primaria hiperaguda",
     "relacionados": [
       214,
-      222,
-      248
+      248,
+      222
     ],
     "seo_title": "TICH-2 trial: ácido tranexámico para la hemorragia intracerebral primaria hiperaguda | Resúmenes Trials",
     "description": "TICH-2: El estado funcional a los 90 días no mostró diferencia significativa entre ácido tranexámico y placebo: la razón de momios ajustada del desplazamiento…",
@@ -7909,7 +7909,7 @@
     "relacionados": [
       247,
       244,
-      413
+      365
     ],
     "seo_title": "MINT trial: estrategia de transfusión restrictiva o liberal en el infarto de miocardio y la anemia | Resúmenes Trials",
     "description": "MINT: La estrategia liberal no redujo de forma significativa el infarto o la muerte a 30 días: 16.9% con la restrictiva frente a 14.5% con la liberal (riesgo…",
@@ -8550,9 +8550,9 @@
     "url": "https://resumenestrials.com/trials/harvest-ensayo-rifampicina-oral-dosis-alta-adultos-meningitis-tuberculosa/",
     "title": "HARVEST: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa",
     "relacionados": [
+      419,
       38,
-      361,
-      273
+      361
     ],
     "seo_title": "HARVEST trial: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa | Resúmenes Trials",
     "description": "HARVEST: Sin diferencia significativa en la mortalidad a 6 meses: murieron 109 de 249 participantes con dosis alta (estimación de Kaplan-Meier, 44.6% ) y 100…",
@@ -8726,8 +8726,7 @@
     "title": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana",
     "relacionados": [
       401,
-      355,
-      266
+      355
     ],
     "seo_title": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana | Resúmenes Trials",
     "description": "Una dosis frente a tres dosis de penicilina G benzatina en la sífilis temprana: Una sola dosis fue no inferior a tres: la respuesta serológica a los 6 meses…",
@@ -9598,7 +9597,7 @@
     "relacionados": [
       348,
       324,
-      37
+      424
     ],
     "seo_title": "COAST-AF trial: ablación de áreas de bajo voltaje en la fibrilación auricular persistente | Resúmenes Trials",
     "description": "COAST-AF: Recurrencia de arritmia auricular sin diferencia significativa entre la ablación ampliada y el aislamiento de venas pulmonares solo ( 49.4% frente a…",
@@ -11099,7 +11098,7 @@
     "relacionados": [
       324,
       299,
-      37
+      424
     ],
     "seo_title": "SINGLE SHOT CHAMPION trial: ablación con campo pulsado o con crioballón para la fibrilación auricular paroxística | Resúmenes Trials",
     "description": "SINGLE SHOT CHAMPION: La ablación con campo pulsado fue no inferior a la crioablación con balón: la recurrencia de taquiarritmia auricular entre los días 91 y…",
@@ -11299,9 +11298,9 @@
     "url": "https://resumenestrials.com/trials/2iqp-ensayo-aleatorizado-administracion-automatizada-insulina-diabetes-tipo-2/",
     "title": "2IQP: ensayo aleatorizado de administración automatizada de insulina en la diabetes tipo 2",
     "relacionados": [
+      420,
       175,
-      264,
-      402
+      264
     ],
     "seo_title": "2IQP trial: ensayo aleatorizado de administración automatizada de insulina en la diabetes tipo 2 | Resúmenes Trials",
     "description": "2IQP: La hemoglobina glucada a las 13 semanas bajó de 8.2% a 7.3% con administración automatizada de insulina y de 8.1% a 7.7% en el grupo control, que…",
@@ -11734,7 +11733,7 @@
     "relacionados": [
       285,
       324,
-      299
+      424
     ],
     "seo_title": "VANISH2 trial: ablación con catéter o fármacos antiarrítmicos para la taquicardia ventricular | Resúmenes Trials",
     "description": "VANISH2: El desenlace primario compuesto (muerte por cualquier causa o, pasados 14 días, descarga apropiada del desfibrilador, tormenta de taquicardia…",
@@ -11803,7 +11802,7 @@
     "relacionados": [
       169,
       371,
-      306
+      424
     ],
     "seo_title": "TRISCEND II trial: reemplazo valvular transcatéter en la insuficiencia tricuspídea grave | Resúmenes Trials",
     "description": "TRISCEND II: El reemplazo valvular ganó en el desenlace jerárquico a 1 año, con un win ratio de 2.02 (IC 95% 1.56 a 2.62; P<0.001), sobre todo por los…",
@@ -12343,8 +12342,8 @@
     "title": "LASTE: trombectomía para el ictus con un infarto extenso de tamaño no restringido",
     "relacionados": [
       237,
-      236,
-      404
+      404,
+      236
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
     "description": "LASTE: A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios…",
@@ -12477,7 +12476,7 @@
     "relacionados": [
       124,
       120,
-      349
+      371
     ],
     "seo_title": "DEDICATE-DZHK6 trial: tratamiento transcatéter o quirúrgico de la estenosis valvular aórtica | Resúmenes Trials",
     "description": "DEDICATE-DZHK6: La muerte por cualquier causa o el ictus al año ocurrió en el 5.4% con TAVI frente al 10.0% con cirugía (hazard ratio 0.53; IC 95% 0.35 a…",
@@ -12734,7 +12733,7 @@
     "relacionados": [
       383,
       119,
-      359
+      237
     ],
     "seo_title": "TIMELESS trial: tenecteplasa para el ictus entre 4.5 y 24 horas con selección mediante imagen de perfusión | Resúmenes Trials",
     "description": "TIMELESS: Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45)…",
@@ -12833,8 +12832,7 @@
     "url": "https://resumenestrials.com/trials/bandit-baricitinib-funcion-celulas-beta-pacientes-diabetes-tipo-1-reciente/",
     "title": "BANDIT: baricitinib y función de las células beta en pacientes con diabetes tipo 1 de reciente diagnóstico",
     "relacionados": [
-      346,
-      354
+      346
     ],
     "seo_title": "BANDIT trial: baricitinib y función de las células beta en pacientes con diabetes tipo 1 de reciente diagnóstico | Resúmenes Trials",
     "description": "BANDIT: En la semana 48, la mediana del péptido C medio estimulado fue de 0.65 nmol/L/min con baricitinib frente a 0.43 con placebo (diferencia media ajustada…",
@@ -12887,8 +12885,8 @@
     "title": "FOCUS: enfriamiento intraarterial selectivo con trombectomía endovascular para el ictus isquémico agudo",
     "relacionados": [
       405,
-      293,
-      388
+      388,
+      293
     ],
     "seo_title": "FOCUS trial: enfriamiento intraarterial selectivo con trombectomía endovascular para el ictus isquémico agudo | Resúmenes Trials",
     "description": "FOCUS: La distribución del Rankin modificado a 90 días quedó sin diferencia significativa entre el enfriamiento intraarterial y la trombectomía sola, con…",
@@ -13341,6 +13339,120 @@
       "question": "Determinar si la intervención coronaria percutánea, frente a un procedimiento placebo, mejora la puntuación de síntomas de angina a las 12 semanas en pacientes con angina estable e isquemia que no reciben antianginosos de fondo.",
       "answer": "La puntuación media de síntomas de angina a las 12 semanas (0 a 79; menos es mejor; combina episodios de angina, antianginosos prescritos y eventos clínicos) fue de 2.9 con intervención coronaria percutánea frente a 5.6 con placebo (razón de momios a favor de la intervención, 2.21; IC 95%, 1.41 a 3.47; P < 0.001), entre 301…",
       "population": "Se estudió a adultos del Reino Unido con angina estable o síntomas equivalentes, al menos una estenosis coronaria grave e isquemia comprobada. El 76% eran blancos, el 23% asiáticos y el 1% negros. La pregunta era si la intervención coronaria percutánea (ICP) alivia la angina más que un procedimiento placebo cuando no hay medicación de fondo."
+    },
+    "datePublished": "2026-12-23"
+  },
+  "419": {
+    "slug": "act-hiv-dexametasona-adyuvante-meningitis-tuberculosa-adultos-vih",
+    "path": "/trials/act-hiv-dexametasona-adyuvante-meningitis-tuberculosa-adultos-vih/",
+    "url": "https://resumenestrials.com/trials/act-hiv-dexametasona-adyuvante-meningitis-tuberculosa-adultos-vih/",
+    "title": "ACT HIV: dexametasona adyuvante para la meningitis tuberculosa en adultos con VIH",
+    "relacionados": [
+      266
+    ],
+    "seo_title": "ACT HIV trial: dexametasona adyuvante para la meningitis tuberculosa en adultos con VIH | Resúmenes Trials",
+    "description": "ACT HIV: A los 12 meses murió el 44.1% con dexametasona frente al 49.0% con placebo (hazard ratio [HR] 0.85; IC 95% 0.66 a 1.10; P=0.22), sin diferencia…",
+    "clusters": [
+      {
+        "name": "Enfermedades infecciosas",
+        "path": "/medicina-interna/infecciosas/",
+        "url": "https://resumenestrials.com/medicina-interna/infecciosas/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/act-hiv-dexametasona-adyuvante-meningitis-tuberculosa-adultos-vih-16x9.jpg",
+      "https://resumenestrials.com/images/trials/act-hiv-dexametasona-adyuvante-meningitis-tuberculosa-adultos-vih-4x3.jpg",
+      "https://resumenestrials.com/images/trials/act-hiv-dexametasona-adyuvante-meningitis-tuberculosa-adultos-vih-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la dexametasona añadida al tratamiento antituberculoso reduce la mortalidad a 12 meses en adultos con VIH y meningitis tuberculosa.",
+      "answer": "A los 12 meses murió el 44.1% con dexametasona frente al 49.0% con placebo (hazard ratio [HR] 0.85; IC 95% 0.66 a 1.10; P=0.22), sin diferencia significativa; el intervalo no descarta un beneficio relevante.",
+      "population": "La población fueron adultos con VIH y diagnóstico clínico de meningitis tuberculosa, atendidos en cuatro hospitales, dos de Ciudad Ho Chi Minh y dos de Yakarta (Indonesia)."
+    },
+    "datePublished": "2026-12-23"
+  },
+  "420": {
+    "slug": "aidapt-administracion-automatizada-insulina-mujeres-embarazo-complicado-diabetes-tipo-1",
+    "path": "/trials/aidapt-administracion-automatizada-insulina-mujeres-embarazo-complicado-diabetes-tipo-1/",
+    "url": "https://resumenestrials.com/trials/aidapt-administracion-automatizada-insulina-mujeres-embarazo-complicado-diabetes-tipo-1/",
+    "title": "AiDAPT: administración automatizada de insulina en mujeres con embarazo complicado por diabetes tipo 1",
+    "relacionados": [
+      354,
+      175
+    ],
+    "seo_title": "AiDAPT trial: administración automatizada de insulina en mujeres con embarazo complicado por diabetes tipo 1 | Resúmenes Trials",
+    "description": "AiDAPT: Entre la semana 16 y el parto, el tiempo medio con la glucosa entre 63 y 140 mg/dl fue del 68.2% con circuito cerrado y del 55.6% con atención…",
+    "clusters": [
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/aidapt-administracion-automatizada-insulina-mujeres-embarazo-complicado-diabetes-tipo-1-16x9.jpg",
+      "https://resumenestrials.com/images/trials/aidapt-administracion-automatizada-insulina-mujeres-embarazo-complicado-diabetes-tipo-1-4x3.jpg",
+      "https://resumenestrials.com/images/trials/aidapt-administracion-automatizada-insulina-mujeres-embarazo-complicado-diabetes-tipo-1-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si un sistema híbrido de circuito cerrado, frente a la atención habitual con insulina y con monitorización continua de glucosa en ambos grupos, aumenta el tiempo en el rango de glucosa propio del embarazo en mujeres con diabetes tipo 1.",
+      "answer": "Entre la semana 16 y el parto, el tiempo medio con la glucosa entre 63 y 140 mg/dl fue del 68.2% con circuito cerrado y del 55.6% con atención habitual, ambos grupos con monitorización continua: una diferencia ajustada de 10.5 puntos porcentuales (IC 95%, 7.0 a 14.0; P<0.001) .",
+      "population": "Se estudió a embarazadas de 18 a 45 años con diabetes tipo 1 de al menos 12 meses, en nueve centros del Servicio Nacional de Salud de Inglaterra, Escocia e Irlanda del Norte. Se preguntó si un sistema híbrido de circuito cerrado, iniciado antes de la semana 16, mejoraría la glucosa materna. De dos pilotos domésticos con 16 embarazadas cada uno, citados en el protocolo, el nocturno aumentó el tiempo en rango durante la noche y…"
+    },
+    "datePublished": "2026-12-23"
+  },
+  "422": {
+    "slug": "tgc-fast-control-estricto-glucemia-nutricion-parenteral-temprana-uci",
+    "path": "/trials/tgc-fast-control-estricto-glucemia-nutricion-parenteral-temprana-uci/",
+    "url": "https://resumenestrials.com/trials/tgc-fast-control-estricto-glucemia-nutricion-parenteral-temprana-uci/",
+    "title": "TGC-Fast: control estricto de la glucemia sin nutrición parenteral temprana en la UCI",
+    "relacionados": [
+      70,
+      264
+    ],
+    "seo_title": "TGC-Fast trial: control estricto de la glucemia sin nutrición parenteral temprana en la UCI | Resúmenes Trials",
+    "description": "TGC-Fast: El tiempo de necesidad de UCI no mostró diferencia significativa entre el control estricto y el liberal: el hazard ratio (HR) de alta con vida más…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/tgc-fast-control-estricto-glucemia-nutricion-parenteral-temprana-uci-16x9.jpg",
+      "https://resumenestrials.com/images/trials/tgc-fast-control-estricto-glucemia-nutricion-parenteral-temprana-uci-4x3.jpg",
+      "https://resumenestrials.com/images/trials/tgc-fast-control-estricto-glucemia-nutricion-parenteral-temprana-uci-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si el control estricto de la glucemia (80 a 110 mg/dl), guiado por un algoritmo informático, acorta el tiempo de necesidad de cuidados intensivos frente a un control liberal en adultos en estado crítico que no reciben nutrición parenteral temprana.",
+      "answer": "El tiempo de necesidad de UCI no mostró diferencia significativa entre el control estricto y el liberal: el hazard ratio (HR) de alta con vida más temprana con control estricto fue de 1.00 (IC 95%, 0.96 a 1.04; P=0.94) .",
+      "population": "La hiperglucemia es frecuente en la unidad de cuidados intensivos (UCI) y se asocia con peor evolución, pero los ensayos que la trataron dieron resultados opuestos: tres favorecieron el control estricto y los multicéntricos posteriores no confirmaron ese beneficio. Los autores plantean dos posibles explicaciones: los tres favorables, unicéntricos y del mismo grupo investigador, usaban nutrición parenteral temprana, que agrava…"
+    },
+    "datePublished": "2026-12-23"
+  },
+  "424": {
+    "slug": "castle-htx-ablacion-cateter-insuficiencia-cardiaca-terminal-fibrilacion-auricular",
+    "path": "/trials/castle-htx-ablacion-cateter-insuficiencia-cardiaca-terminal-fibrilacion-auricular/",
+    "url": "https://resumenestrials.com/trials/castle-htx-ablacion-cateter-insuficiencia-cardiaca-terminal-fibrilacion-auricular/",
+    "title": "CASTLE-HTx: ablación con catéter en la insuficiencia cardiaca terminal con fibrilación auricular",
+    "relacionados": [
+      299,
+      367,
+      324
+    ],
+    "seo_title": "CASTLE-HTx trial: ablación con catéter en la insuficiencia cardiaca terminal con fibrilación auricular | Resúmenes Trials",
+    "description": "CASTLE-HTx: El compuesto de muerte, implante de asistencia ventricular izquierda o trasplante urgente ocurrió en el 8% con ablación más tratamiento médico…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/castle-htx-ablacion-cateter-insuficiencia-cardiaca-terminal-fibrilacion-auricular-16x9.jpg",
+      "https://resumenestrials.com/images/trials/castle-htx-ablacion-cateter-insuficiencia-cardiaca-terminal-fibrilacion-auricular-4x3.jpg",
+      "https://resumenestrials.com/images/trials/castle-htx-ablacion-cateter-insuficiencia-cardiaca-terminal-fibrilacion-auricular-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la ablación con catéter añadida al tratamiento médico es superior al tratamiento médico solo para reducir un compuesto de muerte por cualquier causa, implante de un dispositivo de asistencia ventricular izquierda o trasplante cardiaco urgente en pacientes con fibrilación auricular sintomática e insuficiencia cardiaca terminal.",
+      "answer": "El compuesto de muerte, implante de asistencia ventricular izquierda o trasplante urgente ocurrió en el 8% con ablación más tratamiento médico frente al 30% con tratamiento médico solo ( HR 0.24; IC 95% 0.11 a 0.52; P<0.001 ), con una mediana de seguimiento de 18 meses.",
+      "population": "La población fueron adultos con fibrilación auricular sintomática e insuficiencia cardiaca terminal, enviados a un centro alemán de referencia para valorar un trasplante cardiaco o el implante de un dispositivo de asistencia ventricular izquierda, una bomba que ayuda al corazón a mover la sangre. La raza o el origen étnico de los participantes: No reportado."
     },
     "datePublished": "2026-12-23"
   }
