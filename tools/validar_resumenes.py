@@ -64,7 +64,7 @@ SUBESPECIALIDADES = {
     "Cardiología", "Cirugía", "Endocrinología", "Enfermedades Infecciosas",
     "Gastroenterología", "Geriatría", "Hematología", "Infectología",
     "Medicina de Urgencias", "Medicina Física y Rehabilitación", "Nefrología",
-    "Neumología", "Neurología", "Oncología", "Oftalmología", "Reumatología", "VIH",
+    "Neumología", "Neurología", "Oncología", "Oftalmología", "Psiquiatría", "Reumatología", "VIH",
 }
 ESPECIALIDADES = AREAS | SUBESPECIALIDADES | {""}
 TAGS_PERMITIDAS = {"h2", "p", "strong", "em"}

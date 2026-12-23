@@ -6,7 +6,7 @@ export const INTERNAL_SPECIALTIES = Object.freeze([
   'Cardiología', 'Cirugía', 'Endocrinología', 'Enfermedades Infecciosas',
   'Gastroenterología', 'Geriatría', 'Hematología', 'Infectología',
   'Medicina de Urgencias', 'Medicina Física y Rehabilitación', 'Nefrología',
-  'Neumología', 'Neurología', 'Oncología', 'Reumatología', 'VIH',
+  'Neumología', 'Neurología', 'Oncología', 'Psiquiatría', 'Reumatología', 'VIH',
 ]);
 
 export function belongsToCategory(record, category) {

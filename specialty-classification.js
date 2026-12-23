@@ -6,7 +6,7 @@
     'Cardiolog\u00eda', 'Cirug\u00eda', 'Endocrinolog\u00eda', 'Enfermedades Infecciosas',
     'Gastroenterolog\u00eda', 'Geriatr\u00eda', 'Hematolog\u00eda', 'Infectolog\u00eda',
     'Medicina de Urgencias', 'Medicina F\u00edsica y Rehabilitaci\u00f3n', 'Nefrolog\u00eda',
-    'Neumolog\u00eda', 'Neurolog\u00eda', 'Oncolog\u00eda', 'Oftalmolog\u00eda', 'Reumatolog\u00eda', 'VIH'
+    'Neumolog\u00eda', 'Neurolog\u00eda', 'Oncolog\u00eda', 'Oftalmolog\u00eda', 'Psiquiatr\u00eda', 'Reumatolog\u00eda', 'VIH'
   ]);
   const REVIEW = 'REVISAR_ESPECIALIDAD';
 
@@ -63,6 +63,9 @@
     ['Infectolog\u00eda', [
       /\b(?:vih|tuberculosis|covid-?19|bacteriemia)\b/,
       /\b(?:infeccion|antibiotico|antimicrobiano|vacuna)\w*\b/
+    ]],
+    ['Psiquiatr\u00eda', [
+      /\b(?:depresion (?:mayor|resistente)|trastorno (?:depresivo|bipolar)|esquizofrenia)\b/
     ]],
     ['Reumatolog\u00eda', [
       /\b(?:artritis reumatoide|lupus|vasculitis|espondilitis|espondiloartritis)\b/

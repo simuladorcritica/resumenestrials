@@ -40,6 +40,7 @@ INTERNAL_SPECIALTIES = {
     "Neumología",
     "Neurología",
     "Oncología",
+    "Psiquiatría",
     "Reumatología",
     "VIH",
 }
