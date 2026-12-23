@@ -96,8 +96,7 @@
 .ev-q-note strong{color:var(--ev-ink)}
 
 /* ---------- Sección de la portada ---------- */
-.ev-q-home{margin-top:32px;padding-top:28px;border-top:1px solid var(--ev-line)}
-.ev-q-home .ev-q-card{margin-bottom:16px;padding:clamp(14px,2.4vw,22px) clamp(16px,3vw,28px);transition:border-color var(--ev-fast)}
+.ev-q-home .ev-q-card{margin-bottom:16px;background:var(--ev-on-soft);padding:clamp(14px,2.4vw,22px) clamp(16px,3vw,28px);transition:border-color var(--ev-fast)}
 .ev-q-home .ev-q-card:last-of-type{margin-bottom:0}
 .ev-q-more{margin-top:16px}
 .ev-q-more>summary{display:inline-flex}
@@ -109,4 +108,59 @@
 .ev-q-home .ev-q-card-head{margin-bottom:0}
 .ev-q-home .ev-q-card h3{font:500 clamp(1.25rem,1rem + 1vw,1.6rem)/1.2 var(--ev-display)}
 .ev-q-title{display:inline-flex;align-items:center;min-height:44px}
-.ev-q-home .ev-q-line{--ev-q-bg:var(--ev-panel);margin:4px 0 0}
+.ev-q-home .ev-q-line{--ev-q-bg:var(--ev-on-soft);margin:4px 0 0}
+
+/* ---------- Secciones de la portada ---------- */
+/* Cada sección es una franja de lado a lado y el fondo se alterna: edición y preguntas, tono suave; biblioteca y mapa, el del
+   sitio. Todas abren con el mismo encabezado. La franja, con un filete en cada borde, se pinta con border-image: no ensancha la
+   página. */
+.ev-ed-now,.ev-q-home{--ev-halo:var(--ev-band);--ev-line:var(--ev-band-line);border-image:linear-gradient(var(--ev-band-line) 1px,var(--ev-band) 0 calc(100% - 1px),var(--ev-band-line) 0) fill 0//0 100vw}
+/* Barra de secciones: se queda bajo la cabecera al bajar. */
+html:has(.ev-secnav){scroll-padding-top:calc(var(--ev-header-h) + 44px)}
+.ev-secnav{position:sticky;top:var(--ev-header-h);z-index:30;display:flex;gap:4px;margin-top:-14px;border-image:linear-gradient(var(--ev-bg) calc(100% - 1px),var(--ev-line-strong) 0) fill 0//0 100vw}
+.ev-secnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-bottom:3px solid transparent;color:var(--ev-muted);font-size:var(--f14);font-weight:500;text-decoration:none;white-space:nowrap}
+.ev-secnav a:hover{color:var(--ev-ink)}
+.ev-secnav a[aria-current]{border-bottom-color:var(--ev-brand);color:var(--ev-ink);font-weight:600}
+.ev-edition .ev-ed-now{padding:36px 0 28px}
+.ev-edition :is(.ev-feed,.ev-q-home,.ev-band){margin-top:0;padding:56px 0;border-top:0}
+.ev-edition .ev-band{padding-bottom:0}
+.ev-edition .ev-archive-head{margin:0 0 24px;padding-top:14px;border-top:2px solid var(--ev-ink)}
+.ev-edition .ev-archive-head h2{font:500 clamp(1.75rem,1.4rem + 1.4vw,2.375rem)/1.15 var(--ev-display);letter-spacing:-.01em}
+/* Navegador de ediciones: la línea de señal sube hasta el punto sobre la edición mostrada. El filete petróleo sale
+   de la marca actual hacia la izquierda y lo recorta la lista; en pantallas estrechas la fila se desplaza y
+   empieza por el extremo más reciente (direction:rtl en el contenedor). */
+.ev-ednav{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px}
+.ev-ednav-step{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--ev-line-strong);border-radius:var(--ev-r);background:var(--ev-panel);color:var(--ev-ink)}
+a.ev-ednav-step:hover{border-color:var(--ev-ink)}
+span.ev-ednav-step{opacity:.35}
+.ev-ednav-track{overflow-x:auto;direction:rtl;scrollbar-width:none}
+.ev-ednav-track::-webkit-scrollbar{display:none}
+.ev-ednav ol{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(64px,1fr);min-width:max-content;margin:0;padding:0;overflow:hidden;direction:ltr;list-style:none}
+.ev-ednav ol::before{content:"";position:absolute;left:0;right:0;top:30px;border-top:1px solid var(--ev-line-strong)}
+.ev-ednav li{position:relative}
+.ev-ednav-now::before{content:"";position:absolute;right:calc(50% + 89px);top:29px;width:200vw;border-top:2px solid var(--ev-brand)}
+.ev-ednav .ev-signal{position:absolute;left:calc(50% - 89px);top:13px;margin:0;pointer-events:none}
+.ev-ednav li a{position:relative;display:flex;align-items:flex-end;justify-content:center;height:66px;padding:0 4px 4px;color:var(--ev-muted);font-size:var(--f13);font-weight:500;line-height:1.2;text-decoration:none;white-space:nowrap}
+.ev-ednav li a::before{content:"";position:absolute;left:50%;top:27px;height:7px;border-left:1px solid var(--ev-line-strong)}
+.ev-ednav li a:hover{color:var(--ev-ink)}
+.ev-ednav li a[aria-current]{color:var(--ev-ink);font-weight:600}
+/* «Ver más» del sumario de la edición y miniatura del mapa (portada y ediciones). */
+.ev-ed-more{margin-top:14px}
+.ev-ed-more[open]>summary span:first-child,.ev-ed-more:not([open])>summary span+span{display:none}
+.ev-ed-more[open]{display:flex;flex-direction:column;margin-top:0}
+.ev-ed-more[open]>summary{order:1;align-self:flex-start;margin-top:14px}
+.ev-mini{display:grid;grid-template-rows:1fr auto;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-items:end;gap:6px;min-height:44px;color:var(--ev-interna);text-decoration:none}
+.ev-mini span{display:flex;flex-wrap:wrap-reverse;justify-content:center;gap:2px}
+.ev-mini i{width:6px;height:6px}
+.ev-mini small{color:var(--ev-muted);font-size:var(--f13);text-align:center;white-space:nowrap}
+@media(max-width:719px){
+ .ev-mini{gap:3px}
+ .ev-mini i{width:4px;height:4px}
+ .ev-mini small:last-child{justify-self:end}
+ .ev-mini small:is(:nth-of-type(even),:nth-of-type(3)){visibility:hidden}
+ .ev-secnav{gap:0}
+ .ev-secnav a{flex:1 1 auto;justify-content:center;padding:0 6px}
+ .ev-edition .ev-ed-now{padding-top:28px}
+ .ev-edition :is(.ev-feed,.ev-q-home,.ev-band){padding-block:40px}
+ .ev-edition .ev-band{padding-bottom:0}
+}

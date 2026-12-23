@@ -315,7 +315,7 @@ def question_timeline(q,core,base="",label="Ensayos en orden cronológico"):
  """Línea de tiempo de los ensayos del núcleo (año, sigla y revista); cada punto enlaza a la ficha del ensayo en la página de la pregunta."""
  return (f'<nav class="ev-q-line" aria-label="{esc(label)}">'+"".join(f'<a class="ev-q-t" href="{base}#{question_anchor(n["id"])}"><small>{esc(r["anio"])}</small><i></i><b>{esc(trial_label(r,n))}</b><span>{esc(r["revista"])}</span></a>' for n,r in core)+'</nav>')
 def question_css():
- """Hoja propia de las preguntas clínicas (su página y la sección de la portada), fuera del runtime único. Lleva en su URL la huella de su contenido."""
+ """Hoja propia de las preguntas clínicas, la portada y las ediciones, fuera del runtime único. Lleva en su URL la huella de su contenido."""
  import hashlib
  return '<link rel="stylesheet" href="/ui/preguntas.css?v='+hashlib.sha256((ROOT/"ui/preguntas.css").read_bytes().replace(b"\r\n",b"\n")).hexdigest()[:12]+'">'
 QUESTION_HOME=3  # Preguntas con tarjeta en la portada; las demás van enlazadas en un desplegable.
@@ -336,7 +336,7 @@ def question_cover(items):
  rest=qs[QUESTION_HOME:]
  more=('<details class="ev-q-more"><summary class="ev-btn"><span>'+("Ver la pregunta restante" if len(rest)==1 else f"Ver las {len(rest)} preguntas restantes")+'</span><span>Mostrar menos</span></summary>'
   +"".join(card(q) for q in rest)+'</details>') if rest else ''
- return ('<section class="ev-q ev-q-home" aria-labelledby="ev-q-h"><div class="ev-archive-head"><h2 id="ev-q-h">Preguntas clínicas</h2><p class="ev-count">Los ensayos resumidos sobre una misma pregunta</p></div>'
+ return ('<section class="ev-q ev-q-home" id="preguntas" aria-labelledby="ev-q-h"><div class="ev-archive-head"><h2 id="ev-q-h">Preguntas clínicas</h2><p class="ev-count">Los ensayos resumidos sobre una misma pregunta</p></div>'
   +"".join(card(q) for q in qs[:QUESTION_HOME])+more+'</section>')
 def question_block(r,manifest):
  """Enlazado entre ensayos: el de núcleo enlaza su pregunta y a los otros del núcleo; el relacionado, solo la pregunta.
@@ -624,7 +624,7 @@ def clean_head(source,title=None,route="",reading=False):
 def document(source,body,route,kind="document",scripts="",title=None):
  head=clean_head(source,title,route,kind in ("reader","edition") or route.startswith("/preguntas/"))
  if route=="/":scripts+='<script type="module" src="/recommendations.js?v=20261113-revista-v1"></script>'
- if route.startswith("/preguntas/") or (route=="/" and load_questions()):head+=question_css()
+ if route=="/" or route.startswith(("/preguntas/","/ediciones/")):head+=question_css()
  if route not in EXCLUDED and route!="/resumen.html" and not route.startswith("/resumen/"):head+=ADSENSE_SCRIPT
  mode="list" if kind=="archive" or route=="/biblioteca.html" else "quick"
  return '<!DOCTYPE html><html lang="es-MX"><head>'+head+'</head><body class="'+("ev-reader" if kind=="reader" else "ev-"+kind)+'" data-ev-search-mode="'+mode+'"><div class="ev-aurora" aria-hidden="true"></div>'+header(route=="/")+'<main id="ev-main" class="ev-main" tabindex="-1">'+body+'</main>'+footer(route=="/")+dialogs()+scripts+f'<script src="/site-runtime.js?v={version()}" defer></script></body></html>\n'
@@ -656,14 +656,14 @@ def card(r,manifest,sub="",hidden=False):
  archivo añade ui/archive.js; `hidden` la deja oculta hasta que «Ver más» la muestra."""
  id=trial_id(r["id"]);path=esc(manifest[id]["path"]);area=area_of(r);t=esc(r["titulo"]);topics=" · ".join(r.get("temas") or [])
  topics_attr=f' data-ev-topics="{esc(topics)}"' if topics else ''
- # La conclusión es lo que más se ve; del título se ve la sigla y el resto queda para el lector de pantalla (en la vista
- # compacta se ve el título entero y no la conclusión).
- acronym,rest=title_parts(r["titulo"]);name=f'{esc(acronym)}<span class="ev-card-rest">{esc(str(r["titulo"])[len(acronym):])}</span>' if acronym and conclusion(r) else t
+ # Arriba, área y revista; después la sigla, grande, y debajo de qué trata (el resto del título, sin los dos puntos, que
+ # quedan para el lector de pantalla). En la vista compacta se ve el título seguido y no la conclusión.
+ acronym,rest=title_parts(r["titulo"]);colon,rest=re.match(r"(\W*)(.*)",str(r["titulo"])[len(acronym):],re.S).groups() if acronym else ("","");name=f'{esc(acronym)}<span class="ev-card-colon">{esc(colon)}</span><span class="ev-card-rest">{esc(rest)}</span>' if acronym and conclusion(r) else t
  closing=f'<span class="ev-card-concl">{esc(conclusion(r))}</span>' if conclusion(r) else ''
  tag=f'<span class="ev-tag" data-ev-subspecialty="true" data-sub="{SUB_TONE.get(sub,"otra")}">{esc(sub)}</span>' if sub else ''
- return (f'<li class="ev-card" data-id="{id}" data-tone="{tone(area)}"{topics_attr}{" hidden" if hidden else ""}><a class="ev-card-title" href="{path}" data-ev-read="{id}"><h2>{name}</h2>{closing}</a>'
-  f'{graph(r)}<p class="ev-card-meta"><span>{esc(r["revista"])}</span><span>{esc(human_date(r["fecha"]))}</span></p>'
-  f'<div class="ev-card-tags"><span class="ev-area" data-tone="{tone(area)}">{esc(area)}</span>{tag}</div>'
+ return (f'<li class="ev-card" data-id="{id}" data-tone="{tone(area)}"{topics_attr}{" hidden" if hidden else ""}><div class="ev-card-tags"><span class="ev-area" data-tone="{tone(area)}">{esc(area)}</span>{tag}</div>'
+  f'<p class="ev-card-meta"><span>{esc(r["revista"])}</span><span>{esc(human_date(r["fecha"]))}</span></p>'
+  f'<a class="ev-card-title" href="{path}" data-ev-read="{id}"><h2>{name}</h2>{closing}</a>{graph(r)}'
   # Accesos en una fila: Completo y Breve (leer) y, con icono y nombre, Ficha, PDF y Escuchar. La ficha se rellena al abrirla
   # (ui/core.js): ~9,000 elementos menos en la portada. «Escuchar» sale oculto: ui/core.js lo muestra si el resumen tiene
   # audio (lista del almacén de audio); lleva al resumen con #escuchar, y allí reader-audio.js abre el reproductor.
@@ -813,13 +813,18 @@ def cover(items,manifest,monday=None):
  eds=editions(items)
  if not eds:return '<div class="ev-doc"><p class="ev-eyebrow">Edición actual</p><h2>Todavía no hay una edición semanal</h2><div class="ev-actions-row"><a class="ev-btn ev-btn-primary" href="/archivo/">Ir al archivo</a></div></div>'
  home=monday is None;index=len(eds)-1 if home else [m for m,_ in eds].index(monday);monday,rows=eds[index]
- label=(f'<p class="ev-eyebrow ev-ed-label">Edición actual{SEP}{edition_range(monday)}</p>' if home
+ # En la portada, la edición lleva el mismo encabezado que las demás secciones y su propia franja de fondo (.ev-ed-now).
+ head=f'<div class="ev-archive-head"><h2>Edición actual</h2><p class="ev-count">{edition_range(monday)}</p></div>' if home else ''
+ label=('' if home
   else f'<div class="ev-ed-top"><h1 class="ev-eyebrow ev-ed-label">Edición anterior{SEP}{edition_range(monday)}</h1><a href="/">Volver a la edición actual</a></div>')
  # Tarjetas (decisión del editor, 16-nov-2026): debajo del bloque de la edición, como en la portada anterior al rediseño.
- cards=('<div class="ev-feed"><div class="ev-archive-head"><h2>Biblioteca de ensayos</h2></div>'+feed(library(items),manifest)+'</div>') if home else ''
- return (f'<section class="ev-ed" data-ev-edition="{monday}">'+edition_nav(eds,index)+'<div class="ev-ed-grid">'+edition_lead(rows[0],manifest,label)+edition_toc(rows[1:],manifest,len(rows))+'</div>'+cards
+ cards=('<div class="ev-feed" id="biblioteca"><div class="ev-archive-head"><h2>Biblioteca de ensayos</h2><p class="ev-count">'+f'{len(library(items))} ensayos resumidos, del más reciente al más antiguo</p></div>'+feed(library(items),manifest)+'</div>') if home else ''
+ # Barra de secciones (solo en la portada): acompaña al bajar, marca la sección que se está viendo (ui/core.js) y salta a cada una.
+ questions=question_cover(items) if home else ''
+ bar=('<nav class="ev-secnav" aria-label="Secciones de la portada">'+''.join(f'<a href="#{id}">{name}</a>' for id,name in (("edicion","Edición"),("biblioteca","Ensayos"),("preguntas","Preguntas"),("mapa","Mapa")) if id!="preguntas" or questions)+'</nav>') if home else ''
+ return (bar+f'<section class="ev-ed" data-ev-edition="{monday}">'+('<div class="ev-ed-now" id="edicion">'+head if home else '')+edition_nav(eds,index)+'<div class="ev-ed-grid">'+edition_lead(rows[0],manifest,label)+edition_toc(rows[1:],manifest,len(rows))+'</div>'+('</div>' if home else '')+cards
   # Ancla de «Para ti» (recommendations.js): solo en la portada, debajo de las tarjetas.
-  +('<div data-ev-recs></div>' if home else '')+'</section>'+(question_cover(items) if home else '')+map_band(items))
+  +('<div data-ev-recs></div>' if home else '')+'</section>'+questions+map_band(items))
 # ---------- Mapa de evidencia ----------
 # Un punto por resumen. Columnas: el año del artículo (todo lo anterior a 2010 en una sola). Filas: los ensayos de
 # Medicina Crítica por subtema (seo-cluster-manifest.json; si un ensayo está en varios, el de menos ensayos; en ninguno,
@@ -897,7 +902,7 @@ def map_band(items):
  bins=map_bins(items);columns=[[] for _ in bins]
  for r in items:columns[map_bin(r)].append(area_of(r)=="Medicina Crítica")
  mini="".join('<span>'+''.join('<i data-sub="critica"></i>' if critical else '<i></i>' for critical in sorted(column,reverse=True))+f'</span><small>{label}</small>' for label,column in zip(bins,columns))
- return ('<section class="ev-band" aria-labelledby="ev-band-h"><div class="ev-archive-head"><h2 id="ev-band-h">Mapa de evidencia</h2><p class="ev-count">Cada punto es un ensayo resumido, colocado en el año en que se publicó el artículo.</p></div>'
+ return ('<section class="ev-band" id="mapa" aria-labelledby="ev-band-h"><div class="ev-archive-head"><h2 id="ev-band-h">Mapa de evidencia</h2><p class="ev-count">Cada punto es un ensayo resumido, colocado en el año en que se publicó el artículo.</p></div>'
   '<a class="ev-mini" href="/mapa/" aria-label="Abrir el mapa de evidencia">'+mini+'</a>'
   '<ul class="ev-map-legend"><li><i data-sub="critica"></i>Medicina Crítica</li><li><i data-sub="interna"></i>Medicina Interna</li></ul>'
   '<div class="ev-actions-row"><a class="ev-btn" href="/mapa/">Explorar el mapa</a></div></section>')

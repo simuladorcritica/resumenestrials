@@ -1,3 +1,8 @@
+## 2026-12-22 · Tarjetas más distintas entre sí y secciones en franjas
+
+- **Tarjetas.** Cada una es una hoja con fondo, borde y el color de su área arriba. Suben el área y la revista, crece el nombre del ensayo, se ve de qué trata y el gráfico va en su recuadro, alineado con los vecinos. Decisión del editor; sustituye el orden del 21-dic-2026.
+- **Portada.** Edición actual, Biblioteca de ensayos, Preguntas clínicas y Mapa de evidencia alternan el fondo de lado a lado y abren con el mismo encabezado. Una barra fina acompaña al bajar, marca la sección que se ve y salta a las demás.
+
 ## 2026-12-21 · Letra más grande y texto a la izquierda en celular
 
 - **Letra.** El tamaño mínimo pasa de 9 a 13 px y los tamaños se reducen a nueve (13, 14, 15, 16, 17, 18, 20, 24 y 30 px), más los titulares que se adaptan a la pantalla.
