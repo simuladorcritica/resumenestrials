@@ -137,6 +137,16 @@
         "fecha_revision"
       ],
       "reason": "Corrección del equipo crítico (RN-110-20261203-H501, RN-110-20261203-H502); contrainteligencia APROBADA"
+    },
+    {
+      "id": 151,
+      "fields": [
+        "financiacion",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-151-20261204-H1, RN-151-20261204-H2, RN-151-20261222-H1, RN-151-20261222-H2); contrainteligencia APROBADA; cuarta corrección autorizada por el editor"
     }
   ]
 }
