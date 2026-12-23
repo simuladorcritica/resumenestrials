@@ -47,7 +47,7 @@ for monday,rows,path in pages:
   assert "data-ev-feed" not in s,f"{path}: a past edition has no cover cards"
   continue
  feed=re.search(r'<ul class="ev-list" data-ev-feed>(.*?)</ul>',s,re.S);assert feed and s.count("data-ev-feed>")==1,f"{path}: one card list"
- assert '</aside></div><div class="ev-feed"><div class="ev-archive-head"><h2>Biblioteca de ensayos</h2></div><ul class="ev-list" data-ev-feed>' in s,f"{path}: the cards sit right below the edition block"
+ assert f'</aside></div></div><div class="ev-feed" id="biblioteca"><div class="ev-archive-head"><h2>Biblioteca de ensayos</h2><p class="ev-count">{len(by_article)} ensayos resumidos, del más reciente al más antiguo</p></div><ul class="ev-list" data-ev-feed>' in s and s.count('<div class="ev-ed-now" id="edicion"><div class="ev-archive-head"><h2>Edición actual</h2>')==1,f"{path}: the cards sit right below the edition block"
  expected=by_article
  cards=re.findall(r'<li class="ev-card" data-id="(\d+)" data-tone="[a-z]+"(?: data-ev-topics="[^"]*")?( hidden)?>',feed[1])
  assert feed[1].count('<li class="ev-card"')==len(cards) and [c[0] for c in cards]==[str(r["id"]) for r in expected],f"{path}: every card, newest journal article first"
@@ -215,7 +215,9 @@ for q in questions:
   assert question_home[0].count(f'<a class="ev-q-t" href="{route}#{mark}">')==1 and home_hidden.count(f'<a class="ev-q-t" href="{route}#{mark}">')==(0 if card else 1),f"portada: punto de {n['id']} en la tarjeta de su pregunta (a la vista o en el desplegable)"
  assert s.count('<input type="radio" name="ev-q-eje"')==s.count('<section class="ev-q-panel">')>=1 and s.count('name="ev-q-eje" checked')==1,route+": una pestaña por panel y una sola elegida"
 for p in future.candidates():
- if p.exists() and p not in [ROOT/"_includes/index-source.html",ROOT/"index.html"]+[ROOT/"preguntas"/q["slug"]/"index.html" for q in questions]:assert "/ui/preguntas.css" not in p.read_text(encoding="utf8"),f"{p}: la hoja de preguntas solo va en sus páginas y en la portada"
+ if p.exists():
+  own=p in [ROOT/"_includes/index-source.html",ROOT/"index.html"]+[ROOT/"preguntas"/q["slug"]/"index.html" for q in questions] or p.parent.parent==ROOT/"ediciones"
+  assert ("/ui/preguntas.css" in p.read_text(encoding="utf8"))==own,f"{p}: la hoja de preguntas va en sus páginas, en la portada y en las ediciones, y en ninguna más"
 # Fuentes: cada página precarga las que usa nada más abrirse (titulares e interfaz en todas; la de lectura solo donde hay texto
 # de lectura: resúmenes, ediciones y preguntas), para que el texto no cambie de tamaño al llegar la fuente (auditoría del 17-nov-2026:
 # sin ellas el texto saltaba al cargar, sobre todo en el teléfono). Todas son archivos del propio sitio.

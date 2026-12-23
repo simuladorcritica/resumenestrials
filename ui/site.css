@@ -141,24 +141,6 @@ details>summary::-webkit-details-marker{display:none}
 
 /* ---------- Portada: edición semanal ---------- */
 .ev-edition .ev-main{padding-top:14px}
-/* Navegador de ediciones: la línea de señal sube hasta el punto sobre la edición mostrada. El filete petróleo sale
-   de la marca actual hacia la izquierda y lo recorta la lista; en pantallas estrechas la fila se desplaza y
-   empieza por el extremo más reciente (direction:rtl en el contenedor). */
-.ev-ednav{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:8px}
-.ev-ednav-step{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--ev-line-strong);border-radius:var(--ev-r);background:var(--ev-panel);color:var(--ev-ink)}
-a.ev-ednav-step:hover{border-color:var(--ev-ink)}
-span.ev-ednav-step{opacity:.35}
-.ev-ednav-track{overflow-x:auto;direction:rtl;scrollbar-width:none}
-.ev-ednav-track::-webkit-scrollbar{display:none}
-.ev-ednav ol{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(64px,1fr);min-width:max-content;margin:0;padding:0;overflow:hidden;direction:ltr;list-style:none}
-.ev-ednav ol::before{content:"";position:absolute;left:0;right:0;top:30px;border-top:1px solid var(--ev-line-strong)}
-.ev-ednav li{position:relative}
-.ev-ednav-now::before{content:"";position:absolute;right:calc(50% + 89px);top:29px;width:200vw;border-top:2px solid var(--ev-brand)}
-.ev-ednav .ev-signal{position:absolute;left:calc(50% - 89px);top:13px;margin:0;pointer-events:none}
-.ev-ednav li a{position:relative;display:flex;align-items:flex-end;justify-content:center;height:66px;padding:0 4px 4px;color:var(--ev-muted);font-size:var(--f13);font-weight:500;line-height:1.2;text-decoration:none;white-space:nowrap}
-.ev-ednav li a::before{content:"";position:absolute;left:50%;top:27px;height:7px;border-left:1px solid var(--ev-line-strong)}
-.ev-ednav li a:hover{color:var(--ev-ink)}
-.ev-ednav li a[aria-current]{color:var(--ev-ink);font-weight:600}
 .ev-ednav li a:focus-visible,.ev-map-cell:focus-visible{outline-offset:-3px}
 .ev-ed-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px 64px;padding:26px 0 40px}
 .ev-ed-label{margin:0;color:var(--ev-muted);font-family:var(--ev-ui);line-height:1.4}
@@ -186,10 +168,6 @@ span.ev-ednav-step{opacity:.35}
 .ev-ed-item:hover .ev-ed-item-title{text-decoration:underline;text-decoration-color:var(--ev-brand);text-underline-offset:3px}
 .ev-ed-item .ev-card-meta{margin-top:4px;font-size:var(--f13)}
 .ev-ed-item .ev-area{display:flex;margin-bottom:2px}
-.ev-ed-more{margin-top:14px}
-.ev-ed-more[open]>summary span:first-child,.ev-ed-more:not([open])>summary span+span{display:none}
-.ev-ed-more[open]{display:flex;flex-direction:column;margin-top:0}
-.ev-ed-more[open]>summary{order:1;align-self:flex-start;margin-top:14px}
 
 /* ---------- Mapa de evidencia ---------- */
 /* Tabla: una fila por tema, subespecialidad o revista y una columna por año. Los puntos (<i>) son decorativos y toman
@@ -215,11 +193,8 @@ span.ev-ednav-step{opacity:.35}
 .ev-map-legend li{display:flex;align-items:center;gap:6px}
 .ev-map-panel{margin-top:28px;border-top:1px solid var(--ev-ink)}
 .ev-map-panel .ev-count{flex:1}
+.ev-map-panel .ev-card .ev-intro{margin-top:12px}
 .ev-band,.ev-about,.ev-feed{margin-top:32px;padding-top:28px;border-top:1px solid var(--ev-line)}
-.ev-mini{display:grid;grid-template-rows:1fr auto;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);align-items:end;gap:6px;min-height:44px;color:var(--ev-interna);text-decoration:none}
-.ev-mini span{display:flex;flex-wrap:wrap-reverse;justify-content:center;gap:2px}
-.ev-mini i{width:6px;height:6px}
-.ev-mini small{color:var(--ev-muted);font-size:var(--f13);text-align:center;white-space:nowrap}
 
 /* ---------- Archive ---------- */
 section.ev-archive{scroll-margin-top:96px;padding-top:12px}
@@ -245,14 +220,21 @@ section.ev-archive{scroll-margin-top:96px;padding-top:12px}
 .ev-filters{margin:14px 0 4px;padding:18px;border:1px solid var(--ev-line);border-radius:var(--ev-r-lg);background:var(--ev-panel)}
 .ev-filters-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px}
 .ev-field label{display:block;margin-bottom:6px;color:var(--ev-muted);font-size:var(--f14);font-weight:600}
-.ev-list{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.ev-list>.ev-card{position:relative;display:flex;flex-direction:column;gap:12px;min-width:0;padding:16px 0 4px;border:0;border-top:1px solid var(--ev-ink);border-radius:0;background:transparent;transition:border-color var(--ev-normal)}
-.ev-list>.ev-card:hover{border-top-color:var(--ev-accent)}
+/* Ficha: hoja con el color de su área arriba. Las cinco partes (área, revista, título y conclusión, gráfico, accesos) comparten
+   filas con las tarjetas vecinas (subgrid), para que gráficos y botones queden a la misma altura. */
+.ev-list{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+.ev-list>.ev-card{position:relative;display:grid;grid-template-rows:subgrid;grid-row:span 5;align-content:start;min-width:0;margin-bottom:32px;padding:18px 20px 12px;border:1px solid var(--ev-line);border-top:3px solid var(--ev-interna);border-radius:var(--ev-r);background:var(--ev-panel)}
+.ev-list>.ev-card[data-tone=critica]{border-top-color:var(--ev-critica)}
 .ev-card-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .ev-card-title{display:block;min-height:44px;color:var(--ev-text);text-decoration:none}
-.ev-card-title h2{margin:0;font:600 var(--f15)/1.38 var(--ev-ui);letter-spacing:0;overflow-wrap:break-word}
-.ev-card-concl{display:block;margin-top:6px;font:500 1.25rem/1.38 var(--ev-display);color:var(--ev-ink)}
-:root .ev-list:not(.ev-dense *) .ev-card-rest{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ev-list>.ev-card>.ev-card-meta{align-self:start;margin-top:6px}
+.ev-card-title{margin-top:14px}
+.ev-card-title h2{margin:0;font:600 1.5rem/1.2 var(--ev-display);letter-spacing:0;color:var(--ev-ink);overflow-wrap:break-word}
+.ev-card-concl{display:block;margin-top:14px;font:500 1.125rem/1.42 var(--ev-display);color:var(--ev-ink)}
+.ev-list:not(.ev-dense *) .ev-card-colon{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ev-list:not(.ev-dense *) .ev-card-rest{display:block;margin-top:6px;font:400 var(--f14)/1.45 var(--ev-ui);color:var(--ev-muted)}
+.ev-list:not(.ev-dense *) .ev-card-rest::first-letter{text-transform:uppercase}
+.ev-card>.ev-graf{--ev-halo:var(--ev-bg);align-content:start;margin:16px 0 0;padding:14px;border-radius:var(--ev-r);background:var(--ev-bg)}
 .ev-dense :is(.ev-card-concl,.ev-graf){display:none}
 .ev-card-title:hover :is(h2,.ev-card-concl){color:var(--ev-accent)}
 .ev-card-meta{--ev-sep:28px;display:flex;flex-wrap:wrap;row-gap:4px;margin-top:0;margin-right:0;margin-bottom:0;color:var(--ev-muted);font-size:var(--f14)}
@@ -269,7 +251,7 @@ section.ev-archive{scroll-margin-top:96px;padding-top:12px}
 .ev-card-facts .ev-study-facts{padding:12px 0 4px}
 .ev-card-facts .ev-study-facts>div{grid-template-columns:6.75rem minmax(0,1fr);gap:2px 14px}
 .ev-card-facts .ev-study-facts>.ev-fact-long{grid-template-columns:minmax(0,1fr)}
-.ev-card-foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--ev-line)}
+.ev-card-foot{grid-row:5;margin-top:16px;padding-top:14px;border-top:1px solid var(--ev-line)}
 .ev-card-actions{display:flex}
 .ev-card-actions>.ev-btn{padding:10px 12px;font-size:var(--f14)}
 .ev-card-actions>.ev-btn+.ev-btn{margin-left:-1px;border-color:var(--ev-line-strong);border-radius:0 var(--ev-r) var(--ev-r) 0}
@@ -286,10 +268,12 @@ section.ev-archive{scroll-margin-top:96px;padding-top:12px}
 .ev-pdf-pop button{min-height:44px;padding:10px 14px;border:0;border-radius:var(--ev-r);background:transparent;text-align:left;font-weight:600;cursor:pointer}
 
 .ev-dense .ev-list{grid-template-columns:minmax(0,1fr);gap:10px}
-.ev-dense .ev-list>.ev-card{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"title actions" "meta actions" "tags actions";gap:6px 24px;padding:16px 22px}
+/* Vista compacta: una fila por ensayo, sin compartir filas. */
+.ev-dense .ev-list>.ev-card{grid-template-rows:none;grid-row:auto;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"title actions" "meta actions" "tags actions";gap:6px 24px;margin-bottom:0;padding:16px 22px}
+.ev-dense .ev-list>.ev-card>:is(.ev-card-title,.ev-card-meta){margin-top:0}
 .ev-dense .ev-card-tags{grid-area:tags}
 .ev-dense .ev-card-title{grid-area:title}
-.ev-dense .ev-card-title h2{font-size:1rem}
+.ev-dense .ev-card-title h2{font:600 1rem/1.38 var(--ev-ui)}
 .ev-dense .ev-card-meta{grid-area:meta}
 .ev-dense .ev-card-foot{grid-area:actions;align-self:center;margin:0;padding:0;border:0}
 .ev-dense .ev-card-actions{width:23rem}
@@ -659,13 +643,10 @@ html .ev-field-error[hidden]{display:block!important;visibility:hidden}
  .ev-view-toggle{padding:0;width:44px}
  .ev-filters{padding:14px}
  .ev-filters-grid{grid-template-columns:minmax(0,1fr)}
- .ev-list{grid-template-columns:minmax(0,1fr);gap:14px}
+ .ev-list{grid-template-columns:minmax(0,1fr);gap:0}
+ .ev-dense .ev-list{gap:14px}
  .ev-map tr>:first-child{width:128px}
- .ev-mini{gap:3px}
- .ev-mini i{width:4px;height:4px}
- .ev-mini small:last-child{justify-self:end}
- .ev-mini small:nth-of-type(even){visibility:hidden}
- .ev-list>.ev-card{padding:14px 0 4px}
+ .ev-list>.ev-card{margin-bottom:24px;padding:16px 16px 10px}
  .ev-dense .ev-list>.ev-card{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "meta" "tags" "actions";padding:14px 12px}
  .ev-dense .ev-card-actions{width:auto}
  .ev-card-actions>.ev-btn{padding:10px clamp(6px,3vw,12px);font-size:clamp(var(--f13),3.5vw,var(--f14))}
@@ -726,6 +707,8 @@ html .ev-field-error[hidden]{display:block!important;visibility:hidden}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .ev-reading:not(.ev-folds)>.ev-fold-all{display:none}
+/* Teléfonos de menos de 360 px: los cinco accesos caben dentro de la tarjeta. */
+@media (max-width:359px){.ev-list>.ev-card{padding:16px 12px 10px}.ev-card-actions>.ev-btn{padding:10px 5px}}
 @media screen and (max-width:480px){
  .ev-folds article>:not(h2,.ev-open){display:none}
  .ev-folds .ev-fold-all{margin-top:20px}
@@ -749,6 +732,7 @@ html .ev-field-error[hidden]{display:block!important;visibility:hidden}
 .ev-graf{display:grid;gap:8px;margin:14px 0;font:400 var(--f14)/1.4 var(--ev-ui)}
 .ev-graf b{font-weight:600}
 .ev-graf svg{overflow:visible;fill:var(--ev-muted);font-size:var(--f13)}
+.ev-graf text{paint-order:stroke;stroke:var(--ev-halo,var(--ev-bg));stroke-width:6px;stroke-linejoin:round}
 .ev-graf line{stroke:var(--ev-brand);stroke-width:2.5}
 .ev-graf .ev-ref,.ev-graf circle{stroke:var(--ev-ink);stroke-width:1.5}
 .ev-graf .ev-ref{stroke-dasharray:3}
