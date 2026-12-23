@@ -4,7 +4,7 @@
     "category": "Medicina Crítica",
     "path": "/medicina-critica/sepsis-shock/",
     "url": "https://resumenestrials.com/medicina-critica/sepsis-shock/",
-    "count": 29,
+    "count": 30,
     "trial_ids": [
       "2",
       "9",
@@ -34,7 +34,8 @@
       "333",
       "363",
       "376",
-      "408"
+      "408",
+      "414"
     ]
   },
   "ventilacion-respiratoria": {
@@ -135,7 +136,7 @@
     "category": "Medicina Crítica",
     "path": "/medicina-critica/neurocriticos/",
     "url": "https://resumenestrials.com/medicina-critica/neurocriticos/",
-    "count": 19,
+    "count": 23,
     "trial_ids": [
       "17",
       "19",
@@ -155,7 +156,11 @@
       "248",
       "260",
       "365",
-      "390"
+      "390",
+      "411",
+      "412",
+      "413",
+      "415"
     ]
   },
   "renal-acido-base": {

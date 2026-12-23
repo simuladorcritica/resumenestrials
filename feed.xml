@@ -4,8 +4,43 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>MAGIC-MT: embolización de la arteria meníngea media en el hematoma subdural no agudo</title>
+    <id>https://resumenestrials.com/trials/magic-mt-embolizacion-arteria-meningea-media-hematoma-subdural-no-agudo/</id>
+    <link href="https://resumenestrials.com/trials/magic-mt-embolizacion-arteria-meningea-media-hematoma-subdural-no-agudo/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Determinar si añadir la embolización de la arteria meníngea media con Onyx al tratamiento habitual reduce la recurrencia o progresión sintomática a 90 días en adultos con hematoma subdural subagudo o crónico.</summary>
+  </entry>
+  <entry>
+    <title>STEM: embolización de la arteria meníngea media en el hematoma subdural crónico</title>
+    <id>https://resumenestrials.com/trials/stem-embolizacion-arteria-meningea-media-hematoma-subdural-cronico/</id>
+    <link href="https://resumenestrials.com/trials/stem-embolizacion-arteria-meningea-media-hematoma-subdural-cronico/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Determinar si añadir la embolización de la arteria meníngea media con el agente líquido Squid al tratamiento estándar, quirúrgico o no quirúrgico, reduce el fracaso del tratamiento a los 180 días en pacientes con hematoma subdural crónico sintomático.</summary>
+  </entry>
+  <entry>
+    <title>TRAIN: estrategia de transfusión restrictiva frente a liberal en pacientes con lesión cerebral aguda</title>
+    <id>https://resumenestrials.com/trials/train-estrategia-transfusion-restrictiva-liberal-pacientes-lesion-cerebral-aguda/</id>
+    <link href="https://resumenestrials.com/trials/train-estrategia-transfusion-restrictiva-liberal-pacientes-lesion-cerebral-aguda/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Evaluar el efecto de una estrategia liberal de transfusión de hematíes (umbral de hemoglobina de 9 g/dL) frente a una restrictiva (7 g/dL) sobre el resultado neurológico a 180 días en pacientes con lesión cerebral aguda y anemia.</summary>
+  </entry>
+  <entry>
+    <title>Señales de intolerancia a líquidos como límites de seguridad a pie de cama durante la reanimación temprana del shock séptico</title>
+    <id>https://resumenestrials.com/trials/senales-de-intolerancia-a-liquidos-como-limites-de-seguridad-a-pie-de-cama-durante-la/</id>
+    <link href="https://resumenestrials.com/trials/senales-de-intolerancia-a-liquidos-como-limites-de-seguridad-a-pie-de-cama-durante-la/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Evaluar si una reanimación temprana del shock séptico que usa las señales de intolerancia a líquidos como límite de seguridad, frente a la atención estándar, reduce el daño temprano por líquidos, sobre todo pulmonar, sin perjudicar la corrección de la hipoperfusión.</summary>
+  </entry>
+  <entry>
+    <title>INTREPID: prevención de la fiebre en pacientes con lesión cerebral vascular aguda</title>
+    <id>https://resumenestrials.com/trials/intrepid-prevencion-fiebre-pacientes-lesion-cerebral-vascular-aguda/</id>
+    <link href="https://resumenestrials.com/trials/intrepid-prevencion-fiebre-pacientes-lesion-cerebral-vascular-aguda/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Determinar si prevenir la fiebre con un dispositivo automático de control de temperatura de superficie, frente a tratarla cuando aparece, reduce la carga de fiebre y mejora la función a 3 meses en pacientes críticos con ictus isquémico o hemorrágico.</summary>
+  </entry>
   <entry>
     <title>SOHO: oxígeno de alto flujo u oxígeno estándar en la insuficiencia respiratoria hipoxémica aguda</title>
     <id>https://resumenestrials.com/trials/soho-oxigeno-alto-flujo-oxigeno-estandar-insuficiencia-respiratoria-hipoxemica-aguda/</id>
@@ -320,40 +355,5 @@
     <link href="https://resumenestrials.com/trials/vasst-vasopresina-noradrenalina-shock-septico/"/>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>Determinar si añadir vasopresina en dosis baja, frente a noradrenalina, reduce la mortalidad a 28 días en el shock séptico tratado con catecolaminas.</summary>
-  </entry>
-  <entry>
-    <title>ALVEOLI: presiones positivas al final de la espiración más altas frente a más bajas en pacientes con síndrome de dificultad respiratoria aguda</title>
-    <id>https://resumenestrials.com/trials/alveoli-peep-alta-peep-baja-sdra-ventilado-volumen-corriente/</id>
-    <link href="https://resumenestrials.com/trials/alveoli-peep-alta-peep-baja-sdra-ventilado-volumen-corriente/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Determinar si una estrategia de PEEP alta, frente a una de PEEP baja, reduce la mortalidad en la lesión pulmonar aguda y el SDRA ventilados con volumen corriente bajo.</summary>
-  </entry>
-  <entry>
-    <title>ICRAKI: terapia de reemplazo renal intermitente o continua en la lesión renal aguda</title>
-    <id>https://resumenestrials.com/trials/icraki-hemodialisis-intermitente-terapia-reemplazo-renal-continua-lesion-renal-aguda/</id>
-    <link href="https://resumenestrials.com/trials/icraki-hemodialisis-intermitente-terapia-reemplazo-renal-continua-lesion-renal-aguda/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Determinar si la hemodiálisis intermitente como método inicial no es inferior a la terapia de reemplazo renal continua en el evento renal adverso mayor a los 90 días en adultos críticos con lesión renal aguda e indicación de depuración.</summary>
-  </entry>
-  <entry>
-    <title>Express: ajuste de la presión positiva al final de la espiración en adultos con lesión pulmonar aguda y síndrome de dificultad respiratoria aguda</title>
-    <id>https://resumenestrials.com/trials/express-peep-alta-titulada-presion-meseta-peep-moderada-lesion-pulmonar/</id>
-    <link href="https://resumenestrials.com/trials/express-peep-alta-titulada-presion-meseta-peep-moderada-lesion-pulmonar/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Comparar una estrategia de PEEP alta titulada hasta una presión meseta de 28 a 30 cm H2O frente a una PEEP moderada, ambas con volumen corriente bajo, para reducir la mortalidad a 28 días en la lesión pulmonar aguda y el síndrome de dificultad respiratoria aguda.</summary>
-  </entry>
-  <entry>
-    <title>PROCOAG: eficacia y seguridad de la administración temprana de concentrado de complejo protrombínico de 4 factores en pacientes con trauma en riesgo de transfusión masiva</title>
-    <id>https://resumenestrials.com/trials/procoag-eficacia-seguridad-administracion-temprana-concentrado-complejo-protrombinico-4-factores/</id>
-    <link href="https://resumenestrials.com/trials/procoag-eficacia-seguridad-administracion-temprana-concentrado-complejo-protrombinico-4-factores/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Evaluar si añadir concentrado de complejo protrombínico de 4 factores a una transfusión guiada por proporciones reduce el consumo total de componentes sanguíneos en 24 horas en pacientes con trauma en riesgo de transfusión masiva.</summary>
-  </entry>
-  <entry>
-    <title>Citrato de sodio frente a solución salina para el sellado de catéteres venosos centrales de hemodiálisis no tunelizados en adultos en estado crítico</title>
-    <id>https://resumenestrials.com/trials/citrato-de-sodio-frente-a-solucion-salina-para-el-sellado-de-cateteres-venosos-centrales/</id>
-    <link href="https://resumenestrials.com/trials/citrato-de-sodio-frente-a-solucion-salina-para-el-sellado-de-cateteres-venosos-centrales/"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Comparar el sellado con citrato de sodio frente al sellado con solución salina en la vida sin complicaciones de los catéteres de hemodiálisis no tunelizados en adultos críticos con insuficiencia renal aguda.</summary>
   </entry>
 </feed>
