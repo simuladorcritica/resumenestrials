@@ -374,10 +374,10 @@
    "conflictos": "Sí: seis coautores son empleados de AstraZeneca y otros 27 declararon vínculos con la empresa, incluido el primer autor, Solomon."
   },
   "63": {
-   "de": "b210319603db",
+   "de": "a798d2156a62",
    "pago": "Programa Hospitalario de Investigación Clínica Nacional 2017 del Ministerio de Salud francés.",
    "papel": "Ninguna empresa figura entre los financiadores; según el protocolo, el Hospital Universitario de Tours es el promotor y monitoriza los centros.",
-   "conflictos": "Sí: Lakhal declaró honorarios de consultoría de Philips, fabricante de la tecnología evaluada; Ehrmann, Nay y Lascarrou declararon otros vínculos con empresas."
+   "conflictos": "Sí: Lakhal declaró honorarios de Philips, fabricante de la tecnología evaluada, de la que eran los monitores de siete de los nueve centros; Ehrmann, Nay y Lascarrou declararon otros vínculos con empresas."
   },
   "64": {
    "de": "f5bd39fc91b2",
@@ -458,10 +458,10 @@
    "conflictos": "No consta en el resumen."
   },
   "77": {
-   "de": "3fc57f4f6d24",
+   "de": "2c75a0863da5",
    "pago": "Else Kröner Fresenius Foundation, German Heart Research Foundation y Helios Health Institute.",
-   "papel": "Ensayo iniciado por investigadores, sin financiamiento ni participación de la industria de dispositivos de soporte circulatorio.",
-   "conflictos": "No consta en el resumen."
+   "papel": "Ensayo iniciado por investigadores; según el protocolo, el Helios Health Institute es además el promotor. El artículo no menciona financiamiento de la industria.",
+   "conflictos": "Sí: diez de los 35 autores declararon alguno, entre ellos conferencias para Abiomed y una subvención institucional de Maquet Cardiovascular; el primer autor, ninguno."
   },
   "78": {
    "de": "7043a2543573",
@@ -512,9 +512,9 @@
    "conflictos": "Sí: Craig Anderson declaró una beca institucional de Takeda para el estudio y Lili Song, última autora, un acuerdo institucional con Takeda China."
   },
   "86": {
-   "de": "2174a8b452cf",
+   "de": "ca9c884f70c3",
    "pago": "National Key Research and Development Program del Ministerio de Ciencia y Tecnología de China, patrocinador principal, y otras fuentes que el artículo no especifica.",
-   "papel": "No consta en el resumen.",
+   "papel": "El protocolo nombra como promotor al National Clinical Research Center for Metabolic Diseases, centro de los autores principales que coordinó el ensayo y sus datos.",
    "conflictos": "No: ninguno de los autores declaró conflictos de interés."
   },
   "87": {
@@ -542,9 +542,9 @@
    "conflictos": "No consta en el resumen."
   },
   "91": {
-   "de": "4bd57a8b2912",
-   "pago": "Dutch Heart Foundation (financiación pública) y subvenciones sin restricciones de los fabricantes de dispositivos AngioCare Covidien/ev3, Medac/Lamepro y Penumbra.",
-   "papel": "Los fabricantes tienen interés comercial directo en los dispositivos de trombectomía y trombólisis evaluados.",
+   "de": "488771c0aec9",
+   "pago": "Dutch Heart Foundation y subvenciones sin restricciones de AngioCare, Covidien/ev3, Medac/Lamepro y Penumbra.",
+   "papel": "Según el artículo, los patrocinadores no participaron en el diseño, la realización ni el manuscrito; ev3 y Penumbra fabrican y AngioCare distribuye dispositivos de trombectomía.",
    "conflictos": "No consta en el resumen."
   },
   "92": {
@@ -644,10 +644,10 @@
    "conflictos": "Sí: varios coautores declaran honorarios o becas de AstraZeneca, fabricante del ticagrelor; ninguno declara vínculos con Eli Lilly o Daiichi Sankyo, los fabricantes del prasugrel. El primer autor, ninguno."
   },
   "108": {
-   "de": "e067795c7461",
+   "de": "f2867d151b88",
    "pago": "División de Sida (DAIDS) del Instituto Nacional de Alergias y Enfermedades Infecciosas de los Institutos Nacionales de Salud de Estados Unidos y Fundación Bill y Melinda Gates.",
-   "papel": "Gilead Sciences, fabricante de los fármacos evaluados, donó los comprimidos y el placebo; no participó en la recolección ni el análisis de los datos ni en el manuscrito, pero tuvo 30 días para comentarlo.",
-   "conflictos": "Sí: dos autores son empleados de Gilead Sciences con acciones, y otros declaran apoyo de investigación, honorarios o donaciones de fármaco de Gilead; el primer autor, apoyo como asesor de Siemens."
+   "papel": "DAIDS aprobó el protocolo y monitoreó el ensayo. Gilead, fabricante de los fármacos, donó los comprimidos; no participó en el análisis ni en el manuscrito, pero tuvo 30 días para comentarlo.",
+   "conflictos": "Sí: dos autores son empleados de Gilead con acciones y dos pertenecen a DAIDS; otros declaran apoyo, honorarios o fármaco de Gilead, o fondos de la Fundación Gates; el primer autor, apoyo como asesor de Siemens."
   },
   "109": {
    "de": "d5f00e2bacc6",
@@ -734,9 +734,9 @@
    "conflictos": "No consta en el resumen."
   },
   "123": {
-   "de": "84fb1abf0a8f",
+   "de": "8f3ea0b57fde",
    "pago": "Edwards Lifesciences, fabricante de la válvula Edwards SAPIEN empleada en el grupo de intervención.",
-   "papel": "El patrocinador diseñó el ensayo con el comité ejecutivo y participó en la selección y la gestión de los centros y en la recolección y el monitoreo de los datos.",
+   "papel": "El patrocinador diseñó el ensayo con el comité ejecutivo, participó en la selección de los centros y en la recolección y el monitoreo de los datos y, según el apéndice, los gestionó.",
    "conflictos": "No consta en el resumen."
   },
   "124": {
