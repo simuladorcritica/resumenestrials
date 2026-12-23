@@ -84,8 +84,8 @@ E.listen=(root=document)=>{const links=root.querySelectorAll('[data-ev-card-list
 E.ready(()=>E.listen());
 // Fichas de las tarjetas prerenderizadas: se rellenan al abrirlas con el índice ligero, que la
 // portada ya usa para buscar y filtrar. Así el HTML inicial no carga ~9,000 elementos ocultos.
-// Barra de secciones de la portada: marca la sección que cruza el tercio superior de la pantalla y, al llegar al final, la última.
-E.ready(()=>{const links=[...document.querySelectorAll('.ev-secnav a')],parts=links.map(a=>document.getElementById(a.hash.slice(1)));if(!links.length||!parts.every(Boolean))return;
+// Menú único en la portada: marca la sección que cruza el tercio superior de la pantalla y, al llegar al final, la última.
+E.ready(()=>{const links=[...document.querySelectorAll('.ev-header-nav a[href^="#"]')],parts=links.map(a=>document.getElementById(a.hash.slice(1)));if(!links.length||!parts.every(Boolean))return;
  let now=-1;const mark=()=>{const end=innerHeight+scrollY>=document.documentElement.scrollHeight-2,at=end?parts.length-1:Math.max(0,parts.filter(n=>n.getBoundingClientRect().top<=innerHeight/3).length-1);
   if(at===now)return;now=at;links.forEach((a,i)=>i===at?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))};
  addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark()
@@ -128,7 +128,9 @@ E.ready(()=>{
  const here=location.pathname.replace(/index\.html$/,'');
  // Navegador de ediciones: en pantallas estrechas la fila se desplaza; deja a la vista la edición mostrada.
  const tick=document.querySelector('.ev-ednav-now'),track=tick?.closest('.ev-ednav-track');if(track)track.scrollBy(tick.getBoundingClientRect().left-track.getBoundingClientRect().left-(track.clientWidth-tick.offsetWidth)/2,0);
- document.querySelectorAll('.ev-header-nav a,.ev-menu-list a,.ev-mobile-nav a').forEach(a=>{if(a.pathname===here)a.setAttribute('aria-current','page')});
+ document.querySelectorAll('.ev-header-nav a,.ev-menu-list a,.ev-mobile-nav a').forEach(a=>{if(a.pathname===here&&!a.hash)a.setAttribute('aria-current','page')});
+ // Al bajar, la fila de la marca sale de la pantalla y el logotipo pasa al menú, que queda fijo.
+ const masthead=header?.querySelector('.ev-header-top');if(masthead&&'IntersectionObserver' in window)new IntersectionObserver(es=>header.classList.toggle('ev-stuck',es.at(-1).intersectionRatio<.05),{threshold:[0,.05]}).observe(masthead);
  // Single search: filters the page list, or shows instant results elsewhere.
  const form=document.querySelector('[data-ev-search-form]'),box=document.getElementById('ev-q'),panel=document.getElementById('ev-search-panel'),results=document.getElementById('ev-search-results'),status=document.getElementById('ev-search-status'),all=document.getElementById('ev-search-all'),clear=form?.querySelector('[data-ev-search-clear]'),mode=document.body.dataset.evSearchMode||'quick';
  let timer,epoch=0;
@@ -144,7 +146,7 @@ E.ready(()=>{
   }catch{if(id===epoch)status.textContent='No pudimos cargar el buscador. Puedes explorar el archivo.'}
  }
  if(box){
-  const setPlaceholder=()=>{if(!box.dataset.evOwnLabel)box.placeholder=root.dataset.evDevice==='movil'?'Buscar ensayos':'Buscar en el archivo'};setPlaceholder();addEventListener('resize',setPlaceholder,{passive:true});
+  const setPlaceholder=()=>{if(!box.dataset.evOwnLabel)box.placeholder=root.dataset.evDevice==='movil'?'Ensayo, fármaco o tema':'Busca un ensayo, un fármaco o una enfermedad'};setPlaceholder();addEventListener('resize',setPlaceholder,{passive:true});
   const syncClear=()=>{if(clear)clear.hidden=!box.value};syncClear();
   box.addEventListener('input',()=>{syncClear();if(mode==='quick'){clearTimeout(timer);timer=setTimeout(search,90)}});
   box.addEventListener('ev-sync',syncClear);
@@ -153,9 +155,12 @@ E.ready(()=>{
   form.addEventListener('submit',e=>{e.preventDefault();if(mode==='list'){if(root.dataset.evPointer==='tactil')box.blur();document.getElementById('ev-archivo')?.scrollIntoView({behavior:E.reduced()?'auto':'smooth',block:'start'});return}const raw=box.value.trim();location.href=raw?'/archivo/?q='+encodeURIComponent(raw)+'#ev-archivo':'/archivo/'});
   box.addEventListener('keydown',e=>{if(mode!=='quick')return;if(e.key==='ArrowDown'&&results.querySelector('a')){e.preventDefault();results.querySelector('a').focus()}});
   results?.addEventListener('keydown',e=>{const links=[...results.querySelectorAll('a')],i=links.indexOf(document.activeElement);if(['ArrowDown','ArrowUp','Home','End'].includes(e.key)){e.preventDefault();if(e.key==='ArrowUp'&&i===0){box.focus();return}const next=e.key==='Home'?0:e.key==='End'?links.length-1:(i+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;links[next]?.focus()}});
+  // Safari no da el foco a un enlace al pulsarlo: sin esto, la lista se cerraba antes de soltar el botón y el ensayo no se abría.
+  panel?.addEventListener('mousedown',e=>e.preventDefault());
   document.addEventListener('pointerdown',e=>{if(panel&&!panel.hidden&&!form.contains(e.target))showPanel(false)});
   form.addEventListener('focusout',()=>setTimeout(()=>{if(!form.contains(document.activeElement))showPanel(false)},0));
-  const focusSearch=()=>{box.focus();box.select()};
+  // Sin desplazar la página: en un resumen el buscador aparece bajo el menú donde esté el lector (.ev-header-find en site.css).
+  const focusSearch=()=>{box.focus({preventScroll:true});box.select()};document.querySelector('[data-ev-find]')?.addEventListener('click',focusSearch);
   document.addEventListener('keydown',e=>{const active=document.activeElement,editing=!!active?.getClientRects().length&&(/INPUT|TEXTAREA|SELECT/.test(active.tagName)||active.isContentEditable);if((e.key==='/'&&!editing)||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')){if(document.querySelector('dialog[open]'))return;e.preventDefault();focusSearch()}});
  }
  // Escape closes the innermost layer first; reading mode is the last layer.

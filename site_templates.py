@@ -565,22 +565,31 @@ MEMBER=[("/biblioteca.html","Mi biblioteca"),("/cuenta.html","Cuenta")]
 INFO=[("/metodologia/","Metodología"),("/correcciones/","Correcciones"),("/equipo-editorial/","Editorial"),("/privacidad/","Privacidad"),("/terminos/","Términos")]
 SOCIAL=[("https://t.me/ResumenesTrials","Telegram"),("https://x.com/resumenestrials","X"+SEP+"@resumenestrials"),("https://www.instagram.com/resumenestrials/","Instagram"),("https://www.linkedin.com/in/resumenes-trials-aa88a0456/","LinkedIn")]
 def brand(small=False):return '<a class="ev-brand" href="/" aria-label="Resúmenes Trials, ir al inicio"><span class="ev-brand-mark"><img src="/logo.png" width="40" height="40" alt=""></span><span class="ev-brand-name" aria-hidden="true">Resúmenes <b>Trials</b></span></a>'
-def header(home=False):
+# Menú único de la cabecera (decisión del editor, 23-dic-2026): cada destino aparece una sola vez. En la portada lleva a sus
+# secciones y ui/core.js marca la que se ve; en las demás páginas, a la página correspondiente. (texto, resto del texto en
+# pantallas anchas, ancla en la portada, dirección en las demás páginas)
+SECTIONS=[("Edición"," actual","edicion","/"),("Ensayos","","biblioteca","/archivo/"),("Preguntas"," clínicas","preguntas","/#preguntas"),("Mapa"," de evidencia","mapa","/mapa/"),("Medicina Crítica","","","/medicina-critica/"),("Medicina Interna","","","/medicina-interna/")]
+def header(home=False,questions=True):
  search=('<form class="ev-search" role="search" action="/archivo/" method="get" data-ev-search-form>'
   '<label class="ev-sr" for="ev-q">Buscar resúmenes de ensayos clínicos</label>'+icon("search")+
-  '<input id="ev-q" name="q" type="search" placeholder="Buscar en el archivo" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" aria-controls="ev-search-panel">'
+  '<input id="ev-q" name="q" type="search" placeholder="Busca un ensayo, un fármaco o una enfermedad" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" aria-controls="ev-search-panel">'
   '<button type="button" class="ev-search-clear" data-ev-search-clear aria-label="Borrar búsqueda" hidden>'+icon("close")+'</button>'
-  '<kbd class="ev-kbd" aria-hidden="true">/</kbd>'
+  '<button type="submit" class="ev-search-go">Buscar</button>'
   '<div id="ev-search-panel" class="ev-search-panel" hidden><p id="ev-search-status" class="ev-search-status" role="status"></p><ul id="ev-search-results" class="ev-results"></ul><a id="ev-search-all" class="ev-search-all" href="/archivo/">Ver todos los resultados en el archivo'+icon("arrow-right")+'</a></div>'
   '</form>')
- nav='<nav class="ev-header-nav" aria-label="Navegación principal">'+''.join(f'<a href="{u}">{l}</a>' for u,l in NAV)+'</nav>'
- # Franja superior: lema (h1 solo en la portada) y utilidades. La barra con marca, secciones, buscador y menú es la que queda fija.
- tag="h1" if home else "b"
- tagline=f'<div class="ev-tagline"><{tag}>Evidencia sin ruido</{tag}><span>Resúmenes críticos de ensayos clínicos, en español</span></div>'
- utilities=('<div class="ev-utilities"><a class="ev-util" href="/biblioteca.html">'+icon("bookmark")+'<span>Mi biblioteca</span></a><button class="ev-icon-btn" type="button" data-ev-theme aria-label="Cambiar tema">'+'<span class="ev-theme-sun">'+icon("sun")+'</span><span class="ev-theme-moon">'+icon("moon")+'</span></button>'
-  '<a class="ev-account-link" href="/cuenta.html">'+icon("user")+'<span>Cuenta</span></a></div>')
- menu='<button class="ev-icon-btn ev-menu-toggle" type="button" data-ev-menu aria-controls="ev-menu" aria-expanded="false" aria-label="Abrir menú">'+icon("menu")+'</button>'
- return '<a class="ev-skip" href="#ev-main">Saltar al contenido</a><header class="ev-header"><div class="ev-header-top">'+tagline+utilities+'</div><div class="ev-header-inner">'+brand()+nav+search+menu+'</div></header>'
+ link=lambda t,more,anchor,url:'<a href="'+('#'+anchor if home and anchor else url)+'"'+('' if anchor else ' class="ev-nav-area"')+'>'+t+(f'<span class="ev-nav-more">{more}</span>' if more else '')+'</a>'
+ nav='<nav class="ev-header-nav" aria-label="Navegación principal">'+''.join(link(*x) for x in SECTIONS if x[2]!="preguntas" or questions)+'</nav>'
+ # El lema es el h1 de la portada: lo leen los buscadores y los lectores de pantalla, pero no se ve (petición del editor).
+ lema='<div class="ev-sr"><h1>Evidencia sin ruido</h1></div>' if home else ''
+ utilities=('<div class="ev-utilities"><button class="ev-icon-btn" type="button" data-ev-theme aria-label="Cambiar tema">'+'<span class="ev-theme-sun">'+icon("sun")+'</span><span class="ev-theme-moon">'+icon("moon")+'</span></button>'
+  '<a class="ev-account-link" href="/cuenta.html">'+icon("user")+'<span>Cuenta</span></a>'
+  '<button class="ev-icon-btn ev-menu-toggle" type="button" data-ev-menu aria-controls="ev-menu" aria-expanded="false" aria-label="Abrir menú">'+icon("menu")+'</button></div>')
+ # Tres filas: marca y utilidades (se va al bajar), menú y buscador (quedan fijos; en un resumen, solo el menú).
+ return ('<a class="ev-skip" href="#ev-main">Saltar al contenido</a><header class="ev-header">'+lema+
+  '<div class="ev-header-top"><a class="ev-util" href="/biblioteca.html">'+icon("bookmark")+'<span>Mi biblioteca</span></a>'+brand()+utilities+'</div>'
+  '<div class="ev-header-inner"><a class="ev-mini-brand" href="/" aria-label="Ir al inicio"><img src="/logo.png" width="36" height="36" alt=""></a>'+nav+
+  '<button class="ev-icon-btn ev-find-toggle" type="button" data-ev-find aria-label="Buscar">'+icon("search")+'</button></div>'
+  '<div class="ev-header-find">'+search+'</div></header>')
 def footer(home=False):
  col=lambda title,links:'<nav class="ev-footer-col" aria-label="'+title+'"><p class="ev-footer-title">'+title+'</p>'+''.join(f'<a href="{u}">{l}</a>' for u,l in links)+'</nav>'
  notice=(ROOT/'templates/home-disclosure.html').read_text(encoding='utf-8') if home else '<p>Google Search Console se utiliza en modo de solo lectura para revisar la visibilidad del sitio. <a href="/privacidad/">Consulta la política de privacidad</a>.</p>'
@@ -627,7 +636,7 @@ def document(source,body,route,kind="document",scripts="",title=None):
  if route=="/" or route.startswith(("/preguntas/","/ediciones/")):head+=question_css()
  if route not in EXCLUDED and route!="/resumen.html" and not route.startswith("/resumen/"):head+=ADSENSE_SCRIPT
  mode="list" if kind=="archive" or route=="/biblioteca.html" else "quick"
- return '<!DOCTYPE html><html lang="es-MX"><head>'+head+'</head><body class="'+("ev-reader" if kind=="reader" else "ev-"+kind)+'" data-ev-search-mode="'+mode+'"><div class="ev-aurora" aria-hidden="true"></div>'+header(route=="/")+'<main id="ev-main" class="ev-main" tabindex="-1">'+body+'</main>'+footer(route=="/")+dialogs()+scripts+f'<script src="/site-runtime.js?v={version()}" defer></script></body></html>\n'
+ return '<!DOCTYPE html><html lang="es-MX"><head>'+head+'</head><body class="'+("ev-reader" if kind=="reader" else "ev-"+kind)+'" data-ev-search-mode="'+mode+'"><div class="ev-aurora" aria-hidden="true"></div>'+header(route=="/",route!="/" or 'id="preguntas"' in body)+'<main id="ev-main" class="ev-main" tabindex="-1">'+body+'</main>'+footer(route=="/")+dialogs()+scripts+f'<script src="/site-runtime.js?v={version()}" defer></script></body></html>\n'
 FACTS=[("revista","Revista"),("anio","Año"),("fecha","Fecha"),("tipo_estudio","Tipo de estudio"),("especialidad_principal","Especialidad"),("especialidad_secundaria","Especialidad secundaria"),("temas","Temas"),("registro","Registro"),("doi","DOI"),("financiacion","Financiación")]
 LONG_FACTS=("tipo_estudio","temas","financiacion")
 def facts(r):
@@ -819,10 +828,8 @@ def cover(items,manifest,monday=None):
   else f'<div class="ev-ed-top"><h1 class="ev-eyebrow ev-ed-label">Edición anterior{SEP}{edition_range(monday)}</h1><a href="/">Volver a la edición actual</a></div>')
  # Tarjetas (decisión del editor, 16-nov-2026): debajo del bloque de la edición, como en la portada anterior al rediseño.
  cards=('<div class="ev-feed" id="biblioteca"><div class="ev-archive-head"><h2>Biblioteca de ensayos</h2><p class="ev-count">'+f'{len(library(items))} ensayos resumidos, del más reciente al más antiguo</p></div>'+feed(library(items),manifest)+'</div>') if home else ''
- # Barra de secciones (solo en la portada): acompaña al bajar, marca la sección que se está viendo (ui/core.js) y salta a cada una.
  questions=question_cover(items) if home else ''
- bar=('<nav class="ev-secnav" aria-label="Secciones de la portada">'+''.join(f'<a href="#{id}">{name}</a>' for id,name in (("edicion","Edición"),("biblioteca","Ensayos"),("preguntas","Preguntas"),("mapa","Mapa")) if id!="preguntas" or questions)+'</nav>') if home else ''
- return (bar+f'<section class="ev-ed" data-ev-edition="{monday}">'+('<div class="ev-ed-now" id="edicion">'+head if home else '')+edition_nav(eds,index)+'<div class="ev-ed-grid">'+edition_lead(rows[0],manifest,label)+edition_toc(rows[1:],manifest,len(rows))+'</div>'+('</div>' if home else '')+cards
+ return (f'<section class="ev-ed" data-ev-edition="{monday}">'+('<div class="ev-ed-now" id="edicion">'+head if home else '')+edition_nav(eds,index)+'<div class="ev-ed-grid">'+edition_lead(rows[0],manifest,label)+edition_toc(rows[1:],manifest,len(rows))+'</div>'+('</div>' if home else '')+cards
   # Ancla de «Para ti» (recommendations.js): solo en la portada, debajo de las tarjetas.
   +('<div data-ev-recs></div>' if home else '')+'</section>'+questions+map_band(items))
 # ---------- Mapa de evidencia ----------
