@@ -211,21 +211,36 @@ async function mapBand(p,label){
 // Five sections in the masthead: between 1100 px (where the bar shows them) and 1280 px they stay on one line and the search keeps a usable width.
 async function mastheadFit(p,base){
  const size=p.viewportSize();
- for(const w of [1100,1180,1280]){await p.setViewportSize({width:w,height:900});await ready(p,'/mapa/',base);
+ for(const w of [720,1100,1280]){await p.setViewportSize({width:w,height:900});await ready(p,'/mapa/',base);
   // Se mide con la página asentada: `ready` vuelve en DOMContentLoaded y, si las fuentes propias aún no se han
   // aplicado, la tipografía de reserva (más ancha) estrecha el buscador durante un instante. Un buscador
   // estrecho de verdad sigue fallando: tras 2 s la medida es la definitiva.
-  const measure=()=>p.evaluate(()=>{const box=s=>document.querySelector(s).getBoundingClientRect(),links=[...document.querySelectorAll('.ev-header-nav a')].map(a=>a.getBoundingClientRect()),bar=box('.ev-header-inner'),search=box('.ev-search'),brand=box('.ev-brand');return {links:links.length,oneLine:links.every(r=>r.width>0&&Math.abs(r.top-links[0].top)<1&&r.height<=bar.height),ordered:links.every((r,i)=>i===0||r.left>=links[i-1].right-1),afterBrand:links[0].left>=brand.right,beforeSearch:links.at(-1).right<=search.left,search:search.width,inside:search.right<=bar.right+1,overflow:Math.max(0,document.documentElement.scrollWidth-innerWidth)}});
-  let m=await measure();for(let i=0;i<8&&m.search<200;i++){await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(250);m=await measure()}
-  assert.deepEqual({...m,search:m.search>=200},{links:5,oneLine:true,ordered:true,afterBrand:true,beforeSearch:true,search:true,inside:true,overflow:0},'Masthead at '+w+' px '+JSON.stringify(m));
+  const measure=()=>p.evaluate(()=>{const box=s=>document.querySelector(s).getBoundingClientRect(),links=[...document.querySelectorAll('.ev-header-nav a')].map(a=>a.getBoundingClientRect()),bar=box('.ev-header-inner'),search=box('.ev-search'),brand=box('.ev-header .ev-brand');return {links:links.length,oneLine:links.every(r=>r.width>0&&Math.abs(r.top-links[0].top)<1&&r.height<=bar.height),ordered:links.every((r,i)=>i===0||r.left>=links[i-1].right-1),belowBrand:links[0].top>=brand.bottom,logos:[...document.querySelectorAll('.ev-brand-mark img')].map(n=>Math.round(n.getBoundingClientRect().width)).join(),aboveSearch:bar.bottom<=search.top,search:search.width,inside:links[0].left>=bar.left&&links.at(-1).right<=bar.right+1&&search.right<=bar.right+1,overflow:Math.max(0,document.documentElement.scrollWidth-innerWidth)}});
+  let m=await measure();for(let i=0;i<8&&m.search<600;i++){await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(250);m=await measure()}
+  assert.deepEqual({...m,search:m.search>=600},{links:6,oneLine:true,ordered:true,belowBrand:true,logos:(w<900?44:52)+',40',aboveSearch:true,search:true,inside:true,overflow:0},'Masthead at '+w+' px '+JSON.stringify(m));
  }
  await p.setViewportSize(size);
+}
+// Cabecera (petición del editor, 23-dic-2026): un solo menú sin destinos repetidos y un buscador ancho debajo. Al bajar y al
+// subir quedan fijos los dos; dentro de un resumen, solo el menú, y la lupa o «/» sacan el buscador sin mover la página.
+const menuOf=p=>p.locator('.ev-header-nav a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')+'|'+n.textContent));
+async function stickyHeader(p,base){
+ const at=()=>p.evaluate(()=>{const b=s=>document.querySelector(s).getBoundingClientRect(),n=b('.ev-header-nav'),q=b('#ev-q');return {y:Math.round(scrollY),menu:n.top>=-1&&n.bottom<innerHeight,search:q.top>=n.bottom-1&&q.bottom<innerHeight/2}});
+ const go=async y=>{await p.evaluate(y=>scrollTo({top:y,behavior:'instant'}),y);await p.waitForFunction(y=>Math.abs(scrollY-y)<3,y);await p.waitForTimeout(80)};
+ for(const path of ['/','/archivo/']){await ready(p,path,base);for(const y of [1400,700]){await go(y);const m=await at();assert(m.menu&&m.search,'Menu and search stay in view on '+path+' '+JSON.stringify(m))}}
+ // Con ratón y una pulsación de duración normal: en Safari la lista se cerraba antes de soltar el botón.
+ await ready(p,'/',base);await p.fill('#ev-q','sepsis');const hit=p.locator('#ev-search-results a').first();await hit.waitFor();const target=await hit.getAttribute('href');await hit.click({delay:120});await p.waitForURL(base+target);
+ await ready(p,map['1'].path,base);await go(900);let m=await at();assert(m.menu&&!m.search,'Inside a summary only the menu stays '+JSON.stringify(m));
+ for(const open of [()=>p.keyboard.press('/'),async()=>{const r=await p.locator('[data-ev-find]').boundingBox();await p.mouse.click(r.x+r.width/2,r.y+r.height/2)}]){
+  await open();await p.keyboard.type('sepsis');await p.locator('#ev-search-results a').first().waitFor();m=await at();assert(m.search&&Math.abs(m.y-900)<=4,'The search opens under the menu without moving the page '+JSON.stringify(m));
+  await p.evaluate(()=>{const q=document.getElementById('ev-q');q.value='';q.dispatchEvent(new Event('input',{bubbles:true}));q.blur()});await p.waitForFunction(()=>document.querySelector('#ev-q').getBoundingClientRect().bottom<0)}
 }
 async function navigation(p,base,width){
  await ready(p,'/',base);
  if(width<720){assert.equal(await p.locator('.ev-mobile-nav').locator('a,button').count(),4);await p.locator('.ev-mobile-nav [data-ev-menu]').click();assert(await p.locator('#ev-menu').isVisible());await p.keyboard.press('Escape');assert(!(await p.locator('#ev-menu').isVisible()));await p.waitForFunction(()=>document.querySelector('.ev-mobile-nav [data-ev-menu]').getAttribute('aria-expanded')==='false',null,{timeout:2000});await p.locator('.ev-mobile-nav [data-ev-specialties]').click();assert(await p.locator('#ev-specialties').isVisible());assert(await p.locator('#ev-specialties a[href="/medicina-critica/"]').isVisible());await p.keyboard.press('Escape')}
- else{assert(await p.locator('.ev-header-nav a[href="/medicina-critica/"]').isVisible());assert(await p.locator('.ev-header-nav a[href="/archivo/"]').isVisible());assert.equal(await p.locator('.ev-header-nav a[aria-current="page"]').getAttribute('href'),'/')}
- if(width>=720)assert.deepEqual(await p.locator('.ev-header-nav a').evaluateAll(ns=>ns.map(n=>n.getAttribute('href')+'|'+n.textContent)),['/|Edición actual','/medicina-critica/|Medicina Crítica','/medicina-interna/|Medicina Interna','/mapa/|Mapa de evidencia','/archivo/|Archivo'],'The map sits between Medicina Interna and Archivo');
+ else{assert(await p.locator('.ev-header-nav a[href="/medicina-critica/"]').isVisible());assert.equal(await p.locator('.ev-header-nav a[aria-current]').getAttribute('href'),'#edicion')}
+ assert.deepEqual(await menuOf(p),['#edicion|Edición actual','#biblioteca|Ensayos','#preguntas|Preguntas clínicas','#mapa|Mapa de evidencia','/medicina-critica/|Medicina Crítica','/medicina-interna/|Medicina Interna'],'One menu, each destination once');assert.equal(await p.locator('.ev-secnav').count(),0);
+ assert(await p.locator('h1').evaluate(n=>n.getBoundingClientRect().width<=2||n.parentElement.getBoundingClientRect().width<=2),'The tagline is for search engines and screen readers only');
  for(const where of ['#ev-menu .ev-menu-list','.ev-footer-col[aria-label="Explorar"]'])assert.deepEqual(await p.locator(where+' a[href="/mapa/"]').allTextContents(),['Mapa de evidencia'],where+' links the map');
  // Cover: the home is the current edition (latest week in the data); the signal line is the edition navigator.
  const all=editions(data),current=all.at(-1),lead=current.items[0],rest=current.items.slice(1),squash=s=>String(s).replace(/\s+/g,''),parsed=html=>p.evaluate(h=>new DOMParser().parseFromString(h,'text/html').body.textContent,html);
@@ -255,15 +270,16 @@ async function navigation(p,base,width){
  // Below the edition block, every published summary as a card, newest journal article first (editor decision, 16 Nov 2026).
  assert.equal(await p.locator('.ev-ed-now+.ev-feed>.ev-archive-head h2').textContent(),'Biblioteca de ensayos','The cards sit right below the edition block');await feed(p,library(data),'Cover');
  assert(await p.evaluate(()=>{const order=['.ev-ed-now','.ev-feed','.ev-q-home','.ev-band'].map(s=>document.querySelector(s));return order.every(Boolean)&&order.every((n,i)=>!i||order[i-1].getBoundingClientRect().bottom<=n.getBoundingClientRect().top)}),'Cover order: edition block, cards, clinical questions, evidence map');
- for(const id of ['edicion','biblioteca','preguntas','mapa']){await p.locator(`.ev-secnav a[href="#${id}"]`).click();await p.waitForFunction(id=>[...document.querySelectorAll('.ev-secnav a[aria-current]')].map(a=>a.hash).join()==='#'+id,id);
-  assert(await p.evaluate(id=>document.querySelector('#'+id+' h2').getBoundingClientRect().top>=document.querySelector('.ev-secnav').getBoundingClientRect().bottom,id),'The section bar never covers the heading it jumps to: '+id)}
+ for(const id of ['edicion','biblioteca','preguntas','mapa']){await p.locator(`.ev-header-nav a[href="#${id}"]`).click();await p.waitForFunction(id=>[...document.querySelectorAll('.ev-header-nav a[aria-current]')].map(a=>a.hash).join()==='#'+id,id);
+  assert(await p.evaluate(id=>document.querySelector('#'+id+' h2').getBoundingClientRect().top>=document.querySelector('.ev-header').getBoundingClientRect().bottom-1,id),'The fixed header never covers the heading it jumps to: '+id)}
  await p.goto(base+'/');
  await mapBand(p,'Cover');
  await p.fill('#ev-q','sepsis');await p.waitForTimeout(200);assert(await p.locator('#ev-search-panel').isVisible(),'The cover searches with instant results');assert.equal(new URL(p.url()).pathname+new URL(p.url()).search,'/','Typing on the cover does not navigate');await p.keyboard.press('Escape');await geometry(p);
  if(all.length>1){const previous=all.at(-2);await p.locator('a.ev-ednav-step').first().click();await p.waitForURL(u=>u.pathname===previous.route);assert.equal(await p.locator('h1').count(),1);assert(/^Edición anterior\u00a0· /.test(await p.locator('h1').textContent()),'A past edition names itself in its h1');assert.equal(await p.locator('h1 .ev-sep').count(),1,'The edition label uses the house dot');assert.equal(await p.locator('.ev-ed').getAttribute('data-ev-edition'),previous.monday);assert.equal(await p.locator('link[rel=canonical]').getAttribute('href'),'https://resumenestrials.com'+previous.route);assert.equal(squash(await p.locator('.ev-ed-lead h2').textContent()),squash(previous.items[0].titulo));assert.equal(await p.locator('[data-ev-feed]').count(),0,'A past edition keeps its featured trial and weekly list, without the cover cards');assert.equal(await p.locator('.ev-ednav li a[aria-current="page"]').getAttribute('href'),previous.route);await mapBand(p,'Past edition');await geometry(p);await p.locator('.ev-ed-top a[href="/"]').click();await p.waitForURL(base+'/')}
  // The band leads to the evidence map.
- await ready(p,'/',base);await p.locator('.ev-band a.ev-btn').click();await p.waitForURL(base+'/mapa/');if(width>=720){assert.equal(await p.locator('.ev-header-nav a[aria-current="page"]').getAttribute('href'),'/mapa/');await mastheadFit(p,base)}
- await evidenceMap(p,base,width);
+ await ready(p,'/',base);await p.locator('.ev-band a.ev-btn').click();await p.waitForURL(base+'/mapa/');assert.deepEqual(await menuOf(p),['/|Edición actual','/archivo/|Ensayos','/#preguntas|Preguntas clínicas','/mapa/|Mapa de evidencia','/medicina-critica/|Medicina Crítica','/medicina-interna/|Medicina Interna'],'Elsewhere the menu leads to the pages');if(width>=720){assert.equal(await p.locator('.ev-header-nav a[aria-current="page"]').getAttribute('href'),'/mapa/');await mastheadFit(p,base)}
+ await stickyHeader(p,base);
+ await ready(p,'/mapa/',base);await evidenceMap(p,base,width);
  for(const path of ['/','/archivo/','/mapa/',...editionSample(data).map(e=>e.route),map['1'].path,'/medicina-interna/','/metodologia/','/biblioteca.html','/login.html']){await ready(p,path,base);await singleSearch(p,path)}
  await ready(p,'/metodologia/',base);await p.locator('body').click({position:{x:2,y:300}});await p.keyboard.press('/');assert(await p.locator('#ev-q').evaluate(n=>n===document.activeElement),'Slash focuses the search');await p.locator('#ev-q').blur();await p.keyboard.press('Control+k');assert(await p.locator('#ev-q').evaluate(n=>n===document.activeElement),'Ctrl+K focuses the search');
  const sample=data.find(r=>r.doi&&r.registro);

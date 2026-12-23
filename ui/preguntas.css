@@ -115,16 +115,13 @@
    sitio. Todas abren con el mismo encabezado. La franja, con un filete en cada borde, se pinta con border-image: no ensancha la
    página. */
 .ev-ed-now,.ev-q-home{--ev-halo:var(--ev-band);--ev-line:var(--ev-band-line);border-image:linear-gradient(var(--ev-band-line) 1px,var(--ev-band) 0 calc(100% - 1px),var(--ev-band-line) 0) fill 0//0 100vw}
-/* Barra de secciones: se queda bajo la cabecera al bajar. */
-html:has(.ev-secnav){scroll-padding-top:calc(var(--ev-header-h) + 44px)}
-.ev-secnav{position:sticky;top:var(--ev-header-h);z-index:30;display:flex;gap:4px;margin-top:-14px;border-image:linear-gradient(var(--ev-bg) calc(100% - 1px),var(--ev-line-strong) 0) fill 0//0 100vw}
-.ev-secnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-bottom:3px solid transparent;color:var(--ev-muted);font-size:var(--f14);font-weight:500;text-decoration:none;white-space:nowrap}
-.ev-secnav a:hover{color:var(--ev-ink)}
-.ev-secnav a[aria-current]{border-bottom-color:var(--ev-brand);color:var(--ev-ink);font-weight:600}
+/* El menú de la portada salta a cada sección: su encabezado queda justo debajo de la cabecera fija. */
+html:has(#edicion){scroll-padding-top:var(--ev-header-h)}
+.ev-main:has(#edicion){padding-top:0}
 .ev-edition .ev-ed-now{padding:36px 0 28px}
 .ev-edition :is(.ev-feed,.ev-q-home,.ev-band){margin-top:0;padding:56px 0;border-top:0}
 .ev-edition .ev-band{padding-bottom:0}
-.ev-edition .ev-archive-head{margin:0 0 24px;padding-top:14px;border-top:2px solid var(--ev-ink)}
+.ev-edition .ev-archive-head{margin:0 0 24px}
 .ev-edition .ev-archive-head h2{font:500 clamp(1.75rem,1.4rem + 1.4vw,2.375rem)/1.15 var(--ev-display);letter-spacing:-.01em}
 /* Navegador de ediciones: la línea de señal sube hasta el punto sobre la edición mostrada. El filete petróleo sale
    de la marca actual hacia la izquierda y lo recorta la lista; en pantallas estrechas la fila se desplaza y
@@ -158,8 +155,6 @@ span.ev-ednav-step{opacity:.35}
  .ev-mini i{width:4px;height:4px}
  .ev-mini small:last-child{justify-self:end}
  .ev-mini small:is(:nth-of-type(even),:nth-of-type(3)){visibility:hidden}
- .ev-secnav{gap:0}
- .ev-secnav a{flex:1 1 auto;justify-content:center;padding:0 6px}
  .ev-edition .ev-ed-now{padding-top:28px}
  .ev-edition :is(.ev-feed,.ev-q-home,.ev-band){padding-block:40px}
  .ev-edition .ev-band{padding-bottom:0}

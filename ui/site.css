@@ -2,7 +2,7 @@
 
 /* ---------- Base ---------- */
 *,*::before,*::after{box-sizing:border-box}
-html{background:var(--ev-bg);color:var(--ev-text);scroll-padding-top:168px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{background:var(--ev-bg);color:var(--ev-text);scroll-padding-top:calc(var(--ev-header-h) + 24px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;min-height:100vh;background:transparent;color:var(--ev-text);font:400 1rem/1.6 var(--ev-ui);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-variant-numeric:tabular-nums;overflow-x:hidden}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 [hidden]{display:none!important}
@@ -26,7 +26,7 @@ mark{background:var(--ev-mark);color:inherit;border-radius:4px;padding:0 2px}
 .ev-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* ---------- Text & justification ---------- */
-:where(.ev-prose,.ev-body,article.articulo) li,p:not(:where(.ev-meta,.ev-count,.ev-intro,.ev-eyebrow,.ev-kicker,.ev-trust,.ev-state,.ev-estado,.ev-strength,.ev-hint,.ev-field-error,.ev-pill,.ev-editorial-dates,.ev-turnstile-status,.ev-safe,.ev-card-meta,.ev-byline,.ev-keyfinding-label,.ev-search-status,.ev-footer-claim,.ev-footer-title,.ev-dialog-label,.ev-dialog-note,.ev-rail-title,.ev-original,.ev-status,.ev-doc-date,.ev-empty-title,.ev-tools-hint)),.ev-justify{text-align:var(--ev-prose);text-align-last:start;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 2 2;-webkit-hyphenate-character:"-";hyphenate-character:"-";overflow-wrap:break-word}
+:where(.ev-prose,.ev-body,article.articulo) li,p:not(:where(.ev-meta,.ev-count,.ev-intro,.ev-eyebrow,.ev-kicker,.ev-trust,.ev-estado,.ev-strength,.ev-field-error,.ev-pill,.ev-editorial-dates,.ev-turnstile-status,.ev-safe,.ev-card-meta,.ev-byline,.ev-keyfinding-label,.ev-search-status,.ev-footer-claim,.ev-footer-title,.ev-dialog-label,.ev-dialog-note,.ev-rail-title,.ev-original,.ev-status,.ev-doc-date,.ev-empty-title,.ev-tools-hint)),.ev-justify{text-align:var(--ev-prose);text-align-last:start;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 2 2;-webkit-hyphenate-character:"-";hyphenate-character:"-";overflow-wrap:break-word}
 .ev-prose-break::after{content:"\00ad"}
 /* Prosa que no va en párrafos (renglones de financiación de la ficha, pregunta y hallazgo del ensayo destacado, fe de erratas, texto de registro, frase del mapa en la portada): justificada y con las palabras enteras. */
 .ev-intro,.ev-fin span,.ev-community,.ev-errata li,.ev-band .ev-count{text-align:var(--ev-prose);text-align-last:start}
@@ -81,44 +81,60 @@ details>summary::-webkit-details-marker{display:none}
 /* ---------- Header: cabecera de revista ---------- */
 /* Franja superior (lema y utilidades) y barra (marca, secciones, buscador). Solo la barra queda fija:
    la cabecera se pega con un top negativo igual a la altura de la franja. */
-.ev-header{position:sticky;top:calc(-1 * var(--ev-top-h));z-index:40;border-bottom:1px solid var(--ev-ink);background:var(--ev-bg)}
+.ev-header{position:sticky;top:calc(-1 * var(--ev-top-h));z-index:40;border-bottom:1px solid var(--ev-line-strong);background:var(--ev-bg)}
 .ev-member .ev-header,.ev-internal .ev-header{position:relative;top:0}
-.ev-header-top,.ev-header-inner{max-width:1360px;margin:0 auto;padding:0 28px;display:flex;align-items:center}
-.ev-header-top{height:var(--ev-top-h);justify-content:space-between;gap:16px;border-bottom:1px solid var(--ev-line)}
-.ev-header-inner{height:var(--ev-header-h);gap:20px}
-.ev-tagline{display:flex;min-width:0;color:var(--ev-muted);font-size:var(--f13);font-weight:500;letter-spacing:.08em;line-height:1.4;text-transform:uppercase;white-space:nowrap}
-.ev-tagline :is(h1,b){margin:0;font:inherit;letter-spacing:inherit;color:inherit}
-.ev-tagline span::before{content:"";display:inline-block;margin:0 .6em;vertical-align:middle}
+.ev-header-top,.ev-header-inner,.ev-header-find{max-width:1360px;margin:0 auto;padding:0 28px}
+.ev-header-top{height:var(--ev-top-h);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.ev-header-inner{position:relative;height:var(--ev-nav-h);display:flex;align-items:center;justify-content:center}
+.ev-header-find{height:var(--ev-find-h);padding-top:6px}
 .ev-brand{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:var(--ev-text);text-decoration:none;flex:0 0 auto}
-.ev-brand-mark{display:inline-flex;width:44px;height:44px;border-radius:50%;padding:0;background:none}
-.ev-brand-mark img{width:40px;height:40px;border-radius:50%;object-fit:contain}
+.ev-brand-mark{flex:none}
+.ev-brand-mark img{display:block;width:var(--ev-logo,40px);height:var(--ev-logo,40px);border-radius:50%}
 .ev-brand-name{display:block;white-space:nowrap;font-family:var(--ev-display);font-size:1.5rem;font-weight:500;line-height:1;letter-spacing:-.01em;color:var(--ev-ink)}
 .ev-brand-name b{font-weight:600;color:var(--ev-accent)}
-.ev-header-nav{display:flex;align-items:center;gap:2px}
-.ev-header-nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border-bottom:2px solid transparent;color:var(--ev-muted);font-size:var(--f15);font-weight:500;text-decoration:none;white-space:nowrap;transition:color var(--ev-fast)}
+.ev-header .ev-brand{--ev-logo:52px}
+.ev-header .ev-brand-name{font-size:2.35rem}
+.ev-header-nav{display:flex;align-items:center;gap:10px}
+.ev-header-nav a{position:relative;display:inline-flex;align-items:center;min-height:var(--ev-nav-h);padding:0 14px;color:var(--ev-muted);font-size:1rem;font-weight:500;text-decoration:none;white-space:nowrap}
 .ev-header-nav a:hover{color:var(--ev-ink)}
-.ev-header-nav a[aria-current]{color:var(--ev-ink);border-bottom-color:var(--ev-ink)}
-.ev-utilities{display:flex;align-items:center;gap:2px;flex:0 0 auto}
+.ev-header-nav a[aria-current]{color:var(--ev-ink);font-weight:600}
+.ev-header-nav a[aria-current]::after{content:"";position:absolute;left:14px;right:14px;bottom:6px;height:3px;border-radius:2px;background:var(--ev-brand)}
+.ev-nav-more{white-space:pre}
+/* Logotipo del menú: solo cuando la fila de la marca ya no se ve (.ev-stuck, ui/core.js). */
+.ev-mini-brand{position:absolute;left:var(--ev-gut,28px);display:grid;place-items:center;width:44px;height:44px;visibility:hidden}
+.ev-stuck :is(.ev-mini-brand,.ev-find-toggle){visibility:visible}
+.ev-find-toggle{display:none;visibility:hidden}
+/* En un resumen solo queda fijo el menú, para dejar sitio a la lectura. La cabecera no forma caja y el menú se fija por su
+   cuenta; la lupa y la tecla «/» sacan el buscador bajo el menú sin mover la página. */
+html:has(>.ev-reader){--ev-header-h:var(--ev-nav-h);scroll-padding-top:calc(var(--ev-header-h) + 96px)}
+.ev-reader .ev-header{display:contents}
+.ev-reader :is(.ev-header-inner,.ev-header-find){--ev-gut:max(28px,calc(50vw - 652px));position:sticky;top:0;z-index:40;max-width:none;border-bottom:1px solid var(--ev-line-strong);background:var(--ev-bg)}
+.ev-reader .ev-header-find{position:relative;z-index:39}
+.ev-reader .ev-header:not(.ev-stuck) .ev-header-inner{border-color:transparent}
+/* Mientras se escribe en el buscador fijo, el navegador no intenta «traerlo a la vista» y la página no se mueve. */
+html:has(#ev-q:focus){scroll-padding-top:0}
+.ev-reader .ev-header-find:is(:focus-within,:has(.ev-search-open)){position:sticky;top:var(--ev-nav-h)}
+.ev-reader .ev-find-toggle{position:absolute;right:var(--ev-gut);display:inline-flex}
+.ev-utilities{display:flex;align-items:center;justify-self:end;gap:2px;flex:0 0 auto}
 .ev-theme-sun,.ev-theme-moon{display:inline-flex}
 :root[data-ev-theme=claro] .ev-theme-sun,:root:not([data-ev-theme=claro]) .ev-theme-moon{display:none}
-.ev-util,.ev-account-link{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 10px;border-radius:var(--ev-r);color:var(--ev-muted);font-size:var(--f14);font-weight:500;text-decoration:none}
-.ev-utilities .ev-icon-btn{border-color:transparent;background:transparent;color:var(--ev-muted)}
-.ev-util:hover,.ev-account-link:hover,.ev-utilities .ev-icon-btn:hover{background:var(--ev-bg-soft);color:var(--ev-ink)}
-.ev-utilities .ev-svg{width:18px;height:18px}
-.ev-menu-toggle{display:none;flex:none}
+.ev-util,.ev-account-link{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 10px;border-radius:var(--ev-r);color:var(--ev-muted);font-size:var(--f14);font-weight:500;text-decoration:none;white-space:nowrap}
+.ev-header-top>.ev-util{justify-self:start}
+.ev-header .ev-icon-btn{border-color:transparent;background:transparent;color:var(--ev-muted)}
+.ev-util:hover,.ev-account-link:hover,.ev-header .ev-icon-btn:hover{background:var(--ev-bg-soft);color:var(--ev-ink)}
+.ev-header-top .ev-svg,.ev-find-toggle .ev-svg{width:18px;height:18px}
+.ev-header .ev-menu-toggle{display:none;flex:none}
 
 /* ---------- Single search ---------- */
-.ev-search{position:relative;flex:1 1 300px;max-width:300px;min-width:0;margin-left:auto;display:flex;align-items:center}
-.ev-search>.ev-svg{position:absolute;left:13px;width:18px;height:18px;color:var(--ev-muted);pointer-events:none}
-.ev-search input[type=search]{min-height:44px;padding:9px 84px 9px 40px;border-color:var(--ev-line-strong);border-radius:var(--ev-r);background:var(--ev-panel);font-size:var(--f15)}
-.ev-search input[type=search]:placeholder-shown{padding-right:46px}
+.ev-search{position:relative;display:flex;align-items:center;max-width:920px;margin:0 auto}
+.ev-search>.ev-svg{position:absolute;left:16px;width:20px;height:20px;color:var(--ev-muted);pointer-events:none}
+.ev-search input[type=search]{min-height:52px;padding:9px 164px 9px 46px;border-color:var(--ev-line-strong);border-radius:8px;background:var(--ev-panel);font-size:1.0625rem}
 .ev-search input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
-.ev-search-clear{position:absolute;right:38px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--ev-muted);cursor:pointer}
+.ev-search-go{position:absolute;right:4px;top:4px;bottom:4px;min-height:44px;padding:0 26px;border:0;border-radius:5px;background:var(--ev-ink);color:var(--ev-bg);font:600 1rem var(--ev-ui);cursor:pointer}
+.ev-search-go:hover{background:var(--ev-accent)}
+.ev-search-clear{position:absolute;right:116px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--ev-muted);cursor:pointer}
 .ev-search-clear:hover{color:var(--ev-text)}
-.ev-kbd{position:absolute;right:11px;display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;padding:0 5px;border:1px solid var(--ev-line-strong);border-radius:var(--ev-r);color:var(--ev-muted);font:500 var(--f13) var(--ev-ui);pointer-events:none}
-.ev-search:focus-within .ev-kbd,:root[data-ev-pointer=tactil] .ev-kbd{display:none}
-.ev-search:focus-within .ev-search-clear{right:0}
-.ev-search-panel{position:absolute;top:calc(100% + 10px);right:0;width:min(520px,calc(100vw - 24px));max-height:min(70vh,560px);overflow:auto;padding:10px;border:1px solid var(--ev-line);border-radius:var(--ev-r);background:var(--ev-panel)}
+.ev-search-panel{position:absolute;top:calc(100% + 6px);left:0;right:0;max-height:min(70vh,560px);overflow:auto;padding:10px;border:1px solid var(--ev-line);border-radius:var(--ev-r);background:var(--ev-panel)}
 .ev-search-status{margin:6px 10px 8px;color:var(--ev-muted);font-size:var(--f14)}
 .ev-results{list-style:none;margin:0;padding:0}
 .ev-results a{display:flex;gap:12px;align-items:flex-start;min-height:56px;padding:12px;border-radius:var(--ev-r);color:var(--ev-text);text-decoration:none}
@@ -247,7 +263,7 @@ section.ev-archive{scroll-margin-top:96px;padding-top:12px}
    texto; aquí se oculta la letra y se dibuja el punto. */
 .ev-sep{font-size:0;vertical-align:middle}
 .ev-sep::before{content:"";display:inline-block;margin:0 1px}
-.ev-sep::before,.ev-tagline span::before,:where(.ev-byline,.ev-card-meta) span+span::before{width:4px;height:4px;border-radius:50%;background:var(--ev-dot)}
+.ev-sep::before,:where(.ev-byline,.ev-card-meta) span+span::before{width:4px;height:4px;border-radius:50%;background:var(--ev-dot)}
 .ev-card-facts .ev-study-facts{padding:12px 0 4px}
 .ev-card-facts .ev-study-facts>div{grid-template-columns:6.75rem minmax(0,1fr);gap:2px 14px}
 .ev-card-facts .ev-study-facts>.ev-fact-long{grid-template-columns:minmax(0,1fr)}
@@ -493,7 +509,7 @@ body.ev-reader :where(p,li){-webkit-hyphens:manual;hyphens:manual}
 .ev-check{display:flex;align-items:flex-start;gap:12px;margin:14px 0}
 .ev-check label{margin:0;font-weight:500;font-size:var(--f15);color:var(--ev-text)}
 .ev-member input[type=checkbox]{flex:0 0 auto;width:44px;height:44px;margin:0}
-.ev-member form>.ev-primary,.ev-member form>button[type=submit]{width:100%;margin-top:8px;min-height:52px;font-size:1rem}
+.ev-member form>.ev-primary,.ev-member main form>button[type=submit]{width:100%;margin-top:8px;min-height:52px;font-size:1rem}
 .ev-member .ev-secondary{width:100%;margin-top:10px}
 .ev-member .ev-meta{margin:6px 0 10px;font-size:var(--f15)}
 .ev-member .ev-meta a,.ev-member .ev-login a,.ev-member .ev-alta a,.ev-member .ev-actions a,.ev-member .ev-formside a:not([class]){display:inline-flex;align-items:center;min-height:44px;min-width:44px;font-weight:600}
@@ -596,12 +612,12 @@ html .ev-field-error[hidden]{display:block!important;visibility:hidden}
  .ev-more-tools .ev-tool{justify-content:flex-start}
  .ev-toolbar.ev-more-open .ev-more-tools{display:flex}
  .ev-toolbar .ev-more-toggle{margin-left:auto}
- .ev-header-nav a{padding:8px;font-size:var(--f14)}
 }
 @media(max-width:1099px){
- .ev-header-nav{display:none}
- .ev-menu-toggle{display:inline-flex}
- .ev-search{max-width:none}
+ .ev-header .ev-menu-toggle{display:inline-flex}
+ .ev-mini-brand{display:none}
+ .ev-header-nav{gap:0}
+ .ev-nav-more{display:none}
  .ev-list{grid-template-columns:repeat(2,minmax(0,1fr))}
  .ev-reader-grid{grid-template-columns:minmax(0,1fr)}
  .ev-rail{display:none}
@@ -611,23 +627,30 @@ html .ev-field-error[hidden]{display:block!important;visibility:hidden}
  .ev-recommendations ol{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:899px){
- .ev-tagline span,.ev-listen-gap{display:none}
+ .ev-listen-gap{display:none}
+ .ev-header .ev-brand{--ev-logo:44px}
+ .ev-header .ev-brand-name{font-size:2rem}
  .ev-ed-grid{grid-template-columns:minmax(0,1fr);gap:36px;padding:20px 0 24px}
 }
 @media(max-width:719px){
- :root{--ev-header-h:64px}
- html{scroll-padding-top:84px}
+ :root{--ev-top-h:64px;--ev-nav-h:48px;--ev-find-h:60px}
+ html,html:has(>.ev-reader){scroll-padding-top:calc(var(--ev-header-h) + 20px)}
  body{font-size:var(--f15)}
- .ev-header-top,.ev-header-inner{padding:0 12px}
- .ev-header-inner{gap:10px}
- .ev-header .ev-brand-name,.ev-kbd,.ev-util,.ev-account-link,.ev-header .ev-menu-toggle{display:none}
+ .ev-header-top{grid-template-columns:auto 1fr;gap:8px;padding:0 12px}
+ .ev-header .ev-brand{--ev-logo:40px}
+ .ev-header .ev-brand-name{font-size:clamp(1.25rem,6.5vw,1.6rem)}
+ .ev-util,.ev-account-link,.ev-nav-area,.ev-header .ev-menu-toggle{display:none!important}
+ .ev-header-inner{padding:0 8px}
+ .ev-header-nav{width:100%}
+ .ev-header-nav a{flex:1 1 auto;justify-content:center;padding:0 6px;font-size:var(--f15)}
+ .ev-header-nav a[aria-current]::after{left:8px;right:8px;bottom:3px}
+ .ev-reader .ev-find-toggle{position:static;flex:none}
+ .ev-header-find{padding:4px 16px 0}
  .ev-search input[type=search]{min-height:46px;padding-left:42px;padding-right:46px;font-size:1rem}
  .ev-search>.ev-svg{left:14px}
+ .ev-search-go{display:none}
  .ev-search-clear{right:2px}
- .ev-search:focus-within .ev-search-clear{right:2px}
- /* El panel cuelga del buscador y ocupa casi todo el ancho: 56px = logotipo (44) + separación (10) + 2 de margen. */
- .ev-search-panel{top:calc(100% + 6px);left:-56px;width:auto;max-height:calc(100dvh - var(--ev-header-h) - var(--ev-top-h) - 96px)}
- .ev-member .ev-search-panel,.ev-internal .ev-search-panel{right:-54px}
+ .ev-search-panel{max-height:calc(100dvh - var(--ev-header-h) - var(--ev-top-h) - 96px)}
  .ev-main{padding:22px 16px 112px}
  .ev-hero{padding:6px 0 22px}
  .ev-hero h1{font-size:1.875rem;max-width:none}
@@ -675,7 +698,7 @@ html .ev-field-error[hidden]{display:block!important;visibility:hidden}
  .ev-study-facts>div{grid-template-columns:6.75rem minmax(0,1fr);gap:2px 14px}
  .ev-study-facts>.ev-fact-long{grid-template-columns:minmax(0,1fr)}
  .ev-reader .ev-mobile-nav,.ev-member .ev-mobile-nav,.ev-internal .ev-mobile-nav{display:none}
- .ev-member .ev-header .ev-menu-toggle,.ev-internal .ev-header .ev-menu-toggle{display:inline-flex}
+ .ev-member .ev-header .ev-menu-toggle,.ev-internal .ev-header .ev-menu-toggle{display:inline-flex!important}
  .ev-member .ev-footer-legal,.ev-internal .ev-footer-legal{padding-bottom:40px}
  .ev-member .ev-top,.ev-internal .ev-top{bottom:20px}
  .ev-toolbar{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:40;gap:2px;padding:6px 4px max(6px,env(safe-area-inset-bottom));border-width:1px 0 0;border-radius:var(--ev-r) 22px 0 0}

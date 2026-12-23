@@ -1,3 +1,9 @@
+## 2026-12-23 · Cabecera con un solo menú y buscador ancho
+
+- **Menú único.** Se unen el menú de la cabecera y la barra de secciones de la portada, que repetían destinos: Edición actual, Ensayos, Preguntas clínicas, Mapa de evidencia, Medicina Crítica y Medicina Interna. Decisión del editor; sustituye la barra del 22-dic-2026.
+- **Buscador.** Ancho y debajo del menú, con botón «Buscar». Los dos quedan fijos al bajar y al subir; dentro de un resumen, solo el menú, y la lupa o la tecla «/» sacan el buscador.
+- **Marca centrada y más grande.** El lema ya no se ve arriba (sigue como `h1` para buscadores y lectores de pantalla, y en el pie). Los encabezados de sección pierden la línea de encima.
+
 ## 2026-12-22 · Tarjetas más distintas entre sí y secciones en franjas
 
 - **Tarjetas.** Cada una es una hoja con fondo, borde y el color de su área arriba. Suben el área y la revista, crece el nombre del ensayo, se ve de qué trata y el gráfico va en su recuadro, alineado con los vecinos. Decisión del editor; sustituye el orden del 21-dic-2026.
