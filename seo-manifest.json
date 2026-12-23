@@ -3576,7 +3576,7 @@
     "relacionados": [
       78,
       170,
-      174
+      191
     ],
     "seo_title": "PROSEVA trial: posición prona en el síndrome de dificultad respiratoria aguda grave | Resúmenes Trials",
     "description": "PROSEVA: La mortalidad a los 28 días fue mucho menor con posición prona: 16.0% frente a 32.8% (hazard ratio, 0.39; IC95%, 0.25 a 0.63; p<0.001) , con un…",
@@ -4930,8 +4930,8 @@
     "title": "TenCRAOS: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina",
     "relacionados": [
       293,
-      399,
-      383
+      383,
+      399
     ],
     "seo_title": "TenCRAOS trial: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina | Resúmenes Trials",
     "description": "TenCRAOS: A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y ácido acetilsalicílico, respectivamente…",
@@ -5750,7 +5750,7 @@
       150
     ],
     "seo_title": "PreVent trial: ventilación con bolsa-mascarilla durante la intubación traqueal de adultos en estado crítico | Resúmenes Trials",
-    "description": "PreVent: Saturación más baja con mediana de 96% (RIC, 87 a 99) frente a 93% (RIC, 81 a 99) ( p = 0.01 con la prueba de Mann-Whitney; diferencia de medias 3.9…",
+    "description": "PreVent: Saturación más baja con mediana de 96% (RIC, 87 a 99) con bolsa-mascarilla frente a 93% (RIC, 81 a 99) sin ventilación ( p = 0.01 con la prueba de…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -5765,11 +5765,11 @@
     ],
     "intent": {
       "question": "Determinar si la ventilación con bolsa-mascarilla entre la inducción y la laringoscopia aumenta la saturación de oxígeno más baja durante la intubación traqueal del adulto crítico.",
-      "answer": "Saturación más baja con mediana de 96% (RIC, 87 a 99) frente a 93% (RIC, 81 a 99) ( p = 0.01 con la prueba de Mann-Whitney; diferencia de medias 3.9 puntos; IC 95%, 1.4 a 6.5) y menos hipoxemia grave (10.9% frente a 22.8%; RR 0.48; IC 95%, 0.30 a 0.77).",
+      "answer": "Saturación más baja con mediana de 96% (RIC, 87 a 99) con bolsa-mascarilla frente a 93% (RIC, 81 a 99) sin ventilación ( p = 0.01 con la prueba de Mann-Whitney; diferencia de medias 3.9 puntos; IC 95%, 1.4 a 6.5) y menos hipoxemia grave con bolsa-mascarilla (10.9% frente a 22.8% sin ventilación; RR 0.48; IC 95%, 0.30 a 0.77)…",
       "population": "Población. Adultos de 18 años o más, en estado crítico, sometidos a inducción e intubación traqueal en siete unidades de cuidados intensivos académicas de Estados Unidos. La raza se registró a partir de lo reportado por el paciente o su representante: el 70.9% del grupo de bolsa-mascarilla y el 66.3% del grupo sin ventilación eran de raza blanca; la etnia no se reportó. Intervención. Ventilación con bolsa-mascarilla…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-22"
   },
   "181": {
     "slug": "sepsispam-objetivo-presion-arterial-media-alto-shock-septico",
@@ -5850,7 +5850,7 @@
       192
     ],
     "seo_title": "OSCAR trial: ventilación oscilatoria de alta frecuencia en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
-    "description": "OSCAR: Sin diferencia significativa en la mortalidad a 30 días ( 41.7% frente a 41.1% ; p = 0.85 ; odds ratio ajustada de supervivencia del grupo convencional…",
+    "description": "OSCAR: Sin diferencia significativa en la mortalidad a 30 días ( 41.7% con oscilación de alta frecuencia frente a 41.1% con ventilación convencional ; p =…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -5870,11 +5870,11 @@
     ],
     "intent": {
       "question": "Determinar si la ventilación oscilatoria de alta frecuencia, frente a la ventilación convencional, reduce la mortalidad a 30 días en adultos con síndrome de dificultad respiratoria aguda.",
-      "answer": "Sin diferencia significativa en la mortalidad a 30 días ( 41.7% frente a 41.1% ; p = 0.85 ; odds ratio ajustada de supervivencia del grupo convencional frente al de oscilación 1.03; IC 95%, 0.75 a 1.40; p = 0.87), con más días de bloqueo neuromuscular en el grupo de oscilación (media de 2.5 frente a 2.0 días; p = 0.02).",
+      "answer": "Sin diferencia significativa en la mortalidad a 30 días ( 41.7% con oscilación de alta frecuencia frente a 41.1% con ventilación convencional ; p = 0.85 ; odds ratio ajustada de supervivencia del grupo convencional frente al de oscilación 1.03; IC 95%, 0.75 a 1.40; p = 0.87), con más días de bloqueo neuromuscular en el grupo de…",
       "population": "La población fueron adultos con síndrome de dificultad respiratoria aguda (SDRA) bajo ventilación mecánica, con una relación entre la presión arterial de oxígeno y la fracción inspirada de oxígeno (PaO2:FiO2) de 200 mm Hg (26.7 kPa) o menos con una presión positiva al final de la espiración (PEEP) de al menos 5 cm de agua, infiltrados pulmonares bilaterales sin signos de hipertensión auricular izquierda y una previsión de al…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-22"
   },
   "184": {
     "slug": "iabp-shock-ii-balon-contrapulsacion-intraaortico-infarto-agudo-miocardio-shock-cardiogenico",
@@ -6040,11 +6040,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir vasopresina en dosis baja, frente a noradrenalina, reduce la mortalidad a 28 días en el shock séptico tratado con catecolaminas.",
-      "answer": "Sin diferencia significativa en la mortalidad a 28 días ( 35.4% con vasopresina frente a 39.3% con noradrenalina ; riesgo relativo 0.90; IC 95%, 0.75 a 1.08; p = 0.26 ), con eventos adversos graves similares (10.3% frente a 10.5%).",
+      "answer": "Sin diferencia significativa en la mortalidad a 28 días ( 35.4% con vasopresina frente a 39.3% con noradrenalina ; riesgo relativo 0.90; IC 95%, 0.75 a 1.08; p = 0.26 ), con eventos adversos graves similares (10.3% con vasopresina frente a 10.5% con noradrenalina).",
       "population": "Población. Pacientes mayores de 16 años con shock séptico que seguían necesitando vasopresores, al menos 5 µg por minuto de noradrenalina o equivalente, pese a la reanimación con líquidos, atendidos en 27 unidades de cuidados intensivos de Canadá, Australia y Estados Unidos. La raza la registraron los coordinadores locales: era blanca en el 84.6% del grupo vasopresina y en el 83.8% del grupo noradrenalina. Intervención…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-22"
   },
   "189": {
     "slug": "corticus-hidrocortisona-shock-septico",
@@ -6127,8 +6127,8 @@
     "title": "ALVEOLI: presiones positivas al final de la espiración más altas frente a más bajas en pacientes con síndrome de dificultad respiratoria aguda",
     "relacionados": [
       192,
-      206,
-      205
+      205,
+      206
     ],
     "seo_title": "ALVEOLI trial: presiones positivas al final de la espiración más altas frente a más bajas en pacientes con síndrome de dificultad respiratoria aguda | Resúmenes Trials",
     "description": "ALVEOLI: Sin diferencia significativa en la muerte antes del alta ( 24.9% con PEEP baja frente a 27.5% con PEEP alta ; IC 95% de la diferencia, −10.0 a 4.7; p…",
@@ -6152,10 +6152,10 @@
     "intent": {
       "question": "Determinar si una estrategia de PEEP alta, frente a una de PEEP baja, reduce la mortalidad en la lesión pulmonar aguda y el SDRA ventilados con volumen corriente bajo.",
       "answer": "Sin diferencia significativa en la muerte antes del alta ( 24.9% con PEEP baja frente a 27.5% con PEEP alta ; IC 95% de la diferencia, −10.0 a 4.7; p = 0.48 ), pese a una PEEP media en los días 1 a 4 de 8.3 cm de agua con PEEP baja frente a 13.2 con PEEP alta, y una mejor oxigenación con PEEP alta.",
-      "population": "Población. Pacientes de 13 años o más, intubados y en ventilación mecánica, con lesión pulmonar aguda o síndrome de dificultad respiratoria aguda (SDRA) de inicio reciente, atendidos en 23 hospitales de la red en Estados Unidos. Según la asignación de los investigadores, el 73% del grupo con PEEP baja y el 77% del grupo con PEEP alta eran de raza blanca, el 14% de ambos de raza negra, y el 6% y el 7% hispanos. Ventilación…"
+      "population": "Población. Pacientes de 13 años o más, intubados y en ventilación mecánica, con lesión pulmonar aguda o síndrome de dificultad respiratoria aguda (SDRA) de inicio reciente, atendidos en 23 hospitales de la red en Estados Unidos. Según la asignación de los investigadores, el 73% del grupo con presión positiva al final de la espiración (PEEP) baja y el 77% del grupo con PEEP alta eran de raza blanca, el 14% de ambos de raza…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-22"
   },
   "192": {
     "slug": "volumen-corriente-bajo-frente-a-tradicional-en-la-lesion-pulmonar-aguda-y-el-sdra",
@@ -6535,11 +6535,11 @@
     ],
     "intent": {
       "question": "Comparar una estrategia de PEEP alta titulada hasta una presión meseta de 28 a 30 cm H2O frente a una PEEP moderada, ambas con volumen corriente bajo, para reducir la mortalidad a 28 días en la lesión pulmonar aguda y el síndrome de dificultad respiratoria aguda.",
-      "answer": "La mortalidad a 28 días fue del 31.2% con distensión mínima frente al 27.8% con reclutamiento aumentado (riesgo relativo 1.12; IC 95%, 0.90 a 1.40; p = 0.31) , sin diferencia significativa; la mediana de días libres de ventilador hasta el día 28, un desenlace secundario sin ajuste por multiplicidad, fue de 7 (RIC, 0 a 19) frente…",
+      "answer": "La mortalidad a 28 días fue del 31.2% con distensión mínima frente al 27.8% con reclutamiento aumentado (riesgo relativo 1.12; IC 95%, 0.90 a 1.40; p = 0.31) , sin diferencia significativa; la mediana de días libres de ventilador hasta el día 28, un desenlace secundario sin ajuste por multiplicidad, fue de 7 (RIC, 0 a 19) con…",
       "population": "La población fueron adultos con ventilación mecánica endotraqueal por insuficiencia respiratoria hipoxémica y lesión pulmonar aguda, con una PaO2:FIO2 de 300 mm Hg o menos, infiltrados pulmonares bilaterales recientes compatibles con edema y sin evidencia clínica de hipertensión auricular izquierda, con una presión de enclavamiento de 18 mm Hg o menos cuando se medía. Estos criterios debían cumplirse desde no más de 48 horas…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-15"
+    "dateModified": "2026-12-22"
   },
   "207": {
     "slug": "survive-levosimendan-dobutamina-insuficiencia-cardiaca-aguda-descompensada",
@@ -6842,7 +6842,7 @@
       "population": "La población fueron adultos de 18 años o más con un traumatismo grave, llevados directamente desde el lugar de la lesión a uno de 12 centros de trauma de nivel I en Francia con la activación de trauma de máximo nivel, que se reserva para pacientes con una puntuación de Glasgow menor de 9, una presión sistólica menor de 90 mm Hg o dificultad respiratoria aguda. Además, debían estar en riesgo de transfusión masiva: haber…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-22"
   },
   "219": {
     "slug": "prevent-clot-aspirina-heparina-peso-molecular-tromboprofilaxis-despues-fractura",
@@ -7110,7 +7110,7 @@
       "population": "La población fueron adultos en estado crítico de 35 UCI de Australia y Nueva Zelanda, con lesión renal aguda que el médico tratante consideraba candidata a terapia de reemplazo renal. La raza o etnia no se reporta."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-22"
   },
   "229": {
     "slug": "cathedia-cateterizacion-venosa-femoral-yugular-riesgo-eventos-nosocomiales-adultos-requieren",
@@ -7410,7 +7410,7 @@
     "relacionados": [
       174,
       78,
-      183
+      171
     ],
     "seo_title": "REST trial: efecto de la ventilación con volumen corriente más bajo facilitada por extracción extracorpórea de dióxido de carbono frente a la ventilación estándar sobre la mortalidad a 90 días en pacientes con insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "REST: La mortalidad a 90 días fue del 41.5% con extracción extracorpórea de dióxido de carbono (ECCO2R) frente al 39.5% con ventilación estándar , sin…",
@@ -7527,7 +7527,7 @@
       "population": "La población fueron adultos con nefropatía por IgA confirmada por biopsia y en riesgo de progresión, definida por proteinuria persistente: un cociente proteína/creatinina en orina de 24 horas de al menos 0.75 o una excreción de proteínas de al menos 1.0 gramos al día, con una tasa de filtración glomerular estimada de 30 ml por minuto por 1.73 m2 o más. Todos debían llevar al menos 3 meses con un inhibidor del sistema…"
     },
     "datePublished": "2026-10-24",
-    "dateModified": "2026-11-26"
+    "dateModified": "2026-12-22"
   },
   "236": {
     "slug": "mild-mt-ensayo-terapia-endovascular-ictus-leve-oclusion-gran-vaso",
@@ -7655,7 +7655,7 @@
       "population": "La población fueron adultos con una hemorragia intracerebral espontánea aguda, es decir, no traumática, que ingresaban en un hospital participante dentro de las 8 horas siguientes al inicio de los síntomas o a la última vez que se les vio bien. La mayoría era de raza blanca, un 85%, y el resto se agrupó como de otro origen. El estudio se hizo en 124 hospitales de 12 países de Europa, el Cáucaso, Turquía y Malasia, aunque el…"
     },
     "datePublished": "2026-10-24",
-    "dateModified": "2026-11-26"
+    "dateModified": "2026-12-22"
   },
   "240": {
     "slug": "poet-ii-tratamiento-antibiotico-adaptado-respuesta-duracion-estandar-endocarditis-infecciosa",
@@ -8744,8 +8744,8 @@
     "title": "TACSI: ticagrelor y aspirina o aspirina sola tras la cirugía coronaria por síndrome coronario agudo",
     "relacionados": [
       276,
-      107,
-      94
+      275,
+      107
     ],
     "seo_title": "TACSI trial: ticagrelor y aspirina o aspirina sola tras la cirugía coronaria por síndrome coronario agudo | Resúmenes Trials",
     "description": "TACSI: El compuesto de muerte, infarto, ictus o nueva revascularización ocurrió en el 4.8% con ticagrelor más ácido acetilsalicílico frente al 4.6% con ácido…",
@@ -8876,7 +8876,7 @@
       375
     ],
     "seo_title": "AQUATIC trial: aspirina en pacientes con síndrome coronario crónico que reciben anticoagulación oral | Resúmenes Trials",
-    "description": "AQUATIC: Añadir aspirina al anticoagulante aumentó el desenlace primario compuesto: 16.9% frente a 12.1% (hazard ratio [HR] ajustado 1.53; IC 95% 1.07 a 2.18…",
+    "description": "AQUATIC: Añadir ácido acetilsalicílico (aspirina) al anticoagulante aumentó el desenlace primario compuesto: 16.9% con aspirina frente a 12.1% con placebo…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -8890,12 +8890,12 @@
       "https://resumenestrials.com/images/trials/aquatic-aspirina-pacientes-sindrome-coronario-cronico-reciben-anticoagulacion-oral-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si añadir aspirina 100 mg al día a la anticoagulación oral reduce los eventos cardiovasculares en pacientes con síndrome coronario crónico, stent previo y alto riesgo aterotrombótico.",
-      "answer": "Añadir aspirina al anticoagulante aumentó el desenlace primario compuesto: 16.9% frente a 12.1% (hazard ratio [HR] ajustado 1.53; IC 95% 1.07 a 2.18; P=0.02).",
+      "question": "Determinar si añadir ácido acetilsalicílico (aspirina) 100 mg al día a la anticoagulación oral reduce los eventos cardiovasculares en pacientes con síndrome coronario crónico, stent previo y alto riesgo aterotrombótico.",
+      "answer": "Añadir ácido acetilsalicílico (aspirina) al anticoagulante aumentó el desenlace primario compuesto: 16.9% con aspirina frente a 12.1% con placebo (hazard ratio [HR] ajustado 1.53; IC 95% 1.07 a 2.18; P=0.02).",
       "population": "La población fueron adultos con síndrome coronario crónico, es decir, enfermedad coronaria estable, con un stent implantado más de 6 meses antes, alto riesgo aterotrombótico residual y anticoagulación oral a largo plazo por cualquier motivo, sobre todo fibrilación auricular. Todos fueron atendidos en Francia; la raza y el origen étnico no se reportaron."
     },
     "datePublished": "2026-11-05",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-22"
   },
   "276": {
     "slug": "neo-mindset-retirada-temprana-aspirina-tras-intervencion-coronaria-percutanea-sindromes",
@@ -10458,7 +10458,7 @@
       "population": "La población fueron adultos europeos con un síndrome coronario agudo sin elevación del ST (infarto sin elevación del ST o angina inestable) o con cardiopatía isquémica estable (angina estable o isquemia silente), programados para una intervención coronaria percutánea (ICP) de al menos una lesión compleja o con soporte circulatorio mecánico planificado. Los grupos demográficos censales no se recogieron; según los autores…"
     },
     "datePublished": "2026-11-16",
-    "dateModified": "2026-11-18"
+    "dateModified": "2026-12-22"
   },
   "328": {
     "slug": "all-rise-reserva-fraccional-flujo-derivada-angiografia-guiar-intervencion-coronaria-percutanea",
@@ -11137,7 +11137,7 @@
       "population": "La población fueron adultos con estenosis aórtica programados para un implante transcatéter de válvula aórtica (TAVI) en el Reino Unido. La raza fue autodeclarada: el 93.4% de los pacientes con protección y el 93.2% de los controles eran blancos."
     },
     "datePublished": "2026-11-23",
-    "dateModified": "2026-11-25"
+    "dateModified": "2026-12-22"
   },
   "350": {
     "slug": "alpaca-lepodisiran-arn-pequeno-interferencia-larga-duracion-dirigido-lipoproteina",
@@ -11237,7 +11237,8 @@
       "answer": "El compuesto de muerte por cualquier causa o empeoramiento de la insuficiencia cardiaca a 1 año ocurrió en el 15.0% con dapagliflozina frente al 20.1% con tratamiento estándar (HR 0.72; IC 95% 0.55 a 0.95; P = 0.02) ; la muerte por cualquier causa, componente sin contraste formal, fue del 7.8% con dapagliflozina frente al 8.9%…",
       "population": "Se estudió a adultos con estenosis aórtica grave tratados con implante transcatéter de válvula aórtica (TAVI), con un episodio previo de insuficiencia cardiaca por la estenosis (hospitalización o visita urgente con diurético intravenoso) y al menos una de tres condiciones: filtrado glomerular estimado (TFGe) de 25 a 75 ml/min/1.73 m², diabetes o fracción de eyección del ventrículo izquierdo (FEVI) del 40% o menos. Todos…"
     },
-    "datePublished": "2026-11-23"
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-12-22"
   },
   "353": {
     "slug": "soul-semaglutida-oral-desenlaces-cardiovasculares-diabetes-tipo-2-alto-riesgo",
@@ -11860,7 +11861,8 @@
       "answer": "Con finerenona hubo 14.9 eventos por cada 100 pacientes-año frente a 17.7 con placebo en el compuesto de empeoramientos de la insuficiencia cardiaca y muerte cardiovascular (razón de tasas 0.84; IC 95% 0.74-0.95; P=0.007).",
       "population": "La población fueron adultos de 40 años o más con insuficiencia cardiaca sintomática en clase II a IV de la New York Heart Association (NYHA), con fracción de eyección del ventrículo izquierdo (FEVI) de 40% o más (se aceptaba una FEVI previa menor de 40%), cardiopatía estructural, diuréticos desde al menos 30 días y fragmento N-terminal del propéptido natriurético tipo B (NT-proBNP) de 300 pg/ml o más en ritmo sinusal, o de 900…"
     },
-    "datePublished": "2026-11-26"
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-12-22"
   },
   "373": {
     "slug": "epic-cad-tratamiento-antitrombotico-edoxaban-fibrilacion-auricular-enfermedad-coronaria-estable",
@@ -12158,7 +12160,7 @@
     "relacionados": [
       399,
       237,
-      236
+      345
     ],
     "seo_title": "TRACE-III trial: tenecteplasa para el ictus isquémico entre 4.5 y 24 horas sin trombectomía | Resúmenes Trials",
     "description": "TRACE-III: La ausencia de discapacidad (Rankin modificado de 0 o 1) a los 90 días fue del 33.0% con tenecteplasa frente al 24.2% con tratamiento médico…",
@@ -12179,7 +12181,8 @@
       "answer": "La ausencia de discapacidad (Rankin modificado de 0 o 1) a los 90 días fue del 33.0% con tenecteplasa frente al 24.2% con tratamiento médico estándar (tasa relativa 1.37; IC 95% 1.04 a 1.81; P=0.03) ; la mortalidad fue del 13.3% con tenecteplasa frente al 13.1% con tratamiento estándar, y la hemorragia intracraneal sintomática…",
       "population": "La población fueron adultos con ictus isquémico por oclusión de la arteria carótida interna (ACI) intracraneal o de los segmentos M1 o M2 de la arteria cerebral media (ACM), atendidos entre 4.5 y 24 horas desde la última vez que se les vio bien, incluido el ictus al despertar y el no presenciado. Debían tener un Rankin modificado previo de 0 o 1, un déficit de 6 a 25 puntos en la escala de ictus de los Institutos Nacionales de…"
     },
-    "datePublished": "2026-11-30"
+    "datePublished": "2026-11-30",
+    "dateModified": "2026-12-22"
   },
   "384": {
     "slug": "synergy-nash-tirzepatida-esteatohepatitis-asociada-disfuncion-metabolica-fibrosis-hepatica",
@@ -12697,7 +12700,8 @@
       "answer": "A las 52 semanas, la esteatohepatitis se resolvió sin empeorar la fibrosis en el 25.9% con 80 mg y el 29.9% con 100 mg, frente al 9.7% con placebo (diferencias de 16.4 puntos ; IC 95% 11.0 a 21.8; P<0.001, y de 20.7 puntos ; IC 95% 15.3 a 26.2; P<0.001).",
       "population": "La población fueron adultos con esteatohepatitis no alcohólica (EHNA) confirmada por biopsia y fibrosis F1B, F2 o F3 (F1B es fibrosis moderada solo pericentral). Se exigía una puntuación de actividad de la enfermedad por hígado graso no alcohólico (NAS) de al menos 4, con al menos 1 punto en cada componente; la NAS va de 0 a 8 y suma esteatosis, inflamación lobulillar y balonización. Debían tener al menos tres de cinco…"
     },
-    "datePublished": "2026-12-02"
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-22"
   },
   "399": {
     "slug": "timeless-tenecteplasa-ictus-4-5-24-horas-seleccion-mediante-imagen",
@@ -12739,7 +12743,7 @@
     "relacionados": [
       325,
       237,
-      345
+      316
     ],
     "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
     "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008). El…",
