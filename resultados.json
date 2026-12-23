@@ -1,5 +1,89 @@
 [
  {
+  "id": 418,
+  "tipo": "razon",
+  "desenlace": "Puntuación de síntomas de angina a las 12 semanas",
+  "medida": "OR",
+  "sentido": [
+   "Mejor con placebo",
+   "Mejor con la intervención coronaria"
+  ],
+  "filas": [
+   {
+    "valor": "2.21",
+    "inferior": "1.41",
+    "superior": "3.47",
+    "cita": "2.21; IC 95%, 1.41 a 3.47",
+    "pdf": {
+     "archivo": "ORBITA-2 - A Placebo-Controlled Trial of Percutaneous Coronary Intervention for Stable Angina.pdf",
+     "pagina": 1,
+     "texto": "odds ratio, 2.21; 95% confidence interval, 1.41 to 3.47"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ORBITA-2 - A Placebo-Controlled Trial of Percutaneous Coronary Intervention for Stable Angina.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was the angina symptom score"
+  }
+ },
+ {
+  "id": 417,
+  "tipo": "razon",
+  "desenlace": "Muerte cardiovascular, infarto no mortal o ictus no mortal",
+  "medida": "HR",
+  "sentido": [
+   "Menos con semaglutida",
+   "Más con semaglutida"
+  ],
+  "filas": [
+   {
+    "valor": "0.80",
+    "inferior": "0.72",
+    "superior": "0.90",
+    "cita": "HR 0.80; IC 95%, 0.72 a 0.90",
+    "pdf": {
+     "archivo": "SELECT - Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.80; 95% confidence interval, 0.72 to 0.90"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "SELECT - Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes.pdf",
+   "pagina": 1,
+   "texto": "was a composite of death from cardiovascular causes, nonfatal myocardial infarc"
+  }
+ },
+ {
+  "id": 416,
+  "tipo": "razon",
+  "desenlace": "Ictus o embolia sistémica",
+  "medida": "HR",
+  "sentido": [
+   "Menos con apixabán",
+   "Más con apixabán"
+  ],
+  "filas": [
+   {
+    "valor": "0.63",
+    "inferior": "0.45",
+    "superior": "0.88",
+    "cita": "hazard ratio 0.63; IC 95% 0.45 a 0.88",
+    "pdf": {
+     "archivo": "ARTESIA - Apixaban for Stroke Prevention in Subclinical Atrial Fibrillation.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.63; 95% confidence interval [CI], 0.45 to 0.88"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ARTESIA - Apixaban for Stroke Prevention in Subclinical Atrial Fibrillation.pdf",
+   "pagina": 1,
+   "texto": "stroke or systemic embolism, was assessed in the intention-to-treat"
+  }
+ },
+ {
   "id": 415,
   "tipo": "diferencia",
   "desenlace": "Carga media diaria de fiebre hasta 14 días o el alta de UCI, en °C-hora",
