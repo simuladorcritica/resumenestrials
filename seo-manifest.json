@@ -202,8 +202,7 @@
     "title": "SuDDICU: descontaminación selectiva del tubo digestivo durante la ventilación en la UCI",
     "relacionados": [
       143,
-      212,
-      182
+      212
     ],
     "seo_title": "SuDDICU trial: descontaminación selectiva del tubo digestivo durante la ventilación en la UCI | Resúmenes Trials",
     "description": "SuDDICU: La mortalidad intrahospitalaria a 90 días fue del 27.9% frente al 29.5% , sin diferencia significativa. La descontaminación pareció reducir las…",
@@ -2033,7 +2032,9 @@
     "path": "/trials/everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo/",
     "url": "https://resumenestrials.com/trials/everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo/",
     "title": "EVERDAC: aplazamiento del cateterismo arterial en pacientes en estado crítico con shock",
-    "relacionados": [],
+    "relacionados": [
+      200
+    ],
     "seo_title": "EVERDAC trial: aplazamiento del cateterismo arterial en pacientes en estado crítico con shock | Resúmenes Trials",
     "description": "EVERDAC: Diferir la cateterización arterial fue no inferior a la inserción temprana en la mortalidad a 28 días ( 34.3% frente a 36.9% , respectivamente…",
     "clusters": [],
@@ -2048,7 +2049,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados en la unidad de cuidados intensivos con menos de 24 horas de evolución de un shock, definido por hipotensión persistente (presión sistólica menor de 90 mmHg o presión arterial media menor de 65 mmHg) durante más de 15 minutos, o por el inicio de vasopresores, junto con al menos un signo de hipoperfusión tisular. Todos los pacientes fueron reclutados en Francia, en nueve…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-22"
   },
   "64": {
     "slug": "recovery-dexametasona-reduce-mortalidad-covid-19-grave-pero-no-oxigeno",
@@ -2057,8 +2058,7 @@
     "title": "RECOVERY: dexametasona en pacientes hospitalizados con Covid-19",
     "relacionados": [
       136,
-      127,
-      196
+      127
     ],
     "seo_title": "RECOVERY trial: dexametasona en pacientes hospitalizados con Covid-19 | Resúmenes Trials",
     "description": "RECOVERY: La dexametasona redujo la mortalidad a 28 días frente al tratamiento habitual ( 22.9% frente a 25.7% ; razón de tasas ajustada por edad, 0.83; IC…",
@@ -2076,11 +2076,11 @@
     ],
     "intent": {
       "question": "Evaluar si la dexametasona oral o intravenosa, comparada con el tratamiento habitual, reduce la mortalidad por cualquier causa a 28 días en pacientes hospitalizados por Covid-19.",
-      "answer": "La dexametasona redujo la mortalidad a 28 días frente al tratamiento habitual ( 22.9% frente a 25.7% ; razón de tasas ajustada por edad, 0.83; IC 95%, 0.75-0.93; P<0.001), con el mayor beneficio en pacientes con ventilación mecánica invasiva ( 29.3% frente a 41.4% ) y sin beneficio demostrado en quienes no recibían soporte…",
+      "answer": "La dexametasona redujo la mortalidad a 28 días frente al tratamiento habitual ( 22.9% frente a 25.7% ; razón de tasas ajustada por edad, 0.83; IC 95%, 0.75-0.93; P<0.001), con un beneficio que pareció mayor en pacientes con ventilación mecánica invasiva ( 29.3% frente a 41.4% ; subgrupo sin ajuste por multiplicidad) y sin…",
       "population": "La población fueron pacientes hospitalizados por Covid-19 sospechada clínicamente o confirmada por laboratorio en 176 organizaciones del Servicio Nacional de Salud del Reino Unido; inicialmente se exigía al menos 18 años, límite que se eliminó a partir del 9 de mayo de 2020, y se permitió incluir a mujeres embarazadas o en lactancia. El 74% de los pacientes del grupo dexametasona y el 73% de los de atención habitual eran de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-22"
   },
   "65": {
     "slug": "mends2-dexmedetomidina-no-supera-propofol-sedacion-pacientes-sepsis",
@@ -2522,7 +2522,7 @@
       178
     ],
     "seo_title": "ECLS-SHOCK trial: soporte vital extracorpóreo en el shock cardiogénico relacionado con infarto | Resúmenes Trials",
-    "description": "ECLS-SHOCK: El ECLS no redujo la mortalidad a 30 días frente al tratamiento médico habitual ( 47.8% vs 49.0%; riesgo relativo 0.98; IC 95%, 0.80 a 1.19…",
+    "description": "ECLS-SHOCK: La mortalidad a 30 días no mostró una diferencia significativa entre el ECLS y el tratamiento médico habitual ( 47.8% vs 49.0%; riesgo relativo…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2537,11 +2537,11 @@
     ],
     "intent": {
       "question": "Determinar si el soporte vital extracorpóreo (ECLS) temprano y sistemático, añadido al tratamiento médico habitual, reduce la mortalidad a 30 días frente al tratamiento médico habitual solo, en pacientes con infarto de miocardio complicado por shock cardiogénico y revascularización temprana planeada.",
-      "answer": "El ECLS no redujo la mortalidad a 30 días frente al tratamiento médico habitual ( 47.8% vs 49.0%; riesgo relativo 0.98; IC 95%, 0.80 a 1.19; p=0.81 ), y aumentó el sangrado moderado o grave y las complicaciones vasculares periféricas que requirieron intervención.",
+      "answer": "La mortalidad a 30 días no mostró una diferencia significativa entre el ECLS y el tratamiento médico habitual ( 47.8% vs 49.0%; riesgo relativo 0.98; IC 95%, 0.80 a 1.19; p=0.81 ); con ECLS fueron más frecuentes el sangrado moderado o grave y las complicaciones vasculares periféricas que requirieron intervención, con intervalos…",
       "population": "Población. Adultos de 18 a 80 años con infarto agudo de miocardio complicado por shock cardiogénico (definido por presión sistólica menor de 90 mmHg por más de 30 minutos o necesidad de catecolaminas para mantenerla por encima de ese umbral, lactato arterial mayor de 3 mmol/l, y signos de hipoperfusión orgánica) con revascularización temprana planeada, reclutados en 44 centros de Alemania y Eslovenia. Intervención…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-22"
   },
   "78": {
     "slug": "eolia-oxigenacion-membrana-extracorporea-sindrome-dificultad-respiratoria-aguda-grave",
@@ -2651,8 +2651,8 @@
     "title": "APROCCHSS: hidrocortisona más fludrocortisona en adultos con shock séptico",
     "relacionados": [
       133,
-      203,
-      181
+      181,
+      203
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
     "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% vs 49.1%; razón de riesgo 0.88, IC 95%, 0.78 a…",
@@ -2834,11 +2834,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo intensivo de presión arterial sistólica, menor de 120 mm Hg, reduce el riesgo de eventos cardiovasculares mayores frente a un objetivo estándar menor de 140 mm Hg, en pacientes con diabetes tipo 2 y riesgo cardiovascular aumentado.",
-      "answer": "El control intensivo de la presión arterial redujo el desenlace primario compuesto de ictus, infarto, insuficiencia cardiaca y muerte cardiovascular frente al control estándar (razón de riesgo 0.79; IC 95%, 0.69 a 0.90; p menor de 0.001), a costa de más casos de potasio sérico elevado y de una mayor frecuencia de hipotensión…",
+      "answer": "El control intensivo de la presión arterial redujo el desenlace primario compuesto de ictus, infarto, insuficiencia cardiaca y muerte cardiovascular frente al control estándar (hazard ratio 0.79; IC 95%, 0.69 a 0.90; p menor de 0.001), a costa de más casos de potasio sérico elevado y de una mayor frecuencia de hipotensión…",
       "population": "Población. Adultos de 50 años o más con diabetes tipo 2, presión arterial sistólica elevada (de 130 a 180 mm Hg si tomaban antihipertensivos, o de 140 mm Hg o más si no los tomaban) y riesgo cardiovascular aumentado, definido por antecedente de enfermedad cardiovascular clínica, enfermedad cardiovascular subclínica reciente, dos o más factores de riesgo cardiovascular, o enfermedad renal crónica con una tasa de filtración…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-22"
   },
   "87": {
     "slug": "lovit-vitamina-c-intravenosa-adultos-sepsis-unidad-cuidados-intensivos",
@@ -2998,11 +2998,11 @@
     ],
     "intent": {
       "question": "Determinar si el tratamiento intraarterial (trombectomía mecánica, trombólisis intraarterial o ambas), añadido al cuidado habitual, mejora el desenlace funcional a los 90 días frente al cuidado habitual solo, en pacientes con ictus isquémico agudo por oclusión arterial intracraneal proximal de la circulación anterior tratable dentro de las 6 horas.",
-      "answer": "El tratamiento intraarterial dentro de las 6 horas desplazó la escala de Rankin a los 90 días hacia mejores desenlaces (razón de momios común ajustada 1.67; IC 95%, 1.21 a 2.30), con independencia funcional en el 32.6% frente a 19.1% (razón de momios ajustada 2.16; IC 95%, 1.39 a 3.38), sin diferencia significativa en la…",
+      "answer": "El tratamiento intraarterial dentro de las 6 horas desplazó la escala de Rankin a los 90 días hacia mejores desenlaces (razón de momios común ajustada 1.67; IC 95%, 1.21 a 2.30), con independencia funcional (desenlace secundario, sin ajuste por multiplicidad) en el 32.6% con tratamiento intraarterial frente al 19.1% con cuidado…",
       "population": "Población. Adultos de 18 años o más, sin límite superior de edad, con ictus isquémico agudo causado por una oclusión intracraneal de la circulación anterior (arteria carótida interna distal, segmento M1 o M2 de la arteria cerebral media, o segmento A1 o A2 de la arteria cerebral anterior), confirmada mediante angiotomografía, angiorresonancia o angiografía por sustracción digital. La raza o etnia de los participantes no se…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-22"
   },
   "92": {
     "slug": "paradigm-hf-sacubitrilo-valsartan-enalapril-insuficiencia-cardiaca-fraccion-eyeccion-reducida",
@@ -3047,7 +3047,7 @@
       167
     ],
     "seo_title": "ARISTOTLE trial: apixabán frente a warfarina en pacientes con fibrilación auricular | Resúmenes Trials",
-    "description": "ARISTOTLE: Apixabán redujo el ictus o la embolia sistémica frente a warfarina ( 1.27% frente a 1.60% por año ; razón de riesgo 0.79; IC 95%, 0.66 a 0.95…",
+    "description": "ARISTOTLE: Apixabán redujo el ictus o la embolia sistémica frente a warfarina ( 1.27% frente a 1.60% por año ; hazard ratio 0.79; IC 95%, 0.66 a 0.95; p=0.01…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3062,11 +3062,11 @@
     ],
     "intent": {
       "question": "Determinar si apixabán es no inferior, y en un análisis jerárquico posterior superior, a warfarina para reducir el ictus o la embolia sistémica en pacientes con fibrilación auricular y al menos un factor de riesgo adicional de ictus, y comparar además el sangrado mayor y la mortalidad por cualquier causa entre ambos.",
-      "answer": "Apixabán redujo el ictus o la embolia sistémica frente a warfarina ( 1.27% frente a 1.60% por año ; razón de riesgo 0.79; IC 95%, 0.66 a 0.95; p=0.01 para superioridad), con menos sangrado mayor y menor mortalidad total.",
+      "answer": "Apixabán redujo el ictus o la embolia sistémica frente a warfarina ( 1.27% frente a 1.60% por año ; hazard ratio 0.79; IC 95%, 0.66 a 0.95; p=0.01 para superioridad), con menos sangrado mayor y menor mortalidad total.",
       "population": "Población. Adultos con fibrilación auricular o flutter auricular al momento de la inclusión, o con al menos dos episodios documentados por electrocardiograma, separados por al menos 2 semanas, en los 12 meses previos, más al menos un factor de riesgo adicional de ictus: edad de 75 años o más, ictus o accidente isquémico transitorio o embolia sistémica previos, insuficiencia cardiaca sintomática en los últimos 3 meses o…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-22"
   },
   "94": {
     "slug": "premium-monoterapia-prasugrel-doble-antiagregacion-infarto-elevacion-st-tratado-angioplastia",
@@ -3074,9 +3074,9 @@
     "url": "https://resumenestrials.com/trials/premium-monoterapia-prasugrel-doble-antiagregacion-infarto-elevacion-st-tratado-angioplastia/",
     "title": "PREMIUM: omisión del ácido acetilsalicílico en el momento de la intervención coronaria percutánea primaria en el infarto con elevación del ST",
     "relacionados": [
-      99,
       276,
-      274
+      99,
+      277
     ],
     "seo_title": "PREMIUM trial: omisión del ácido acetilsalicílico en el momento de la intervención coronaria percutánea primaria en el infarto con elevación del ST | Resúmenes Trials",
     "description": "PREMIUM: La monoterapia con prasugrel iniciada antes de la angioplastia primaria no demostró ser no inferior a la doble antiagregación a 12 meses ( 11.0%…",
@@ -3372,7 +3372,7 @@
     "relacionados": [
       30,
       18,
-      276
+      107
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
@@ -3488,7 +3488,7 @@
     "relacionados": [
       276,
       274,
-      94
+      103
     ],
     "seo_title": "SWITCH-SWEDEHEART trial: prasugrel frente a ticagrelor en los síndromes coronarios agudos | Resúmenes Trials",
     "description": "SWITCH-SWEDEHEART: El compuesto de muerte, infarto o ictus a 1 año no difirió significativamente entre políticas: 11.8% con ticagrelor frente a 11.1% con…",
@@ -3532,11 +3532,11 @@
     ],
     "intent": {
       "question": "Evaluar la seguridad y la eficacia de la profilaxis preexposición oral diaria con emtricitabina y tenofovir disoproxil fumarato (FTC-TDF), frente a placebo, para prevenir la adquisición del VIH en hombres y mujeres transgénero VIH-seronegativos que tienen sexo con hombres y presentan alto riesgo de infección.",
-      "answer": "La incidencia de VIH fue menor con FTC-TDF: 36 infecciones entre 1251 asignados a FTC-TDF frente a 64 entre 1248 asignados a placebo, una reducción del 44% en la incidencia (IC95%, 15 a 63; p=0.005) .",
-      "population": "La población fueron hombres cisgénero y mujeres transgénero VIH-seronegativos que tienen sexo con hombres, de 18 años o más, con evidencia de alto riesgo de adquisición del VIH en los 6 meses previos, definida como sexo anal con 4 o más parejas masculinas (o 6 o más según el sitio), diagnóstico de una infección de transmisión sexual, antecedente de sexo transaccional, o sexo anal sin condón con una pareja VIH positiva o de…"
+      "answer": "La incidencia de VIH fue menor con FTC-TDF: 36 infecciones entre 1251 asignados a FTC-TDF frente a 64 entre 1248 asignados a placebo, una reducción del 44% en la incidencia (IC95%, 15 a 63; p=0.005) , sin que se pudiera descartar una eficacia menor del 30% (p=0.15).",
+      "population": "La población fueron hombres y mujeres transgénero VIH-seronegativos que tienen sexo con hombres (solo 29 participantes, el 1%, refirieron una identidad de género femenina), de 18 años o más, con evidencia de alto riesgo de adquisición del VIH en los 6 meses previos, definida como sexo anal con 4 o más parejas masculinas (o 6 o más según el sitio), diagnóstico de una infección de transmisión sexual, antecedente de sexo…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-22"
   },
   "109": {
     "slug": "hptn-052-inicio-temprano-tratamiento-antirretroviral-prevenir-transmision-vih-1-parejas",
@@ -4017,7 +4017,7 @@
       "population": "La población fueron adultos con estenosis aórtica calcificada grave y síntomas cardiacos, definida por un área valvular menor de 0.8 cm2, un gradiente medio de 40 mmHg o más, o una velocidad del jet aórtico de 4.0 m por segundo o más, con clase funcional de la New York Heart Association (NYHA) II, III o IV. A diferencia de otras cohortes del programa PARTNER, estos pacientes habían sido evaluados por un cardiólogo y dos…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-22"
   },
   "124": {
     "slug": "partner-3-reemplazo-percutaneo-reemplazo-quirurgico-valvula-aortica-pacientes-riesgo",
@@ -4080,7 +4080,7 @@
       "population": "La población fueron adultos con diabetes tipo 2 y alto riesgo cardiovascular: de 50 años o más con al menos una enfermedad cardiovascular establecida, coronaria, cerebrovascular o periférica, enfermedad renal crónica en estadio 3 o superior, o insuficiencia cardiaca de clase funcional II o III; o de 60 años o más con al menos un factor de riesgo cardiovascular, como microalbuminuria, hipertensión con hipertrofia ventricular…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-18"
+    "dateModified": "2026-12-22"
   },
   "126": {
     "slug": "pilot-objetivos-saturacion-oxigeno-adultos-criticamente-enfermos-ventilacion-mecanica",
@@ -4108,11 +4108,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo de saturación de oxígeno bajo, intermedio o alto durante la ventilación mecánica invasiva modifica el número de días libres de ventilador en adultos críticamente enfermos.",
-      "answer": "El número de días libres de ventilador no difirió significativamente entre los tres objetivos de saturación: mediana de 20 días con el objetivo bajo, 21 con el intermedio y 21 con el alto (p=0.81) , sin diferencias en la mortalidad.",
+      "answer": "El número de días libres de ventilador no difirió significativamente entre los tres objetivos de saturación: mediana de 20 días con el objetivo bajo, 21 con el intermedio y 21 con el alto (p=0.81) , con una mortalidad intrahospitalaria a 28 días de 34.8%, 34.0% y 33.2%, respectivamente (desenlace secundario, con intervalos de…",
       "population": "La población fueron adultos de 18 años o más que recibían por primera vez ventilación mecánica invasiva, ubicados en el servicio de urgencias con ingreso planeado a cuidados intensivos, o ya en la unidad de cuidados intensivos médica. Se excluyó a las pacientes embarazadas y a las personas privadas de libertad. La raza o el grupo étnico se obtuvo del expediente clínico electrónico: alrededor de 79% blancos, 15% a 16% negros y…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-22"
   },
   "127": {
     "slug": "simvastatina-en-pacientes-criticos-con-covid-19-remap-cap",
@@ -4227,7 +4227,7 @@
       "population": "La población fueron adultos de 18 años o más con shock vasodilatador que persistía a pesar de una reanimación intravenosa con al menos 25 ml por kilogramo de peso en las 24 horas previas y del uso de vasopresores en dosis altas, definidas como más de 0.2 microgramos de noradrenalina por kilogramo por minuto o la dosis equivalente de otro vasopresor durante al menos 6 horas y no más de 48. El shock vasodilatador se definió por…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-22"
   },
   "130": {
     "slug": "coact-angiografia-coronaria-tras-paro-cardiaco-elevacion-st",
@@ -5816,8 +5816,7 @@
     "url": "https://resumenestrials.com/trials/bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes/",
     "title": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital",
     "relacionados": [
-      31,
-      7
+      31
     ],
     "seo_title": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital | Resúmenes Trials",
     "description": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital: Menor adquisición de gérmenes multirresistentes ( 5.10 frente a 6.60…",
@@ -6000,11 +5999,11 @@
     ],
     "intent": {
       "question": "Determinar si ajustar la PEEP según la presión esofágica mejora la oxigenación a las 72 horas frente a la estrategia de la red ARDSNet en la lesión pulmonar aguda y el SDRA.",
-      "answer": "La relación PaO2/FiO2 a las 72 horas fue 88 mm Hg mayor con la PEEP guiada por presión esofágica (IC 95%, 78.1 a 98.3; p = 0.002 ), sin diferencia significativa en la mortalidad a 28 días (17% con la estrategia guiada frente a 39% con la estrategia ARDSNet; p = 0.055; riesgo relativo 0.43; IC 95%, 0.17 a 1.07).",
+      "answer": "La relación PaO2/FiO2 a las 72 horas fue 88 mm Hg mayor con la PEEP guiada por presión esofágica (IC 95%, 78.1 a 98.3, discordante con la p; p = 0.002 ), sin diferencia significativa en la mortalidad a 28 días (17% con la estrategia guiada frente a 39% con la estrategia ARDSNet; p = 0.055; riesgo relativo 0.43; IC 95%, 0.17 a…",
       "population": "Población. Adultos con lesión pulmonar aguda o síndrome de dificultad respiratoria aguda (SDRA) según las definiciones de la Conferencia de Consenso Americano-Europea, en ventilación mecánica en las unidades de cuidados intensivos médica y quirúrgica de un hospital universitario de Boston, Estados Unidos. El 87% de ambos grupos era de raza blanca, según la clasificación de los investigadores. Intervención. Ajustar la presión…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-22"
   },
   "188": {
     "slug": "vasst-vasopresina-noradrenalina-shock-septico",
@@ -8320,7 +8319,7 @@
       "population": "La población fueron adultos de 21 años o más con enfermedad coronaria estable e isquemia moderada o grave en una prueba de esfuerzo indicada por motivos clínicos, reclutados en 37 países. La raza o grupo étnico fue autorreportada: 66.3% blancos, 29.0% asiáticos y 4.0% negros, y el 15.8% se identificó como hispano o latino. La isquemia debía alcanzar umbrales concretos según la técnica: al menos 10% de miocardio isquémico en la…"
     },
     "datePublished": "2026-11-02",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-22"
   },
   "259": {
     "slug": "nonseda-ausencia-sedacion-sedacion-ligera-pacientes-criticos-ventilacion-mecanica",
@@ -8910,7 +8909,7 @@
       94
     ],
     "seo_title": "NEO-MINDSET trial: retirada temprana de la aspirina tras la intervención coronaria percutánea en los síndromes coronarios agudos | Resúmenes Trials",
-    "description": "NEO-MINDSET: El compuesto de muerte, infarto, ictus o revascularización urgente ocurrió en el 7.0% frente al 5.5% (diferencia 1.47 puntos; IC 95% −0.16 a…",
+    "description": "NEO-MINDSET: El compuesto de muerte, infarto, ictus o revascularización urgente ocurrió en el 7.0% con monoterapia (prasugrel o ticagrelor sin ácido…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -8924,12 +8923,12 @@
       "https://resumenestrials.com/images/trials/neo-mindset-retirada-temprana-aspirina-tras-intervencion-coronaria-percutanea-sindromes-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si suspender la aspirina justo después de una intervención coronaria percutánea exitosa y continuar solo con prasugrel o ticagrelor es no inferior a la doble antiagregación en eventos isquémicos y superior en sangrado en pacientes con síndrome coronario agudo.",
-      "answer": "El compuesto de muerte, infarto, ictus o revascularización urgente ocurrió en el 7.0% frente al 5.5% (diferencia 1.47 puntos; IC 95% −0.16 a 3.10; P=0.11 para no inferioridad), por lo que no se demostró la no inferioridad: el límite superior del IC rebasó el margen de 2.5 puntos ; tampoco hubo diferencia significativa.",
+      "question": "Determinar si suspender el ácido acetilsalicílico (aspirina) justo después de una intervención coronaria percutánea exitosa y continuar solo con prasugrel o ticagrelor es no inferior a la doble antiagregación en eventos isquémicos y superior en sangrado en pacientes con síndrome coronario agudo.",
+      "answer": "El compuesto de muerte, infarto, ictus o revascularización urgente ocurrió en el 7.0% con monoterapia (prasugrel o ticagrelor sin ácido acetilsalicílico) frente al 5.5% con doble antiagregación (diferencia 1.47 puntos; IC 95% −0.16 a 3.10; P=0.11 para no inferioridad), por lo que no se demostró la no inferioridad: el límite…",
       "population": "La población fueron adultos de Brasil ingresados por un síndrome coronario agudo, ya fuera infarto con o sin elevación del segmento ST o angina inestable, con una intervención coronaria percutánea exitosa con stents farmacoactivos contemporáneos dentro de los primeros 4 días de hospitalización. La raza la registró el investigador: 68.5% blancos, 18.8% negros y 12.7% de raza mixta."
     },
     "datePublished": "2026-11-05",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-22"
   },
   "278": {
     "slug": "maple-hcm-aficamten-metoprolol-monoterapia-miocardiopatia-hipertrofica-obstructiva",
@@ -11278,7 +11277,8 @@
       "answer": "El MACE de tres puntos ocurrió en el 12.0% con semaglutida oral frente al 13.8% con placebo (HR 0.86; IC 95% 0.77-0.96; P=0.006) en una mediana de seguimiento de 49.5 meses.",
       "population": "La población fueron personas de 50 años o más con diabetes tipo 2, una hemoglobina glucosilada (HbA1c) de 6.5 a 10.0% y al menos una de estas condiciones: enfermedad coronaria, cerebrovascular, arterial periférica sintomática o enfermedad renal crónica (ERC), definida por una tasa de filtración glomerular estimada (TFGe) menor de 60 ml/min/1.73 m2. La raza autodeclarada fue blanca en el 69.0% del grupo de semaglutida y el…"
     },
-    "datePublished": "2026-11-23"
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-12-22"
   },
   "354": {
     "slug": "2iqp-ensayo-aleatorizado-administracion-automatizada-insulina-diabetes-tipo-2",
@@ -12453,7 +12453,8 @@
       "answer": "Con una mediana de seguimiento de 4.8 años, el compuesto de muerte por cualquier causa, infarto o revascularización no planificada ocurrió en el 19.0% con revascularización completa guiada por reserva fraccional de flujo (FFR) frente al 20.4% con intervención coronaria percutánea solo de la lesión culpable (HR 0.93 ; IC 95% 0.74…",
       "population": "La población fueron adultos con infarto con elevación del segmento ST (IAMCEST) tratados con intervención coronaria percutánea (ICP) primaria o farmacoinvasiva (de rescate o tras una trombólisis eficaz), o con infarto sin elevación del ST (IAMSEST) de muy alto riesgo tratados con ICP urgente, y con enfermedad multivaso: al menos una lesión no culpable de 2.5 mm o más con estenosis visual del 50 al 99%. La raza y la etnia no se…"
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-22"
   },
   "392": {
     "slug": "dedicate-dzhk6-tratamiento-transcateter-quirurgico-estenosis-valvular-aortica",
