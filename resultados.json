@@ -56,6 +56,34 @@
   }
  },
  {
+  "id": 416,
+  "tipo": "razon",
+  "desenlace": "Ictus o embolia sistémica",
+  "medida": "HR",
+  "sentido": [
+   "Menos con apixabán",
+   "Más con apixabán"
+  ],
+  "filas": [
+   {
+    "valor": "0.63",
+    "inferior": "0.45",
+    "superior": "0.88",
+    "cita": "hazard ratio 0.63; IC 95% 0.45 a 0.88",
+    "pdf": {
+     "archivo": "ARTESIA - Apixaban for Stroke Prevention in Subclinical Atrial Fibrillation.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.63; 95% confidence interval [CI], 0.45 to 0.88"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ARTESIA - Apixaban for Stroke Prevention in Subclinical Atrial Fibrillation.pdf",
+   "pagina": 1,
+   "texto": "stroke or systemic embolism, was assessed in the intention-to-treat"
+  }
+ },
+ {
   "id": 415,
   "tipo": "diferencia",
   "desenlace": "Carga media diaria de fiebre hasta 14 días o el alta de UCI, en °C-hora",

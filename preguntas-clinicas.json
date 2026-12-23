@@ -2984,6 +2984,49 @@
       }
     },
     {
+      "id": 416,
+      "fecha": "2026-12-23",
+      "huella": "0cf545e7dc0c5063",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica"
+        }
+      }
+    },
+    {
       "id": 417,
       "fecha": "2026-12-23",
       "huella": "723a644f9582279e",
@@ -3029,7 +3072,7 @@
     {
       "id": 418,
       "fecha": "2026-12-23",
-      "huella": "7c2e604259f57b9d",
+      "huella": "d3cdb746757a306f",
       "preguntas": {
         "corticoides-choque-septico": {
           "rol": "nada",

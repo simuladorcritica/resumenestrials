@@ -890,7 +890,7 @@
     "relacionados": [
       29,
       367,
-      37
+      114
     ],
     "seo_title": "CLOSURE-AF trial: cierre de la orejuela auricular izquierda o tratamiento médico en la fibrilación auricular | Resúmenes Trials",
     "description": "CLOSURE-AF: El cierre de la orejuela no demostró no inferioridad: 16.8 eventos por 100 pacientes-año con el cierre de la orejuela frente a 13.3 con el…",
@@ -3046,7 +3046,7 @@
     "relacionados": [
       114,
       375,
-      167
+      416
     ],
     "seo_title": "ARISTOTLE trial: apixabán frente a warfarina en pacientes con fibrilación auricular | Resúmenes Trials",
     "description": "ARISTOTLE: Apixabán redujo el ictus o la embolia sistémica frente a warfarina ( 1.27% frente a 1.60% por año ; hazard ratio 0.79; IC 95%, 0.66 a 0.95; p=0.01…",
@@ -3709,8 +3709,8 @@
     "title": "ROCKET AF: rivaroxabán frente a warfarina en la fibrilación auricular no valvular",
     "relacionados": [
       93,
-      37,
-      362
+      362,
+      37
     ],
     "seo_title": "ROCKET AF trial: rivaroxabán frente a warfarina en la fibrilación auricular no valvular | Resúmenes Trials",
     "description": "ROCKET AF: Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica ( HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin…",
@@ -6022,8 +6022,8 @@
     "title": "VASST: infusión de vasopresina frente a noradrenalina en pacientes con shock séptico",
     "relacionados": [
       181,
-      203,
-      186
+      186,
+      203
     ],
     "seo_title": "VASST trial: infusión de vasopresina frente a noradrenalina en pacientes con shock séptico | Resúmenes Trials",
     "description": "VASST: Sin diferencia significativa en la mortalidad a 28 días ( 35.4% con vasopresina frente a 39.3% con noradrenalina ; riesgo relativo 0.90; IC 95%, 0.75 a…",
@@ -8887,7 +8887,7 @@
     "relacionados": [
       373,
       274,
-      375
+      276
     ],
     "seo_title": "AQUATIC trial: aspirina en pacientes con síndrome coronario crónico que reciben anticoagulación oral | Resúmenes Trials",
     "description": "AQUATIC: Añadir ácido acetilsalicílico (aspirina) al anticoagulante aumentó el desenlace primario compuesto: 16.9% con aspirina frente a 12.1% con placebo…",
@@ -11955,9 +11955,9 @@
     "url": "https://resumenestrials.com/trials/oceanic-af-asundexian-apixaban-pacientes-fibrilacion-auricular/",
     "title": "OCEANIC-AF: asundexián frente a apixabán en pacientes con fibrilación auricular",
     "relacionados": [
+      416,
       167,
-      93,
-      114
+      93
     ],
     "seo_title": "OCEANIC-AF trial: asundexián frente a apixabán en pacientes con fibrilación auricular | Resúmenes Trials",
     "description": "OCEANIC-AF: El ictus o la embolia sistémica ocurrió en el 1.3% con asundexián frente al 0.4% con apixabán (hazard ratio [HR] 3.79; IC 95% 2.46 a 5.83; sin…",
@@ -12766,7 +12766,7 @@
     "relacionados": [
       325,
       237,
-      316
+      345
     ],
     "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
     "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008). El…",
@@ -13238,6 +13238,42 @@
       "question": "Determinar si prevenir la fiebre con un dispositivo automático de control de temperatura de superficie, frente a tratarla cuando aparece, reduce la carga de fiebre y mejora la función a 3 meses en pacientes críticos con ictus isquémico o hemorrágico.",
       "answer": "La carga media diaria de fiebre fue de 0.37 °C-hora con prevención frente a 0.73 con atención estándar (diferencia de medias, −0.35; IC 95%, −0.51 a −0.20; P < .001), sin diferencia significativa en la función a 3 meses (mediana del Rankin de 4.0 en ambos grupos; razón de momios de toda la escala, 1.09; IC 95%, 0.81 a 1.46; P =…",
       "population": "Se estudió a adultos de 18 a 85 años ingresados en la unidad de cuidados intensivos (UCI) por ictus isquémico, hemorragia intracerebral o hemorragia subaracnoidea. El 60.2% del grupo de prevención y el 55.9% del de atención estándar eran blancos; el 20.1% y el 19.5%, asiáticos; y el 16.5% y el 20.1%, negros o afroamericanos."
+    },
+    "datePublished": "2026-12-23"
+  },
+  "416": {
+    "slug": "artesia-apixaban-prevencion-ictus-fibrilacion-auricular-subclinica",
+    "path": "/trials/artesia-apixaban-prevencion-ictus-fibrilacion-auricular-subclinica/",
+    "url": "https://resumenestrials.com/trials/artesia-apixaban-prevencion-ictus-fibrilacion-auricular-subclinica/",
+    "title": "ARTESIA: apixabán para la prevención del ictus en la fibrilación auricular subclínica",
+    "relacionados": [
+      375,
+      93,
+      367
+    ],
+    "seo_title": "ARTESIA trial: apixabán para la prevención del ictus en la fibrilación auricular subclínica | Resúmenes Trials",
+    "description": "ARTESIA: El ictus o la embolia sistémica ocurrió en 55 de 2015 pacientes con apixabán (0.78% por paciente-año) y en 86 de 1997 con ácido acetilsalicílico…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/artesia-apixaban-prevencion-ictus-fibrilacion-auricular-subclinica-16x9.jpg",
+      "https://resumenestrials.com/images/trials/artesia-apixaban-prevencion-ictus-fibrilacion-auricular-subclinica-4x3.jpg",
+      "https://resumenestrials.com/images/trials/artesia-apixaban-prevencion-ictus-fibrilacion-auricular-subclinica-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si el apixabán, frente al ácido acetilsalicílico, reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica detectada por un dispositivo implantado y factores de riesgo de ictus.",
+      "answer": "El ictus o la embolia sistémica ocurrió en 55 de 2015 pacientes con apixabán (0.78% por paciente-año) y en 86 de 1997 con ácido acetilsalicílico (1.24% por paciente-año) (hazard ratio 0.63; IC 95% 0.45 a 0.88; P=0.007).",
+      "population": "Se estudió la fibrilación auricular (FA) subclínica: la que no da síntomas, o los da tan breves e inespecíficos que solo la descubre la vigilancia continua de un marcapasos, un desfibrilador o un monitor cardíaco implantado. Se preguntó si el apixabán, frente al ácido acetilsalicílico (AAS), reduce el ictus o la embolia sistémica con un riesgo aceptable de sangrado mayor en quienes tienen factores de riesgo de ictus…"
     },
     "datePublished": "2026-12-23"
   },
