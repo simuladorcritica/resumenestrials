@@ -1,5 +1,249 @@
 [
  {
+  "id": 432,
+  "tipo": "diferencia",
+  "desenlace": "Cambio de la HbA1c a 52 semanas, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Más descenso con icodec",
+   "Más descenso con glargina"
+  ],
+  "filas": [
+   {
+    "valor": "-0.19",
+    "inferior": "-0.36",
+    "superior": "-0.03",
+    "cita": "diferencia de −0.19 puntos porcentuales (IC 95%, −0.36 a −0.03",
+    "pdf": {
+     "archivo": "ONWARDS 1 - Weekly Icodec versus Daily Glargine U100 in Type 2 Diabetes without Previous Insulin.pdf",
+     "pagina": 1,
+     "texto": "−0.19 percentage points; 95% confidence interval [CI], −0.36 to −0.03"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ONWARDS 1 - Weekly Icodec versus Daily Glargine U100 in Type 2 Diabetes without Previous Insulin.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was the change in the glycated hemoglobin level from baseline to week 52"
+  },
+  "margen": {
+   "valor": "0.3",
+   "cita": "un margen fijado de antemano, aquí 0.3 puntos porcentuales de HbA1c",
+   "pdf": {
+    "archivo": "ONWARDS 1 - Weekly Icodec versus Daily Glargine U100 in Type 2 Diabetes without Previous Insulin.pdf",
+    "pagina": 4,
+    "texto": "prespecified noninferiority margin, 0.3 percentage points"
+   }
+  }
+ },
+ {
+  "id": 431,
+  "tipo": "diferencia",
+  "desenlace": "Cambio de la cognición global a 3 años, en unidades estandarizadas",
+  "medida": "Diferencia",
+  "sentido": [
+   "Más mejoría con la dieta de control",
+   "Más mejoría con MIND"
+  ],
+  "filas": [
+   {
+    "valor": "0.035",
+    "inferior": "-0.022",
+    "superior": "0.092",
+    "cita": "diferencia 0.035; IC 95% −0.022 a 0.092",
+    "pdf": {
+     "archivo": "Trial of the MIND Diet for Prevention of Cognitive Decline in Older Persons.pdf",
+     "pagina": 1,
+     "texto": "mean difference, 0.035 standardized units; 95% confidence interval, −0.022 to 0.092"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Trial of the MIND Diet for Prevention of Cognitive Decline in Older Persons.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was the change from baseline in a global cognition score"
+  }
+ },
+ {
+  "id": 430,
+  "tipo": "razon",
+  "desenlace": "Eventos cardiovasculares mayores",
+  "medida": "HR",
+  "sentido": [
+   "Menos eventos con pitavastatina",
+   "Más eventos con pitavastatina"
+  ],
+  "filas": [
+   {
+    "valor": "0.65",
+    "inferior": "0.48",
+    "superior": "0.90",
+    "cita": "hazard ratio 0.65; IC 95% 0.48 a 0.90",
+    "pdf": {
+     "archivo": "REPRIEVE - Pitavastatin to Prevent Cardiovascular Disease in HIV Infection.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.65; 95% confidence interval [CI], 0.48 to 0.90"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "REPRIEVE - Pitavastatin to Prevent Cardiovascular Disease in HIV Infection.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the occurrence of a major adverse cardiovascular event"
+  }
+ },
+ {
+  "id": 429,
+  "tipo": "diferencia",
+  "desenlace": "Cambio en la puntuación KCCQ-CSS a 52 semanas, uno de los dos primarios, en puntos",
+  "medida": "Diferencia",
+  "sentido": [
+   "Más mejoría con placebo",
+   "Más mejoría con semaglutida"
+  ],
+  "filas": [
+   {
+    "valor": "7.8",
+    "inferior": "4.8",
+    "superior": "10.9",
+    "cita": "diferencia 7.8; IC 95% 4.8 a 10.9",
+    "pdf": {
+     "archivo": "STEP-HFpEF - Semaglutide in Patients with Heart Failure with Preserved Ejection Fraction and O.pdf",
+     "pagina": 1,
+     "texto": "estimated difference, 7.8 points; 95% confidence interval [CI], 4.8 to 10.9"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "STEP-HFpEF - Semaglutide in Patients with Heart Failure with Preserved Ejection Fraction and O.pdf",
+   "pagina": 3,
+   "texto": "primary end points were the change in the KCCQ-CSS and the percentage change in body weight from baseline to week 52"
+  },
+  "nota": "el peso bajó un 13.3% con semaglutida y un 2.6% con placebo (diferencia 10.7 puntos porcentuales; IC 95% 9.4 a 11.9; P<0.001)"
+ },
+ {
+  "id": 428,
+  "tipo": "razon",
+  "desenlace": "Muerte cardiovascular, ictus o embolia sistémica",
+  "medida": "HR",
+  "sentido": [
+   "Menos eventos con edoxabán",
+   "Más eventos con edoxabán"
+  ],
+  "filas": [
+   {
+    "valor": "0.81",
+    "inferior": "0.60",
+    "superior": "1.08",
+    "cita": "HR 0.81; IC 95% 0.60 a 1.08",
+    "pdf": {
+     "archivo": "NOAH-AFNET 6 - Anticoagulation with Edoxaban in Patients with Atrial High-Rate Episodes.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.81; 95% confidence interval [CI], 0.60 to 1.08"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "NOAH-AFNET 6 - Anticoagulation with Edoxaban in Patients with Atrial High-Rate Episodes.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy outcome was a composite of cardiovascular death, stroke, or systemic embolism"
+  }
+ },
+ {
+  "id": 427,
+  "tipo": "razon",
+  "desenlace": "Compuesto jerárquico de muerte y hospitalizaciones por insuficiencia cardiaca a 12 meses y cambio en la marcha de 6 minutos a 6 meses",
+  "medida": "Razón de victorias",
+  "sentido": [
+   "Mejor con placebo",
+   "Mejor con carboximaltosa"
+  ],
+  "filas": [
+   {
+    "valor": "1.10",
+    "inferior": "0.99",
+    "superior": "1.23",
+    "cita": "razón de victorias 1.10 (IC 99% 0.99 a 1.23",
+    "pdf": {
+     "archivo": "HEART-FID - Ferric Carboxymaltose in Heart Failure with Iron Deficiency.pdf",
+     "pagina": 1,
+     "texto": "win ratio, 1.10; 99% confidence interval, 0.99 to 1.23"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "HEART-FID - Ferric Carboxymaltose in Heart Failure with Iron Deficiency.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a hierarchical composite of death within 12 months after randomization, hospitalizations for heart failure within 12 months after randomization, or change from baseline to 6 months in the 6-minute walk distance"
+  },
+  "intervalo": "IC 99%"
+ },
+ {
+  "id": 426,
+  "tipo": "razon",
+  "desenlace": "Muerte, infarto, ictus o revascularización por isquemia a 1 año",
+  "medida": "HR",
+  "sentido": [
+   "Menos eventos con la completa",
+   "Más eventos con la completa"
+  ],
+  "filas": [
+   {
+    "valor": "0.73",
+    "inferior": "0.57",
+    "superior": "0.93",
+    "cita": "HR 0.73; IC 95% 0.57 a 0.93",
+    "pdf": {
+     "archivo": "FIRE - Complete or Culprit-Only PCI in Older Patients with Myocardial Infarction.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.73; 95% confidence interval [CI], 0.57 to 0.93"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "FIRE - Complete or Culprit-Only PCI in Older Patients with Myocardial Infarction.pdf",
+   "pagina": 3,
+   "texto": "The primary outcome was a composite of death, myocardial infarction, stroke, or ischemia-driven coronary revascularization occurring within 1 year"
+  }
+ },
+ {
+  "id": 425,
+  "tipo": "razon",
+  "desenlace": "Muerte, infarto, ictus, revascularización no planificada u hospitalización por insuficiencia cardiaca a 1 año",
+  "medida": "RR",
+  "sentido": [
+   "Menos eventos con la inmediata",
+   "Más eventos con la inmediata"
+  ],
+  "filas": [
+   {
+    "valor": "0.52",
+    "inferior": "0.38",
+    "superior": "0.72",
+    "cita": "riesgo relativo 0.52; IC 95% 0.38 a 0.72",
+    "pdf": {
+     "archivo": "MULTISTARS AMI - Timing of Complete Revascularization with Multivessel PCI for Myocardial Infa.pdf",
+     "pagina": 1,
+     "texto": "risk ratio, 0.52; 95% confidence interval, 0.38 to 0.72"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "MULTISTARS AMI - Timing of Complete Revascularization with Multivessel PCI for Myocardial Infa.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was a composite of death from any cause, nonfatal myocardial infarction, stroke, unplanned ischemia-driven revascularization, or hospitalization for heart failure at 1 year"
+  },
+  "margen": {
+   "valor": "1.46",
+   "cita": "un margen de no inferioridad de 1.46 en el riesgo relativo",
+   "pdf": {
+    "archivo": "MULTISTARS AMI - Timing of Complete Revascularization with Multivessel PCI for Myocardial Infa.pdf",
+    "pagina": 3,
+    "texto": "a noninferiority risk ratio of 1.46"
+   }
+  }
+ },
+ {
   "id": 424,
   "tipo": "razon",
   "desenlace": "Muerte, asistencia ventricular izquierda o trasplante urgente",
