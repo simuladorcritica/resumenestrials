@@ -1,158 +1,152 @@
 {
   "schema_version": 1,
-  "base_sha": "0102184c7c7df3166729959b73892be0d1dadbb1",
+  "base_sha": "fd295dbd18f97fd9e2daf7d0ee9e929a4de2df49",
   "authorizations": [
     {
-      "id": 398,
+      "id": 390,
       "fields": [
-        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-390-20261204-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 364,
+      "fields": [
         "cuerpo",
         "fecha_revision"
       ],
-      "reason": "Corrección del equipo crítico (RN-398-20261203-H1, RN-398-20261203-H2); contrainteligencia APROBADA"
+      "reason": "Corrección del equipo crítico (RN-364-20261205-H1); contrainteligencia APROBADA"
     },
     {
-      "id": 383,
+      "id": 363,
+      "fields": [
+        "cuerpo",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-363-20261205-H1, RN-363-20261205-H2); contrainteligencia APROBADA"
+    },
+    {
+      "id": 362,
+      "fields": [
+        "cuerpo",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-362-20261205-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 354,
+      "fields": [
+        "cuerpo",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-354-20261207-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 333,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-333-20261208-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 324,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (CI-324-20261116-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 301,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-301-20261209-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 296,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-296-20261209-H8); contrainteligencia APROBADA"
+    },
+    {
+      "id": 294,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (CI-294-20261109-H1, CI-294-20261109-H2); contrainteligencia APROBADA"
+    },
+    {
+      "id": 262,
+      "fields": [
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (CI-262-20261213-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 233,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (CI-233-20261213-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 231,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-231-20261118-H1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 173,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (CI-173-20261111-H1, CI-173-20261111-H2); contrainteligencia APROBADA"
+    },
+    {
+      "id": 110,
+      "fields": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección del equipo crítico (RN-110-20261203-H501, RN-110-20261203-H502); contrainteligencia APROBADA"
+    },
+    {
+      "id": 151,
       "fields": [
         "financiacion",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección del equipo crítico (RN-383-20261204-H1, RN-383-20261204-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 372,
-      "fields": [
-        "cuerpo",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (RN-372-20261205-H1, RN-372-20261205-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 352,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (RN-352-20261207-H1, RN-352-20261207-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 349,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-349-20261125-H1, CI-349-20261125-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 327,
-      "fields": [
-        "cuerpo",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-327-20261118-H1, CI-327-20261118-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 275,
-      "fields": [
-        "objetivo",
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-275-20261110-H1, CI-275-20261110-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 239,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-239-20261126-H1, CI-239-20261126-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 235,
-      "fields": [
-        "financiacion",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-235-20261126-H1, CI-235-20261126-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 228,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (RN-228-20261207-H1, RN-228-20261207-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 218,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-218-20261117-H1, CI-218-20261117-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 206,
-      "fields": [
-        "financiacion",
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-206-20261115-H1, CI-206-20261115-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 191,
-      "fields": [
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-191-20261113-H1, CI-191-20261113-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 188,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-188-20261113_v2-H1, CI-188-20261113_v2-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 183,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-183-20261112-H1, CI-183-20261112-H2); contrainteligencia APROBADA"
-    },
-    {
-      "id": 180,
-      "fields": [
-        "hallazgo",
-        "cuerpo",
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección del equipo crítico (CI-180-20261112-H1, CI-180-20261112-H2); contrainteligencia APROBADA"
+      "reason": "Corrección del equipo crítico (RN-151-20261204-H1, RN-151-20261204-H2, RN-151-20261222-H1, RN-151-20261222-H2); contrainteligencia APROBADA; cuarta corrección autorizada por el editor"
     }
   ]
 }
