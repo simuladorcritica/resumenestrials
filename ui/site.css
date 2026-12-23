@@ -707,6 +707,8 @@ html .ev-field-error[hidden]{display:block!important;visibility:hidden}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .ev-reading:not(.ev-folds)>.ev-fold-all{display:none}
+/* Teléfonos de menos de 360 px: los cinco accesos caben dentro de la tarjeta. */
+@media (max-width:359px){.ev-list>.ev-card{padding:16px 12px 10px}.ev-card-actions>.ev-btn{padding:10px 5px}}
 @media screen and (max-width:480px){
  .ev-folds article>:not(h2,.ev-open){display:none}
  .ev-folds .ev-fold-all{margin-top:20px}
