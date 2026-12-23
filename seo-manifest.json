@@ -1296,7 +1296,9 @@
     "path": "/trials/posicion-en-sillon-fuera-de-la-cama-frente-a-posicion-semiincorporada-en-la-cama-para/",
     "url": "https://resumenestrials.com/trials/posicion-en-sillon-fuera-de-la-cama-frente-a-posicion-semiincorporada-en-la-cama-para/",
     "title": "Efectos de la sedestación en sillón fuera de la cama sobre la oxigenación en pacientes de UCI con respiración espontánea que reciben soporte respiratorio",
-    "relacionados": [],
+    "relacionados": [
+      231
+    ],
     "seo_title": "Efectos de la sedestación en sillón fuera de la cama sobre la oxigenación en pacientes de UCI con respiración espontánea que reciben soporte respiratorio | Resúmenes Trials",
     "description": "Efectos de la sedestación en sillón fuera de la cama sobre la oxigenación en pacientes de UCI con respiración espontánea que reciben soporte respiratorio: La…",
     "clusters": [],
@@ -3579,7 +3581,7 @@
       191
     ],
     "seo_title": "PROSEVA trial: posición prona en el síndrome de dificultad respiratoria aguda grave | Resúmenes Trials",
-    "description": "PROSEVA: La mortalidad a los 28 días fue mucho menor con posición prona: 16.0% frente a 32.8% (hazard ratio, 0.39; IC95%, 0.25 a 0.63; p<0.001) , con un…",
+    "description": "PROSEVA: La mortalidad a los 28 días fue mucho menor con posición prona: 16.0% frente a 32.8% con posición supina (hazard ratio, 0.39; IC95%, 0.25 a 0.63…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -3599,11 +3601,11 @@
     ],
     "intent": {
       "question": "Evaluar si la aplicación temprana de sesiones prolongadas de posición prona, en comparación con mantener a los pacientes en posición supina, reduce la mortalidad a los 28 días en pacientes con síndrome de dificultad respiratoria aguda grave que reciben ventilación mecánica.",
-      "answer": "La mortalidad a los 28 días fue mucho menor con posición prona: 16.0% frente a 32.8% (hazard ratio, 0.39; IC95%, 0.25 a 0.63; p<0.001) , con un beneficio que se mantuvo a los 90 días, sin diferencias significativas en las complicaciones, salvo menos paros cardiacos en el grupo de posición prona.",
+      "answer": "La mortalidad a los 28 días fue mucho menor con posición prona: 16.0% frente a 32.8% con posición supina (hazard ratio, 0.39; IC95%, 0.25 a 0.63; p<0.001) , con un beneficio que se mantuvo a los 90 días, sin diferencias significativas en las complicaciones, salvo menos paros cardiacos en el grupo de posición prona.",
       "population": "La población fueron adultos con síndrome de dificultad respiratoria aguda grave, intubados y en ventilación mecánica por menos de 36 horas, con una relación entre la presión parcial de oxígeno arterial y la fracción inspirada de oxígeno (PaO2:FiO2) menor de 150 mm Hg, con una FiO2 de al menos 0.6, una presión positiva al final de la espiración (PEEP) de al menos 5 cm de agua, y un volumen corriente cercano a 6 ml por kilogramo…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-22"
   },
   "111": {
     "slug": "padn-hf-ph-denervacion-arteria-pulmonar-hipertension-pulmonar-asociada-insuficiencia-cardiaca",
@@ -5546,7 +5548,7 @@
       172
     ],
     "seo_title": "PRODIGE 4-ACCORD 11 trial: FOLFIRINOX frente a gemcitabina en el cáncer de páncreas metastásico | Resúmenes Trials",
-    "description": "PRODIGE 4-ACCORD 11: FOLFIRINOX prolongó la mediana de supervivencia global: 11.1 frente a 6.8 meses (hazard ratio [HR] para la muerte 0.57; IC 95%, 0.45 a…",
+    "description": "PRODIGE 4-ACCORD 11: FOLFIRINOX prolongó la mediana de supervivencia global: 11.1 meses frente a 6.8 con gemcitabina (hazard ratio [HR] para la muerte 0.57…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/prodige-4-accord-11-folfirinox-gemcitabina-primera-linea-cancer-pancreas-metastasico-16x9.jpg",
@@ -5555,11 +5557,11 @@
     ],
     "intent": {
       "question": "Determinar si FOLFIRINOX, frente a gemcitabina, prolonga la supervivencia global como tratamiento de primera línea en pacientes con cáncer de páncreas metastásico y buen estado funcional.",
-      "answer": "FOLFIRINOX prolongó la mediana de supervivencia global: 11.1 frente a 6.8 meses (hazard ratio [HR] para la muerte 0.57; IC 95%, 0.45 a 0.73; p<0.001) , a costa de más toxicidad, como la neutropenia febril, 5.4% frente a 1.2% (p=0.03) .",
+      "answer": "FOLFIRINOX prolongó la mediana de supervivencia global: 11.1 meses frente a 6.8 con gemcitabina (hazard ratio [HR] para la muerte 0.57; IC 95%, 0.45 a 0.73; p<0.001) , a costa de más toxicidad, como la neutropenia febril, 5.4% con FOLFIRINOX frente a 1.2% con gemcitabina (p=0.03) .",
       "population": "La población fueron adultos de 18 a 75 años con adenocarcinoma de páncreas metastásico, confirmado por histología o citología, con enfermedad medible y sin quimioterapia previa, todos en buen estado funcional. La raza o etnia: No reportado. Todos procedían de Francia."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-22"
   },
   "174": {
     "slug": "acurasys-bloqueo-neuromuscular-temprano-cisatracurio-48-horas-placebo-sindrome-dificultad",
@@ -7469,7 +7471,7 @@
       "population": "La población fueron adultos de más de 16 años que recibían vasopresores en la UCI por un shock que se suponía vasodilatador, cualquiera que fuera el diagnóstico de ingreso, siempre que el médico tratante considerara que ya estaban bien reanimados con líquidos y esperara mantener el vasopresor al menos 6 horas; no se exigió un volumen mínimo de líquidos antes de la inclusión. La raza o etnia de los pacientes: No reportado…"
     },
     "datePublished": "2026-10-21",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-22"
   },
   "234": {
     "slug": "atn-intensidad-soporte-renal-pacientes-estado-critico-lesion-renal-aguda",
@@ -7775,9 +7777,9 @@
     "url": "https://resumenestrials.com/trials/iconic-objetivos-oxigenacion-conservadores-liberales-pacientes-unidad-cuidados-intensivos/",
     "title": "ICONIC: objetivos de oxigenación conservadores frente a liberales en pacientes de la unidad de cuidados intensivos",
     "relacionados": [
+      191,
       232,
-      201,
-      4
+      201
     ],
     "seo_title": "ICONIC trial: objetivos de oxigenación conservadores frente a liberales en pacientes de la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "ICONIC: La mortalidad a 28 días fue del 38.5% con oxigenación conservadora frente al 34.7% con la liberal , sin diferencia significativa (riesgo relativo…",
@@ -7796,10 +7798,10 @@
     "intent": {
       "question": "Determinar si una estrategia de oxigenación conservadora, con PaO2 de 55 a 80 mmHg, reduce la mortalidad a 28 días frente a una estrategia liberal, con PaO2 de 110 a 150 mmHg, en adultos con ventilación mecánica en la UCI.",
       "answer": "La mortalidad a 28 días fue del 38.5% con oxigenación conservadora frente al 34.7% con la liberal , sin diferencia significativa (riesgo relativo 1.11; IC 95%, 0.9 a 1.4; p = 0.30), en un ensayo detenido con menos de la mitad de la muestra prevista.",
-      "population": "La población fueron adultos de 18 años o más ingresados en las unidades de cuidados intensivos participantes, intubados y con ventilación mecánica que se esperaba durara al menos 24 horas, incluidos en las 2 horas siguientes al inicio de la ventilación. Participaron ocho UCI de los Países Bajos y una de Italia. La raza o etnia de los pacientes: No reportado."
+      "population": "La población fueron adultos de 18 años o más ingresados en las unidades de cuidados intensivos participantes, intubados y con ventilación mecánica que se esperaba durara al menos 24 horas, incluidos en las 2 horas siguientes al inicio de la ventilación en la UCI o, si ya llegaban intubados y ventilados, en las 2 horas siguientes al ingreso en ella. Participaron ocho UCI de los Países Bajos y una de Italia. La raza o etnia de…"
     },
     "datePublished": "2026-10-27",
-    "dateModified": "2026-11-25"
+    "dateModified": "2026-12-22"
   },
   "243": {
     "slug": "anh-ensayo-aleatorizado-hemodilucion-normovolemica-aguda-cirugia-cardiaca",
@@ -8434,7 +8436,7 @@
       "population": "La población fueron adultos de 18 años o más con obesidad, definida por un índice de masa corporal (IMC) de 30 o más, y osteoartritis de rodilla con diagnóstico clínico según los criterios del American College of Rheumatology y cambios radiográficos moderados, de grado 2 o 3 en la escala de Kellgren-Lawrence, en la rodilla índice y según lectura central. Además debían tener dolor al menos moderado, con una puntuación de dolor…"
     },
     "datePublished": "2026-11-03",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-22"
   },
   "263": {
     "slug": "redox-oxigenoterapia-larga-duracion-24-15-horas-dia-hipoxemia-grave",
@@ -9448,7 +9450,7 @@
       "population": "La población fueron adultos con enfermedad pulmonar intersticial distinta de la fibrosis pulmonar idiopática y con fibrosis progresiva. Se exigía extensión fibrótica mayor del 10% en una tomografía computarizada de alta resolución (TCAR) de los 12 meses previos, confirmada de forma central; capacidad vital forzada (FVC) de al menos el 45% del predicho y capacidad de difusión de monóxido de carbono (DLCO) de al menos el 25%; y…"
     },
     "datePublished": "2026-11-08",
-    "dateModified": "2026-11-10"
+    "dateModified": "2026-12-22"
   },
   "295": {
     "slug": "batura-albuterol-budesonida-demanda-asma-leve",
@@ -9508,11 +9510,11 @@
     ],
     "intent": {
       "question": "Evaluar si la retatrutida subcutánea una vez por semana reduce el dolor de rodilla medido con la subescala de dolor del WOMAC frente a placebo en adultos sin diabetes con artrosis de rodilla dolorosa y obesidad, y, en TRIUMPH-4, también el peso corporal.",
-      "answer": "En TRIUMPH-4 (445 aleatorizados), la retatrutida redujo el dolor WOMAC a la semana 68 más que el placebo: −1.83 (IC 95% −2.37 a −1.30) con 9 mg y −1.61 (IC 95% −2.16 a −1.07) con 12 mg, P<0.001, y el peso, con diferencias de −15.4 (IC 95% −18.7 a −12.1) y −19.2 puntos porcentuales (IC 95% −22.4 a −15.9), P<0.001.",
+      "answer": "En TRIUMPH-4 (445 aleatorizados), la retatrutida redujo el dolor WOMAC a la semana 68 más que el placebo: −1.83 (IC 95% −2.37 a −1.30) con 9 mg y −1.61 (IC 95% −2.16 a −1.07) con 12 mg, P<0.001, y el peso, con diferencias de −15.4 puntos porcentuales (IC 95% −18.7 a −12.1) con 9 mg y −19.2 (IC 95% −22.4 a −15.9) con 12 mg…",
       "population": "Participaron adultos sin diabetes con artrosis de rodilla dolorosa y exceso de peso: dolor en la rodilla índice durante más de 12 semanas y más de 15 días del mes previo, artrosis radiográfica de grado 2 o 3 de Kellgren-Lawrence y al menos un intento fallido de adelgazar con dieta. El dolor se midió con la subescala de dolor del índice de artrosis de las universidades Western Ontario y McMaster (WOMAC), de 0 a 10, donde más…"
     },
     "datePublished": "2026-11-10",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-22"
   },
   "297": {
     "slug": "race-cars-intervenciones-comunitarias-servicios-emergencias-medicas-mejorar-supervivencia-paro",
@@ -9674,7 +9676,8 @@
       "answer": "Con una mediana de 4.7 años y una reducción de la lipoproteína(a) del 78.4% al año, el evento cardiovascular adverso mayor ocurrió en el 12.3% con pelacarsén y el 12.1% con placebo, sin diferencia significativa ( HR 1.02; IC 95% 0.90 a 1.15; P = 0.76 ), un IC compatible con una reducción pequeña o con un aumento del riesgo.",
       "population": "La población fueron adultos de 18 a 80 años con enfermedad cardiovascular aterosclerótica establecida, es decir, un infarto de miocardio, un ictus isquémico o una enfermedad arterial periférica sintomática ocurridos más de 3 meses y menos de 10 años antes, y una lipoproteína(a) de al menos 70 mg/dl en el laboratorio central, unos 148 nmol/l según los autores. Procedían de 797 centros en 42 países: el 39.6% de Europa…"
     },
-    "datePublished": "2026-11-10"
+    "datePublished": "2026-11-10",
+    "dateModified": "2026-12-22"
   },
   "302": {
     "slug": "zeus-inhibicion-interleucina-6-ziltivekimab-enfermedad-aterosclerotica",
@@ -10368,7 +10371,7 @@
       "population": "La población fueron adultos con fibrilación auricular persistente sintomática, continua durante 7 a 365 días, documentada en los 180 días previos y sin tratamiento antiarrítmico previo: se excluyó a quien hubiera tomado un antiarrítmico de clase I o III más de 7 días seguidos, o amiodarona más de 24 horas, en los 6 meses anteriores. La raza la informaron los pacientes y la mayoría eran blancos, el 90% con ablación y el 87% con…"
     },
     "datePublished": "2026-11-14",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-22"
   },
   "325": {
     "slug": "oceanic-stroke-asundexian-prevencion-secundaria-ictus",
@@ -10649,7 +10652,8 @@
       "answer": "La mortalidad a 28 días fue del 22% con el paquete de una hora frente al 27% con atención habitual , sin diferencia significativa (riesgo relativo [RR] 0.81; IC 95%, 0.61 a 1.08; p=0.16).",
       "population": "La población fueron adultos de 18 años o más atendidos por una unidad de cuidados intensivos móvil (UCI móvil: médico de urgencias, enfermero y conductor) por sospecha de shock séptico. Para entrar bastaba uno de estos signos: presión arterial sistólica menor de 90 mm Hg o presión arterial media (PAM) menor de 65 mm Hg antes de cualquier aporte de líquidos, lactato mayor de 4 mmol/L si se podía medir, escala de coma de Glasgow…"
     },
-    "datePublished": "2026-11-17"
+    "datePublished": "2026-11-17",
+    "dateModified": "2026-12-22"
   },
   "334": {
     "slug": "predmeth-tratamiento-primera-linea-sarcoidosis-pulmonar-prednisona-metotrexato",
@@ -11305,7 +11309,8 @@
       "answer": "La hemoglobina glucada a las 13 semanas bajó de 8.2% a 7.3% con administración automatizada de insulina y de 8.1% a 7.7% en el grupo control, que mantuvo su insulina previa con monitorización continua de glucosa: una diferencia ajustada de −0.6 puntos porcentuales (IC 95% −0.8 a −0.4; P<0.001) ; el tiempo en rango de 70 a 180…",
       "population": "Se incluyó a adultos con diabetes tipo 2 de al menos 6 meses de evolución, tratados durante al menos 3 meses con múltiples inyecciones diarias de insulina, con al menos una de insulina rápida, o con bomba; se aceptaban los fármacos no insulínicos o para bajar de peso con dosis estable en los 3 meses previos, que se mantuvieron en ambos grupos. Según los propios pacientes, el 39% pertenecía a una minoría racial o étnica…"
     },
-    "datePublished": "2026-11-23"
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-12-22"
   },
   "355": {
     "slug": "stepup-tratamiento-pareja-masculina-prevenir-recurrencia-vaginosis-bacteriana",
@@ -11549,7 +11554,8 @@
       "answer": "Frente a rivaroxabán, el abelacimab mensual redujo el sangrado mayor o clínicamente relevante no mayor: 3.22 eventos por 100 personas-año con 150 mg y 2.64 con 90 mg frente a 8.38 con rivaroxabán (hazard ratio [HR] 0.38; IC 95% 0.24 a 0.60, y HR 0.31; IC 95% 0.19 a 0.51; P<0.001) .",
       "population": "Participaron adultos de 55 años o más con fibrilación o aleteo auricular, anticoagulación indefinida prevista y riesgo de ictus moderado a alto, casi todos blancos (94.0% a 95.3%, raza declarada por el paciente) y atendidos sobre todo en Europa y Norteamérica, con una minoría de Asia."
     },
-    "datePublished": "2026-11-24"
+    "datePublished": "2026-11-24",
+    "dateModified": "2026-12-22"
   },
   "363": {
     "slug": "pitstop-antibiotics-antibioticos-prehospitalarios-pacientes-sospecha-sepsis",
@@ -11585,7 +11591,8 @@
       "answer": "La mortalidad hospitalaria hasta el día 90 fue del 18.0% con ceftriaxona frente al 18.4% con placebo (182 de 1009 frente a 186 de 1011; riesgo relativo 0.97; IC 95%, 0.81 a 1.17; p=0.77), sin diferencia significativa.",
       "population": "La población fueron adultos atendidos por paramédicos con sospecha de sepsis, definida por tres criterios simultáneos: infección sospechada, fiebre de al menos 38.0 °C medida o registrada en las 24 horas previas, y presión arterial sistólica menor de 100 mm Hg. Procedían de cuatro servicios paramédicos del sur de Ontario, Canadá (Halton, Peel, Toronto y York), que atienden a unos 6 millones de habitantes; la raza y el origen…"
     },
-    "datePublished": "2026-11-25"
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-12-22"
   },
   "364": {
     "slug": "prevencion-de-fracturas-con-administracion-poco-frecuente-de-acido-zoledronico-en",
@@ -11608,7 +11615,8 @@
       "answer": "A 10 años, la fractura vertebral morfométrica nueva ocurrió en el 6.3% del grupo de dos dosis de ácido zoledrónico frente al 11.1% del grupo placebo (riesgo relativo [RR] 0.56; IC 95% 0.34-0.92; P=0.04, ajustado por Bonferroni).",
       "population": "La población fueron mujeres posmenopáusicas de 50 a 60 años, elegidas al azar del padrón electoral de Auckland e invitadas por carta, con una puntuación T de densidad mineral ósea menor de 0 y mayor de −2.5 en la columna lumbar, el cuello femoral o la cadera total. Según el artículo, una puntuación T de −1 o más suele indicar densidad normal. El 85% se identificó como neozelandesa de origen europeo, el 8% como asiática y el 3%…"
     },
-    "datePublished": "2026-11-25"
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-12-22"
   },
   "365": {
     "slug": "sahara-estrategia-transfusion-liberal-restrictiva-hemorragia-subaracnoidea-aneurismatica",
@@ -12413,7 +12421,8 @@
       "answer": "La escala de Rankin modificada ponderada por utilidad a 180 días tuvo una media de 0.458 con cirugía frente a 0.374 con manejo médico solo (diferencia 0.084 ; IC 95% de credibilidad bayesiana 0.005 a 0.163; probabilidad posterior de superioridad 0.981, sin valor p por ser un análisis bayesiano).",
       "population": "Se incluyó a adultos de 18 a 80 años, todos en Estados Unidos, con una hemorragia intracerebral espontánea y supratentorial, lobar o de los ganglios basales anteriores, de 30 a 80 ml, operables en las 24 horas siguientes a la última vez que se les vio bien. Debían tener una escala de coma de Glasgow (GCS) de 5 a 14 (de 3 a 15, más es mejor); más de 5 puntos en la escala de ictus de los Institutos Nacionales de Salud (NIHSS, de…"
     },
-    "datePublished": "2026-12-01"
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-22"
   },
   "391": {
     "slug": "full-revasc-intervencion-coronaria-percutanea-completa-guiada-reserva-fraccional-flujo-solo",

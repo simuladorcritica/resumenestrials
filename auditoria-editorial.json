@@ -13,7 +13,7 @@
   "errores_abiertos": {
     "CRÍTICO": 0,
     "MAYOR": 0,
-    "MENOR": 112
+    "MENOR": 80
   },
   "correcciones": [
     {
@@ -30,6 +30,21 @@
         "MENOR": 2
       },
       "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: estadística y poblacion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 398,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "hallazgo",
+        "cuerpo"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: hallazgo principal y resumen completo."
     },
     {
       "id": 397,
@@ -78,6 +93,22 @@
       "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: estadística y interpretación de resultados. Cambió: resumen completo y resumen breve."
     },
     {
+      "id": 383,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: cifras y financiacion. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
       "id": 375,
       "fecha": "2026-12-22",
       "pr": 522,
@@ -90,6 +121,20 @@
         "MENOR": 2
       },
       "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: conflictos de interés y omisiones. Cambió: resumen completo."
+    },
+    {
+      "id": 372,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "cuerpo"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: omisiones y redaccion. Cambió: resumen completo."
     },
     {
       "id": 370,
@@ -184,6 +229,21 @@
       "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: estadística y omisiones. Cambió: resumen completo y resumen breve."
     },
     {
+      "id": 352,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
       "id": 350,
       "fecha": "2026-12-22",
       "pr": 522,
@@ -199,6 +259,21 @@
       "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: omisiones. Cambió: financiación y conflictos de interés y resumen completo."
     },
     {
+      "id": 349,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
       "id": 334,
       "fecha": "2026-12-22",
       "pr": 522,
@@ -212,6 +287,37 @@
         "MENOR": 2
       },
       "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: omisiones y redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 327,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "cuerpo"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: resumen completo."
+    },
+    {
+      "id": 275,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "objetivo",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: objetivo, hallazgo principal, resumen completo y resumen breve."
     },
     {
       "id": 266,
@@ -389,6 +495,52 @@
       "texto": "Corregimos 16 errores (16 menores) que encontró nuestro equipo crítico: cifras, estilo, interpretación de resultados, omisiones y redaccion. Cambió: hallazgo principal, resumen completo y resumen breve."
     },
     {
+      "id": 239,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 235,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 228,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
       "id": 227,
       "fecha": "2026-12-22",
       "pr": 522,
@@ -418,6 +570,102 @@
         "MENOR": 2
       },
       "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: cifras y conflictos de interés. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 218,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 206,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 191,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 188,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 183,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 180,
+      "fecha": "2026-12-22",
+      "pr": 523,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 2
+      },
+      "texto": "Corregimos 2 errores (2 menores) que encontró nuestro equipo crítico: redaccion. Cambió: hallazgo principal, resumen completo y resumen breve."
     },
     {
       "id": 69,
