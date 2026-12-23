@@ -1313,7 +1313,7 @@
       "population": "La población fueron adultos con respiración espontánea ingresados en la unidad de cuidados intensivos, bajo ventilación mecánica invasiva en modalidad de presión soporte, ventilación no invasiva más de 12 horas al día, u oxígeno de alto flujo continuo, durante más de 24 horas, o alternancia de ventilación no invasiva y oxígeno de alto flujo. Se excluyeron los pacientes traqueostomizados, aquellos con contraindicación absoluta…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-22"
   },
   "42": {
     "slug": "horizon-ic-realidad-virtual-especifica-uci-salud-mental-tras-enfermedad-critica",
@@ -1389,7 +1389,7 @@
       212
     ],
     "seo_title": "MICROINHALO trial: manejo automático personalizado de la presión del neumotaponamiento traqueal y del drenaje de secreciones subglóticas para prevenir la neumonía en pacientes intubados en estado crítico | Resúmenes Trials",
-    "description": "MICROINHALO: El manejo automático de la presión del neumotaponamiento y el drenaje subglótico no mostró diferencia significativa en la colonización traqueal…",
+    "description": "MICROINHALO: El manejo automático de la presión del neumotaponamiento y del drenaje subglótico no mostró diferencia significativa en la colonización traqueal…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -1409,11 +1409,11 @@
     ],
     "intent": {
       "question": "Evaluar si el manejo automático y personalizado de la presión del neumotaponamiento (Pcuff), basado en la medición de CO2 espirado, combinado con el drenaje automático de secreciones subglóticas, reduce la colonización traqueal bacteriana al tercer día en pacientes críticos con intubación orotraqueal, frente al manejo manual convencional.",
-      "answer": "El manejo automático de la presión del neumotaponamiento y el drenaje subglótico no mostró diferencia significativa en la colonización traqueal bacteriana al tercer día (37% con manejo automático frente a 41,5% con manual; diferencia absoluta −4 puntos; IC 95% −16 a 8; p = 0,52), su desenlace principal, aunque como hallazgo…",
+      "answer": "El manejo automático de la presión del neumotaponamiento y del drenaje subglótico no mostró diferencia significativa en la colonización traqueal bacteriana al tercer día (37% con manejo automático frente a 41,5% con manual; diferencia absoluta −4 puntos; IC 95% −16 a 8; p = 0,52), su desenlace principal, aunque como hallazgo…",
       "population": "En pacientes adultos críticos con intubación orotraqueal y ventilación mecánica invasiva de duración esperada superior a 48 horas, ¿reduce el manejo automático y personalizado de la presión del neumotaponamiento (Pcuff) combinado con el drenaje automático de secreciones subglóticas, frente al manejo manual convencional, la colonización traqueal bacteriana al tercer día de intubación?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-22"
   },
   "45": {
     "slug": "neuro-conda-sedacion-temprana-isoflurano-inhalado-pacientes-neurocriticos-monitorizacion-presion",
@@ -1773,7 +1773,7 @@
       "population": "Los investigadores incluyeron adultos de 18 años o más ingresados en la unidad de cuidados intensivos en Australia y Nueva Zelanda, en quienes el clínico tratante consideraba necesaria la reanimación con líquidos y en quienes tanto la solución balanceada como el salino se juzgaban igualmente apropiados. En los pacientes de Australia no se recogieron datos de raza ni etnia; en los de Nueva Zelanda, la etnia registrada en la…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-22"
   },
   "56": {
     "slug": "box-objetivos-presion-arterial-media-tras-paro-cardiaco-pacientes-comatosos",
@@ -3992,7 +3992,7 @@
       "population": "La población fueron adultos de 18 años o más hospitalizados por neumonía grave por covid-19, confirmada por reacción en cadena de la polimerasa (PCR) e infiltrados bilaterales en la imagen de tórax, con una saturación de oxígeno del 93% o menos o una relación entre la presión parcial arterial de oxígeno y la fracción inspirada de oxígeno (PaO2:FiO2) menor de 300 mmHg. El estudio se hizo en 62 hospitales de nueve países de…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-22"
   },
   "123": {
     "slug": "partner-implante-percutaneo-valvula-aortica-tratamiento-estandar-estenosis-aortica-inoperable",
@@ -4551,7 +4551,7 @@
       "population": "La población fueron adultos de 18 años o más, críticamente enfermos, que iban a someterse a intubación traqueal con sedación y laringoscopio en un servicio de urgencias o una unidad de cuidados intensivos. Por raza y grupo étnico, 59.5% y 60.8% eran blancos no hispanos, 19.2% y 23.2% negros no hispanos y 12.4% y 9.6% hispanos (ventilación no invasiva y mascarilla, respectivamente); el resto pertenecía a otros grupos o no lo…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-22"
   },
   "140": {
     "slug": "sup-icu-pantoprazol-pacientes-riesgo-sangrado-digestivo-unidad-cuidados-intensivos",
@@ -4585,7 +4585,7 @@
     "relacionados": [
       26,
       391,
-      164
+      184
     ],
     "seo_title": "CULPRIT-SHOCK trial: estrategias de intervención coronaria percutánea en pacientes con infarto agudo de miocardio y shock cardiogénico | Resúmenes Trials",
     "description": "CULPRIT-SHOCK: El desenlace compuesto de muerte o terapia de reemplazo renal a 30 días fue menor con angioplastia de la arteria culpable únicamente: 45.9%…",
@@ -5243,13 +5243,20 @@
     "slug": "epcat-iii-acido-acetilsalicilico-solo-rivaroxaban-seguido-acido-acetilsalicilico-tras",
     "path": "/trials/epcat-iii-acido-acetilsalicilico-solo-rivaroxaban-seguido-acido-acetilsalicilico-tras/",
     "url": "https://resumenestrials.com/trials/epcat-iii-acido-acetilsalicilico-solo-rivaroxaban-seguido-acido-acetilsalicilico-tras/",
-    "title": "EPCAT III: rivaroxabán seguido de ácido acetilsalicílico frente a ácido acetilsalicílico solo tras artroplastia total de cadera o de rodilla",
+    "title": "EPCAT III: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla",
     "relacionados": [
-      308
+      308,
+      274
     ],
-    "seo_title": "EPCAT III trial: rivaroxabán seguido de ácido acetilsalicílico frente a ácido acetilsalicílico solo tras artroplastia total de cadera o de rodilla | Resúmenes Trials",
-    "description": "EPCAT III: No inferioridad del ácido acetilsalicílico solo ( 0.48% vs 0.45% ; diferencia 0.02 pp; p<0.001 para no inferioridad), sin diferencia relevante en…",
-    "clusters": [],
+    "seo_title": "EPCAT III trial: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla | Resúmenes Trials",
+    "description": "EPCAT III: El ácido acetilsalicílico solo fue no inferior para prevenir el tromboembolismo venoso sintomático a 90 días: 0.48% con ácido acetilsalicílico solo…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
     "images": [
       "https://resumenestrials.com/images/trials/epcat-iii-acido-acetilsalicilico-solo-rivaroxaban-seguido-acido-acetilsalicilico-tras-16x9.jpg",
       "https://resumenestrials.com/images/trials/epcat-iii-acido-acetilsalicilico-solo-rivaroxaban-seguido-acido-acetilsalicilico-tras-4x3.jpg",
@@ -5257,11 +5264,11 @@
     ],
     "intent": {
       "question": "Determinar si el ácido acetilsalicílico solo no es inferior a rivaroxabán seguido de ácido acetilsalicílico para prevenir el tromboembolismo venoso sintomático tras la artroplastia total de cadera o rodilla.",
-      "answer": "No inferioridad del ácido acetilsalicílico solo ( 0.48% vs 0.45% ; diferencia 0.02 pp; p<0.001 para no inferioridad), sin diferencia relevante en sangrado.",
+      "answer": "El ácido acetilsalicílico solo fue no inferior para prevenir el tromboembolismo venoso sintomático a 90 días: 0.48% con ácido acetilsalicílico solo frente a 0.45% con rivaroxabán seguido de ácido acetilsalicílico (diferencia, 0.02 puntos porcentuales; IC 95%, −0.34 a 0.39; p<0.001 para no inferioridad), sin diferencia relevante…",
       "population": "Población. Pacientes sometidos a artroplastia total de cadera o rodilla, primaria o de revisión, de forma electiva y unilateral. Reclutados en 15 centros universitarios de Canadá; el estudio no recolectó datos de raza o etnia, aunque los autores señalan que, dada la composición demográfica de Canadá, es probable que los pacientes negros estuvieran subrepresentados. Intervención. Tromboprofilaxis con ácido acetilsalicílico…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-22"
   },
   "164": {
     "slug": "air-stemi-revascularizacion-completa-guiada-angiografia-coronaria-funcional-infarto-elevacion-st",
@@ -5274,7 +5281,7 @@
       33
     ],
     "seo_title": "AIR-STEMI trial: revascularización completa guiada por angiografía coronaria funcional en el infarto con elevación del ST | Resúmenes Trials",
-    "description": "AIR-STEMI: Menor incidencia del compuesto primario con guía funcional ( 8.9% vs 13.7% ; hazard ratio [HR] 0.62; p<0.001; NNT 21) y también del compuesto de…",
+    "description": "AIR-STEMI: Menor incidencia del compuesto primario ( 8.9% con guía funcional frente a 13.7% con guía angiográfica ; hazard ratio [HR] 0.62; p<0.001; NNT 21) y…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5289,11 +5296,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de revascularización coronaria completa guiada por angiografía coronaria funcional reduce, frente a la guiada por angiografía convencional, un compuesto de muerte, infarto de miocardio, accidente cerebrovascular o revascularización guiada por isquemia en pacientes con infarto con elevación del ST y enfermedad multivaso.",
-      "answer": "Menor incidencia del compuesto primario con guía funcional ( 8.9% vs 13.7% ; hazard ratio [HR] 0.62; p<0.001; NNT 21) y también del compuesto de seguridad (4.6% vs 7.1%; HR 0.63; p=0.02, sin ajuste por multiplicidad).",
+      "answer": "Menor incidencia del compuesto primario ( 8.9% con guía funcional frente a 13.7% con guía angiográfica ; hazard ratio [HR] 0.62; p<0.001; NNT 21) y también del compuesto de seguridad (4.6% con guía funcional frente a 7.1% con guía angiográfica; HR 0.63; p=0.02, sin ajuste por multiplicidad).",
       "population": "Población. Pacientes hospitalizados por infarto agudo de miocardio con elevación del ST (IAMCEST) a quienes ya se les había tratado con éxito la lesión culpable mediante intervención coronaria percutánea, y que tenían enfermedad multivaso con al menos una lesión no culpable en una arteria de referencia de 2.5 mm o más y una estenosis angiográfica del 50 al 99%. Reclutados en 21 centros de Italia y Pakistán; el estudio no…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-22"
   },
   "165": {
     "slug": "oberon-y-titania-tozorakimab-prevenir-exacerbaciones-epoc",
@@ -5513,7 +5520,7 @@
       174
     ],
     "seo_title": "OSCILLATE trial: ventilación oscilatoria de alta frecuencia en el síndrome de dificultad respiratoria aguda temprano | Resúmenes Trials",
-    "description": "OSCILLATE: La oscilación temprana aumentó la mortalidad hospitalaria: 47% con oscilación frente a 35% con ventilación convencional (riesgo relativo 1.33; IC…",
+    "description": "OSCILLATE: La mortalidad hospitalaria fue mayor con la oscilación temprana: 47% con oscilación frente a 35% con ventilación convencional (riesgo relativo…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -5533,11 +5540,11 @@
     ],
     "intent": {
       "question": "Determinar si la ventilación oscilatoria de alta frecuencia aplicada de forma temprana reduce la mortalidad hospitalaria frente a una ventilación convencional con volumen corriente bajo y PEEP alta en adultos con síndrome de dificultad respiratoria aguda moderado a grave.",
-      "answer": "La oscilación temprana aumentó la mortalidad hospitalaria: 47% con oscilación frente a 35% con ventilación convencional (riesgo relativo 1.33; IC 95%, 1.09 a 1.64; p=0.005) , con más uso de vasopresores, sedantes y bloqueo neuromuscular.",
+      "answer": "La mortalidad hospitalaria fue mayor con la oscilación temprana: 47% con oscilación frente a 35% con ventilación convencional (riesgo relativo 1.33; IC 95%, 1.09 a 1.64; p=0.005) , con más uso de vasopresores, sedantes y bloqueo neuromuscular.",
       "population": "La población fueron adultos de 16 a 85 años con síndrome de dificultad respiratoria aguda de inicio reciente, moderado a grave: síntomas pulmonares de menos de 2 semanas, intubación, opacidades bilaterales e hipoxemia con un cociente PaO2/FiO2 de 200 o menos con una FiO2 de al menos 0.5, que persistía tras 30 minutos con un ajuste estandarizado del ventilador. Procedían de 39 unidades de cuidados intensivos de Canadá, Estados…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-22"
   },
   "173": {
     "slug": "prodige-4-accord-11-folfirinox-gemcitabina-primera-linea-cancer-pancreas-metastasico",
@@ -5661,7 +5668,7 @@
       "population": "La población fueron adultos de 18 años o más con un traumatismo grave sospechado, atendidos en el lugar del accidente por paramédicos o médicos y trasladados por ambulancia terrestre o aérea a centros de trauma participantes de Australia, Nueva Zelanda y Alemania, todos sistemas de trauma avanzados. La raza o etnia fue No reportado. Para entrar debían tener un alto riesgo de coagulopatía inducida por el trauma, estimado con la…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-22"
   },
   "178": {
     "slug": "doremi-milrinona-dobutamina-choque-cardiogenico",
@@ -5931,7 +5938,7 @@
       "population": "La población fueron adultos con enfermedad de Crohn moderada a grave que nunca habían recibido inmunosupresores ni biológicos. Debían tener al menos 21 años, una enfermedad de al menos 6 semanas de evolución y una puntuación de 220 a 450 en el índice de actividad de la enfermedad de Crohn (CDAI). Este índice suma ocho factores ponderados, con un total posible de unos 600 puntos; una cifra menor de 150 define la remisión y una…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-22"
   },
   "186": {
     "slug": "soap-ii-dopamina-noradrenalina-como-primer-vasopresor-shock",
@@ -5968,7 +5975,7 @@
       "population": "Población. Adultos de 18 años o más con shock que necesitaban un vasopresor, atendidos en las unidades de cuidados intensivos de ocho centros de Bélgica, Austria y España. Se incluyeron todos los tipos de shock: séptico, cardiogénico, hipovolémico y otros. La raza y la etnia no se reportaron. Intervención. Dopamina como vasopresor de primera línea, en infusión intravenosa ajustada al peso. La preparación llevaba 800 mg de…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-22"
   },
   "187": {
     "slug": "epvent-peep-guiada-presion-esofagica-lesion-pulmonar-aguda-sdra",
@@ -6227,7 +6234,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados en la unidad de cuidados intensivos con lesión renal aguda e indicación clara de terapia de reemplazo renal, que recibían o habían recibido ventilación mecánica invasiva, catecolaminas o ambas durante el mismo episodio. Se reclutaron en Francia, y la raza o etnia fue No reportado por normativa, porque la ley francesa restringe estrictamente la recogida de ese dato."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-22"
   },
   "194": {
     "slug": "save-icu-sedacion-inhalada-isoflurano-sedacion-intravenosa-insuficiencia-respiratoria-hipoxemica",
@@ -9926,7 +9933,7 @@
       "population": "La población fueron adultos con nefropatía por IgA confirmada por biopsia, proteinuria persistente y un inhibidor de la enzima convertidora de angiotensina (IECA) o un antagonista del receptor de angiotensina II (ARA II) estable (salvo intolerancia), de Asia, Europa, Australia, Norteamérica y Sudamérica; por autoinforme, eran asiáticos el 54.7% del grupo atacicept y el 53.3% del grupo placebo."
     },
     "datePublished": "2026-11-12",
-    "dateModified": "2026-11-15"
+    "dateModified": "2026-12-22"
   },
   "310": {
     "slug": "synchronize-2-survodutida-vez-semana-adultos-obesidad-diabetes-tipo-2",
@@ -11745,7 +11752,7 @@
       "population": "La población fueron pacientes con infarto de miocardio previo y una taquicardia ventricular (TV) monomórfica en los 6 meses previos, sin tomar antiarrítmicos de clase I o III: TV sostenida terminada con fármacos, cardioversión o terapia manual del desfibrilador, episodios repetidos tratados con estimulación antitaquicardia, al menos una descarga apropiada o 3 o más episodios en 24 horas. Todos llevaban un desfibrilador…"
     },
     "datePublished": "2026-11-25",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-22"
   },
   "369": {
     "slug": "summit-tirzepatida-insuficiencia-cardiaca-fraccion-eyeccion-preservada-obesidad",
@@ -12745,7 +12752,7 @@
       "population": "La población fueron adultos independientes antes del ictus (escala de Rankin modificada de 0 a 2) con un ictus isquémico tratable entre 4.5 y 24 horas desde la última vez que se les vio bien y una puntuación de al menos 5 en la escala de ictus de los Institutos Nacionales de Salud (NIHSS), que va de 0 a 42 y donde más es peor, por oclusión de la carótida interna o de los segmentos M1 o M2 de la arteria cerebral media en la…"
     },
     "datePublished": "2026-12-02",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-22"
   },
   "400": {
     "slug": "inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico",
@@ -12867,7 +12874,7 @@
       "population": "La población fueron donantes potenciales de corazón en muerte encefálica, de 14 a 55 años y al menos 45 kg, con autorización para donar y para la investigación, y con inestabilidad hemodinámica: uno o más vasopresores o inótropos tras la reanimación con líquidos, sin contar la vasopresina a menos de 1 unidad por hora para la diabetes insípida. Procedían de 15 OPO de Estados Unidos; entre los donantes con el dato registrado…"
     },
     "datePublished": "2026-12-02",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-22"
   },
   "404": {
     "slug": "focus-enfriamiento-intraarterial-selectivo-trombectomia-endovascular-ictus-isquemico-agudo",
@@ -12876,8 +12883,8 @@
     "title": "FOCUS: enfriamiento intraarterial selectivo con trombectomía endovascular para el ictus isquémico agudo",
     "relacionados": [
       405,
-      293,
-      388
+      388,
+      293
     ],
     "seo_title": "FOCUS trial: enfriamiento intraarterial selectivo con trombectomía endovascular para el ictus isquémico agudo | Resúmenes Trials",
     "description": "FOCUS: La distribución del Rankin modificado a 90 días quedó sin diferencia significativa entre el enfriamiento intraarterial y la trombectomía sola, con…",
