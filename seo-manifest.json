@@ -10158,8 +10158,8 @@
     "url": "https://resumenestrials.com/trials/transcend-setmelanotida-tratamiento-obesidad-hipotalamica-adquirida/",
     "title": "TRANSCEND: setmelanotida para el tratamiento de la obesidad hipotalámica adquirida",
     "relacionados": [
-      270,
       341,
+      270,
       319
     ],
     "seo_title": "TRANSCEND trial: setmelanotida para el tratamiento de la obesidad hipotalámica adquirida | Resúmenes Trials",
@@ -10894,8 +10894,8 @@
     "title": "GEMINI-1: ribupatida una vez por semana para perder peso en adultos de China con sobrepeso u obesidad",
     "relacionados": [
       319,
-      270,
-      292
+      292,
+      270
     ],
     "seo_title": "GEMINI-1 trial: ribupatida una vez por semana para perder peso en adultos de China con sobrepeso u obesidad | Resúmenes Trials",
     "description": "GEMINI-1: A la semana 48, el cambio medio estimado del peso fue de -10.7%, -16.4% y -17.7% con ribupatida 2, 4 y 6 mg, frente a -1.4% con placebo (diferencias…",
@@ -14262,7 +14262,7 @@
     "relacionados": [
       444,
       51,
-      166
+      303
     ],
     "seo_title": "DCP trial: clortalidona frente a hidroclorotiazida para la hipertensión (eventos cardiovasculares) | Resúmenes Trials",
     "description": "DCP: En un ensayo abierto se aleatorizó a 13,523 pacientes del sistema sanitario de veteranos de Estados Unidos, de 65 años o más (el 97% hombres), con…",
@@ -14406,6 +14406,37 @@
       "question": "Evaluar si la desfibrilación secuencial doble o la desfibrilación con cambio de vector aumentan la supervivencia al alta hospitalaria frente a la desfibrilación estándar en adultos con fibrilación ventricular refractaria durante un paro cardiaco extrahospitalario.",
       "answer": "Sobrevivieron al alta el 30.4% con desfibrilación secuencial doble, el 21.7% con cambio de vector y el 13.3% con desfibrilación estándar (p global=0.009).",
       "population": "La población fueron adultos con un paro cardiaco extrahospitalario de causa presuntamente cardiaca y fibrilación ventricular refractaria. Se consideró refractaria la fibrilación ventricular, o la taquicardia ventricular sin pulso, que era el ritmo inicial y seguía presente tras tres análisis del ritmo y tres descargas estándar consecutivas, separadas por ciclos de 2 minutos de reanimación cardiopulmonar (RCP). Según el…"
+    },
+    "datePublished": "2026-12-24"
+  },
+  "455": {
+    "slug": "stop-acei-inhibicion-sistema-renina-angiotensina-enfermedad-renal-cronica-avanzada",
+    "path": "/trials/stop-acei-inhibicion-sistema-renina-angiotensina-enfermedad-renal-cronica-avanzada/",
+    "url": "https://resumenestrials.com/trials/stop-acei-inhibicion-sistema-renina-angiotensina-enfermedad-renal-cronica-avanzada/",
+    "title": "STOP ACEi: inhibición del sistema renina-angiotensina en la enfermedad renal crónica avanzada",
+    "relacionados": [
+      35,
+      100,
+      385
+    ],
+    "seo_title": "STOP ACEi trial: inhibición del sistema renina-angiotensina en la enfermedad renal crónica avanzada | Resúmenes Trials",
+    "description": "STOP ACEi: A los 3 años, la media ajustada del filtrado glomerular estimado fue de 12.6 ml/min/1.73 m2 al suspender y de 13.3 al continuar, sin diferencia…",
+    "clusters": [
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/stop-acei-inhibicion-sistema-renina-angiotensina-enfermedad-renal-cronica-avanzada-16x9.jpg",
+      "https://resumenestrials.com/images/trials/stop-acei-inhibicion-sistema-renina-angiotensina-enfermedad-renal-cronica-avanzada-4x3.jpg",
+      "https://resumenestrials.com/images/trials/stop-acei-inhibicion-sistema-renina-angiotensina-enfermedad-renal-cronica-avanzada-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años en la enfermedad renal crónica avanzada y progresiva.",
+      "answer": "A los 3 años, la media ajustada del filtrado glomerular estimado fue de 12.6 ml/min/1.73 m2 al suspender y de 13.3 al continuar, sin diferencia significativa: −0.7 (IC 95%, −2.5 a 1.0; p=0.42) .",
+      "population": "El ensayo preguntó si dejar los inhibidores del sistema renina-angiotensina estabiliza o aumenta el filtrado glomerular en la enfermedad renal crónica avanzada. Estos fármacos, los inhibidores de la enzima convertidora de angiotensina (IECA) y los antagonistas de los receptores de la angiotensina II (ARA-II), frenan la progresión en fases leves o moderadas, pero según los autores hay pocas pruebas de que ayuden en las…"
     },
     "datePublished": "2026-12-24"
   }

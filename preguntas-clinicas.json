@@ -4616,6 +4616,49 @@
           "frase": "La población fueron adultos con un paro cardiaco extrahospitalario de causa presuntamente cardiaca y fibrilación ventricular refractaria."
         }
       }
+    },
+    {
+      "id": 455,
+      "fecha": "2026-12-24",
+      "huella": "aa51ca81d7774917",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años"
+        }
+      }
     }
   ],
   "preguntas": [
