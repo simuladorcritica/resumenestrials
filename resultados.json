@@ -1,5 +1,117 @@
 [
  {
+  "id": 459,
+  "tipo": "razon",
+  "desenlace": "Buen estado funcional a 90 días (0 a 3 en la escala de Rankin modificada)",
+  "medida": "RR ajustado",
+  "sentido": [
+   "Menos pacientes con buen estado con trombectomía",
+   "Más pacientes con buen estado con trombectomía"
+  ],
+  "filas": [
+   {
+    "valor": "2.06",
+    "inferior": "1.46",
+    "superior": "2.91",
+    "cita": "riesgo relativo ajustado 2.06; IC 95% 1.46 a 2.91",
+    "pdf": {
+     "archivo": "ATTENTION - Trial of Endovascular Treatment of Acute Basilar-Artery Occlusion.pdf",
+     "pagina": 1,
+     "texto": "adjusted rate ratio, 2.06; 95% confidence interval [CI], 1.46 to 2.91"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ATTENTION - Trial of Endovascular Treatment of Acute Basilar-Artery Occlusion.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was good functional status, defined as a score of 0 to 3 on the modified Rankin scale"
+  }
+ },
+ {
+  "id": 458,
+  "tipo": "diferencia",
+  "desenlace": "Días vivo y fuera del hospital a los 180 días, movilización temprana menos habitual (medianas)",
+  "medida": "Diferencia",
+  "sentido": [
+   "Menos días con la temprana",
+   "Más días con la temprana"
+  ],
+  "filas": [
+   {
+    "valor": "-2.0",
+    "inferior": "-10",
+    "superior": "6",
+    "cita": "−2.0 días (IC 95%, −10 a 6",
+    "pdf": {
+     "archivo": "TEAM - Early Active Mobilization during Mechanical Ventilation in the ICU.pdf",
+     "pagina": 1,
+     "texto": "−2.0 days; 95% confidence interval [CI], −10 to 6"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "TEAM - Early Active Mobilization during Mechanical Ventilation in the ICU.pdf",
+   "pagina": 3,
+   "texto": "The primary outcome was the number of days that patients were alive and out of the hospital at day 180"
+  }
+ },
+ {
+  "id": 457,
+  "tipo": "diferencia",
+  "desenlace": "Días vivos y sin ventilación invasiva desde la primera prueba hasta el día 28, presión de soporte menos pieza en T (medianas)",
+  "medida": "Diferencia",
+  "sentido": [
+   "Menos días con presión de soporte",
+   "Más días con presión de soporte"
+  ],
+  "filas": [
+   {
+    "valor": "0",
+    "inferior": "-0.5",
+    "superior": "1",
+    "cita": "diferencia de 0 días (IC 95%, −0.5 a 1",
+    "pdf": {
+     "archivo": "Spontaneous-Breathing Trials with Pressure-Support Ventilation or a T-Piece.pdf",
+     "pagina": 1,
+     "texto": "difference, 0 days; 95% confidence interval [CI], −0.5 to 1"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Spontaneous-Breathing Trials with Pressure-Support Ventilation or a T-Piece.pdf",
+   "pagina": 3,
+   "texto": "The primary outcome was the total time alive and without exposure to invasive mechanical ventilation"
+  }
+ },
+ {
+  "id": 456,
+  "tipo": "diferencia",
+  "desenlace": "Cambio porcentual del índice de masa corporal desde el inicio hasta la semana 68, semaglutida menos placebo, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Mayor descenso con semaglutida",
+   "Mayor descenso con placebo"
+  ],
+  "filas": [
+   {
+    "valor": "-16.7",
+    "inferior": "-20.3",
+    "superior": "-13.2",
+    "cita": "−16.7 puntos porcentuales; IC 95%, −20.3 a −13.2",
+    "pdf": {
+     "archivo": "STEP TEENS - Once-Weekly Semaglutide in Adolescents with Obesity.pdf",
+     "pagina": 1,
+     "texto": "−16.7 percentage points; 95% confidence interval [CI], −20.3 to −13.2"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "STEP TEENS - Once-Weekly Semaglutide in Adolescents with Obesity.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was the percentage change in BMI from baseline to week 68"
+  }
+ },
+ {
   "id": 455,
   "tipo": "diferencia",
   "desenlace": "Filtrado glomerular estimado a los 3 años, en ml/min/1.73 m2",
