@@ -4585,7 +4585,7 @@
       "condicion": "Lesión renal aguda",
       "area": "Medicina Crítica",
       "fecha_publicacion": "2026-11-15",
-      "fecha_revision": "2026-12-01",
+      "fecha_revision": "2026-12-23",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos en estado crítico con lesión renal aguda cuya comparación principal es el MOMENTO de inicio de la terapia de reemplazo renal (una estrategia de inicio más temprano frente a una de inicio más tardío o diferido). En esta pregunta la «intervención» es siempre la estrategia de inicio más temprano y el «comparador» la más tardía, sea cual sea la hipótesis del ensayo. No pertenecen al núcleo: los ensayos sobre la modalidad, la intensidad o la dosis de la terapia, la ultrafiltración, la anticoagulación del circuito o la retirada de la terapia; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados en adultos en estado crítico sobre CÓMO dar la terapia de reemplazo renal en la lesión renal aguda, en uno de estos aspectos y solo estos: modalidad, intensidad o dosis, ultrafiltración o balance de líquidos durante la terapia, anticoagulación del circuito o retirada de la terapia. No se añaden los de catéteres o accesos vasculares, los de configuración o conexión del circuito, los de diálisis crónica ni los de prevención de la lesión renal. Ante la duda, no se añade.",
       "ejes": [
@@ -4678,7 +4678,7 @@
               "frase": "AKIKI, en su estrategia temprana, iniciaba la terapia dentro de las 6 horas siguientes a documentar el estadio 3 de KDIGO.",
               "cita": [
                 "La intervención fue una estrategia de inicio temprano, en la que la terapia de reemplazo renal se iniciaba tan pronto como fuera posible tras la aleatorización, dentro de las 6 horas siguientes a la documentación de la lesión renal en estadio 3",
-                "lesión renal aguda en estadio 3 de la clasificación KDIGO"
+                "en el estadio 3 de la clasificación KDIGO"
               ]
             },
             "comparador": {
@@ -4689,7 +4689,7 @@
               "frase": "AKIKI incluyó adultos en cuidados intensivos con lesión renal aguda compatible con necrosis tubular aguda de origen isquémico o tóxico, con ventilación mecánica, vasopresores o ambos, en 31 unidades de Francia.",
               "cita": [
                 "La población fueron adultos de 18 años o más, ingresados en cuidados intensivos con una lesión renal aguda compatible con necrosis tubular aguda de origen isquémico o tóxico",
-                "Se aleatorizaron 620 adultos (619 en el análisis, tras una retirada del consentimiento) en cuidados intensivos con lesión renal aguda en estadio 3 de la clasificación KDIGO que recibían ventilación mecánica, vasopresores, o ambos.",
+                "que recibían ventilación mecánica, vasopresores, o ambos.",
                 "El estudio se hizo en 31 unidades de cuidados intensivos de Francia."
               ]
             },
@@ -4715,13 +4715,13 @@
             "limitacion": {
               "frase": "AKIKI fue un ensayo abierto y, según su resumen, eso expone a sesgo de desempeño en decisiones no protocolizadas y su validez externa se limita a pacientes con lesión renal aguda grave, en estadio 3 de KDIGO, que requerían ventilación mecánica o vasopresores.",
               "cita": [
-                "Frente a ellas, tres limitaciones: el diseño abierto, que expone a sesgo de desempeño en decisiones no protocolizadas, como la limitación del tratamiento; un pequeño número de desviaciones del protocolo, seis pacientes de la estrategia temprana que no recibieron ninguna sesión de terapia de reemplazo renal por inclusión errónea, muerte antes del inicio o error del investigador, y cinco pacientes de la estrategia tardía que recibieron la terapia antes de cumplir los criterios por una mala interpretación del protocolo, y todos se conservaron en el análisis por intención de tratar, incluidos los 3 pacientes incluidos por error; y el predominio de la hemodiálisis intermitente como primer método de tratamiento, en más de la mitad de los pacientes, frente a solo 30% con técnicas continuas exclusivas, lo que limita la generalización a unidades que prefieren la terapia continua.",
-                "La validez interna es alta, gracias a la aleatorización adecuada y al seguimiento casi completo; la validez externa se limita a pacientes con lesión renal aguda grave, en estadio 3 de la clasificación KDIGO, que requerían ventilación mecánica o vasopresores, y no puede extenderse a formas menos graves de lesión renal aguda."
+                "el diseño abierto, que expone a sesgo de desempeño en decisiones no protocolizadas, como la limitación del tratamiento",
+                "la validez externa se limita a pacientes con lesión renal aguda grave, en estadio 3 de la clasificación KDIGO, que requerían ventilación mecánica o vasopresores"
               ]
             }
           },
           "revision": {
-            "fecha": "2026-11-23",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"
@@ -4733,7 +4733,7 @@
             "intervencion": {
               "frase": "ELAIN, en su grupo temprano, empezó la terapia en las 8 horas siguientes al estadio 2 de KDIGO.",
               "cita": [
-                "Pacientes críticos con lesión renal aguda en estadio 2 de KDIGO",
+                "Pacientes críticos con lesión renal aguda en estadio 2 de la clasificación KDIGO",
                 "El grupo temprano empezó la hemodiafiltración continua en las 8 horas siguientes al estadio 2"
               ]
             },
@@ -4742,8 +4742,8 @@
               "cita": "El grupo temprano empezó la hemodiafiltración continua en las 8 horas siguientes al estadio 2; el diferido, en las 12 horas siguientes al estadio 3 o ante una indicación absoluta."
             },
             "poblacion": {
-              "frase": "ELAIN incluyó pacientes críticos con lesión renal aguda en estadio 2 de KDIGO y NGAL plasmática mayor de 150 ng/mL, casi todos quirúrgicos, en un hospital universitario de Alemania.",
-              "cita": "Pacientes críticos con lesión renal aguda en estadio 2 de KDIGO y NGAL plasmática mayor de 150 ng/mL, casi todos quirúrgicos, en un hospital universitario de Alemania."
+              "frase": "ELAIN incluyó pacientes críticos con lesión renal aguda y NGAL plasmática mayor de 150 ng/mL, en un hospital universitario de Alemania.",
+              "cita": "Pacientes críticos con lesión renal aguda en estadio 2 de la clasificación KDIGO (Kidney Disease: Improving Global Outcomes) y lipocalina asociada a la gelatinasa de neutrófilos (NGAL) plasmática mayor de 150 ng/mL, casi todos quirúrgicos, en un hospital universitario de Alemania."
             },
             "desenlace": {
               "frase": "ELAIN midió como desenlace primario la mortalidad a 90 días.",
@@ -4755,13 +4755,7 @@
             },
             "pacientes": {
               "frase": "ELAIN incluyó pacientes que, según los autores, eran casi todos quirúrgicos: cerca de la mitad ingresó por causa cardiaca, sobre todo tras cirugía, y cerca de un tercio por causa abdominal.",
-              "cita": [
-                "Un rasgo decisivo es el origen de los pacientes: cerca de la mitad ingresó por causa cardiaca, el 50.0% frente al 43.7%, sobre todo tras cirugía, y cerca de un tercio por causa abdominal; según los autores, casi todos eran quirúrgicos, lo que limita la aplicación a otros perfiles, como el shock séptico médico.",
-                "La edad media fue de 67 años y el 63.2% eran hombres.",
-                "La gravedad fue muy alta: la escala SOFA, que mide la disfunción de órganos y donde más puntos indican más disfunción, fue de 15.6 frente a 16.0, y la escala APACHE II, que estima el riesgo de muerte en cuidados intensivos y donde más puntos indican mayor gravedad, de 30.6 frente a 32.7.",
-                "El 87.5% y el 88.2% estaban con ventilación mecánica, y el 85.7% y el 90.8% recibían vasopresores.",
-                "Un rasgo decisivo es el origen de los pacientes: cerca de la mitad ingresó por causa cardiaca, el 50.0% frente al 43.7%, sobre todo tras cirugía, y cerca de un tercio por causa abdominal; según los autores, casi todos eran quirúrgicos"
-              ]
+              "cita": "cerca de la mitad ingresó por causa cardiaca, el 50.0% con inicio temprano frente al 43.7% con inicio diferido, sobre todo tras cirugía, y cerca de un tercio por causa abdominal; según los autores, casi todos eran quirúrgicos"
             },
             "separacion": {
               "frase": "ELAIN inició la terapia a una mediana de 6.0 horas en el grupo temprano y de 25.5 horas en el diferido, y la recibieron todos los pacientes del grupo temprano y 108 de 119 del diferido.",
@@ -4783,11 +4777,10 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-15",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Versión breve: cotejo de cada frase contra su cita y revisión del fiscal, que además comprobó que las tres frases de la ficha dicen lo decisivo; sus propuestas se aplicaron."
+            "omisiones": "VERDE"
           }
         },
         {
@@ -4949,7 +4942,7 @@
       "condicion": "Choque séptico",
       "area": "Medicina Crítica",
       "fecha_publicacion": "2026-11-15",
-      "fecha_revision": "2026-11-17",
+      "fecha_revision": "2026-12-23",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos cuya población de inclusión es el choque séptico y cuya comparación principal es hidrocortisona, sola o con fludrocortisona, frente a placebo o a no darla. No pertenecen al núcleo: los que usan otro corticoide; los que comparan dos pautas de corticoides entre sí (dosis, duración, momento de inicio, bolo o infusión, o añadir fludrocortisona a la hidrocortisona); aquellos cuyo objetivo y desenlace primario corresponden a otra comparación (el corticoide como factor secundario o como parte de una combinación con otros fármacos); los de sepsis sin choque; los de corticoides en otras enfermedades (neumonía, síndrome de dificultad respiratoria aguda); ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados en adultos: (a) en sepsis o choque séptico, cuando un corticoide es un factor secundario o parte de una combinación, o cuando se comparan dos pautas de corticoides; (b) de corticoides sistémicos en la neumonía adquirida en la comunidad o en el síndrome de dificultad respiratoria aguda. No se añaden los de Covid-19 ni los de corticoides en otras enfermedades. Ante la duda, no se añade.",
       "ejes": [
@@ -5107,44 +5100,31 @@
               ]
             },
             "pacientes": {
-              "frase": "CORTICUS incluyó una población en buena parte quirúrgica: el 55% y el 54% de los dos grupos ingresaron tras una cirugía de urgencia, y habían recibido etomidato el 20.3% y el 18.1%.",
+              "frase": "CORTICUS incluyó una población en buena parte quirúrgica: el 55% y el 54% de los dos grupos ingresaron tras una cirugía de urgencia, y habían recibido etomidato el 20.3% del grupo hidrocortisona y el 18.1% del grupo placebo.",
               "cita": [
                 "En el grupo hidrocortisona y en el grupo placebo, respectivamente, la edad media fue de 63 años en ambos y los varones fueron el 66% y el 67%.",
-                "La escala SAPS II, que va de 0 a 163 y en la que una puntuación mayor indica mayor gravedad, promedió 49.5 y 48.6.",
-                "El lactato fue de 3.9 y 4.1 mmol/l, y la presión sistólica, de 94 y 95 mm Hg.",
-                "Recibían vasopresores o inotrópicos el 99% y el 98%, sobre todo noradrenalina, y ventilación mecánica el 91% y el 86%.",
                 "Fue una población en buena parte quirúrgica: el 55% y el 54% ingresaron tras una cirugía de urgencia, y el foco más frecuente fue el abdominal.",
-                "Este perfil importa porque limita la extrapolación a otros focos, como el pulmonar, presente en menos de 4 de cada 10 pacientes.",
-                "Recibieron etomidato antes de entrar el 20.3% y el 18.1%; una sola dosis de este anestésico puede inhibir el metabolismo de los corticoides durante al menos 24 horas, y en el estudio se asoció con más falta de respuesta a la corticotropina.",
-                "La escala SOFA, que mide la disfunción de seis órganos de 0 a 24 puntos y en la que una puntuación mayor indica más disfunción, promedió 10.6 en ambos."
+                "Recibieron etomidato antes de entrar el 20.3% del grupo hidrocortisona y el 18.1% del grupo placebo"
               ]
             },
             "separacion": {
-              "frase": "CORTICUS admitió el choque iniciado en las 72 horas previas, tras ampliar la ventana durante el estudio de 24 a 72 horas, y el 87% de ambos grupos recibió al menos el 90% de las dosis.",
+              "frase": "CORTICUS admitió el choque iniciado en las 72 horas previas, con una ventana originalmente de 24 horas que se amplió sin que, según su resumen, los documentos digan cuándo ni por qué, y el 87% de ambos grupos recibió al menos el 90% de las dosis.",
               "cita": [
                 "Tenían shock séptico de inicio en las 72 horas previas y debían seguir hipotensos o con vasopresores en el momento de entrar.",
-                "La segunda es la población: la ventana para entrar se amplió durante el estudio de 24 a 72 horas, para entrar bastaba con recibir vasopresores, sin exigir hipotensión persistente pese a ellos, y predominó el shock abdominal posquirúrgico, lo que limita la aplicación a pacientes con shock refractario o tratados en las primeras horas.",
-                "El 87% de ambos grupos recibió al menos el 90% de las dosis.",
-                "Recibieron corticoides abiertos después de entrar 11 pacientes con hidrocortisona y 10 con placebo, el 4.2% del total.",
-                "a esto se suman 15 pacientes que cumplían criterios de exclusión y se conservaron en el análisis por intención de tratar, y un análisis de seguridad por protocolo"
+                "la ventana para entrar, originalmente de 24 horas, se amplió a 72 horas, sin que los documentos digan cuándo ni por qué",
+                "El 87% de ambos grupos recibió al menos el 90% de las dosis."
               ]
             },
             "limitacion": {
               "frase": "CORTICUS incluyó a 500 de los 800 pacientes previstos y la mortalidad fue menor de la supuesta; según su resumen, sus intervalos de confianza no permiten descartar ni un beneficio moderado ni un daño.",
-              "cita": [
-                "La primera y más importante es la falta de poder: se incluyó a 500 de los 800 pacientes previstos y la mortalidad fue menor de la supuesta, de modo que los intervalos de confianza son amplios y no permiten descartar ni un beneficio moderado ni un daño.",
-                "Solo se incluyeron 500 pacientes, por un reclutamiento lento, que los autores atribuyen a la pérdida de equilibrio clínico ante las guías que ya recomendaban los corticoides, por el fin de la financiación y por la caducidad del fármaco del estudio.",
-                "La segunda es la población: la ventana para entrar se amplió durante el estudio de 24 a 72 horas, para entrar bastaba con recibir vasopresores, sin exigir hipotensión persistente pese a ellos, y predominó el shock abdominal posquirúrgico, lo que limita la aplicación a pacientes con shock refractario o tratados en las primeras horas.",
-                "La tercera es la clasificación de la respuesta suprarrenal, alterada por el etomidato en casi 1 de cada 5 pacientes; a esto se suman 15 pacientes que cumplían criterios de exclusión y se conservaron en el análisis por intención de tratar, y un análisis de seguridad por protocolo."
-              ]
+              "cita": "La primera y más importante es la falta de poder: se incluyó a 500 de los 800 pacientes previstos y la mortalidad fue menor de la supuesta, de modo que los intervalos de confianza son amplios y no permiten descartar ni un beneficio moderado ni un daño."
             }
           },
           "revision": {
-            "fecha": "2026-11-15",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Versión breve: cotejo de cada frase contra su cita y revisión del fiscal, que además comprobó que las tres frases de la ficha dicen lo decisivo; sus propuestas se aplicaron."
+            "omisiones": "VERDE"
           }
         },
         {
@@ -5156,7 +5136,7 @@
             },
             "poblacion": {
               "frase": "ADRENAL incluyó adultos con choque séptico y ventilación mecánica, con al menos 4 horas de vasopresores, en 69 unidades de cuidados intensivos de Australia, el Reino Unido, Nueva Zelanda, Arabia Saudita y Dinamarca.",
-              "cita": "Se incluyeron 3800 adultos con shock séptico y ventilación mecánica en 69 unidades de cuidados intensivos de Australia, el Reino Unido, Nueva Zelanda, Arabia Saudita y Dinamarca, todos con al menos 4 horas de vasopresores previos a la aleatorización."
+              "cita": "Se incluyeron 3800 adultos con shock séptico y ventilación mecánica en 69 unidades de cuidados intensivos de Australia, el Reino Unido, Nueva Zelanda, Arabia Saudita y Dinamarca, con al menos 4 horas de vasopresores previos a la aleatorización como criterio de inclusión."
             },
             "desenlace": {
               "frase": "ADRENAL midió como desenlace primario la muerte por cualquier causa a los 90 días.",
@@ -5169,35 +5149,28 @@
             "pacientes": {
               "frase": "ADRENAL incluyó pacientes de los que aproximadamente un tercio en cada grupo tuvo un ingreso quirúrgico y dos tercios uno médico, con una mediana de APACHE II de 24.0 puntos en el grupo de hidrocortisona y de 23.0 en el grupo placebo.",
               "cita": [
-                "La gravedad, medida con el puntaje APACHE II, una escala de 0 a 71 puntos en la que valores más altos indican mayor riesgo de muerte y en la que un puntaje de 25 o más suele usarse como punto de corte para identificar a los pacientes de mayor riesgo, fue prácticamente idéntica en ambos grupos: mediana de 24.0 puntos (rango intercuartílico, 19.0 a 29.0) en el grupo de hidrocortisona y de 23.0 puntos (rango intercuartílico, 18.0 a 29.0) en el grupo placebo.",
-                "La edad media fue de 62.3±14.9 años en el grupo de hidrocortisona y 62.7±15.2 años en el grupo placebo, con una proporción de varones de 60.4% y 61.3%, respectivamente.",
-                "El origen de la infección fue predominantemente pulmonar en los pacientes con ingreso médico y abdominal en los pacientes con ingreso quirúrgico, con distribución similar entre los dos grupos; aproximadamente un tercio de los pacientes en cada grupo tuvo un ingreso quirúrgico y dos tercios uno médico."
+                "aproximadamente un tercio de los pacientes en cada grupo tuvo un ingreso quirúrgico y dos tercios uno médico",
+                "La gravedad, medida con el puntaje APACHE II (Acute Physiology and Chronic Health Evaluation, evaluación de fisiología aguda y salud crónica), una escala de 0 a 71 puntos en la que valores más altos indican mayor riesgo de muerte y en la que un puntaje de 25 o más suele usarse como punto de corte para identificar a los pacientes de mayor riesgo, fue similar en ambos grupos: mediana de 24.0 puntos (rango intercuartílico, 19.0 a 29.0) en el grupo de hidrocortisona y de 23.0 puntos (rango intercuartílico, 18.0 a 29.0) en el grupo placebo."
               ]
             },
             "separacion": {
-              "frase": "ADRENAL administró el régimen asignado a 1834 de 1837 pacientes (99.8%) en el grupo de hidrocortisona y a 1838 de 1843 (99.7%) en el grupo placebo, con una adherencia media superior al 95% en ambos grupos.",
-              "cita": [
-                "El régimen asignado fue recibido por 1834 de 1837 pacientes (99.8%) en el grupo de hidrocortisona y por 1838 de 1843 (99.7%) en el grupo placebo, con una adherencia media al esquema de dosificación superior al 95% en ambos grupos.",
-                "Segundo, el material suplementario documenta un número considerable de desviaciones de protocolo, incluida la aleatorización de pacientes que en realidad no cumplían todos los criterios de inclusión, por ejemplo, por no llevar al menos 4 horas con vasopresores al momento de la aleatorización o por haber recibido etomidato previamente, con una frecuencia similar en ambos grupos (73 desviaciones de este tipo en el grupo de hidrocortisona y 63 en el grupo placebo); también se registraron errores en la administración del fármaco del estudio, como dosis omitidas o interrupciones tempranas del tratamiento, en más de 300 ocasiones por grupo.",
-                "Un análisis de sensibilidad post hoc que excluyó a los pacientes que habían recibido corticosteroides de rescate fuera del protocolo tampoco modificó el resultado principal (razón de momios, 0.96; IC 95%, 0.82 a 1.12; P=0.59)."
-              ]
+              "frase": "ADRENAL administró el régimen asignado a 1834 de 1837 pacientes (99.8%) en el grupo de hidrocortisona y a 1838 de 1843 (99.7%) en el grupo placebo, con una adherencia media al esquema de dosificación de 95.2% y 94.9%, respectivamente.",
+              "cita": "El régimen asignado fue recibido por 1834 de 1837 pacientes (99.8%) en el grupo de hidrocortisona y por 1838 de 1843 (99.7%) en el grupo placebo, con una adherencia media al esquema de dosificación de 95.2% (DE 11.3) en el grupo de hidrocortisona y de 94.9% (DE 12.1) en el grupo placebo."
             },
             "limitacion": {
               "frase": "ADRENAL registró los eventos adversos únicamente cuando el clínico tratante los consideró relacionados con el fármaco, y aleatorizó a pacientes que no cumplían todos los criterios de inclusión, que se mantuvieron en el análisis.",
               "cita": [
-                "Primero, un riesgo de sesgo de notificación en la evaluación de la seguridad: los eventos adversos se registraron únicamente cuando el clínico tratante los consideró relacionados con el fármaco del estudio, sin adjudicación independiente de ese juicio, lo que pudo subestimar o sobreestimar de forma desigual el perfil de seguridad real.",
-                "Segundo, el material suplementario documenta un número considerable de desviaciones de protocolo, incluida la aleatorización de pacientes que en realidad no cumplían todos los criterios de inclusión, por ejemplo, por no llevar al menos 4 horas con vasopresores al momento de la aleatorización o por haber recibido etomidato previamente, con una frecuencia similar en ambos grupos (73 desviaciones de este tipo en el grupo de hidrocortisona y 63 en el grupo placebo); también se registraron errores en la administración del fármaco del estudio, como dosis omitidas o interrupciones tempranas del tratamiento, en más de 300 ocasiones por grupo.",
-                "Ninguna de estas desviaciones motivó la exclusión de los pacientes afectados, que se mantuvieron en el análisis por intención de tratar, lo que preserva la validez del resultado principal pero pudo diluir ligeramente el efecto real de la intervención.",
-                "Tercero, el ensayo no recogió todas las infecciones secundarias posibles, sino únicamente la bacteriemia y la fungemia, por ser desenlaces menos sujetos a error diagnóstico, lo que pudo dejar fuera otras formas de superinfección asociadas al uso de corticosteroides."
+                "los eventos adversos se registraron únicamente cuando el clínico tratante los consideró relacionados con el fármaco del estudio, sin adjudicación independiente de ese juicio, lo que, según los autores, puede debilitar las inferencias sobre los eventos adversos.",
+                "Segundo, el artículo documenta en sus datos complementarios un número considerable de desviaciones de protocolo, incluida la aleatorización de pacientes que en realidad no cumplían todos los criterios de inclusión",
+                "Ninguna de estas desviaciones motivó la exclusión de los pacientes afectados, que se mantuvieron en el análisis por intención de tratar."
               ]
             }
           },
           "revision": {
-            "fecha": "2026-11-15",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Versión breve: cotejo de cada frase contra su cita y revisión del fiscal, que además comprobó que las tres frases de la ficha dicen lo decisivo; sus propuestas se aplicaron."
+            "omisiones": "VERDE"
           }
         },
         {
@@ -5291,7 +5264,7 @@
       "condicion": "Enfermedad crítica",
       "area": "Medicina Crítica",
       "fecha_publicacion": "2026-11-15",
-      "fecha_revision": "2026-11-26",
+      "fecha_revision": "2026-12-23",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos ingresados en cuidados intensivos o con ingreso previsto en ellos, con oxígeno suplementario o ventilación mecánica, cuya comparación principal son dos o más METAS de oxigenación (de PaO2, de saturación, u oxigenoterapia conservadora frente a liberal o habitual) mantenidas durante días: toda la ventilación o la estancia, o un periodo fijo de varios días. No pertenecen al núcleo: los ensayos cuya población de inclusión es el paro cardiaco; los hechos solo en pacientes con oxigenación por membrana extracorpórea; los que comparan una fracción fija de oxígeno o una hiperoxia aplicada solo durante horas o durante un procedimiento; los que se inician y se aplican fuera de cuidados intensivos (prehospitalario, quirófano, planta), pero no los que incluyen pacientes en urgencias con ingreso previsto a cuidados intensivos y mantienen la meta en la unidad; los de dispositivos o modos de dar oxígeno (alto flujo, ventilación no invasiva); los de titulación automática; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados en adultos que comparan METAS de oxigenación en otra población o ámbito (tras un paro cardiaco, con oxigenación por membrana extracorpórea, fuera de cuidados intensivos) o que comparan cómo alcanzar una misma meta de oxigenación (titulación automática frente a manual), en cualquier ámbito hospitalario; un sistema de titulación automática no cuenta como dispositivo de dar oxígeno. No se añaden los de dispositivos o modos de dar oxígeno (alto flujo, ventilación no invasiva, preoxigenación), los de oxigenoterapia domiciliaria ni los de otras intervenciones que solo miden la oxigenación como desenlace. Ante la duda, no se añade.",
       "ejes": [
@@ -5373,25 +5346,28 @@
           "id": 60,
           "diseno": {
             "intervencion": {
-              "frase": "ICU-ROX comparó una saturación por debajo de 97% con un cuidado habitual sin límite superior de saturación.",
-              "cita": "El grupo conservador mantenía la saturación por debajo de 97%, reduciendo la fracción inspirada de oxígeno hasta 0.21 en cuanto era posible, mientras el grupo habitual no tenía límite superior de saturación ni de oxígeno inspirado."
+              "frase": "ICU-ROX comparó una saturación por debajo de 97% con una oxigenoterapia habitual sin medidas que limitaran la saturación.",
+              "cita": [
+                "El grupo conservador reducía la fracción inspirada de oxígeno hasta 0.21 en cuanto era posible y mantenía la saturación por debajo de 97%; el habitual no tenía esos límites.",
+                "El comparador fue la oxigenoterapia habitual, sin medidas que limitaran la fracción inspirada de oxígeno ni la saturación"
+              ]
             },
             "poblacion": {
-              "frase": "ICU-ROX incluyó adultos con expectativa de ventilación mecánica prolongada, en 21 unidades de cuidados intensivos de Australia y Nueva Zelanda.",
-              "cita": "Participaron 1000 adultos con expectativa de ventilación mecánica prolongada en 21 unidades de cuidados intensivos de Australia y Nueva Zelanda."
+              "frase": "ICU-ROX incluyó adultos con ventilación mecánica prevista más allá del día siguiente al reclutamiento, en 21 unidades de cuidados intensivos de Australia y Nueva Zelanda.",
+              "cita": "Participaron 1000 adultos con ventilación mecánica prevista más allá del día siguiente al reclutamiento en 21 unidades de cuidados intensivos de Australia y Nueva Zelanda."
             },
             "desenlace": {
-              "frase": "ICU-ROX midió como desenlace primario el número de días libres de ventilador.",
-              "cita": "El desenlace primario fue el número de días libres de ventilador."
+              "frase": "ICU-ROX midió como desenlace primario el número de días libres de ventilador entre la aleatorización y el día 28.",
+              "cita": "El desenlace primario fue el número de días libres de ventilador entre la aleatorización y el día 28."
             },
             "tamano": {
               "frase": "ICU-ROX analizó 965 pacientes.",
-              "cita": "con 965 pacientes analizados por intención de tratar tras el retiro de consentimiento de 35 participantes."
+              "cita": "965 analizados por intención de tratar tras 35 retiros del consentimiento."
             },
             "pacientes": {
               "frase": "ICU-ROX incluyó pacientes con una puntuación media APACHE II de aproximadamente 23.5 puntos en ambos brazos y alrededor del 40% con una enfermedad neurológica aguda como motivo de ingreso.",
               "cita": [
-                "Las características basales fueron similares entre los grupos: la edad media rondaba los 58 años, cerca del 63% eran varones, y la puntuación media en la escala APACHE II, que va de 0 a 71 y donde valores más altos indican mayor gravedad y riesgo de muerte, fue de aproximadamente 23.5 puntos en ambos brazos",
+                "la puntuación media en la escala APACHE II (evaluación de la fisiología aguda y de la salud crónica), que va de 0 a 71 y donde valores más altos indican mayor gravedad y riesgo de muerte, fue de aproximadamente 23.5 puntos en ambos brazos",
                 "Alrededor del 40% de los pacientes tenía una enfermedad neurológica aguda como motivo de ingreso"
               ]
             },
@@ -5404,17 +5380,16 @@
             "limitacion": {
               "frase": "ICU-ROX fue abierto para el personal clínico y, según su resumen, sus hallazgos podrían no extrapolarse a pacientes con ventilación mecánica menos crítica.",
               "cita": [
-                "Entre las limitaciones, también en tres puntos, se cuenta que el diseño abierto para el personal clínico pudo introducir sesgo de desempeño en decisiones como el destete ventilatorio; que los datos de empleo, cognición y calidad de vida se midieron solo en sobrevivientes, lo que introduce un sesgo de selección posterior a la aleatorización que puede favorecer o perjudicar a cualquiera de los dos grupos de forma impredecible; y que las 67 desviaciones de protocolo relacionadas con el tratamiento, en su mayoría por no lograr reducir la fracción inspirada de oxígeno en el grupo conservador, pudieron atenuar el contraste real entre estrategias.",
-                "La validez interna se apoya en la aleatorización centralizada y el análisis por intención de tratar, mientras que la validez externa se ve limitada porque los pacientes elegibles que no llegaron a aleatorizarse tenían enfermedad menos grave y menor mortalidad que los incluidos, por lo que los hallazgos podrían no extrapolarse a pacientes con ventilación mecánica menos crítica."
+                "el diseño abierto para el personal clínico pudo introducir sesgo de desempeño en decisiones como el destete ventilatorio",
+                "la validez externa se ve limitada porque los pacientes elegibles que no llegaron a aleatorizarse tenían enfermedad menos grave y menor mortalidad que los incluidos, por lo que los hallazgos podrían no extrapolarse a pacientes con ventilación mecánica menos crítica."
               ]
             }
           },
           "revision": {
-            "fecha": "2026-11-15",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Versión breve: cotejo de cada frase contra su cita y revisión del fiscal, que además comprobó que las tres frases de la ficha dicen lo decisivo; sus propuestas se aplicaron."
+            "omisiones": "VERDE"
           }
         },
         {
@@ -5422,7 +5397,7 @@
           "diseno": {
             "intervencion": {
               "frase": "LOCO2 comparó una presión arterial de oxígeno de 55 a 70 mmHg y una saturación de 88 a 92% con una presión de 90 a 105 mmHg y una saturación de 96% o más.",
-              "cita": "Durante 7 días, el grupo conservador buscó una PaO2 de 55 a 70 mmHg y una SpO2 de 88 a 92%; el liberal, una PaO2 de 90 a 105 mmHg y una SpO2 de 96% o más."
+              "cita": "Durante 7 días, el grupo conservador buscó una presión arterial de oxígeno (PaO2) de 55 a 70 mmHg y una saturación por pulsioximetría de 88 a 92%; el liberal, de 90 a 105 mmHg y de 96% o más."
             },
             "poblacion": {
               "frase": "LOCO2 incluyó adultos con síndrome de dificultad respiratoria aguda, intubados hacía menos de 12 horas, en 13 unidades de cuidados intensivos de Francia.",
@@ -5433,16 +5408,15 @@
               "cita": "El desenlace primario fue la muerte a los 28 días."
             },
             "tamano": {
-              "frase": "LOCO2 analizó 201 pacientes y se detuvo con 205 de los 850 planeados, por señales de daño y futilidad.",
-              "cita": "Se planearon 850 pacientes, pero el comité de seguridad lo detuvo con 205 por señales de daño y futilidad. Se analizaron 201."
+              "frase": "LOCO2 analizó 201 pacientes y se detuvo con 205 aleatorizados de los 850 planeados, por señales de daño y futilidad.",
+              "cita": "Se planearon 850 pacientes, pero el comité de seguridad lo detuvo con 205 aleatorizados por señales de daño y futilidad. Se analizaron 201 por intención de tratar modificada."
             },
             "pacientes": {
-              "frase": "LOCO2 incluyó pacientes con un síndrome grave: el 75.8% del grupo conservador y el 76.5% del liberal tenían una PaO2/FiO2 de 150 mmHg o menos, y unos 7 de cada 10 recibían catecolaminas.",
+              "frase": "LOCO2 incluyó pacientes con síndrome de dificultad respiratoria aguda, el 75.8% del grupo conservador y el 76.5% del liberal con una PaO2/FiO2 de 150 mmHg o menos, y excluyó a aquellos con lesión cerebral o paro cardiaco.",
               "cita": [
-                "La edad media fue de 63 años y en torno a dos tercios eran varones.",
-                "Era un síndrome grave: la PaO2/FiO2 media fue de 116.8 y 120.1 mmHg con una FiO2 cercana al 80%, el 75.8% del grupo conservador y el 76.5% del liberal tenían una PaO2/FiO2 de 150 mmHg o menos, y alrededor del 42% de 100 mmHg o menos; unos 7 de cada 10 recibían catecolaminas.",
-                "La gravedad global se midió con el SAPS III, que va de 0 a 217 y en el que más puntos indican mayor riesgo de muerte, con medias de 66.9 y 67.9, y con la escala SOFA de disfunción orgánica, de 0 a 20 en esta versión, en la que más puntos indican más fallo orgánico, con medias de 9.3 y 8.9.",
-                "La causa fue pulmonar en el 78.8% frente al 72.5%."
+                "La población fueron adultos con síndrome de dificultad respiratoria aguda según la definición de Berlín",
+                "el 75.8% del grupo conservador y el 76.5% del liberal tenían una PaO2/FiO2 de 150 mmHg o menos",
+                "no se aplican a pacientes con lesión cerebral o paro cardiaco, que fueron excluidos"
               ]
             },
             "separacion": {
@@ -5453,21 +5427,18 @@
               ]
             },
             "limitacion": {
-              "frase": "LOCO2 se interrumpió con menos de una cuarta parte de la muestra prevista y su grupo conservador recibió menos decúbito prono, una cointervención que según su resumen puede influir por sí misma en la supervivencia.",
+              "frase": "LOCO2 fue un ensayo abierto que se interrumpió con menos de una cuarta parte de la muestra prevista, lo que, según su resumen, lo deja sin poder para su pregunta principal y vuelve inestables las estimaciones.",
               "cita": [
                 "La primera es la interrupción precoz, con menos de una cuarta parte de la muestra prevista, que deja al ensayo sin poder para su pregunta principal y vuelve inestables las estimaciones, tanto la diferencia a 28 días como la señal de daño a los 90.",
-                "La segunda es el riesgo de sesgo de desempeño propio del diseño abierto: el grupo conservador recibió menos decúbito prono, una cointervención que por sí misma puede influir en la supervivencia del síndrome grave, y esa diferencia podría reflejar ese sesgo o la propia aplicación del protocolo.",
-                "La tercera es la dificultad de mantener una PaO2 tan baja con gasometrías solo cada 6 horas, que pudo exponer a hipoxemias no detectadas, junto con la exclusión de 4 pacientes tras la aleatorización y el cálculo de la muestra con una prueba unilateral.",
-                "Sobre la validez externa, los resultados proceden de unidades francesas y de un síndrome temprano y grave, y no se aplican a pacientes con lesión cerebral o paro cardiaco, que fueron excluidos."
+                "La segunda es el riesgo de sesgo de desempeño propio del diseño abierto"
               ]
             }
           },
           "revision": {
-            "fecha": "2026-11-15",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Versión breve: cotejo de cada frase contra su cita y revisión del fiscal, que además comprobó que las tres frases de la ficha dicen lo decisivo; sus propuestas se aplicaron."
+            "omisiones": "VERDE"
           }
         },
         {
@@ -5559,11 +5530,8 @@
               ]
             },
             "separacion": {
-              "frase": "PILOT tuvo, según su resumen, una separación precisa y bien documentada entre los objetivos asignados, que se modificaron en 3.7%, 2.4% y 6.9% de los pacientes de los grupos bajo, intermedio y alto.",
-              "cita": [
-                "con más de 7.8 millones de mediciones de saturación, que permitió una separación precisa y bien documentada entre los objetivos asignados",
-                "el protocolo permitía que el clínico, el paciente o la familia modificaran el objetivo asignado (ocurrió en 3.7%, 2.4% y 6.9% de los pacientes de los grupos bajo, intermedio y alto)"
-              ]
+              "frase": "PILOT registró una mediana de la saturación media por paciente de 94% con el objetivo bajo, 95% con el intermedio y 97% con el alto, una separación que, según su resumen, fue menor que la que había entre los objetivos.",
+              "cita": "permitió documentar con detalle la separación entre los grupos, aunque esta fue menor que la que había entre los objetivos: la mediana de la saturación media por paciente fue de 94% con el objetivo bajo (por encima de su rango de 88% a 92%), 95% con el intermedio y 97% con el alto"
             },
             "no_informa": {
               "sin_dato": "los valores de saturación, de fracción inspirada de oxígeno ni de presión arterial de oxígeno alcanzados con cada objetivo, ni cuánto tiempo estuvo cada paciente bajo su objetivo",
@@ -5578,11 +5546,10 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-15",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Versión breve: cotejo de cada frase contra su cita y revisión del fiscal, que además comprobó que las tres frases de la ficha dicen lo decisivo; sus propuestas se aplicaron."
+            "omisiones": "VERDE"
           }
         },
         {
@@ -5608,20 +5575,16 @@
               ]
             },
             "pacientes": {
-              "frase": "ICONIC incluyó pacientes con una mediana de 9 en el puntaje SOFA en ambos grupos, alrededor de 3 de cada 4 ingresos médicos y el paro cardiaco como diagnóstico agudo más frecuente (26.6% y 29.2% en los dos grupos).",
+              "frase": "ICONIC incluyó pacientes con una mediana de 9 en el puntaje SOFA en ambos grupos, alrededor de 3 de cada 4 ingresos médicos y el paro cardiaco como diagnóstico agudo más frecuente (26.6% con oxigenación baja y 29.2% con la alta).",
               "cita": [
-                "La gravedad se midió con el puntaje SOFA, que va de 0 a 24 y donde más puntos indican más disfunción orgánica, con una mediana de 9 en ambos grupos",
+                "La gravedad se midió con el puntaje de evaluación secuencial del fallo orgánico (SOFA), que va de 0 a 24 y donde más puntos indican más disfunción orgánica, con una mediana de 9 en ambos grupos",
                 "Alrededor de 3 de cada 4 ingresos fueron médicos.",
-                "El diagnóstico agudo más frecuente fue el paro cardiaco, 26.6% frente a 29.2%"
+                "El diagnóstico agudo más frecuente fue el paro cardiaco, 26.6% con oxigenación baja frente a 29.2% con la alta"
               ]
             },
             "separacion": {
               "frase": "ICONIC registró durante la ventilación mecánica una mediana de presión arterial de oxígeno de 75 mmHg con la estrategia baja frente a 115 mmHg con la alta.",
-              "cita": [
-                "Durante la ventilación mecánica, la mediana de PaO2 fue de 75 mmHg con la estrategia baja frente a 115 mmHg con la alta, una diferencia de 40 mmHg, y la SpO2 mediana fue de 95% frente a 99%; la fracción inspirada mediana fue de 35.5% frente a 48.1%. Ya sin ventilación, la PaO2 fue de 75 frente a 85.5 mmHg. La duración de la ventilación mecánica fue similar, con medianas de 3 y 2.8 días.",
-                "La mediana de estancia en la UCI fue de 4.9 frente a 4.7 días",
-                "Ambos objetivos se mantuvieron hasta el alta de la UCI o hasta 28 días después de la aleatorización, lo que ocurriera antes"
-              ]
+              "cita": "Durante la ventilación mecánica, la mediana de PaO2 fue de 75 mmHg con la estrategia baja frente a 115 mmHg con la alta, una diferencia de 40 mmHg"
             },
             "limitacion": {
               "frase": "ICONIC, según su resumen, carece de poder para descartar diferencias clínicamente importantes y, al entrar en el análisis solo 664 de 882 aleatorizados, no se puede comprobar que los analizados sigan siendo comparables.",
@@ -5632,7 +5595,7 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-26",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"
@@ -5664,7 +5627,7 @@
       "condicion": "Choque séptico o hipotensión inducida por sepsis",
       "area": "Medicina Crítica",
       "fecha_publicacion": "2026-11-16",
-      "fecha_revision": "2026-12-01",
+      "fecha_revision": "2026-12-23",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos con choque séptico o hipotensión inducida por sepsis cuya comparación principal es la CANTIDAD de líquidos intravenosos que se administran, en la reanimación inicial o después de ella: una estrategia que restringe los líquidos, con o sin inicio más temprano de vasopresores, frente a una estrategia con más líquidos o al tratamiento habitual sin límite de volumen. En esta pregunta la «intervención» es siempre la estrategia que restringe los líquidos y el «comparador» la otra, sea cual sea la hipótesis del ensayo. No pertenecen al núcleo: los ensayos sobre el tipo de líquido (cristaloides balanceados, solución salina, coloides o albúmina), sobre la reanimación dirigida por objetivos hemodinámicos o por metas de perfusión, sobre qué vasopresor usar o qué presión arterial buscar, los que comparan solo el momento de inicio del vasopresor sin una regla que restrinja los líquidos, ni los de eliminación de líquidos (diuréticos o ultrafiltración); ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados en adultos con choque séptico sobre CÓMO guiar la reanimación hemodinámica inicial, en uno de estos aspectos y solo estos: reanimación temprana dirigida por objetivos o reanimación guiada por la perfusión periférica (tiempo de llenado capilar). No se añaden los de tipo de líquido (cristaloides balanceados, solución salina, coloides o albúmina), los de qué vasopresor usar o qué presión arterial buscar, los de corticoides, los de antibióticos ni los de eliminación de líquidos. Ante la duda, no se añade.",
       "creacion": {
@@ -5818,9 +5781,10 @@
           "id": 69,
           "diseno": {
             "intervencion": {
-              "frase": "CLOVERS, en su estrategia restrictiva, suspendía los líquidos de mantenimiento y en bolo y permitía solo bolos de rescate hasta un máximo de 2 litros totales ante criterios estrictos de hipoperfusión persistente, mientras se iniciaba o ajustaba noradrenalina.",
+              "frase": "CLOVERS, en su estrategia restrictiva, suspendía los líquidos, salvo bolos a criterio clínico hasta un total de 2 litros (incluido el previo a la aleatorización) y de rescate de 500 ml ante criterios preespecificados, e iniciaba o ajustaba norepinefrina.",
               "cita": [
-                "La intervención fue una estrategia restrictiva de fluidos con priorización temprana de vasopresores: se suspendían los líquidos de mantenimiento y en bolo, permitiendo solo bolos de rescate hasta un máximo de 2 litros totales cuando el paciente cumplía criterios estrictos de hipoperfusión persistente, mientras se iniciaba o ajustaba noradrenalina"
+                "La intervención fue una estrategia restrictiva de fluidos con priorización temprana de vasopresores: se suspendían los líquidos de mantenimiento y en bolo, permitiendo, a criterio del equipo clínico y sin necesidad de cumplir criterios, bolos hasta un total de 2 litros (incluido el líquido previo a la aleatorización), y bolos de rescate de 500 ml ante criterios preespecificados",
+                "mientras se iniciaba o ajustaba norepinefrina"
               ]
             },
             "comparador": {
@@ -5833,46 +5797,44 @@
             "poblacion": {
               "frase": "CLOVERS incluyó adultos con hipotensión inducida por sepsis que persistía pese a haber recibido entre 1 y 3 litros de fluido, en 60 centros de Estados Unidos.",
               "cita": [
-                "La población fueron adultos de 18 años o más, con infección sospechada o confirmada e hipotensión inducida por sepsis, definida como presión arterial sistólica menor de 100 mmHg o presión arterial media menor de 65 mmHg tras recibir al menos 1 litro de cristaloide intravenoso, siempre que la hipotensión persistiera pese a haber recibido entre 1 y 3 litros de fluido",
+                "La población fueron adultos de 18 años o más, con infección sospechada o confirmada e hipotensión inducida por sepsis, definida como presión arterial sistólica menor de 100 mmHg, presión arterial media menor de 65 mmHg o infusión de vasopresor en curso tras recibir al menos 1 litro de fluido intravenoso, siempre que la hipotensión persistiera pese a haber recibido entre 1 y 3 litros de fluido",
                 "Los participantes procedían de 60 centros de Estados Unidos"
               ]
             },
             "desenlace": {
-              "frase": "CLOVERS midió como desenlace primario la muerte por cualquier causa antes del alta a domicilio a los 90 días.",
-              "cita": "El desenlace primario fue la muerte por cualquier causa antes del alta a domicilio a los 90 días."
+              "frase": "CLOVERS midió como desenlace primario la muerte por cualquier causa antes del alta a domicilio hasta el día 90.",
+              "cita": "El desenlace primario fue la muerte por cualquier causa antes del alta a domicilio hasta el día 90"
             },
             "tamano": {
-              "frase": "CLOVERS aleatorizó 1563 pacientes de los 2320 planeados, al detenerse el reclutamiento por futilidad.",
+              "frase": "CLOVERS aleatorizó 1563 pacientes de los 2320 previstos, al detenerse el reclutamiento por futilidad.",
               "cita": [
                 "Se aleatorizaron 1563 pacientes, 782 al grupo restrictivo y 781 al liberal.",
-                "El reclutamiento se detuvo por futilidad antes de alcanzar los 2320 pacientes planeados"
+                "la interrupción anticipada del reclutamiento por futilidad, con 1563 de los 2320 pacientes previstos"
               ]
             },
             "pacientes": {
-              "frase": "CLOVERS incluyó pacientes aleatorizados en urgencias en 91.9%, con una mediana de 2050 ml de fluido antes de aleatorizar en ambos brazos, y excluyó a aquellos con sobrecarga de volumen evidente o cuyo médico tratante rechazara cualquiera de los dos brazos.",
+              "frase": "CLOVERS incluyó un 91.9% de pacientes aleatorizados en urgencias, con una mediana de 2050 ml de fluido antes de aleatorizar en ambos brazos, y excluyó a aquellos con sobrecarga de volumen evidente o cuyo médico tratante rechazara cualquiera de los dos brazos.",
               "cita": [
                 "la mayoría de los pacientes, 91.9%, fueron aleatorizados en el servicio de urgencias",
-                "volumen de fluido recibido antes de aleatorizar prácticamente idéntico, con una mediana de 2050 ml en ambos brazos",
+                "volumen de fluido recibido antes de aleatorizar similar, con una mediana de 2050 ml en ambos brazos",
                 "los más relevantes para interpretar los resultados son la exclusión de pacientes con sobrecarga de volumen evidente y la posibilidad de que el médico tratante rechazara cualquiera de los dos brazos",
                 "negativa del médico tratante a administrar más fluidos según el protocolo liberal o a usar vasopresores según el restrictivo"
               ]
             },
             "separacion": {
-              "frase": "CLOVERS dio 2134 ml menos de fluido en las primeras 24 horas al grupo restrictivo, y los vasopresores se usaron en 59.0% de los pacientes restrictivos frente a 37.2% de los liberales.",
-              "cita": [
-                "el volumen de fluido en las primeras 24 horas fue 2134 ml menor en el grupo restrictivo (IC 95%, -2318 a -1949), mientras que los vasopresores se usaron en 59.0% de los pacientes restrictivos frente a 37.2% de los liberales"
-              ]
+              "frase": "CLOVERS administró en las 24 horas posteriores a la aleatorización una mediana de 1267 ml de fluido en el grupo restrictivo frente a 3400 ml en el liberal, y los vasopresores se usaron en 59.0% de los pacientes restrictivos frente a 37.2% de los liberales.",
+              "cita": "el volumen de fluido en las 24 horas posteriores a la aleatorización fue menor en el grupo restrictivo (mediana 1267 ml frente a 3400 ml en el liberal; diferencia de medianas -2134 ml; IC 95%, -2318 a -1949), mientras que los vasopresores se usaron en 59.0% de los pacientes restrictivos frente a 37.2% de los liberales"
             },
             "limitacion": {
-              "frase": "CLOVERS fue un ensayo abierto con interrupción anticipada del reclutamiento por futilidad y, según su resumen, su validez externa no se extiende a pacientes con reconocimiento tardío de la hipotensión ni con sobrecarga o depleción extrema de volumen.",
+              "frase": "CLOVERS fue un ensayo abierto con interrupción anticipada del reclutamiento por futilidad y, según sus autores, sus resultados pueden no aplicarse a pacientes con reconocimiento tardío de la hipotensión ni con sobrecarga o depleción extrema de volumen.",
               "cita": [
-                "Entre las limitaciones sobresalen tres: el diseño abierto, que pudo introducir sesgo de detección en la notificación de eventos adversos como la sobrecarga de líquidos; la interrupción anticipada del reclutamiento por futilidad, que dejó al estudio con menos poder del planeado",
-                "pero no se extiende a pacientes con reconocimiento tardío de la hipotensión, a quienes presentan sobrecarga o depleción extrema de volumen, ni a aquellos en quienes el médico tratante consideró que ninguna de las dos estrategias era apropiada"
+                "Entre las limitaciones sobresalen tres: el diseño abierto, que pudo introducir sesgo de detección en la notificación de eventos adversos como la sobrecarga de líquidos; la interrupción anticipada del reclutamiento por futilidad, con 1563 de los 2320 pacientes previstos",
+                "Según los autores, los resultados serían aplicables a pacientes que llegan al servicio de urgencias con hipotensión séptica reconocida de forma temprana, que es el perfil predominante en este ensayo, pero pueden no aplicarse a pacientes con reconocimiento tardío de la hipotensión ni a quienes presentan sobrecarga o depleción extrema de volumen"
               ]
             }
           },
           "revision": {
-            "fecha": "2026-11-16",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"
@@ -5983,7 +5945,8 @@
               "frase": "PITSTOP-Fluids registró en la ambulancia una mediana de 1500 mL en el grupo liberal frente a 500 mL en el habitual; en las primeras 24 horas del hospital los volúmenes fueron similares (1225 frente a 1500 mL) y recibieron vasopresores el 22.0% frente al 18.2%.",
               "cita": [
                 "En la ambulancia, el grupo liberal recibió una mediana de 1500 mL frente a 500 mL el habitual.",
-                "En las primeras 24 horas del hospital, los volúmenes de líquidos fueron similares, con una mediana de 1225 mL (RIC 960-2275) en el grupo liberal frente a 1500 mL (RIC 930-2500) en el habitual, y recibieron vasopresores el 22.0% del grupo liberal frente al 18.2% del habitual"
+                "En las primeras 24 horas del hospital, los volúmenes de líquidos fueron similares, con una mediana de 1225 mL (RIC 960-2275) en el grupo liberal frente a 1500 mL (RIC 930-2500) en el habitual",
+                "y recibieron vasopresores el 22.0% del grupo liberal frente al 18.2% del habitual"
               ]
             },
             "limitacion": {
@@ -5997,7 +5960,7 @@
             }
           },
           "revision": {
-            "fecha": "2026-12-01",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"
@@ -6028,7 +5991,7 @@
       "condicion": "Enfermedad crítica",
       "area": "Medicina Crítica",
       "fecha_publicacion": "2026-11-22",
-      "fecha_revision": "2026-11-22",
+      "fecha_revision": "2026-12-23",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos en estado crítico ingresados en unidades de cuidados intensivos cuya comparación principal es el TIPO de cristaloide intravenoso: un cristaloide balanceado (lactato de Ringer, Plasma-Lyte u otra solución multielectrolítica balanceada) frente a la solución salina al 0.9%, usados para la reanimación con líquidos o como cristaloide durante la estancia en la unidad. En esta pregunta la «intervención» es siempre el cristaloide balanceado y el «comparador» la solución salina, sea cual sea la hipótesis del ensayo. De un ensayo factorial pertenece la publicación que compara el tipo de cristaloide, no la que compara otro factor. No pertenecen al núcleo: los ensayos hechos en adultos que no están en estado crítico o en los pacientes de todo el hospital, aunque una parte de ellos ingrese en cuidados intensivos; los que comparan dos cristaloides balanceados entre sí; los de coloides (hidroxietil almidón, albúmina, gelatinas); los de bicarbonato de sodio o de solución salina hipertónica; los de cantidad o velocidad de administración de líquidos; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados cuya comparación principal es un cristaloide balanceado (lactato de Ringer, Plasma-Lyte u otra solución multielectrolítica balanceada) frente a la solución salina en otra población o ámbito, y solo estos: adultos que no están en estado crítico (atendidos en urgencias u hospitalizados fuera de cuidados intensivos) o una política de cristaloide aplicada a los pacientes de todo el hospital. No se añaden los de coloides (hidroxietil almidón, albúmina, gelatinas), los de bicarbonato de sodio o de solución salina hipertónica, los de cantidad o velocidad de administración de líquidos ni los de soluciones de sellado de catéteres. Ante la duda, no se añade.",
       "creacion": {
@@ -6118,7 +6081,7 @@
             "intervencion": {
               "frase": "SMART comparó lactato de Ringer o Plasma-Lyte A, según la preferencia del médico tratante, con solución salina al 0,9% para toda administración intravenosa de cristaloide durante la estancia en la unidad, con asignación por unidad que se alternaba mes a mes.",
               "cita": [
-                "La intervención fue el uso de cristaloides balanceados isotónicos, lactato de Ringer o Plasma-Lyte A, según la preferencia del médico tratante, para toda administración intravenosa de cristaloide durante la estancia en la unidad. El comparador fue la solución salina al 0,9%, empleada de la misma manera.",
+                "La intervención fue el uso de cristaloides balanceados isotónicos, lactato de Ringer o Plasma-Lyte A, según la preferencia del médico tratante, para toda administración intravenosa de cristaloide durante la estancia en la unidad. El comparador fue la solución salina al 0,9%, empleada de la misma manera",
                 "cada mes calendario, cada unidad de cuidados intensivos recibía la asignación de administrar únicamente solución salina o únicamente cristaloides balanceados, y esa asignación se alternaba mes a mes durante todo el periodo de reclutamiento"
               ]
             },
@@ -6145,11 +6108,10 @@
               ]
             },
             "separacion": {
-              "frase": "SMART mantuvo en el análisis principal la exposición a cristaloide no asignado tras un cruce mensual en pacientes que permanecían ingresados, y permitía usar solución salina en pacientes con lesión cerebral traumática independientemente del brazo asignado.",
+              "frase": "SMART mantuvo en el análisis principal la exposición a cristaloide no asignado tras un cruce mensual en pacientes que permanecían ingresados, y en el grupo balanceado podía usarse salina ante hiperpotasemia o lesión cerebral.",
               "cita": [
-                "la única fuente de contaminación identificada, la exposición a cristaloide no asignado tras un cruce mensual en pacientes que permanecían ingresados, se mantuvo en el análisis principal y se abordó específicamente en los análisis de sensibilidad, con resultados congruentes con el hallazgo principal",
-                "A esto se añade que la posibilidad de usar solución salina en pacientes con lesión cerebral traumática, independientemente del brazo asignado, impide extraer conclusiones sobre esta población específica.",
-                "el protocolo permitía usar solución salina en estos pacientes al margen de la asignación de su unidad"
+                "la única fuente de contaminación identificada, la exposición a cristaloide no asignado tras un cruce mensual en pacientes que permanecían ingresados, se mantuvo en el análisis principal",
+                "en ambos grupos el cristaloide no asignado podía pedirse a farmacia si el clínico lo consideraba necesario para un tratamiento seguro, y en el grupo balanceado podía usarse salina ante hiperpotasemia o lesión cerebral, con el umbral de gravedad que fijara el clínico"
               ]
             },
             "limitacion": {
@@ -6158,23 +6120,25 @@
             },
             "no_informa": {
               "sin_dato": "el volumen de cristaloide que recibió cada grupo ni qué proporción de los pacientes recibió cristaloide no asignado",
-              "huella": "7817d48bc4b31d91"
+              "huella": "aa9eee7d1dd82fe7"
             }
           },
           "revision": {
-            "fecha": "2026-11-22",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Veredictos de la retoma del 2026-11-22 (ronda 1, revisores nuevos), sobre el texto final."
+            "omisiones": "VERDE"
           }
         },
         {
           "id": 55,
           "diseno": {
             "intervencion": {
-              "frase": "PLUS comparó Plasma-Lyte 148, una solución multielectrolítica balanceada (BMES), con solución salina al 0.9%, en bolsas idénticas de 1000 mililitros, para toda la reanimación y la terapia cristaloide compatible durante un máximo de 90 días.",
-              "cita": "La intervención fue Plasma-Lyte 148, una solución multielectrolítica balanceada (BMES) con una concentración de cloro más cercana a la del plasma humano que la del salino, administrada en bolsas idénticas de 1000 mililitros para toda la reanimación y la terapia cristaloide compatible durante un máximo de 90 días tras la aleatorización; el volumen y la velocidad de infusión quedaron a criterio del equipo tratante. El comparador fue la solución salina al 0.9%, administrada bajo el mismo esquema."
+              "frase": "PLUS comparó Plasma-Lyte 148, solución multielectrolítica balanceada (BMES), con solución salina al 0.9%, en bolsas idénticas de 1000 mililitros, para toda la reanimación y la terapia cristaloide compatible en cuidados intensivos durante un máximo de 90 días.",
+              "cita": [
+                "La intervención fue Plasma-Lyte 148, una solución multielectrolítica balanceada (BMES) con una concentración de cloro más cercana a la del plasma humano que la del salino, administrada en bolsas idénticas de 1000 mililitros para toda la reanimación y la terapia cristaloide compatible en la unidad de cuidados intensivos durante un máximo de 90 días tras la aleatorización",
+                "El comparador fue la solución salina al 0.9%, administrada bajo el mismo esquema."
+              ]
             },
             "poblacion": {
               "frase": "PLUS incluyó adultos ingresados en la unidad de cuidados intensivos, en quienes el clínico tratante consideraba necesaria la reanimación con líquidos y ambos líquidos se juzgaban igualmente apropiados, en 53 unidades de Australia y Nueva Zelanda.",
@@ -6191,7 +6155,8 @@
               "frase": "PLUS aleatorizó 5037 pacientes en lugar de los 8800 planeados originalmente, tras detenerse el reclutamiento antes de lo previsto por la pandemia de COVID-19.",
               "cita": [
                 "Se aleatorizaron 5037 pacientes: 2515 al grupo BMES y 2522 al grupo salino.",
-                "El reclutamiento se detuvo antes de lo previsto por la pandemia de COVID-19, con una muestra final de 5037 pacientes en lugar de los 8800 planeados originalmente."
+                "El cálculo de tamaño de muestra original preveía 8800 pacientes",
+                "El reclutamiento se detuvo antes de lo previsto por la pandemia de COVID-19, con 5037 pacientes de 8800 planeados."
               ]
             },
             "pacientes": {
@@ -6203,20 +6168,23 @@
               ]
             },
             "separacion": {
-              "frase": "PLUS registró que, tras la aleatorización, el 63.0% del grupo BMES recibió 500 ml o más de salino de forma abierta, sobre todo para diluir medicamentos no compatibles con la solución balanceada, frente al 3.5% de cruce en sentido contrario en el grupo salino.",
-              "cita": "tras la aleatorización, el 63.0% de los pacientes del grupo BMES recibió 500 ml o más de salino de forma abierta, sobre todo para diluir medicamentos no compatibles con la solución balanceada, frente a solo el 3.5% de cruce en sentido contrario en el grupo salino"
+              "frase": "PLUS registró que, tras la aleatorización, el 63.0% del grupo BMES recibió 500 ml o más de salino abierto, sobre todo para administrar medicamentos de compatibilidad no probada con la balanceada, frente al 3.5% de cruce en sentido contrario en el grupo salino.",
+              "cita": "tras la aleatorización, el 63.0% de los pacientes del grupo BMES recibió 500 ml o más de salino de forma abierta, sobre todo para administrar medicamentos cuya compatibilidad con la solución balanceada no se había probado, frente a solo el 3.5% de cruce en sentido contrario en el grupo salino"
             },
             "limitacion": {
-              "frase": "PLUS detuvo el reclutamiento antes de lo previsto por la pandemia de COVID-19 y, según su resumen, existió una contaminación relevante entre los brazos, aunque los análisis de sensibilidad no sugieren que esto haya enmascarado un beneficio real.",
-              "cita": "cabe señalar primero que el reclutamiento se detuvo antes de lo previsto por la pandemia de COVID-19, lo que redujo la muestra de 8800 a poco más de 5000 pacientes y amplió el intervalo de confianza del resultado principal, de modo que este sigue siendo compatible con un cambio de hasta unos 3 puntos porcentuales en la mortalidad en cualquier dirección; segundo, existió una contaminación relevante entre los brazos, tanto antes de la aleatorización, cuando una parte de los pacientes ya había recibido el líquido contrario, como después, cuando la mayoría de los pacientes con BMES recibió salino abierto por incompatibilidad de fármacos, aunque los análisis de sensibilidad no sugieren que esto haya enmascarado un beneficio real"
+              "frase": "PLUS detuvo el reclutamiento antes de lo previsto por la pandemia de COVID-19 y, según su resumen, existió una contaminación relevante entre los brazos, aunque los análisis de sensibilidad arrojaron resultados similares a los del análisis principal.",
+              "cita": [
+                "el reclutamiento se detuvo antes de lo previsto por la pandemia de COVID-19",
+                "existió una contaminación relevante entre los brazos, tanto antes de la aleatorización, cuando una parte de los pacientes ya había recibido el líquido contrario, como después, cuando la mayoría de los pacientes con BMES recibió salino abierto, sobre todo para administrar fármacos cuya compatibilidad con la solución balanceada no se había probado, aunque, según los autores, los análisis de sensibilidad no respaldan que esto haya atenuado un efecto protector",
+                "los análisis de sensibilidad que excluyeron a estos pacientes y el análisis post hoc por ponderación de probabilidad inversa arrojaron resultados similares a los del análisis principal"
+              ]
             }
           },
           "revision": {
-            "fecha": "2026-11-22",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Veredictos de la ronda 1 del 2026-11-18; su texto no cambió después."
+            "omisiones": "VERDE"
           }
         },
         {
@@ -6255,8 +6223,11 @@
               ]
             },
             "separacion": {
-              "frase": "BaSICS registró que ambos grupos recibieron una mediana de 1.5 l el primer día; el líquido asignado se usó el primer día en el 99.7% y el 99.8% y el día 3 en el 65.1% y el 63.5%, y cerca de la mitad recibió cada día cristaloides ajenos al estudio.",
-              "cita": "Ambos grupos recibieron una mediana de 1.5 l el primer día; en el total de pacientes, la mediana acumulada en los tres primeros días fue de 4.1 l, con todos los líquidos, y la de líquido del estudio, de 2.9 l. El líquido asignado se usó el primer día en el 99.7% y el 99.8%, y el día 3 en el 65.1% y el 63.5%; a la vez, cerca de la mitad recibió cada día cristaloides ajenos al estudio, el 52.5% y el 52.8% el primero."
+              "frase": "BaSICS usó el líquido asignado el primer día en el 99.7% del grupo balanceado y el 99.8% del salino, y el día 3 en el 65.1% y el 63.5%; ambos recibieron una mediana de 1.5 l el primer día, y cerca de la mitad recibió cada día cristaloides ajenos al estudio.",
+              "cita": [
+                "Ambos grupos recibieron una mediana de 1.5 l el primer día",
+                "El líquido asignado se usó el primer día en el 99.7% del grupo balanceado y el 99.8% del salino, y el día 3 en el 65.1% y el 63.5%, respectivamente; a la vez, cerca de la mitad recibió cada día cristaloides ajenos al estudio"
+              ]
             },
             "limitacion": {
               "frase": "BaSICS tuvo una mortalidad observada menor que la prevista, limitación de poder según su resumen, algo que, según los autores, podría relacionarse con la baja gravedad y los muchos ingresos quirúrgicos; además, cerca del 68% recibió líquidos antes de entrar.",
@@ -6268,11 +6239,10 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-22",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Veredictos de la retoma del 2026-11-22 (ronda 1, revisores nuevos), sobre el texto final."
+            "omisiones": "VERDE"
           }
         }
       ],
@@ -6300,7 +6270,7 @@
       "condicion": "Ictus isquémico agudo por oclusión de un gran vaso",
       "area": "Medicina Interna",
       "fecha_publicacion": "2026-11-24",
-      "fecha_revision": "2026-11-24",
+      "fecha_revision": "2026-12-23",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos con ictus isquémico agudo por oclusión de un gran vaso (la arteria carótida interna, intracraneal o extracraneal, o la arteria cerebral media en los segmentos que el resumen del ensayo presenta como gran vaso o arteria grande) tratados en ventana tardía y seleccionados por imagen, cuya comparación principal es la trombectomía (mecánica o endovascular) añadida al tratamiento médico frente al tratamiento médico solo. «Ventana tardía» quiere decir que la ventana de tiempo del ensayo empieza a las 6 horas o más tarde desde el inicio de los síntomas o desde la última vez que se vio al paciente sin síntomas (de 6 a 16, de 6 a 24 o de 24 a 72 horas, por ejemplo). «Seleccionados por imagen» quiere decir que el ensayo exigía una discordancia entre el déficit clínico y el volumen del infarto, o tejido salvable en la imagen de perfusión. En esta pregunta la «intervención» es siempre la trombectomía añadida al tratamiento médico y el «comparador» el tratamiento médico solo, que el resumen puede llamar cuidado médico estándar. No pertenecen al núcleo: los ensayos cuya ventana de tiempo empieza antes de las 6 horas, aunque incluyan también a pacientes más tardíos (los de las primeras 6, 12 o 24 horas); los definidos por la oclusión de un vaso mediano o distal; los de ictus leve; los de la circulación posterior; los de trombólisis intravenosa o intraarterial, sola o antes de la trombectomía; los de fármacos antitrombóticos añadidos; los que comparan técnicas, dispositivos o tipos de anestesia de la trombectomía; los de manejo de la presión arterial; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados cuya comparación principal es la trombectomía o el tratamiento intraarterial o endovascular añadido al tratamiento médico o al cuidado habitual, frente a ese tratamiento solo, en el ictus isquémico agudo por oclusión de un gran vaso o de una arteria intracraneal proximal de la circulación anterior, en otra ventana de tiempo o con otra gravedad, y solo estos: el tratamiento dentro de las 6 horas, o el ictus leve dentro de las primeras 24 horas. No se añaden los definidos por la oclusión de un vaso mediano o distal, los de la circulación posterior, los de trombólisis intravenosa (sola o antes de la trombectomía), los de fármacos antitrombóticos añadidos, los que comparan técnicas, dispositivos o tipos de anestesia de la trombectomía ni los de manejo de la presión arterial. Ante la duda, no se añade.",
       "creacion": {
@@ -6520,17 +6490,17 @@
               ]
             },
             "pacientes": {
-              "frase": "LATE-MT exigía NIHSS de 6 o más, núcleo de infarto menor de 50 ml y penumbra de al menos 15 ml; la mediana desde el inicio hasta la aleatorización fue de 38.5 horas y la causa dominante, la aterosclerosis intracraneal, en el 69.6% y el 80.4% de los dos grupos.",
+              "frase": "LATE-MT exigía NIHSS de 6 o más, núcleo de infarto menor de 50 ml y penumbra de al menos 15 ml; la mediana del inicio a la aleatorización fue de 38.5 horas y la causa dominante, la aterosclerosis intracraneal, en el 69.6% con trombectomía y 80.4% del control.",
               "cita": [
-                "Debían tener un déficit al menos moderado, con 6 puntos o más en la escala NIHSS, que mide el déficit neurológico de 0 a 42, y tejido cerebral salvable en la tomografía de perfusión automatizada: un núcleo de infarto menor de 50 ml, una razón entre tejido isquémico e infarto de al menos 1.8 y una penumbra, es decir, tejido mal perfundido pero todavía recuperable, de al menos 15 ml",
-                "La mediana desde el inicio hasta la aleatorización fue de 38.5 horas. La causa dominante fue la aterosclerosis intracraneal, en el 69.6% y el 80.4%"
+                "Debían tener un déficit neurológico con 6 puntos o más en la escala de ictus de los Institutos Nacionales de Salud de Estados Unidos (NIHSS), que mide el déficit neurológico de 0 a 42, y tejido cerebral salvable en la tomografía de perfusión automatizada: un núcleo de infarto menor de 50 ml, una razón entre tejido isquémico e infarto de al menos 1.8 y una penumbra, es decir, tejido mal perfundido pero todavía recuperable, de al menos 15 ml",
+                "La mediana desde el inicio hasta la aleatorización fue de 38.5 horas. La causa dominante fue la aterosclerosis intracraneal, en el 69.6% del grupo de trombectomía y el 80.4% del control"
               ]
             },
             "separacion": {
-              "frase": "LATE-MT hizo la trombectomía en 162 de los 168 asignados y a las 48 horas la arteria estaba recanalizada en el 82.4% frente al 18.0%; el grupo de trombectomía ingresó más a cuidados intensivos, 72.0% frente a 34.5%, y fue intubado más, 31.5% frente a 1.8%.",
+              "frase": "LATE-MT hizo la trombectomía en 162 de los 168 asignados; a las 48 horas había recanalización en el 82.4% frente al 18.0% del control, y el grupo de trombectomía ingresó más a cuidados intensivos, 72.0% frente a 34.5%, y fue intubado más, 31.5% frente a 1.8%.",
               "cita": [
                 "La trombectomía se hizo en 162 de los 168 pacientes asignados (96.4%)",
-                "A las 48 horas, la arteria estaba recanalizada en el 82.4% frente al 18.0%.",
+                "A las 48 horas, la arteria estaba recanalizada en el 82.4% con trombectomía frente al 18.0% en el control.",
                 "el grupo de trombectomía recibió más tirofibán, 75.6% frente a 58.9%, y más manitol, 31.5% frente a 8.3%, y menos antiagregantes orales; después ingresó más a cuidados intensivos, 72.0% frente a 34.5%, y fue intubado con mucha más frecuencia, 31.5% frente a 1.8%"
               ]
             },
@@ -6543,11 +6513,10 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-24",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Veredictos de la ronda 2 (revisores nuevos), sobre el texto final."
+            "omisiones": "VERDE"
           }
         }
       ],
@@ -6871,7 +6840,7 @@
       "condicion": "Infarto de miocardio con choque cardiogénico",
       "area": "Medicina Crítica",
       "fecha_publicacion": "2026-11-29",
-      "fecha_revision": "2026-11-29",
+      "fecha_revision": "2026-12-23",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos con infarto agudo de miocardio complicado por choque cardiogénico, con o sin elevación del segmento ST, cuya comparación principal es AÑADIR un dispositivo de soporte circulatorio mecánico al tratamiento habitual frente a ese mismo tratamiento sin el dispositivo. Cuentan como dispositivo de soporte circulatorio mecánico el balón de contrapulsación intraaórtico, la bomba de flujo microaxial percutánea y el soporte vital extracorpóreo (oxigenación por membrana extracorpórea venoarterial). El «tratamiento habitual» es el que el resumen del ensayo llama tratamiento médico habitual, atención estándar o revascularización temprana con tratamiento médico. En esta pregunta la «intervención» es siempre el dispositivo añadido y el «comparador» el tratamiento habitual sin él, aunque el protocolo permita al grupo de comparación escalar a otro soporte ante el deterioro hemodinámico o una complicación mecánica. No pertenecen al núcleo: los ensayos que comparan dos dispositivos entre sí; los de choque cardiogénico de otra causa o de cualquier causa; los que evalúan el dispositivo fuera del choque cardiogénico por infarto (intervención coronaria percutánea de alto riesgo, paro cardiaco, insuficiencia respiratoria); los de fármacos vasopresores o inotrópicos; los de estrategia de revascularización; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados en adultos con infarto agudo de miocardio complicado por choque cardiogénico cuya comparación principal es entre dos dispositivos de soporte circulatorio mecánico (por ejemplo, una bomba de flujo microaxial percutánea frente al balón de contrapulsación intraaórtico). No se añaden los de fármacos vasopresores o inotrópicos, los de estrategia de revascularización, los que evalúan un dispositivo fuera del choque cardiogénico por infarto (intervención coronaria percutánea de alto riesgo, paro cardiaco, insuficiencia respiratoria), los de reanimación cardiopulmonar extracorpórea, ni los análisis secundarios, los seguimientos o los metaanálisis. Ante la duda, no se añade.",
       "creacion": {
@@ -6986,7 +6955,7 @@
             "tamano": {
               "frase": "ECLS-SHOCK aleatorizó 420 pacientes en 44 centros de Alemania y Eslovenia; tras excluir a tres que no otorgaron su consentimiento, se analizaron 417.",
               "cita": [
-                "Se aleatorizaron 420 pacientes de 877 evaluados en 44 centros; tras excluir a tres que no otorgaron su consentimiento, se analizaron 417 pacientes, 209 en el grupo ECLS y 208 en el grupo control.",
+                "Se aleatorizaron 420 pacientes de 877 evaluados en 44 centros; tras excluir a tres que no otorgaron su consentimiento, se analizaron por intención de tratar 417 pacientes, 209 en el grupo ECLS y 208 en el grupo control.",
                 "El estudio se realizó en Alemania y Eslovenia."
               ]
             },
@@ -6998,23 +6967,27 @@
               ]
             },
             "separacion": {
-              "frase": "ECLS-SHOCK registró que, en el grupo control, 28 pacientes (15.4%) recibieron otro soporte circulatorio mecánico, sobre todo un dispositivo microaxial transvalvular, y en 26 (12.5%) se inició el soporte vital extracorpóreo.",
-              "cita": "En el grupo control, 28 pacientes (15.4%) recibieron otro soporte circulatorio mecánico, sobre todo un dispositivo microaxial transvalvular, y en 26 (12.5%) se inició ECLS."
+              "frase": "ECLS-SHOCK no inició el soporte vital extracorpóreo en 17 pacientes del grupo ECLS (8.1%) y sí en 26 del grupo control (12.5%); de los 182 del control sin ECLS, 28 (15.4%) recibieron otro soporte circulatorio mecánico, sobre todo un dispositivo microaxial.",
+              "cita": [
+                "No se inició ECLS en 17 pacientes del grupo ECLS (8.1%), 4 de ellos fallecidos antes de iniciarlo, y sí en 26 del grupo control (12.5%)",
+                "En el grupo control, 28 de los 182 pacientes sin ECLS (15.4%) recibieron otro soporte circulatorio mecánico, sobre todo un dispositivo microaxial transvalvular, y en 26 de los 208 (12.5%) se inició ECLS."
+              ]
             },
             "limitacion": {
-              "frase": "ECLS-SHOCK fue abierto y se realizó en dos países europeos, en centros con volumen medio y alto de uso del dispositivo, lo que según su resumen podría limitar la extrapolación a otros entornos.",
+              "frase": "ECLS-SHOCK fue abierto y tuvo cruces, aunque los análisis por protocolo y según el tratamiento recibido fueron similares al principal; además, se realizó en solo dos países europeos, lo que según su resumen podría limitar la extrapolación a otros entornos.",
               "cita": [
-                "La primera es el diseño abierto, inevitable dada la naturaleza invasiva del ECLS, que pudo influir en desenlaces secundarios dependientes de decisiones clínicas como la duración de la ventilación.",
-                "La segunda es que el ensayo se realizó en solo dos países europeos, en centros con volumen medio y alto de uso de ECLS, lo que podría limitar la extrapolación a otros entornos"
+                "La primera es el diseño abierto, inevitable dada la naturaleza invasiva del ECLS",
+                "La segunda, que también señalan los autores, son los cruces: 39 pacientes pasaron al otro grupo.",
+                "los análisis por protocolo y según el tratamiento recibido fueron similares al principal",
+                "el ensayo se realizó en solo dos países europeos, en centros con volumen medio y alto de uso de ECLS, lo que podría limitar la extrapolación a otros entornos"
               ]
             }
           },
           "revision": {
-            "fecha": "2026-11-29",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE",
-            "nota": "Veredictos de la ronda 1, sobre el texto final (no cambió después)."
+            "omisiones": "VERDE"
           }
         },
         {
@@ -7158,7 +7131,7 @@
       "condicion": "Insuficiencia cardiaca",
       "area": "Medicina Interna",
       "fecha_publicacion": "2026-11-30",
-      "fecha_revision": "2026-12-02",
+      "fecha_revision": "2026-12-23",
       "criterio": "Publicación principal de un ensayo clínico aleatorizado en adultos con insuficiencia cardiaca, con fracción de eyección reducida, levemente reducida o preservada y con diabetes o sin ella, cuya comparación principal es un inhibidor del cotransportador de sodio-glucosa tipo 2 (inhibidor de SGLT2: dapagliflozina, empagliflozina u otro fármaco que su resumen presente como de esa clase) frente a placebo, y cuyo desenlace primario es un compuesto clínico de muerte cardiovascular y de hospitalización por insuficiencia cardiaca o empeoramiento de la insuficiencia cardiaca (hospitalización o visita urgente por insuficiencia cardiaca). «Con insuficiencia cardiaca» quiere decir que la población del ensayo se define por ella: el resumen la presenta como de pacientes con insuficiencia cardiaca y los criterios de inclusión exigen insuficiencia cardiaca en clase funcional II a IV de la New York Heart Association, una fracción de eyección del ventrículo izquierdo por debajo o por encima de un límite y un péptido natriurético elevado. En esta pregunta la «intervención» es siempre el inhibidor de SGLT2 y el «comparador» el placebo, añadidos al tratamiento habitual de la insuficiencia cardiaca. No pertenecen al núcleo: los ensayos cuya población se define por un infarto agudo de miocardio, aunque exijan riesgo de insuficiencia cardiaca; los de pacientes sometidos a un implante transcatéter de válvula aórtica u otra intervención valvular, aunque exijan insuficiencia cardiaca previa; los de diabetes tipo 2 con riesgo cardiovascular alto o enfermedad cardiovascular y los de enfermedad renal crónica, aunque informen la hospitalización por insuficiencia cardiaca o admitan a pacientes con insuficiencia cardiaca; los que comparan un inhibidor de SGLT2 con el tratamiento estándar sin placebo o con otro fármaco activo; los de otros fármacos en la insuficiencia cardiaca (sacubitrilo-valsartán, finerenona, tirzepatida, digitoxina), solos o combinados con un inhibidor de SGLT2; los que tienen como desenlace primario una medida de síntomas, de capacidad de ejercicio, de laboratorio o de imagen y no un compuesto clínico; ni los ensayos piloto o de factibilidad, los análisis secundarios, los seguimientos o los metaanálisis. Cuáles de esos van como relacionados lo dice `criterio_relacionados`; los demás no se añaden. Ante la duda, no se añade al núcleo.",
       "criterio_relacionados": "Solo ensayos clínicos aleatorizados que comparan un inhibidor de SGLT2 con placebo, o con el tratamiento estándar sin placebo, en adultos cuya población no se define por la insuficiencia cardiaca como la define el criterio del núcleo, pero cuyo desenlace primario es un compuesto clínico que incluye la hospitalización por insuficiencia cardiaca o el empeoramiento de la insuficiencia cardiaca, y solo estos: los de pacientes hospitalizados por un infarto agudo de miocardio con riesgo de insuficiencia cardiaca, y los de pacientes con estenosis aórtica e insuficiencia cardiaca previa sometidos a un implante transcatéter de válvula aórtica. No se añaden los ensayos en la diabetes tipo 2 con riesgo cardiovascular alto o enfermedad cardiovascular, los de enfermedad renal crónica, los de otros fármacos en la insuficiencia cardiaca (sacubitrilo-valsartán, finerenona, tirzepatida, digitoxina), solos o combinados con un inhibidor de SGLT2, ni los análisis secundarios, los seguimientos o los metaanálisis. Ante la duda, no se añade.",
       "creacion": {
@@ -7437,9 +7410,9 @@
               ]
             },
             "pacientes": {
-              "frase": "DELIVER incluyó pacientes con edad media de 71.7 años, fracción de eyección media del 54% y 44.8% con diabetes tipo 2, con inclusión deliberada de hospitalizados o recién hospitalizados y de aquellos con fracción de eyección mejorada desde valores más bajos.",
+              "frase": "DELIVER incluyó pacientes con edad media de 71.8 años con dapagliflozina y 71.5 con placebo, fracción de eyección media del 54% y 44.8% con diabetes tipo 2, y deliberadamente a hospitalizados o recién hospitalizados y a otros con fracción de eyección mejorada.",
               "cita": [
-                "edad media de 71.7 años, una población claramente mayor que la de otros ensayos con este fármaco, 44% mujeres, fracción de eyección media del 54%, tres cuartas partes en clase funcional II, 44.8% con diabetes tipo 2",
+                "edad media de 71.8 años con dapagliflozina y 71.5 con placebo, 44% mujeres, fracción de eyección media del 54%, tres cuartas partes en clase funcional II, 44.8% con diabetes tipo 2",
                 "la inclusión deliberada de pacientes hospitalizados o recién hospitalizados y de aquellos con una fracción de eyección que había mejorado desde valores más bajos"
               ]
             },
@@ -7459,7 +7432,7 @@
             }
           },
           "revision": {
-            "fecha": "2026-11-30",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"
