@@ -9405,8 +9405,8 @@
     "url": "https://resumenestrials.com/trials/bridge-tnk-tenecteplasa-intravenosa-antes-trombectomia-ictus/",
     "title": "BRIDGE-TNK: tenecteplasa intravenosa antes de la trombectomía en el ictus",
     "relacionados": [
-      404,
       405,
+      404,
       383
     ],
     "seo_title": "BRIDGE-TNK trial: tenecteplasa intravenosa antes de la trombectomía en el ictus | Resúmenes Trials",
@@ -12349,7 +12349,7 @@
     "relacionados": [
       448,
       447,
-      404
+      237
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
     "description": "LASTE: A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios…",
@@ -12894,7 +12894,7 @@
     "relacionados": [
       405,
       293,
-      388
+      236
     ],
     "seo_title": "FOCUS trial: enfriamiento intraarterial selectivo con trombectomía endovascular para el ictus isquémico agudo | Resúmenes Trials",
     "description": "FOCUS: La distribución del Rankin modificado a 90 días quedó sin diferencia significativa entre el enfriamiento intraarterial y la trombectomía sola, con…",
@@ -12912,10 +12912,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir una infusión intraarterial selectiva de solución salina fría durante la trombectomía mejora la distribución de la escala de Rankin modificada a 90 días, frente a la trombectomía sola, en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior.",
-      "answer": "La distribución del Rankin modificado a 90 días quedó sin diferencia significativa entre el enfriamiento intraarterial y la trombectomía sola, con medianas de 2 con enfriamiento frente a 3 con trombectomía sola y una OR común ajustada de 1.16 (IC 95% 0.75 a 1.79; p = 0.51) .",
-      "population": "La población fueron adultos de 18 a 80 años con ictus isquémico agudo por oclusión de la carótida interna intracraneal o del segmento M1 de la arteria cerebral media, con una NIHSS (National Institutes of Health Stroke Scale, de 0, sin déficit, a 42, el déficit más grave) de 6 a 25 y un Rankin previo de 0 o 1. La trombectomía debía empezar dentro de las 24 horas desde la última vez que se vio bien al paciente, incluidos los…"
+      "answer": "La distribución del Rankin modificado a 90 días quedó sin diferencia significativa entre el enfriamiento intraarterial y la trombectomía sola, con medianas de 2 con enfriamiento frente a 3 con trombectomía sola y una OR común ajustada de 1.16 (IC 95% 0.75 a 1.79; p = 0.51) ; una OR mayor de 1 favorece al enfriamiento.",
+      "population": "La población fueron adultos de 18 a 80 años con ictus isquémico agudo por oclusión de la carótida interna intracraneal o del segmento M1 de la arteria cerebral media, con una NIHSS (escala de ictus de los Institutos Nacionales de Salud de Estados Unidos, de 0, sin déficit, a 42, el déficit más grave) de 6 a 25 y un Rankin previo de 0 o 1. La trombectomía debía empezar dentro de las 24 horas desde la última vez que se vio bien…"
     },
-    "datePublished": "2026-12-14"
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-24"
   },
   "405": {
     "slug": "chill-art-solucion-salina-enfriada-intraarterial-trombectomia-endovascular-ictus-isquemico-agudo",
