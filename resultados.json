@@ -1,5 +1,46 @@
 [
  {
+  "id": 453,
+  "tipo": "razon",
+  "desenlace": "Supervivencia al alta hospitalaria, frente a la desfibrilación estándar",
+  "medida": "RR ajustado",
+  "sentido": [
+   "Menos supervivencia con la estrategia nueva",
+   "Más supervivencia con la estrategia nueva"
+  ],
+  "filas": [
+   {
+    "grupo": "Desfibrilación secuencial doble",
+    "valor": "2.21",
+    "inferior": "1.33",
+    "superior": "3.67",
+    "cita": "2.21 con la secuencial doble (IC 95%, 1.33 a 3.67",
+    "pdf": {
+     "archivo": "DOSE VF - Defibrillation Strategies for Refractory Ventricular Fibrillation.pdf",
+     "pagina": 1,
+     "texto": "relative risk, 2.21; 95% confidence interval [CI], 1.33 to 3.67"
+    }
+   },
+   {
+    "grupo": "Cambio de vector",
+    "valor": "1.71",
+    "inferior": "1.01",
+    "superior": "2.88",
+    "cita": "1.71 con el cambio de vector (IC 95%, 1.01 a 2.88",
+    "pdf": {
+     "archivo": "DOSE VF - Defibrillation Strategies for Refractory Ventricular Fibrillation.pdf",
+     "pagina": 1,
+     "texto": "1.71; 95% CI, 1.01 to 2.88"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "DOSE VF - Defibrillation Strategies for Refractory Ventricular Fibrillation.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was survival to hospital discharge"
+  }
+ },
+ {
   "id": 452,
   "tipo": "razon",
   "desenlace": "Primera fibrilación auricular persistente en 3 años",
