@@ -8,6 +8,7 @@
     "sin_auditar": 7
   },
   "en_revision": [
+    4,
     122,
     123,
     124,
@@ -15,6 +16,7 @@
     126,
     127,
     128,
+    138,
     153
   ],
   "sin_auditar": [
@@ -27,12 +29,16 @@
     128
   ],
   "con_errores_abiertos": [
+    4,
+    126,
+    127,
+    138,
     153
   ],
   "errores_abiertos": {
     "CRÍTICO": 0,
-    "MAYOR": 1,
-    "MENOR": 207
+    "MAYOR": 6,
+    "MENOR": 377
   },
   "correcciones": [
     {

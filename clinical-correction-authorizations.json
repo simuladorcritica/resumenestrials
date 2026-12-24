@@ -1,18 +1,73 @@
 {
   "schema_version": 1,
-  "base_sha": "d8197603a71e39353d399804e3d804c4febc4cbc",
+  "base_sha": "c59367a34ed809d93593ac92c0caa6ec7e633783",
   "authorizations": [
     {
-      "id": 128,
+      "id": 4,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (24 hallazgos: 22 MENOR, 2 MAYOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\4_LOGICAL/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 122,
       "fields": [
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de la auditoría a fondo del archivo (AU-128-20261223-H1, AU-128-20261223-H2, AU-128-20261223-H3, AU-128-20261223-H4, AU-128-20261223-H5, AU-128-20261223-H6, AU-128-20261223-H7, AU-128-20261223-H8, AU-128-20261223-H9); contrainteligencia APROBADA"
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (13 hallazgos: 13 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\122_COVACTA/contrainteligencia_20261224.md)."
     },
     {
-      "id": 129,
+      "id": 123,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (27 hallazgos: 27 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\123_PARTNER/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 124,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (14 hallazgos: 14 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\124_PARTNER_3/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 125,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (23 hallazgos: 23 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\125_LEADER/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 126,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (12 hallazgos: 11 MENOR, 1 MAYOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\126_PILOT/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 127,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (37 hallazgos: 36 MENOR, 1 MAYOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\127_REMAP-CAP/contrainteligencia.md)."
+    },
+    {
+      "id": 138,
       "fields": [
         "financiacion",
         "hallazgo",
@@ -20,10 +75,57 @@
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de la auditoría a fondo del archivo (AU-129-20261223-H1, AU-129-20261223-H3, AU-129-20261223-H4, AU-129-20261223-H5, AU-129-20261223-H6, AU-129-20261223-H7, AU-129-20261223-H8, AU-129-20261223-H9, AU-129-20261223-H10); contrainteligencia APROBADA"
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (21 hallazgos: 20 MENOR, 1 MAYOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\138_LIBREXIA_ACS/contrainteligencia_20261224.md)."
     },
     {
-      "id": 132,
+      "id": 139,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (13 hallazgos: 13 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\139_PREOXI/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 140,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (18 hallazgos: 18 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\140_SUP-ICU/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 141,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (20 hallazgos: 20 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\141_CULPRIT-SHOCK/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 142,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (21 hallazgos: 21 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\142_PAMPer/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 146,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (16 hallazgos: 16 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\146_STARRT-AKI/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 147,
       "fields": [
         "financiacion",
         "hallazgo",
@@ -31,27 +133,45 @@
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de la auditoría a fondo del archivo (AU-132-20261223-H1, AU-132-20261223-H2, AU-132-20261223-H3, AU-132-20261223-H4, AU-132-20261223-H5, AU-132-20261223-H6, AU-132-20261223-H7, AU-132-20261223-H8, AU-132-20261223-H9, AU-132-20261223-H10, AU-132-20261223-H11, AU-132-20261223-H12, AU-132-20261223-H13); contrainteligencia APROBADA"
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (20 hallazgos: 20 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\147_IDEAL-ICU/contrainteligencia_20261224.md)."
     },
     {
-      "id": 133,
+      "id": 150,
       "fields": [
         "financiacion",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de la auditoría a fondo del archivo (AU-133-20261223-H1, AU-133-20261223-H2, AU-133-20261223-H3, AU-133-20261223-H4, AU-133-20261223-H5, AU-133-20261223-H6, AU-133-20261223-H7, AU-133-20261223-H8, AU-133-20261223-H9, AU-133-20261223-H10); contrainteligencia APROBADA"
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (15 hallazgos: 15 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\150_DEVICE/contrainteligencia_20261224.md)."
     },
     {
-      "id": 136,
+      "id": 154,
       "fields": [
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de la auditoría a fondo del archivo (AU-136-20261223-H1, AU-136-20261223-H2, AU-136-20261223-H3, AU-136-20261223-H4, AU-136-20261223-H5, AU-136-20261223-H6, AU-136-20261223-H7, AU-136-20261223-H8, AU-136-20261223-H9, AU-136-20261223-H10, AU-136-20261223-H11, AU-136-20261223-H12); contrainteligencia APROBADA"
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (16 hallazgos: 16 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\154_RECOVERY/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 265,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (29 hallazgos: 29 MENOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\265_MOST/contrainteligencia_20261224.md)."
+    },
+    {
+      "id": 153,
+      "fields": [
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección (sesion manual 2026-12-24 tanda24) (17 hallazgos: 16 MENOR, 1 MAYOR); equipo editorial y contrainteligencia APROBADA (D:/OneDrive/Escritorio/PAGINA ECA/ARTICULOS/_ORGANIZADOR_DIARIO/revision_nocturna/equipo\\153_CORALreef_Lipids/contrainteligencia_20261224.md)."
     }
   ]
 }
