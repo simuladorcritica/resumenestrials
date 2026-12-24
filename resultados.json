@@ -56,6 +56,59 @@
   }
  },
  {
+  "id": 450,
+  "tipo": "diferencia",
+  "desenlace": "Cambio en la disfagia a 24 semanas (cuestionario DSQ, de 0 a 84, más es peor), uno de los dos desenlaces primarios, en puntos, frente a placebo",
+  "medida": "Diferencia",
+  "sentido": [
+   "Mejor con dupilumab",
+   "Mejor con placebo"
+  ],
+  "filas": [
+   {
+    "grupo": "Dosis semanal, parte A",
+    "valor": "-12.32",
+    "inferior": "-19.11",
+    "superior": "-5.54",
+    "cita": "−12.32 (IC 95% −19.11 a −5.54",
+    "pdf": {
+     "archivo": "Dupilumab in Adults and Adolescents with Eosinophilic Esophagitis.pdf",
+     "pagina": 1,
+     "texto": "–12.32 (95% CI, –19.11 to –5.54) in Part A"
+    }
+   },
+   {
+    "grupo": "Dosis semanal, parte B",
+    "valor": "-9.92",
+    "inferior": "-14.81",
+    "superior": "-5.02",
+    "cita": "−9.92 con la semanal (−14.81 a −5.02",
+    "pdf": {
+     "archivo": "Dupilumab in Adults and Adolescents with Eosinophilic Esophagitis.pdf",
+     "pagina": 1,
+     "texto": "–9.92 (95% CI, –14.81 to –5.02) in Part B"
+    }
+   },
+   {
+    "grupo": "Dosis quincenal, parte B",
+    "valor": "-0.51",
+    "inferior": "-5.42",
+    "superior": "4.41",
+    "cita": "−0.51 con la quincenal (−5.42 a 4.41",
+    "pdf": {
+     "archivo": "Dupilumab in Adults and Adolescents with Eosinophilic Esophagitis.pdf",
+     "pagina": 1,
+     "texto": "difference in Part B, –0.51; 95% CI, –5.42 to 4.41"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Dupilumab in Adults and Adolescents with Eosinophilic Esophagitis.pdf",
+   "pagina": 1,
+   "texto": "The two primary end points at week 24 were histologic"
+  }
+ },
+ {
   "id": 449,
   "tipo": "diferencia",
   "desenlace": "Muerte, fracaso o suspensión del tratamiento, pérdida de seguimiento o recurrencia a 72 semanas (intención de tratar modificada), en puntos porcentuales",
@@ -93,6 +146,34 @@
   },
   "intervalo": "IC 96.6%",
   "nota": "Por protocolo, el análisis que el protocolo tenía por principal, fueron 2 de 57 con BPaLM (4%) y 4 de 33 con el estándar (12%) (−9 puntos; −22 a 4)."
+ },
+ {
+  "id": 448,
+  "tipo": "razon",
+  "desenlace": "Discapacidad a 90 días (escala de Rankin modificada, de 0 a 6)",
+  "medida": "OR generalizada",
+  "sentido": [
+   "Mejor con tratamiento médico solo",
+   "Mejor con trombectomía"
+  ],
+  "filas": [
+   {
+    "valor": "1.51",
+    "inferior": "1.20",
+    "superior": "1.89",
+    "cita": "razón de momios generalizada 1.51; IC 95% 1.20 a 1.89",
+    "pdf": {
+     "archivo": "SELECT2 - Trial of Endovascular Thrombectomy for Large Ischemic Strokes.pdf",
+     "pagina": 1,
+     "texto": "1.51 (95% confidence interval [CI], 1.20 to 1.89"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "SELECT2 - Trial of Endovascular Thrombectomy for Large Ischemic Strokes.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the modified Rankin scale score at 90 days"
+  }
  },
  {
   "id": 447,

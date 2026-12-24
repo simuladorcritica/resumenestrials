@@ -4360,6 +4360,49 @@
       }
     },
     {
+      "id": 448,
+      "fecha": "2026-12-23",
+      "huella": "e1526860c8db5b54",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso."
+        }
+      }
+    },
+    {
       "id": 449,
       "fecha": "2026-12-23",
       "huella": "c0435abcb9954128",
@@ -4399,6 +4442,49 @@
         "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
           "rol": "nada",
           "frase": "Evaluar si una pauta oral de 24 semanas con bedaquilina, pretomanid, linezolid y moxifloxacino es no inferior al tratamiento estándar de 9 a 20 meses en la tuberculosis pulmonar resistente a rifampicina."
+        }
+      }
+    },
+    {
+      "id": 450,
+      "fecha": "2026-12-23",
+      "huella": "14fae4aba7b0542c",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica."
         }
       }
     },
