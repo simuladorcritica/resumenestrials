@@ -5,9 +5,10 @@
 La usan las rutinas que publican resúmenes: cuando un ensayo nuevo pertenece a una pregunta que ya existe, se
 añade aquí y la página de la pregunta, los enlaces entre ensayos, el sitemap y `llms.txt` se regeneran solos.
 
-Nada se edita a mano. Esta herramienta es la única que escribe el archivo y solo SABE AÑADIR y REPONER:
+Nada se edita a mano. Esta herramienta es la única que escribe el archivo y solo SABE AÑADIR, REPONER y SUSTITUIR:
 añade ensayos y preguntas, y repone una frase únicamente cuando el sitio ya la omite (porque una corrección cambió el
-pasaje que citaba). Nunca cambia ni borra una frase ni una pregunta que el sitio está publicando.
+pasaje que citaba). Una frase publicada solo cambia con `sustituir` y tres
+revisiones nuevas en VERDE (decisión del editor, 2026-12-23); ninguna frase ni pregunta publicada se borra.
 
     python tools/preguntas_clinicas.py criterios [--salida ARCHIVO.json]
         Reglas de pertenencia y de redacción comunes y, por pregunta, su criterio de pertenencia (núcleo y relacionados), sus ejes
@@ -29,6 +30,11 @@ pasaje que citaba). Nunca cambia ni borra una frase ni una pregunta que el sitio
     python tools/preguntas_clinicas.py reponer --pregunta SLUG --id N --diseno FRASES.json --revision REVISION.json [--fecha] [--ensayo]
         Repone, para un ensayo que ya está en el núcleo, las frases que `validar` informa como OMITIDAS.
         FRASES.json lleva solo esos ejes. Se niega si alguno de esos ejes tiene hoy una frase publicada.
+
+    python tools/preguntas_clinicas.py sustituir --pregunta SLUG --id N --diseno FRASES.json --revision REVISION.json [--fecha] [--ensayo]
+        Cambia, para un ensayo del núcleo, frases que el sitio publica hoy (por ejemplo, para completar una omisión).
+        FRASES.json lleva solo esos ejes. Pasa las mismas guardas y exige las tres revisiones de la frase nueva en VERDE:
+        una omisión leve no es VERDE. La frase anterior queda en el historial de git y la constancia lo anota.
 
     python tools/preguntas_clinicas.py crear --propuesta PREGUNTA.json [--fecha AAAA-MM-DD] [--ensayo]
         Crea una pregunta NUEVA (decisión del editor, 2026-11-16: «automático con candados»). Es la única forma de
@@ -134,7 +140,7 @@ def leer_revision(ruta, fecha):
         return None, '--revision debe ser {"cotejo": "VERDE", "fiscal": "VERDE", "omisiones": "VERDE"}'
     malos = [k for k in st.QUESTION_REVIEWERS if v.get(k) != "VERDE"]
     if malos:
-        return None, "no están en VERDE las revisiones de: " + ", ".join(malos) + " (con un ROJO o una omisión grave sin resolver, el ensayo no se añade)"
+        return None, "no están en VERDE las revisiones de: " + ", ".join(malos) + " (con un ROJO o una omisión sin resolver, tampoco leve, no se escribe nada)"
     out = {"fecha": fecha, **{k: "VERDE" for k in st.QUESTION_REVIEWERS}}
     if isinstance(v.get("nota"), str) and v["nota"].strip():
         out["nota"] = v["nota"].strip()[:300]
@@ -514,10 +520,14 @@ def cmd_crear(args):
     return 0
 
 
-def cmd_reponer(args):
+def cmd_sustituir(args):
+    return cmd_reponer(args, sustituir=True)
+
+
+def cmd_reponer(args, sustituir=False):
     datos, trials = cargar(), resumenes()
     def no(motivo):
-        print("NO SE REPONE ·", motivo)
+        print("NO SE SUSTITUYE ·" if sustituir else "NO SE REPONE ·", motivo)
         return 1
     q = next((x for x in datos["preguntas"] if x["slug"] == args.pregunta), None)
     if q is None:
@@ -536,7 +546,14 @@ def cmd_reponer(args):
         return no("--diseno debe ser un objeto {eje: {frase, cita}} con al menos un eje")
     omitidas = {e for s, i, e, _ in problemas(datos, trials)[1] if s == q["slug"] and i == args.id}
     vivas = [e for e in diseno if e not in omitidas]
-    if vivas:
+    if sustituir:
+        ocultas = [e for e in diseno if e in omitidas or e not in entrada["diseno"]]
+        if ocultas:
+            return no("solo se sustituyen frases que el sitio publica; para estos ejes usa `reponer`: " + ", ".join(ocultas))
+        iguales = [e for e in diseno if diseno[e] == entrada["diseno"][e]]
+        if iguales:
+            return no("la entrada nueva es igual a la publicada: " + ", ".join(iguales))
+    elif vivas:
         return no("solo se reponen frases que el sitio ya omite; estos ejes no lo están: " + ", ".join(vivas))
     r = trials[st.trial_id(args.id)]
     sigla = st.trial_label(r, entrada)
@@ -550,16 +567,18 @@ def cmd_reponer(args):
     revision, motivo = leer_revision(args.revision, fecha)
     if motivo:
         return no(motivo)
+    if sustituir and "nota" not in revision:
+        revision["nota"] = f"Sustituye la frase publicada de: {', '.join(diseno)}."
     for eje, valor in diseno.items():
         entrada["diseno"][eje] = valor
     entrada["revision"] = revision
     q["fecha_revision"] = max(q["fecha_revision"], fecha)
     st.parse_questions(json.loads(json.dumps(datos)))
     if args.ensayo:
-        print(f"ENSAYO · se repondrían {len(diseno)} frases del resumen {args.id} en {q['slug']}.")
+        print(f"ENSAYO · se {'sustituirían' if sustituir else 'repondrían'} {len(diseno)} frases del resumen {args.id} en {q['slug']}.")
         return 0
     escribir(datos)
-    print(f"REPUESTO · {len(diseno)} frases del resumen {args.id} en {q['slug']}; fecha de revisión {q['fecha_revision']}.")
+    print(f"{'SUSTITUIDO' if sustituir else 'REPUESTO'} · {len(diseno)} frases del resumen {args.id} en {q['slug']}; fecha de revisión {q['fecha_revision']}.")
     return 0
 
 
@@ -578,6 +597,10 @@ def main():
     r.add_argument("--pregunta", required=True); r.add_argument("--id", type=int, required=True)
     r.add_argument("--diseno", required=True); r.add_argument("--fecha"); r.add_argument("--ensayo", action="store_true"); r.add_argument("--revision")
     r.set_defaults(f=cmd_reponer)
+    u = sub.add_parser("sustituir")
+    u.add_argument("--pregunta", required=True); u.add_argument("--id", type=int, required=True)
+    u.add_argument("--diseno", required=True); u.add_argument("--fecha"); u.add_argument("--ensayo", action="store_true"); u.add_argument("--revision")
+    u.set_defaults(f=cmd_sustituir)
     n = sub.add_parser("crear")
     n.add_argument("--propuesta", required=True); n.add_argument("--fecha"); n.add_argument("--ensayo", action="store_true")
     n.set_defaults(f=cmd_crear)
