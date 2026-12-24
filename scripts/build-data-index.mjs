@@ -62,13 +62,14 @@ export function loadResults() {
 }
 const escape = (text) => String(text).replace(/[&<>'"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[c]));
 const signed = (text) => String(text).replace(/^-/, '−');
-export const citedNumbers = (quote) => (String(quote).match(/(?:menos |[-−])?\d+\.\d+/g) || []).map((n) => n.replace(/^(?:menos |−)/, '-'));
+// Con enteros = true también lee cifras sin decimales («−3 puntos; −10 a 3»), sin contar los porcentajes como «IC 95%».
+export const citedNumbers = (quote, enteros = false) => (String(quote).match(enteros ? /(?:menos |[-−])?\d+(?:\.\d+)?(?![\d.]*\s?%)/g : /(?:menos |[-−])?\d+\.\d+/g) || []).map((n) => n.replace(/^(?:menos |−)/, '-'));
+const cites = (quote, test) => [false, true].some((enteros) => test(citedNumbers(quote, enteros)));
 export function resultIsCurrent(result, record) {
   const text = plain(record?.hallazgo) + '\n' + plain(record?.cuerpo);
-  return !!record && result.filas.every((row) => {
-    const n = citedNumbers(row.cita);
-    return text.includes(row.cita) && n[0] === row.valor && n.at(-2) === row.inferior && n.at(-1) === row.superior;
-  }) && (!result.margen || (text.includes(result.margen.cita) && citedNumbers(result.margen.cita).includes(result.margen.valor)))
+  return !!record && result.filas.every((row) => text.includes(row.cita)
+    && cites(row.cita, (n) => n.length >= 3 && n[0] === row.valor && n.at(-2) === row.inferior && n.at(-1) === row.superior))
+    && (!result.margen || (text.includes(result.margen.cita) && cites(result.margen.cita, (n) => n.includes(result.margen.valor))))
     && (!result.nota || text.includes(result.nota));
 }
 // 1, 2 y 5 en cada década, de 0.0001 a 50000.

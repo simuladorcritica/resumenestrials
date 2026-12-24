@@ -27,7 +27,7 @@ if (!fs.existsSync('datos/graficos.json') || fs.readFileSync('datos/graficos.jso
 for (const r of loadResults()) {
   const zero = r.tipo === 'razon' ? 1 : 0;
   if (!['razon', 'diferencia'].includes(r.tipo) || !r.desenlace || !r.medida || r.sentido?.length !== 2 || !r.filas?.length || (r.filas.length > 1 && r.filas.some((f) => !f.grupo))) errors.push(`resultados.json: ficha ${r.id} incompleta`);
-  for (const f of r.filas || []) if (!(+f.inferior <= +f.valor && +f.valor <= +f.superior) || (zero && +f.inferior <= 0) || citedNumbers(f.cita).length < 3) errors.push(`resultados.json: ficha ${r.id}: cifras o cita no válidas`);
+  for (const f of r.filas || []) if (!(+f.inferior <= +f.valor && +f.valor <= +f.superior) || (zero && +f.inferior <= 0) || citedNumbers(f.cita, true).length < 3) errors.push(`resultados.json: ficha ${r.id}: cifras o cita no válidas`);
   // Decisión del editor, 22-dic-2026: cada cifra lleva la frase literal del PDF del artículo de donde sale, con su página.
   // El cotejo con el PDF lo hace la rutina (el PDF no está en el repositorio); aquí se exige la prueba y que sus cifras coincidan.
   for (const [proof, numbers] of [[r.desenlace_pdf, []], ...(r.filas || []).map((f) => [f.pdf, [f.valor, f.inferior, f.superior]]), ...(r.margen ? [[r.margen.pdf, [r.margen.valor]]] : [])]) {

@@ -3713,6 +3713,221 @@
           "frase": "Determinar si la insulina icodec una vez por semana no es inferior a la insulina glargina U100 diaria en el cambio de la HbA1c a las 52 semanas en adultos con diabetes tipo 2 sin insulina previa"
         }
       }
+    },
+    {
+      "id": 433,
+      "fecha": "2026-12-23",
+      "huella": "246d916b43e5cdf7",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si el orforglipron oral diario, en dosis de 12, 24, 36 o 45 mg, reduce el peso corporal a las 26 semanas más que el placebo en adultos con obesidad, o con sobrepeso y alguna enfermedad asociada, sin diabetes."
+        }
+      }
+    },
+    {
+      "id": 434,
+      "fecha": "2026-12-23",
+      "huella": "f41cad4a9b46457e",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la hemodiafiltración de dosis alta reduce la muerte por cualquier causa frente a la hemodiálisis convencional de alto flujo en adultos con insuficiencia renal que ya estaban en hemodiálisis."
+        }
+      }
+    },
+    {
+      "id": 435,
+      "fecha": "2026-12-23",
+      "huella": "e6834d191cee3187",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la supervivencia a los 6 meses del trasplante con un corazón de donante tras la muerte circulatoria, reanimado y evaluado con perfusión extracorpórea, no es inferior a la obtenida con un corazón de donante en muerte encefálica conservado en frío."
+        }
+      }
+    },
+    {
+      "id": 436,
+      "fecha": "2026-12-23",
+      "huella": "2fac4e905f70140b",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si el tirofibán intravenoso es superior al ácido acetilsalicílico oral para lograr un resultado funcional excelente a 90 días (0 o 1 en la escala de Rankin modificada) en adultos con ictus isquémico agudo o en progresión, sin oclusión de vasos cerebrales grandes o medianos."
+        }
+      }
+    },
+    {
+      "id": 437,
+      "fecha": "2026-12-23",
+      "huella": "c6be0cd86aed8797",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3."
+        }
+      }
     }
   ],
   "preguntas": [
