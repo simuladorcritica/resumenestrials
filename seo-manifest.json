@@ -75,8 +75,8 @@
     "title": "RSI: ketamina o etomidato para la intubación traqueal de adultos en estado crítico",
     "relacionados": [
       180,
-      150,
-      11
+      11,
+      150
     ],
     "seo_title": "RSI trial: ketamina o etomidato para la intubación traqueal de adultos en estado crítico | Resúmenes Trials",
     "description": "RSI: Mortalidad a 28 días sin diferencia significativa ( 28.1% vs 29.1% ; diferencia −0.8 puntos; IC 95%, −4.5 a 2.9; p=0.65) y colapso cardiovascular…",
@@ -111,7 +111,7 @@
       251
     ],
     "seo_title": "LOGICAL trial: oxígeno conservador en pacientes sin respuesta tras un paro cardiaco | Resúmenes Trials",
-    "description": "LOGICAL: Sin diferencia significativa en el desenlace funcional a 180 días ( 38.2% vs 39.7% ; RR 0.97; IC 95%, 0.87 a 1.09; p=0.65), con supervivencia al día…",
+    "description": "LOGICAL: Sin diferencia significativa en el desenlace funcional a 180 días ( 38.2% con oxígeno conservador frente a 39.7% con liberal ; RR 0.97; IC 95%, 0.87…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -131,11 +131,11 @@
     ],
     "intent": {
       "question": "Determinar si el oxígeno conservador, frente al liberal, mejora la supervivencia con buena función neurológica en el adulto inconsciente tras un paro cardiaco.",
-      "answer": "Sin diferencia significativa en el desenlace funcional a 180 días ( 38.2% vs 39.7% ; RR 0.97; IC 95%, 0.87 a 1.09; p=0.65), con supervivencia al día 180 similar (48.0% vs 49.7% vivos).",
+      "answer": "Sin diferencia significativa en el desenlace funcional a 180 días ( 38.2% con oxígeno conservador frente a 39.7% con liberal ; RR 0.97; IC 95%, 0.87 a 1.09; p=0.65), con supervivencia al día 180 similar (vivos el 48.0% con conservador y el 49.7% con liberal).",
       "population": "La población fueron adultos de 18 años o más que, tras recuperar la circulación después de un paro cardiaco, permanecían inconscientes y con ventilación mecánica en la unidad de cuidados intensivos, con sospecha de encefalopatía isquémica; es decir, incapaces de obedecer órdenes verbales y con preocupación clínica por posible daño cerebral. El origen fue Australia, Nueva Zelanda e Irlanda; la etnia, autodeclarada, solo se…"
     },
     "datePublished": "2026-08-15",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-24"
   },
   "5": {
     "slug": "march-carbocisteina-solucion-salina-hipertonica-insuficiencia-respiratoria-aguda",
@@ -3991,7 +3991,7 @@
       "population": "La población fueron adultos de 18 años o más hospitalizados por neumonía grave por covid-19, confirmada por reacción en cadena de la polimerasa (PCR) e infiltrados bilaterales en la imagen de tórax, con una saturación de oxígeno del 93% o menos o una relación entre la presión parcial arterial de oxígeno y la fracción inspirada de oxígeno (PaO2:FiO2) menor de 300 mmHg. El estudio se hizo en 62 hospitales de nueve países de…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-24"
   },
   "123": {
     "slug": "partner-implante-percutaneo-valvula-aortica-tratamiento-estandar-estenosis-aortica-inoperable",
@@ -4017,7 +4017,7 @@
       "population": "La población fueron adultos con estenosis aórtica calcificada grave y síntomas cardiacos, definida por un área valvular menor de 0.8 cm2, un gradiente medio de 40 mmHg o más, o una velocidad del jet aórtico de 4.0 m por segundo o más, con clase funcional de la New York Heart Association (NYHA) II, III o IV. A diferencia de otras cohortes del programa PARTNER, estos pacientes habían sido evaluados por un cardiólogo y dos…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-24"
   },
   "124": {
     "slug": "partner-3-reemplazo-percutaneo-reemplazo-quirurgico-valvula-aortica-pacientes-riesgo",
@@ -4043,7 +4043,7 @@
       "population": "La población fueron adultos con estenosis aórtica calcificada grave y bajo riesgo de muerte con la cirugía, definido por una puntuación STS-PROM (Society of Thoracic Surgeons Predicted Risk of Mortality, que estima el riesgo de muerte a 30 días de la cirugía cardiaca en una escala de 0 a 100%, donde un valor más alto indica mayor riesgo) menor de 4%, con acuerdo entre el equipo local y el comité de revisión de casos del…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-24"
   },
   "125": {
     "slug": "leader-liraglutida-desenlaces-cardiovasculares-diabetes-tipo-2",
@@ -4080,7 +4080,7 @@
       "population": "La población fueron adultos con diabetes tipo 2 y alto riesgo cardiovascular: de 50 años o más con al menos una enfermedad cardiovascular establecida, coronaria, cerebrovascular o periférica, enfermedad renal crónica en estadio 3 o superior, o insuficiencia cardiaca de clase funcional II o III; o de 60 años o más con al menos un factor de riesgo cardiovascular, como microalbuminuria, hipertensión con hipertrofia ventricular…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-24"
   },
   "126": {
     "slug": "pilot-objetivos-saturacion-oxigeno-adultos-criticamente-enfermos-ventilacion-mecanica",
@@ -4112,7 +4112,7 @@
       "population": "La población fueron adultos de 18 años o más que recibían por primera vez ventilación mecánica invasiva, ubicados en el servicio de urgencias con ingreso planeado a cuidados intensivos, o ya en la unidad de cuidados intensivos médica. Se excluyó a las pacientes embarazadas y a las personas privadas de libertad. La raza o el grupo étnico se obtuvo del expediente clínico electrónico: alrededor de 79% blancos, 15% a 16% negros y…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-24"
   },
   "127": {
     "slug": "simvastatina-en-pacientes-criticos-con-covid-19-remap-cap",
@@ -4138,7 +4138,7 @@
       "population": "La población fueron adultos de 18 años o más, hospitalizados con Covid-19 sospechada o confirmada microbiológicamente, clasificados como críticamente enfermos por recibir soporte respiratorio, definido como oxígeno de alto flujo por cánula nasal a 30 litros por minuto o más con una fracción inspirada de oxígeno del 40% o más, o ventilación mecánica no invasiva o invasiva, o soporte cardiovascular con vasopresores o…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-24"
   },
   "128": {
     "slug": "paramedic2-adrenalina-paro-cardiaco-extrahospitalario",
@@ -4494,8 +4494,8 @@
     "title": "LIBREXIA ACS: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo",
     "relacionados": [
       107,
-      274,
-      325
+      325,
+      274
     ],
     "seo_title": "LIBREXIA ACS trial: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo | Resúmenes Trials",
     "description": "LIBREXIA ACS: Milvexian no mostró diferencia significativa frente a placebo en el desenlace primario compuesto, 5.4% con milvexian frente a 5.1% con placebo…",
@@ -4517,7 +4517,7 @@
       "population": "La población fueron adultos de 18 años o más evaluados dentro de los 7 días posteriores a un evento de síndrome coronario agudo, definido como infarto con elevación del segmento ST, infarto sin elevación del segmento ST de tipo 1, o angina inestable con positividad de biomarcadores cardiacos, y que además tenían al menos dos factores de riesgo de eventos isquémicos recurrentes, entre ellos edad de 65 años o más, diabetes…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-24"
   },
   "139": {
     "slug": "preoxi-ventilacion-no-invasiva-preoxigenacion-antes-intubacion-emergencia",
@@ -4549,7 +4549,7 @@
       "population": "La población fueron adultos de 18 años o más, críticamente enfermos, que iban a someterse a intubación traqueal con sedación y laringoscopio en un servicio de urgencias o una unidad de cuidados intensivos. Por raza y grupo étnico, 59.5% y 60.8% eran blancos no hispanos, 19.2% y 23.2% negros no hispanos y 12.4% y 9.6% hispanos (ventilación no invasiva y mascarilla, respectivamente); el resto pertenecía a otros grupos o no lo…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-24"
   },
   "140": {
     "slug": "sup-icu-pantoprazol-pacientes-riesgo-sangrado-digestivo-unidad-cuidados-intensivos",
@@ -4569,11 +4569,11 @@
     ],
     "intent": {
       "question": "Determinar si el pantoprazol intravenoso, comparado con placebo, modifica la mortalidad a 90 días en adultos de la unidad de cuidados intensivos con riesgo de hemorragia digestiva.",
-      "answer": "La mortalidad a 90 días no tuvo diferencia significativa entre pantoprazol y placebo: 31.1% frente a 30.4% (riesgo relativo, 1.02; IC 95%, 0.91 a 1.13; p=0.76) , aunque el sangrado digestivo clínicamente importante fue numéricamente menor con pantoprazol.",
+      "answer": "La mortalidad a 90 días no tuvo diferencia significativa entre pantoprazol y placebo: 31.1% frente a 30.4% (riesgo relativo, 1.02; IC 95%, 0.91 a 1.13; p=0.76) , aunque el sangrado digestivo clínicamente importante, desenlace secundario, fue numéricamente menor con pantoprazol: 2.5% frente a 4.2% con placebo (riesgo relativo…",
       "population": "La población fueron adultos de 18 años o más ingresados de forma no electiva en la unidad de cuidados intensivos, con al menos un factor de riesgo de hemorragia digestiva clínicamente importante, como choque, uso de anticoagulantes, terapia de reemplazo renal o ventilación mecánica esperada por más de 24 horas; el estudio no reporta datos de raza o etnia. Se realizó en 33 unidades de cuidados intensivos de Dinamarca…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-24"
   },
   "141": {
     "slug": "culprit-shock-estrategias-angioplastia-infarto-miocardio-choque-cardiogenico",
@@ -4605,7 +4605,7 @@
       "population": "La población fueron pacientes con infarto de miocardio con elevación o sin elevación del segmento ST, complicado con choque cardiogénico, con enfermedad coronaria multivaso, definida como al menos dos vasos principales de 2 mm o más de diámetro con más de 70% de estenosis, y una lesión culpable identificable; el artículo no reporta datos de raza o etnia. El estudio se realizó en 83 centros europeos."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-24"
   },
   "142": {
     "slug": "pamper-plasma-prehospitalario-pacientes-traumaticos-riesgo-choque-hemorragico",
@@ -4627,11 +4627,11 @@
     ],
     "intent": {
       "question": "Determinar si la administración prehospitalaria de 2 unidades de plasma descongelado, durante el transporte aéreo, reduce la mortalidad a 30 días en pacientes traumatizados en riesgo de choque hemorrágico, frente a la reanimación estándar sin plasma.",
-      "answer": "La mortalidad a 30 días fue 23.2% con plasma prehospitalario frente a 33.0% con reanimación estándar (diferencia, −9.8 puntos porcentuales; IC 95%, −18.6 a −1.0; p=0.03) , con un efecto similar, según los autores, en los 9 subgrupos preespecificados, sin heterogeneidad (p=0.79).",
-      "population": "La población fueron pacientes traumatizados en riesgo de choque hemorrágico, trasladados por transporte aéreo medicalizado desde la escena del accidente o transferidos desde un hospital referente hacia un centro de trauma participante, en varios estados de Estados Unidos. La raza la informó el paciente o un familiar: alrededor de 84% a 90% blancos y 6% a 11% negros, sin diferencias relevantes entre grupos."
+      "answer": "La mortalidad a 30 días fue 23.2% con plasma prehospitalario frente a 33.0% con reanimación estándar (diferencia, −9.8 puntos porcentuales; IC 95%, −18.6 a −1.0; p=0.03) , sin heterogeneidad significativa entre los 9 análisis de subgrupos preespecificados (p=0.79), que eran exploratorios y sin poder suficiente; en 4 de las…",
+      "population": "La población fueron pacientes traumatizados en riesgo de choque hemorrágico, trasladados por transporte aéreo medicalizado desde la escena del accidente o transferidos desde un hospital referente hacia un centro de trauma participante, en varios estados de Estados Unidos. La raza la informó el paciente o un familiar: 90.0% blancos y 6.1% negros con plasma, y 84.1% blancos y 10.7% negros con reanimación estándar."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-24"
   },
   "143": {
     "slug": "revise-profilaxis-ulceras-estres-ventilacion-mecanica-invasiva",
@@ -4752,7 +4752,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados a una unidad de cuidados intensivos con disfunción renal (creatinina sérica de al menos 1.13 mg/dl en mujeres o 1.47 mg/dl en hombres) y lesión renal aguda grave, clasificada en los estadios 2 o 3 de la escala KDIGO (Kidney Disease: Improving Global Outcomes), que va de 1 a 3 con estadios más altos indicando mayor gravedad; esta clasificación se determinó por duplicación…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-24"
   },
   "147": {
     "slug": "ideal-icu-inicio-temprano-diferido-depuracion-renal-choque-septico",
@@ -4780,11 +4780,11 @@
     ],
     "intent": {
       "question": "Determinar si, en pacientes con choque séptico en fase inicial y lesión renal aguda grave sin complicaciones que obligaran a diálisis inmediata, iniciar la terapia de reemplazo renal dentro de las 12 horas reduce la mortalidad a los 90 días frente a diferirla 48 horas si no hay recuperación renal.",
-      "answer": "En pacientes con choque séptico y lesión renal aguda grave, iniciar la diálisis de forma temprana frente a diferirla 48 horas se asoció a una mortalidad a 90 días sin diferencia significativa: 58% frente a 54% de muertes (p=0.38) , y el ensayo se detuvo de forma anticipada por futilidad.",
+      "answer": "En pacientes con choque séptico y lesión renal aguda grave, iniciar la diálisis de forma temprana frente a diferirla 48 horas se asoció a una mortalidad a 90 días sin diferencia significativa: 58% frente a 54% de muertes (p=0.38) , respectivamente, entre los 477 de 488 pacientes con seguimiento, y el ensayo se detuvo de forma…",
       "population": "La población fueron adultos de 18 años o más ingresados a cuidados intensivos en la fase inicial de choque séptico, dentro de las 48 horas siguientes al inicio de vasopresores, con lesión renal aguda en el estadio de fallo de la clasificación RIFLE, caracterizado por una creatinina sérica tres veces el valor basal (o 4 mg/dl o más con un incremento rápido de al menos 0.5 mg/dl), diuresis menor de 0.3 ml por kilogramo por hora…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-24"
   },
   "148": {
     "slug": "rescueicp-craniectomia-descompresiva-hipertension-intracraneal-traumatica-refractaria",
@@ -4880,7 +4880,7 @@
       "population": "La población fueron adultos críticamente enfermos, de 18 años o más, que requerían intubación orotraqueal con laringoscopio en un servicio de urgencias o una unidad de cuidados intensivos; la raza o el grupo étnico se reportó, con alrededor de 50% de pacientes blancos no hispanos y 23.5% negros no hispanos, de forma similar en ambos grupos. El estudio se realizó en 17 sitios, 7 servicios de urgencias y 10 unidades de cuidados…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-24"
   },
   "151": {
     "slug": "surpass-cvot-tirzepatida-dulaglutida-desenlaces-cardiovasculares-diabetes-tipo-2",
@@ -4986,7 +4986,7 @@
       "population": "El estudio incluyó adultos de 18 años o más con antecedente de un evento cardiovascular aterosclerótico mayor (síndrome coronario agudo, infarto, revascularización coronaria, ictus isquémico, revascularización cerebrovascular o enfermedad arterial periférica con antecedente de isquemia aguda de un miembro, revascularización o amputación mayor) y un colesterol de lipoproteínas de baja densidad (LDL) de 55 mg por decilitro o…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-24"
   },
   "154": {
     "slug": "recovery-cirugia-temprana-tratamiento-conservador-estenosis-aortica-asintomatica-10-anos",
@@ -5008,11 +5008,11 @@
     ],
     "intent": {
       "question": "Determinar si el reemplazo valvular aórtico quirúrgico temprano reduce, frente al tratamiento conservador, el riesgo de mortalidad operatoria o muerte cardiovascular a 10 años en pacientes asintomáticos con estenosis aórtica muy severa.",
-      "answer": "El desenlace primario (mortalidad operatoria o muerte cardiovascular) ocurrió en el 3% del grupo de cirugía temprana frente al 24% del grupo conservador durante todo el seguimiento, de al menos 10 años (mediana de 12 años; hazard ratio [HR] 0.10; IC95% 0.02-0.43; P=0.002).",
+      "answer": "El desenlace primario (mortalidad operatoria o muerte cardiovascular) ocurrió en el 3% del grupo de cirugía temprana frente al 24% del grupo conservador durante todo el seguimiento, de al menos 10 años (mediana de 12 años; hazard ratio [HR] 0.10; IC95% 0.02-0.43; P=0.002, con riesgos competitivos, análisis que ni el protocolo ni…",
       "population": "Se incluyeron pacientes adultos de entre 20 y 80 años, completamente asintomáticos, con estenosis aórtica muy severa, todos de origen coreano (asiático), reclutados en cuatro centros de Corea del Sur."
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-24"
   },
   "155": {
     "slug": "betabloqueadores-despues-de-un-infarto-de-miocardio-con-fraccion-de-eyeccion-normal",
@@ -5478,8 +5478,8 @@
     "title": "LOCO2: oxigenoterapia liberal o conservadora en el síndrome de dificultad respiratoria aguda",
     "relacionados": [
       174,
-      171,
-      4
+      4,
+      171
     ],
     "seo_title": "LOCO2 trial: oxigenoterapia liberal o conservadora en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
     "description": "LOCO2: Sin diferencia significativa en la mortalidad a 28 días: el 34.3% con oxígeno conservador frente al 26.5% con oxígeno liberal, una diferencia de 7.8…",
@@ -6678,8 +6678,8 @@
     "title": "PROTECTION: ensayo aleatorizado de aminoácidos intravenosos para la protección renal",
     "relacionados": [
       243,
-      146,
-      179
+      179,
+      146
     ],
     "seo_title": "PROTECTION trial: ensayo aleatorizado de aminoácidos intravenosos para la protección renal | Resúmenes Trials",
     "description": "PROTECTION: La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002)…",
@@ -8539,10 +8539,10 @@
     "intent": {
       "question": "Determinar si añadir argatrobán o eptifibatida intravenosos a la trombólisis intravenosa mejora la escala de Rankin modificada ponderada por utilidad a los 90 días, frente a placebo, en adultos con ictus isquémico agudo tratados dentro de las 3 horas.",
       "answer": "Ningún fármaco alcanzó el umbral de eficacia de 0.985: la probabilidad posterior de superioridad frente a placebo fue de 0.002 con argatrobán (diferencia media posterior −1.51±0.51) y de 0.041 con eptifibatida (−0.50±0.29); al ser un análisis bayesiano, el artículo no reporta en cifras ni IC 95% ni valor p para el primario (el…",
-      "population": "La población fueron adultos de 18 años o más con ictus isquémico agudo tratados con trombólisis intravenosa dentro de las 3 horas desde el inicio de los síntomas, con una NIHSS de 6 o más antes de la trombólisis y capaces de recibir el fármaco del estudio a más tardar 75 minutos después de iniciarla. La NIHSS va de 0 a 42, y más puntos indican un déficit más grave. La trombólisis fue alteplasa a 0.9 mg por kilogramo o…"
+      "population": "La población fueron adultos de 18 años o más con ictus isquémico agudo tratados con trombólisis intravenosa dentro de las 3 horas desde el inicio de los síntomas, con 6 puntos o más en la escala de ictus de los Institutos Nacionales de Salud de Estados Unidos (NIHSS) antes de la trombólisis y capaces de recibir el fármaco del estudio a más tardar 75 minutos después de iniciarla. La NIHSS va de 0 a 42, y más puntos indican un…"
     },
     "datePublished": "2026-11-03",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-24"
   },
   "266": {
     "slug": "harvest-ensayo-rifampicina-oral-dosis-alta-adultos-meningitis-tuberculosa",
@@ -10739,7 +10739,7 @@
     "relacionados": [
       165,
       338,
-      356
+      386
     ],
     "seo_title": "MATINEE trial: mepolizumab para prevenir las exacerbaciones de la EPOC con fenotipo eosinofílico | Resúmenes Trials",
     "description": "MATINEE: En pacientes con EPOC, exacerbaciones frecuentes y al menos 300 eosinófilos por microlitro que recibían triple terapia inhalada, la tasa anualizada…",

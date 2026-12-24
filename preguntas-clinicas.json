@@ -4934,15 +4934,16 @@
             "comparador": {
               "frase": "IDEAL-ICU, en su estrategia diferida, esperaba 48 horas, salvo hiperpotasemia grave, acidosis metabólica grave o sobrecarga de volumen refractaria a diuréticos.",
               "cita": [
-                "a iniciar la diálisis dentro de las 12 horas, o a diferirla 48 horas salvo que apareciera hiperpotasemia grave, acidosis metabólica grave o sobrecarga de volumen refractaria a diuréticos.",
+                "a diferirla 48 horas salvo hiperpotasemia o acidosis metabólica graves o sobrecarga de volumen refractaria a diuréticos",
                 "488 se aleatorizaron: 246 a la estrategia temprana y 242 a la diferida"
               ]
             },
             "poblacion": {
-              "frase": "IDEAL-ICU incluyó pacientes con choque séptico, en 29 unidades de cuidados intensivos de Francia.",
+              "frase": "IDEAL-ICU incluyó adultos en la fase inicial de choque séptico, en las 48 horas tras el inicio de vasopresores, con lesión renal aguda, en 29 unidades de cuidados intensivos de Francia; excluyó, entre otros, la diálisis crónica por enfermedad renal terminal, la causa obstructiva, la supervivencia improbable a 28 días por comorbilidad no controlada y las directrices anticipadas de no reanimación.",
               "cita": [
-                "Se aleatorizó a 488 pacientes con choque séptico y lesión renal aguda en estadio de fallo de la clasificación RIFLE",
-                "en 29 unidades de cuidados intensivos de Francia"
+                "La población fueron adultos de 18 años o más ingresados a cuidados intensivos en la fase inicial de choque séptico, dentro de las 48 horas siguientes al inicio de vasopresores, con lesión renal aguda",
+                "en 29 unidades de cuidados intensivos de Francia",
+                "los criterios de exclusión más relevantes fueron enfermedad renal terminal en diálisis crónica, causa obstructiva de la lesión renal, necesidad de terapia de reemplazo renal de urgencia antes de la aleatorización, pronóstico de supervivencia improbable a 28 días por una comorbilidad no controlada, muerte esperable en 24 horas, embarazo confirmado o sospechado, directrices anticipadas de no reanimación"
               ]
             },
             "desenlace": {
@@ -4952,16 +4953,16 @@
             "tamano": {
               "frase": "IDEAL-ICU aleatorizó 488 pacientes de los 864 calculados y se detuvo por futilidad.",
               "cita": [
-                "se detuvo antes de tiempo por futilidad, con solo 488 de los 864 pacientes calculados originalmente",
+                "detenido antes de tiempo por futilidad, con 488 de los 864 pacientes calculados",
                 "Se aleatorizó a 488 pacientes con choque séptico y lesión renal aguda en estadio de fallo de la clasificación RIFLE"
               ]
             },
             "pacientes": {
-              "frase": "IDEAL-ICU incluyó pacientes con choque séptico, excluidos los que necesitaban terapia de reemplazo renal de urgencia antes de la aleatorización, con edad media de 69.3 y 68.7 años y puntajes medios de SOFA de 12.2 y 12.4 en los dos grupos.",
+              "frase": "IDEAL-ICU incluyó pacientes con choque séptico, excluidos los que necesitaban terapia de reemplazo renal de urgencia antes de la aleatorización, con edad media de 69.3 y 68.7 años y puntajes medios de SOFA de 12.2 y 12.4 en los grupos temprano y diferido, respectivamente.",
               "cita": [
                 "Se aleatorizó a 488 pacientes con choque séptico y lesión renal aguda en estadio de fallo de la clasificación RIFLE",
-                "Las características basales fueron similares entre los grupos: edad media de 69.3 y 68.7 años, 61% hombres, puntajes medios de SAPS II de 65.1 y 64.1 (escala de 0 a 163, valores más altos indican mayor gravedad) y de SOFA de 12.2 y 12.4",
-                "los criterios de exclusión más relevantes fueron enfermedad renal terminal en diálisis crónica, causa obstructiva de la lesión renal, necesidad de terapia de reemplazo renal de urgencia antes de la aleatorización"
+                "los criterios de exclusión más relevantes fueron enfermedad renal terminal en diálisis crónica, causa obstructiva de la lesión renal, necesidad de terapia de reemplazo renal de urgencia antes de la aleatorización",
+                "Las características basales fueron similares en los grupos temprano y diferido, respectivamente: edad media de 69.3 y 68.7 años, 58% y 64% de hombres, puntajes medios de SAPS II de 65.1 y 64.1 (escala de 0 a 163, valores más altos indican mayor gravedad) y de SOFA de 12.2 y 12.4"
               ]
             },
             "separacion": {
@@ -4975,13 +4976,18 @@
               ]
             },
             "seguridad": {
-              "frase": "IDEAL-ICU registró más hiperpotasemia grave en el grupo diferido, 4% frente a 0% en el temprano (p=0.03); los demás eventos adversos no difirieron significativamente, aunque la acidosis metabólica fue numéricamente más frecuente en el diferido (17% frente a 9%) y las arritmias graves, en el temprano (10% frente a 5%).",
-              "cita": "la hiperpotasemia grave fue más frecuente en el grupo diferido (4%, con un potasio mediano de 7.0 mmol/l, frente a 0% en el grupo temprano; p=0.03); el resto de los eventos adversos, incluidos acidosis metabólica, sobrecarga de volumen, arritmias graves y sangrado grave, no difirió significativamente entre grupos, aunque la acidosis metabólica fue numéricamente más frecuente en el grupo diferido (17% frente a 9% en el temprano) y las arritmias graves en el temprano (10% frente a 5%)"
+              "frase": "IDEAL-ICU tuvo, en los grupos temprano y diferido, hiperpotasemia grave, 0% y 4% (p=0.03); sin diferencia significativa, entre otros, acidosis metabólica, 9% y 17% (p=0.07), sobrecarga de volumen, menos de 1% y 4%, arritmias graves, 10% y 5% (p=0.77 según el artículo), sangrado grave, 5% y 6%, nueva infección, 22% y 18%, y dependencia de la terapia en sobrevivientes a 90 días, 2% y 3% (p=1.00).",
+              "cita": [
+                "la hiperpotasemia grave fue más frecuente en el grupo diferido (4%, con un potasio mediano de 7.0 mmol/l, frente a 0% en el grupo temprano; p=0.03); el resto de los eventos adversos no mostró diferencias significativas entre el grupo temprano y el diferido, respectivamente: hipotensión durante la terapia (36% frente a 38% de los que la recibieron), sobrecarga de volumen (menos de 1% frente a 4%), sangrado grave (5% frente a 6%), nueva infección (22% frente a 18%), otras complicaciones cardiovasculares (38% frente a 39%), sangrado menor (21% frente a 22%) y complicaciones respiratorias (10% frente a 15%), gastrointestinales (13% frente a 10%), neurológicas (12% frente a 8%), trombóticas o embólicas (5% frente a 6%), otras hematológicas (9% frente a 10%) y otras metabólicas (4% frente a 3%); tampoco fueron significativas las diferencias en la acidosis metabólica, numéricamente más frecuente en el grupo diferido (17% frente a 9% en el temprano; p=0.07), ni en las arritmias graves, numéricamente más frecuentes en el temprano (10% frente a 5% en el diferido; p=0.77 según el artículo)",
+                "La dependencia de la terapia entre los sobrevivientes a los 28 días fue similar (13% en el grupo temprano frente a 12% en el diferido; p=0.89), y a los 90 días fue del 2% (2 de 101) en el temprano frente al 3% (3 de 110) en el diferido (p=1.00)"
+              ]
             },
             "limitacion": {
-              "frase": "IDEAL-ICU interrumpió de forma anticipada el reclutamiento por futilidad, con menos de 500 de los 864 pacientes calculados, lo que según su resumen le dejó menor capacidad de detectar diferencias moderadas entre estrategias.",
+              "frase": "IDEAL-ICU interrumpió anticipadamente el reclutamiento por futilidad, con menos de 500 de los 864 pacientes calculados, lo que según su resumen redujo su capacidad de detectar diferencias moderadas; también según este, diferir solo 48 horas pudo ser insuficiente para la recuperación renal en algunos pacientes o para mostrar una diferencia real, y los hallazgos no se extienden a esperas más largas.",
               "cita": [
-                "Entre las limitaciones se cuentan la interrupción anticipada del reclutamiento por futilidad, que dejó al ensayo con menos de 500 de los 864 pacientes calculados y por tanto con menor capacidad de detectar diferencias moderadas entre estrategias"
+                "la interrupción anticipada del reclutamiento por futilidad, que dejó al ensayo con menos de 500 de los 864 pacientes calculados y por tanto con menor capacidad de detectar diferencias moderadas entre estrategias",
+                "la elección de un retraso de solo 48 horas en el grupo diferido, que pudo ser insuficiente para permitir la recuperación renal en algunos pacientes o para poner de manifiesto una diferencia real entre estrategias",
+                "sus hallazgos se limitan a un margen de espera de 48 horas, no a periodos más prolongados"
               ]
             }
           },
@@ -4990,7 +4996,7 @@
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE",
-            "nota": "Frases revisadas una a una; añade el eje de seguridad."
+            "nota": "Ficha releída entera tras corregir su resumen."
           }
         },
         {
@@ -5004,18 +5010,18 @@
               ]
             },
             "comparador": {
-              "frase": "STARRT-AKI, en su estrategia estándar, desalentaba el inicio de la terapia salvo que aparecieran indicaciones convencionales o persistiera la lesión renal aguda, aunque el clínico tratante conservaba la discreción de iniciarla.",
+              "frase": "STARRT-AKI, en su estrategia estándar, desalentaba el inicio de la terapia salvo indicaciones convencionales, como potasio ≥6.0 mmol/l, pH ≤7.20, bicarbonato ≤12 mmol/l o insuficiencia respiratoria grave con sobrecarga de volumen percibida clínicamente, o lesión renal aguda persistente 72 horas o más; sin estos criterios, el clínico podía iniciarla a su discreción si lo consideraba necesario.",
               "cita": [
-                "El comparador fue una estrategia estándar en la que se desalentaba el inicio de la terapia salvo que aparecieran indicaciones convencionales",
-                "persistencia de la lesión renal aguda",
-                "el clínico tratante conservaba la discreción de iniciar la terapia"
+                "una estrategia estándar en la que se desalentaba el inicio de la terapia salvo que aparecieran indicaciones convencionales, como potasio de 6.0 mmol/l o más, pH de 7.20 o menos, bicarbonato de 12 mmol/l o menos, insuficiencia respiratoria grave (cociente entre la presión arterial de oxígeno y la fracción inspirada de oxígeno, PaO2:FiO2, de 200 o menos) junto con sobrecarga de volumen percibida clínicamente, o persistencia de la lesión renal aguda durante 72 horas o más; en ausencia de estos criterios, el clínico tratante conservaba la discreción de iniciar la terapia si lo consideraba necesario",
+                "El comparador fue una estrategia estándar en la que se desalentaba el inicio de la terapia salvo que aparecieran indicaciones convencionales, como potasio de 6.0 mmol/l o más, pH de 7.20 o menos, bicarbonato de 12 mmol/l o menos, insuficiencia respiratoria grave (cociente entre la presión arterial de oxígeno y la fracción inspirada de oxígeno, PaO2:FiO2, de 200 o menos) junto con sobrecarga de volumen percibida clínicamente, o persistencia de la lesión renal aguda durante 72 horas o más; en ausencia de estos criterios, el clínico tratante conservaba la discreción de iniciar la terapia si lo consideraba necesario"
               ]
             },
             "poblacion": {
-              "frase": "STARRT-AKI incluyó adultos en cuidados intensivos de 168 hospitales de 15 países.",
+              "frase": "STARRT-AKI incluyó adultos con disfunción renal en cuidados intensivos de 168 hospitales de 15 países; excluyó, entre otros, el potasio mayor de 5.5 mmol/l, el bicarbonato menor de 15 mmol/l, la enfermedad renal crónica con filtrado glomerular menor de 20 ml/min/1.73 m2, el trasplante renal en el último año y la sospecha de obstrucción renal o glomerulonefritis rápidamente progresiva.",
               "cita": [
-                "La población fueron adultos de 18 años o más ingresados a una unidad de cuidados intensivos",
-                "El estudio se realizó en unidades de cuidados intensivos de 168 hospitales en 15 países."
+                "La población fueron adultos de 18 años o más ingresados a una unidad de cuidados intensivos con disfunción renal",
+                "Se realizó en 168 hospitales de 15 países.",
+                "los criterios de exclusión más relevantes fueron potasio mayor de 5.5 mmol/l, bicarbonato menor de 15 mmol/l, intoxicación por una toxina dializable, falta de compromiso con la terapia de reemplazo renal como parte de la filosofía de cuidado, terapia de reemplazo renal reciente o trasplante renal en el último año, enfermedad renal crónica avanzada con filtrado glomerular menor de 20 ml/min/1.73 m2, y sospecha de obstrucción renal, glomerulonefritis rápidamente progresiva"
               ]
             },
             "desenlace": {
@@ -5036,23 +5042,23 @@
               ]
             },
             "separacion": {
-              "frase": "STARRT-AKI registró el inicio de la terapia en 1418 de 1465 pacientes (96.8%) del grupo acelerado y en 903 de 1462 (61.8%) del grupo estándar.",
-              "cita": [
-                "Finalmente, la terapia se inició en 1418 de 1465 pacientes (96.8%) del grupo acelerado y en 903 de 1462 (61.8%) del grupo estándar."
-              ]
+              "frase": "STARRT-AKI registró el inicio de la terapia en 1418 de 1465 pacientes (96.8%) del grupo acelerado y en 903 de 1462 (61.8%) del estándar, de los que 597 (66.1%) cumplían al menos una indicación preespecificada; entre quienes la recibieron, la mediana entre la elegibilidad completa y el inicio fue de 6.1 horas en el acelerado y de 31.1 en el estándar.",
+              "cita": "la terapia se inició en 1418 de 1465 pacientes (96.8%) del grupo acelerado y en 903 de 1462 (61.8%) del grupo estándar; de estos 903, 597 (66.1%) cumplían al menos una indicación preespecificada para iniciarla. Entre quienes la recibieron, la mediana del tiempo entre la elegibilidad completa y el inicio fue de 6.1 horas (rango intercuartílico, 3.9 a 8.8) en el grupo acelerado y de 31.1 horas (rango intercuartílico, 19.0 a 71.8) en el estándar"
             },
             "seguridad": {
-              "frase": "STARRT-AKI registró eventos adversos de la terapia o el catéter en el 23.0% del grupo acelerado y el 16.5% del estándar (p<0.001), sobre todo hipotensión (8.7% y 5.6%) e hipofosfatemia (7.5% y 4.2%), quizá en parte, según sus autores, por más días de terapia y un registro centrado en ella; graves, 1.0% y 0.5% (p=0.15); reingreso a 90 días, 20.9% y 17.0% (RR 1.23; IC 95% no ajustado, 1.02 a 1.49).",
+              "frase": "STARRT-AKI tuvo, con inicio acelerado y estándar, sin ajuste por multiplicidad, eventos adversos de la terapia o el catéter, 23.0% y 16.5% (p<0.001), sobre todo hipotensión, 8.7% y 5.6%, e hipofosfatemia, 7.5% y 4.2%; graves, 1.0% y 0.5% (p=0.15); a 90 días, dependencia de diálisis en sobrevivientes, 10.4% y 6.0% (RR 1.74; IC 95%, 1.24 a 2.43), y reingreso, 20.9% y 17.0% (RR 1.23; 1.02 a 1.49).",
               "cita": [
-                "los eventos adversos relacionados con la terapia de reemplazo renal o el catéter de diálisis fueron más frecuentes con la estrategia acelerada que con la estándar: 23.0% (346 de 1503 pacientes) frente a 16.5% (245 de 1489; p<0.001), sobre todo por hipotensión (8.7% frente a 5.6%, respectivamente; p=0.001) e hipofosfatemia (7.5% frente a 4.2%; p<0.001); los eventos adversos graves fueron poco frecuentes y similares entre grupos (1.0% con la estrategia acelerada frente a 0.5% con la estándar; p=0.15)",
+                "los eventos adversos relacionados con la terapia de reemplazo renal o el catéter de diálisis fueron más frecuentes con la estrategia acelerada que con la estándar: 23.0% (346 de 1503 pacientes) frente a 16.5% (245 de 1489; p<0.001), sobre todo por hipotensión (8.7% frente a 5.6%, respectivamente; p=0.001) e hipofosfatemia (7.5% frente a 4.2%; p<0.001)",
+                "con valores de p no ajustados por comparaciones múltiples; los eventos adversos graves fueron poco frecuentes y similares entre grupos (1.0% con la estrategia acelerada frente a 0.5% con la estándar; p=0.15)",
                 "un mayor riesgo de nueva hospitalización a los 90 días (20.9% frente a 17.0%; razón de riesgo, 1.23; intervalo de confianza del 95%, 1.02 a 1.49), sin que estas comparaciones secundarias estuvieran ajustadas por multiplicidad",
-                "la mayor frecuencia de eventos adversos con la estrategia acelerada, que, según los autores, podría deberse en parte a que el registro preespecificado se centró en eventos relacionados con la terapia y a que ese grupo tuvo más días-paciente de terapia"
+                "la dependencia de la terapia de reemplazo renal entre los sobrevivientes a los 90 días pareció mayor con la estrategia acelerada (secundario con IC no ajustado por multiplicidad): 10.4% (85 de 814 pacientes) frente a 6.0% (49 de 815), con una razón de riesgo de 1.74 (intervalo de confianza del 95%, 1.24 a 2.43)"
               ]
             },
             "limitacion": {
-              "frase": "STARRT-AKI fue un ensayo abierto, que según su resumen pudo introducir sesgo de desempeño en la decisión de iniciar la terapia en el grupo estándar, y usó para la elegibilidad un criterio de incertidumbre clínica que su resumen califica de subjetivo.",
+              "frase": "STARRT-AKI fue un ensayo abierto, que según su resumen pudo introducir sesgo de desempeño en la decisión de iniciar la terapia en el grupo estándar, y usó para la elegibilidad un criterio de incertidumbre clínica que este califica de subjetivo; según los autores, el exceso de eventos adversos con la acelerada podría deberse en parte a más días-paciente de terapia y al registro centrado en ella.",
               "cita": [
-                "Entre las limitaciones se cuentan el diseño abierto, que pudo introducir sesgo de desempeño en la decisión de iniciar la terapia en el grupo estándar; la naturaleza subjetiva del criterio de incertidumbre clínica usado para la elegibilidad, que pudo introducir heterogeneidad entre pacientes según el juicio de cada médico"
+                "Entre las limitaciones se cuentan el diseño abierto, que pudo introducir sesgo de desempeño en la decisión de iniciar la terapia en el grupo estándar; la naturaleza subjetiva del criterio de incertidumbre clínica usado para la elegibilidad, que pudo introducir heterogeneidad entre pacientes según el juicio de cada médico",
+                "la mayor frecuencia de eventos adversos con la estrategia acelerada, que, según los autores, podría deberse en parte a que el registro preespecificado se centró en eventos relacionados con la terapia y a que ese grupo tuvo más días-paciente de terapia"
               ]
             }
           },
@@ -5061,7 +5067,7 @@
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE",
-            "nota": "Frases revisadas una a una; añade el eje de seguridad."
+            "nota": "Ficha releída entera tras corregir su resumen."
           }
         }
       ],
@@ -5779,9 +5785,9 @@
               ]
             },
             "poblacion": {
-              "frase": "PILOT incluyó adultos con ventilación mecánica, en un centro académico de Estados Unidos.",
+              "frase": "PILOT incluyó adultos que recibían por primera vez ventilación mecánica invasiva, en el servicio de urgencias con ingreso planeado a cuidados intensivos o ya en la unidad de cuidados intensivos médica, en un centro académico de Estados Unidos.",
               "cita": [
-                "En un solo centro académico se asignaron por conglomerados 2987 adultos con ventilación mecánica",
+                "La población fueron adultos de 18 años o más que recibían por primera vez ventilación mecánica invasiva, ubicados en el servicio de urgencias con ingreso planeado a cuidados intensivos, o ya en la unidad de cuidados intensivos médica.",
                 "El estudio se hizo en un único centro académico de Estados Unidos."
               ]
             },
@@ -5805,8 +5811,12 @@
               ]
             },
             "separacion": {
-              "frase": "PILOT registró una mediana de la saturación media por paciente de 94% con el objetivo bajo, 95% con el intermedio y 97% con el alto, una separación que, según su resumen, fue menor que la que había entre los objetivos.",
-              "cita": "permitió documentar con detalle la separación entre los grupos, aunque esta fue menor que la que había entre los objetivos: la mediana de la saturación media por paciente fue de 94% con el objetivo bajo (por encima de su rango de 88% a 92%), 95% con el intermedio y 97% con el alto"
+              "frase": "PILOT registró una mediana de la saturación media por paciente de 94% con el objetivo bajo, 95% con el intermedio y 97% con el alto, una separación que, según su resumen, fue menor que la que había entre los objetivos; tuvo algún episodio de saturación menor de 85% durante 5 minutos o más el 14.0%, el 11.8% y el 10.4%, una incidencia similar según los autores.",
+              "cita": [
+                "la mediana de la saturación media por paciente fue de 94% con el objetivo bajo (por encima de su rango de 88% a 92%), 95% con el intermedio y 97% con el alto",
+                "aunque esta fue menor que la que había entre los objetivos",
+                "La incidencia y la duración de la hipoxemia también fueron similares según los autores: el 14.0% de los pacientes con el objetivo bajo, el 11.8% con el intermedio y el 10.4% con el alto tuvieron algún episodio de saturación menor de 85% durante 5 minutos o más."
+              ]
             },
             "seguridad": {
               "frase": "PILOT registró en 1634 pacientes (subgrupo), con los objetivos bajo, intermedio y alto, paro cardiaco sin muerte (5.8%, 4.5% y 5.1%), infarto (3.6%, 4.8% y 2.3%), ictus isquémico (2.7%, 2.9% y 2.6%), neumotórax o neumomediastino (3.8%, 4.2% y 5.9%) y arritmia auricular (14.3%, 17.3% y 15.6%) y ventricular (4.5%, 3.6% y 3.3%); los intervalos, no ajustados por multiplicidad, cruzaron el valor nulo.",
@@ -5819,8 +5829,8 @@
               "frase": "PILOT se hizo en un único centro académico y sin cegamiento, lo que según su resumen limita la generalización y expone a un posible sesgo de desempeño en los días libres de ventilador; el objetivo podía modificarse y no se fijaba fuera de la unidad, lo que, según este, pudo diluir algo el contraste; los análisis de sensibilidad con los pacientes excluidos del principal dieron resultados similares.",
               "cita": [
                 "Entre las limitaciones, el estudio se hizo en un único centro académico, lo que favorece la validez interna pero limita la generalización a hospitales con otros protocolos de manejo ventilatorio; la ausencia de cegamiento expone a un posible sesgo de desempeño, sobre todo en los días libres de ventilador, que dependen en parte de la decisión de extubar; y el protocolo permitía que el clínico, el paciente o la familia modificaran el objetivo asignado (ocurrió en 3.7%, 2.4% y 6.9% de los pacientes de los grupos bajo, intermedio y alto) y no fijaba el objetivo fuera de la unidad, durante procedimientos, en las pruebas de respiración espontánea ni después del fin del periodo de 2 meses, cuando el objetivo lo elegían los clínicos, lo que pudo diluir en algún grado el contraste entre los tres objetivos.",
-                "La validez interna es alta gracias a la secuencia aleatoria de periodos y al ajuste estadístico por la tendencia temporal; la validez externa está limitada a un solo centro académico estadounidense.",
-                "los análisis de sensibilidad, que incluyeron a esos pacientes excluidos y otros métodos estadísticos, mostraron resultados similares"
+                "los análisis de sensibilidad, que incluyeron a esos pacientes excluidos y otros métodos estadísticos, mostraron resultados similares",
+                "La validez interna se apoya en la secuencia aleatoria de periodos y en el ajuste estadístico por la tendencia temporal; la validez externa está limitada a un solo centro académico estadounidense."
               ]
             }
           },
@@ -5829,7 +5839,7 @@
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE",
-            "nota": "Frases revisadas una a una; añade el eje de seguridad."
+            "nota": "Ficha releída entera tras corregir su resumen."
           }
         },
         {

@@ -27,10 +27,11 @@ ARCHIVO = RAIZ / "financiacion-breve.json"
 CAMPOS = ("pago", "papel", "conflictos")
 ROTULOS = {"pago": "Quién pagó", "papel": "Papel de la empresa", "conflictos": "Conflictos de interés"}
 MAXIMO = 230  # caracteres por renglón
-SIN_DATO = "No consta en el resumen."
+SIN_DATO = "No consta en el apartado de financiación."  # la ficha solo lee ese campo: no puede hablar por el resumen entero
+EN_TEXTO = "Se tratan en el texto del resumen."  # solo en «conflictos», cuando los da el cuerpo y no el campo
 NOTA = ("Financiación en tres renglones para la ficha de las tarjetas: quién pagó, papel de la empresa y conflictos de interés. "
-        "Se redacta solo con lo que dice el campo `financiacion` de cada resumen, sin añadir nada; lo que el resumen no dice "
-        f"se escribe «{SIN_DATO}». `de` es la huella de ese texto: si cambia, la tarjeta muestra el texto completo hasta "
+        "Se redacta solo con lo que dice el campo `financiacion` de cada resumen, sin añadir nada; lo que ese campo no dice "
+        f"se escribe «{SIN_DATO}» y, si los conflictos están en el cuerpo, «{EN_TEXTO}». `de` es la huella de ese texto: si cambia, la tarjeta muestra el texto completo hasta "
         "que se reescriba la ficha. Se cambia con tools/financiacion_breve.py, nunca a mano.")
 NUMEROS = {"dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7, "ocho": 8, "nueve": 9, "diez": 10,
            "once": 11, "doce": 12, "trece": 13, "catorce": 14, "quince": 15, "dieciseis": 16, "diecisiete": 17, "dieciocho": 18,
@@ -87,7 +88,13 @@ def nombres_de(texto):
     return nombres
 
 
-def revisar(clave, ficha, origen):
+def menciona_conflictos(cuerpo):
+    """¿El cuerpo del resumen da los conflictos de interés de los autores?"""
+    t = llano(re.sub(r"<[^>]+>", " ", str(cuerpo or "")))
+    return bool(re.search(r"conflictos? de interes|formularios de conflictos|interes(?:es)? financieros?|honorarios|declar\w+ (?:no tener )?(?:intereses|conflictos|vinculos|ningun vinculo|pagos|haber recibido)|no declar\w+ (?:intereses|ningun)", t))
+
+
+def revisar(clave, ficha, origen, cuerpo=None):
     """Errores de una ficha frente al texto del resumen. Lista vacía si todo está bien."""
     errores = []
     if set(ficha) != {"de", *CAMPOS}:
@@ -108,6 +115,12 @@ def revisar(clave, ficha, origen):
         if not t[0].isupper():
             errores.append(f"{clave} · {campo}: empieza con mayúscula")
         if t == SIN_DATO:
+            if campo == "conflictos" and menciona_conflictos(cuerpo):
+                errores.append(f"{clave} · conflictos: el resumen sí da los conflictos; redáctalos o escribe «{EN_TEXTO}»")
+            continue
+        if t == EN_TEXTO and campo == "conflictos":
+            if cuerpo is not None and not menciona_conflictos(cuerpo):
+                errores.append(f"{clave} · conflictos: el cuerpo del resumen no los menciona")
             continue
         for nombre in sorted(nombres_de(t)):
             trozos = [x for x in re.split(r"[-’']", llano(nombre)) if len(x) > 1]
@@ -137,7 +150,7 @@ def estado():
         # Una ficha desfasada no se muestra (la tarjeta vuelve al texto completo): queda como pendiente y solo se le exige
         # la forma. Compararla con un texto que ya no es el suyo daría errores que no lo son.
         if ficha.get("de") == huella(origen[clave]["financiacion"]):
-            errores += revisar(clave, ficha, origen[clave]["financiacion"])
+            errores += revisar(clave, ficha, origen[clave]["financiacion"], origen[clave].get("cuerpo"))
             vigentes.append(clave)
         else:
             if set(ficha) != {"de", *CAMPOS}:
@@ -183,7 +196,7 @@ def cmd_aplicar(args):
             errores.append(f"{clave}: tres renglones (quién pagó, papel de la empresa, conflictos de interés)")
             continue
         ficha = {"de": huella(origen[clave]["financiacion"]), **dict(zip(CAMPOS, valores))}
-        fallos = revisar(clave, ficha, origen[clave]["financiacion"])
+        fallos = revisar(clave, ficha, origen[clave]["financiacion"], origen[clave].get("cuerpo"))
         errores += fallos
         if not fallos:
             datos["fichas"][clave] = ficha

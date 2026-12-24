@@ -38,6 +38,11 @@ for clave in vigentes:
 variantes = {ficha[c] for ficha in datos["fichas"].values() for c in ("papel", "conflictos") if "no consta" in ficha[c].lower() and len(ficha[c]) < 40}
 assert variantes <= {fb.SIN_DATO}, f"«{fb.SIN_DATO}» se escribe siempre igual: {variantes}"
 
+# Ninguna ficha niega que el resumen dé los conflictos de interés cuando su texto los da (hasta el 24-dic-2026 lo negaban 138).
+niegan = [k for k in vigentes if datos["fichas"][k]["conflictos"] == fb.SIN_DATO and fb.menciona_conflictos(origen[k]["cuerpo"])]
+assert not niegan, f"fichas que niegan los conflictos que el resumen detalla: {niegan}"
+assert not any("No consta en el resumen" in v for f in datos["fichas"].values() for v in f.values()), "la ficha solo lee el campo financiacion: no puede hablar por el resumen entero"
+
 # 2. Las guardas, sobre un texto de ejemplo.
 TEXTO = ("Financiado por el Instituto Nacional de Salud y por Acme Pharma, fabricante del fármaco, que donó el placebo; "
          "tres de los 12 autores son empleados de Acme. Según el artículo, el patrocinador no intervino en el análisis.")
@@ -67,6 +72,11 @@ assert fb.revisar("x", {k: v for k, v in BUENA.items() if k != "papel"}, TEXTO) 
 assert fb.revisar("x", {**BUENA, "nota": "x"}, TEXTO) == ["x: la ficha lleva exactamente de, pago, papel y conflictos"]
 # Lo que sí pasa: nombres sin acento o con otra caja, «No consta» en papel y conflictos, y cifras escritas de la otra forma.
 assert fb.revisar("x", {**BUENA, "papel": fb.SIN_DATO, "conflictos": fb.SIN_DATO}, TEXTO) == []
+CUERPO = "<p>En cuanto a los <strong>conflictos de interés</strong>, un autor declara honorarios de Acme.</p>"
+assert any("el resumen sí da los conflictos" in f for f in fb.revisar("x", {**BUENA, "conflictos": fb.SIN_DATO}, TEXTO, CUERPO))
+assert fb.revisar("x", {**BUENA, "conflictos": fb.EN_TEXTO}, TEXTO, CUERPO) == []
+assert any("no los menciona" in f for f in fb.revisar("x", {**BUENA, "conflictos": fb.EN_TEXTO}, TEXTO, "<p>Nada.</p>"))
+assert fb.menciona_conflictos("Los demás no declararon ningún vínculo.") and not fb.menciona_conflictos("Hubo un vínculo con la edad.")
 assert fb.revisar("x", {**BUENA, "conflictos": "Sí: 3 de los doce autores son empleados de ACME."}, TEXTO) == []
 assert fb.numeros_de("Seis de los 13 autores; 2,5 mg y 1.200 no cuentan") == {6, 13}
 assert "Acme" in fb.nombres_de("El patrocinador fue Acme.") and "El" not in fb.nombres_de("El patrocinador fue Acme.")
