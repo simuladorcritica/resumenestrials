@@ -5788,10 +5788,12 @@
               ]
             },
             "comparador": {
-              "frase": "CLOVERS, en su estrategia liberal, preveía una infusión inicial de 2000 ml de cristaloide isotónico y bolos adicionales de 500 ml guiados por criterios clínicos concretos, reservando los vasopresores de rescate para la hipotensión grave y otros criterios.",
+              "frase": "CLOVERS, en su estrategia liberal, preveía una infusión inicial recomendada de 2000 ml de cristaloide isotónico, limitable a 1000 ml desde 2019, luego bolos de 500 ml por criterios clínicos y vasopresores de rescate para hipotensión grave y otros criterios, o en cualquier momento si el equipo clínico lo consideraba en el mejor interés del paciente.",
               "cita": [
-                "El comparador fue una estrategia liberal de fluidos: una infusión inicial recomendada de 2000 ml de cristaloide isotónico a completar en un máximo de 180 minutos, con reevaluación clínica tras el primer litro para decidir si omitir el segundo, seguida de bolos adicionales de 500 ml guiados por criterios clínicos concretos",
-                "reservando el uso de vasopresores de rescate para hipotensión grave, lactato persistentemente elevado, taquicardia extrema o haber superado los 5 litros de fluido total"
+                "El comparador fue una estrategia liberal de fluidos: una infusión inicial recomendada de 2000 ml de cristaloide isotónico a completar en 180 minutos, plazo que el médico podía alargar si el paciente lo requería, con reevaluación clínica tras el primer litro para decidir si omitir el segundo y limitar la infusión inicial a 1000 ml (opción introducida por una enmienda del protocolo aplicada en octubre de 2019",
+                "seguida de bolos adicionales de 500 ml guiados por criterios clínicos concretos",
+                "reservando el uso de vasopresores de rescate para hipotensión grave (presión sistólica menor de 70 mmHg o presión arterial media menor de 50 mmHg), lactato mayor de 4 mmol/l y en aumento tras 2 horas, manifestaciones clínicas de sobrecarga de líquidos o más de 5 litros de fluido total",
+                "aunque podían administrarse en cualquier momento si el equipo clínico lo consideraba en el mejor interés del paciente"
               ]
             },
             "poblacion": {
@@ -7298,11 +7300,11 @@
               "cita": "El desenlace primario fue el compuesto de muerte de causa cardiovascular u hospitalización por insuficiencia cardíaca, analizado como tiempo hasta el primer evento adjudicado de forma centralizada y ciega por un comité clínico."
             },
             "tamano": {
-              "frase": "EMPEROR-Reduced aleatorizó 3730 pacientes en 520 centros de 20 países; la inscripción planificada de 2850 pacientes se amplió a 3600 sin conocer los datos no cegados.",
+              "frase": "EMPEROR-Reduced aleatorizó 3730 pacientes en 520 centros de 20 países; los 2850 planificados se ampliaron a 3600, sin conocer los datos no cegados ni cambiar el número previsto de eventos, porque los eventos primarios se acumulaban más despacio de lo esperado.",
               "cita": [
                 "Se aleatorizaron 3730 pacientes, 1863 a empagliflozina y 1867 a placebo.",
                 "Los pacientes se reclutaron en 520 centros de 20 países",
-                "La inscripción planificada de 2850 pacientes se amplió a 3600 sin conocer los datos no cegados, y finalmente se aleatorizaron 3730"
+                "La inscripción planificada de 2850 pacientes se amplió a 3600, sin conocer los datos no cegados y sin cambiar el número previsto de eventos, porque los eventos primarios se acumulaban más despacio de lo esperado"
               ]
             },
             "pacientes": {
@@ -7326,7 +7328,7 @@
             }
           },
           "revision": {
-            "fecha": "2026-12-02",
+            "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
             "omisiones": "VERDE"

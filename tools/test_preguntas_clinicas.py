@@ -102,6 +102,30 @@ assert st.question_entry_text(literal, sello, sigla, r)[0] == f"El resumen de {s
 assert st.question_entry_text(literal, dict(sello, huella="otra"), sigla, r)[1], "si el resumen cambió, el «no informa» no se publica"
 assert st.question_entry_text(literal, {"sin_dato": "Texto con mayúscula y punto.", "huella": sello["huella"]}, sigla, r)[1]
 
+# 2b. Excepciones del editor: valen solo para el texto exacto y su resumen; las demás frases siguen con las guardas de siempre.
+for exc in st.QUESTION_EXCEPTIONS:
+    rx = trials[st.trial_id(exc["id"])]; lx = st.trial_label(rx, {}); fx = exc["frase"]
+    lenguaje = lambda frase, res=rx: [m for m in st.question_sentence_errors(frase, lx, res, (), None, "diseno", 260) if "lenguaje" in m or "caracteres" in m]
+    assert len(fx) <= exc["limite"] <= 500 and lenguaje(fx) == [], "la frase aprobada pasa"
+    assert len(lenguaje(fx[:-1] + " también.")) == 2, "si cambia el texto, vuelven a regir el límite y el vocabulario"
+    assert len(lenguaje(fx, dict(rx, id=999999))) == 2, "la excepción no vale para otro resumen"
+assert ok(f"{sigla} preveía una infusión recomendada."), "«recomendada» sigue vetada en cualquier otra frase"
+
+# 2c. `sustituir` solo cambia frases publicadas, con guardas y tres VERDE; una omisión leve no es VERDE. `reponer` no las toca.
+eje_v = next(a["clave"] for a in q["ejes"] if st.axis_type(a) == "diseno" and a["clave"] in n["diseno"] and "frase" in n["diseno"][a["clave"]]
+             and st.question_entry_text(a, n["diseno"][a["clave"]], sigla, r, otras)[1] == [])
+with tempfile.TemporaryDirectory() as tmp:
+    def orden(cmd, entrada_n, omisiones="VERDE"):
+        fr, rv = Path(tmp) / "f.json", Path(tmp) / "r.json"
+        fr.write_text(json.dumps({eje_v: entrada_n}, ensure_ascii=False), encoding="utf-8")
+        rv.write_text(json.dumps({"cotejo": "VERDE", "fiscal": "VERDE", "omisiones": omisiones}), encoding="utf-8")
+        return run(cmd, "--pregunta", q["slug"], "--id", str(n["id"]), "--diseno", str(fr), "--revision", str(rv), "--ensayo")
+    assert orden("sustituir", buena)[0] == 0, orden("sustituir", buena)
+    assert orden("reponer", buena)[0] == 1, "reponer no cambia una frase publicada"
+    assert orden("sustituir", buena, "LEVE")[0] == 1, "una omisión leve no es VERDE"
+    assert orden("sustituir", n["diseno"][eje_v])[0] == 1, "la misma frase no es una sustitución"
+    assert orden("sustituir", dict(buena, frase=f"{sigla} redujo la mortalidad."))[0] == 1, "las guardas también rigen al sustituir"
+
 # 3. Si una corrección cambia el texto citado, la frase desaparece sola (no se publica desfasada) y nada más cambia.
 cambiados = copy.deepcopy(trials)
 objetivo = cambiados[st.trial_id(n["id"])]

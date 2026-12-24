@@ -91,6 +91,12 @@ QUESTION_NUMBER=re.compile(r"(?<![\w.,])\d+(?:[.,]\d+)?(?!\w)")
 QUESTION_BANNED=re.compile(r"\b(?:conviene|deber[ií]an?|recomend\w*|preferibles?|mejor(?:es)?|peor(?:es)?|apoyan?|respaldan?|demuestr\w*|demostr\w*|confirm\w*|[úu]nic[oa]s?|ning[úu]n\w*|significativ\w*|reduj\w*|reduc[eí]\w*|aument[oó]|aumentaron|disminuy\w*|mejor[oó]|mejoraron|empeor\w*|benefici\w*|eficaz|eficaces|eficacia|efectiv\w*|tuvo|tuvieron|muri[oó]|murieron|sobrevivi\w*|fue (?:de|del|menor|mayor|similar|igual)|no (?:hubo|encontr\w+|difiri\w+|mostr\w+)|riesgo relativo|raz[oó]n de (?:riesgo|momios)|IC 95|HR|OR|NNT|NNH|todos los ensayos|ambos ensayos|en conjunto|los otros|l[oa]s (?:dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|\d+) (?:ensayos|estudios))\b",re.I)
 # En una frase de contexto (lo que ocurrió en el ensayo) caben hechos observados, pero no consejos, juicios ni afirmaciones sobre el conjunto.
 QUESTION_ADVICE=re.compile(r"\b(?:conviene|deber[ií]an?|recomend\w*|preferibles?|mejor(?:es)?|peor(?:es)?|apoyan?|respaldan?|demuestr\w*|demostr\w*|confirm\w*|todos los ensayos|ambos ensayos|en conjunto|los otros|l[oa]s (?:dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|\d+) (?:ensayos|estudios))\b",re.I)
+# Excepciones aprobadas por el editor, una por una. Cada una vale solo para ese texto EXACTO y ese resumen: si cambia una
+# letra, vuelven a regir el límite y el vocabulario de todas. No es una vía para otras frases: añadir una es decisión del editor.
+# CLOVERS (69), 2026-12-23: 350 caracteres para no omitir cuándo podían darse vasopresores; «recomendada» y «mejor» describen el protocolo.
+QUESTION_EXCEPTIONS=({"id":69,"limite":350,"palabras":("recomendada","mejor"),"frase":"CLOVERS, en su estrategia liberal, preveía una infusión inicial recomendada de 2000 ml de cristaloide isotónico, limitable a 1000 ml desde 2019, luego bolos de 500 ml por criterios clínicos y vasopresores de rescate para hipotensión grave y otros criterios, o en cualquier momento si el equipo clínico lo consideraba en el mejor interés del paciente."},)
+def question_exception(sentence,r):
+ return next((x for x in QUESTION_EXCEPTIONS if x["frase"]==sentence and trial_id(x["id"])==trial_id(r.get("id"))),None)
 QUESTION_AXIS_TYPES=("diseno","contexto","literal","ausencia")
 # La ficha es un resumen breve: no copia secciones del resumen del ensayo (para lo demás está el enlace al resumen).
 QUESTION_SECTIONS=();QUESTION_AXIS_PLACES=("juntos","ficha")
@@ -234,14 +240,15 @@ def question_sentence_errors(sentence,label,r,other_labels=(),quote=None,kind="d
  """Motivos por los que una frase de diseño NO puede publicarse (lista vacía: puede).
  `quote` es la cita literal (o las citas) del resumen publicado que la respalda: cada una debe seguir en el resumen
  y entre todas deben contener cada cifra de la frase."""
- errors=[];s=str(sentence or "").strip();quotes=question_quotes(quote);fields=published_text(r)
+ errors=[];s=str(sentence or "").strip();quotes=question_quotes(quote);fields=published_text(r);exc=question_exception(s,r)
+ if exc:limit=max(limit,exc["limite"])
  if not s.startswith((label+" ",label+", ")):errors.append(f"no empieza por «{label}»")
  if not s.endswith(".") or len(s)>limit or "\n" in s or re.search(r"<\s*/?[a-zA-Z]",s):errors.append(f"debe ser una sola frase de texto, terminada en punto y de {limit} caracteres como máximo (tiene {len(s)})")
  for other in other_labels:
   if other and other!=label and re.search(r"(?<!\w)"+re.escape(other)+r"(?!\w)",s):errors.append(f"nombra otro ensayo («{other}»)")
  # La sigla del ensayo se escribe tal cual y no cuenta: «EMPEROR-Reduced» o «REDUCE-IT» no son lenguaje de resultado.
  body=s[len(label):] if s.startswith(label) else s
- bad=(QUESTION_ADVICE if kind=="contexto" else QUESTION_BANNED).search(body)
+ bad=next((m for m in (QUESTION_ADVICE if kind=="contexto" else QUESTION_BANNED).finditer(body) if not exc or m[0] not in exc["palabras"]),None)
  if bad:errors.append((f"lenguaje de consejo, juicio o conjunto («{bad[0]}»)" if kind=="contexto" else f"lenguaje de resultado, juicio o conjunto («{bad[0]}»)"))
  if not quotes or any(not any(c in field for field in fields) for c in quotes):errors.append("la cita no está literalmente en el resumen publicado")
  known={m.replace(",",".") for c in quotes for m in QUESTION_NUMBER.findall(c)}
