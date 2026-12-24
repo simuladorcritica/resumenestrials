@@ -1,32 +1,15 @@
 {
   "schema_version": 1,
-  "base_sha": "b81232955464fc540b882503eb6470677b02f830",
+  "base_sha": "4f3faa4b4fc990f4ac36b0769912e606a9839d36",
   "authorizations": [
     {
-      "id": 406,
+      "id": 138,
       "fields": [
         "financiacion",
         "cuerpo",
-        "corto",
-        "fecha_revision"
+        "corto"
       ],
-      "reason": "Corrección con documentos del ensayo (AU-406-20261224-D1, AU-406-20261224-D2, AU-406-20261224-D3, AU-406-20261224-D4, AU-406-20261224-D5, AU-406-20261224-D6, AU-406-20261224-D7, AU-406-20261224-D8, AU-406-20261224-D9, AU-406-20261224-D10, AU-406-20261224-D11, AU-406-20261224-D12, AU-406-20261224-D13, AU-406-20261224-D14, AU-406-20261224-D15, AU-406-20261224-D16, AU-406-20261224-D17, AU-406-20261224-D18, AU-406-20261224-D19, AU-406-20261224-D20, AU-406-20261224-D21, AU-406-20261224-D22, AU-406-20261224-D23, AU-406-20261224-D24); contrainteligencia APROBADA"
-    },
-    {
-      "id": 410,
-      "fields": [
-        "cuerpo",
-        "fecha_revision"
-      ],
-      "reason": "Corrección con documentos del ensayo (AU-410-20261224-D1, AU-410-20261224-D2, AU-410-20261224-D3); contrainteligencia APROBADA"
-    },
-    {
-      "id": 414,
-      "fields": [
-        "cuerpo",
-        "fecha_revision"
-      ],
-      "reason": "Corrección con documentos del ensayo (AU-414-20261224-D1); contrainteligencia APROBADA"
+      "reason": "Corrección con documentos del ensayo (AU-138-20261224-D1, AU-138-20261224-D2, AU-138-20261224-D3, AU-138-20261224-D4, AU-138-20261224-D5, AU-138-20261224-D6, AU-138-20261224-D7, AU-138-20261224-D8, AU-138-20261224-D9, AU-138-20261224-D10, AU-138-20261224-D11, AU-138-20261224-D12, AU-138-20261224-D13, AU-138-20261224-D14, AU-138-20261224-D15); contrainteligencia APROBADA"
     }
   ]
 }
