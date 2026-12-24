@@ -4,8 +4,43 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>PARAMEDIC2: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario</title>
+    <id>https://resumenestrials.com/trials/paramedic2-adrenalina-paro-cardiaco-extrahospitalario/</id>
+    <link href="https://resumenestrials.com/trials/paramedic2-adrenalina-paro-cardiaco-extrahospitalario/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Determinar si la administración de adrenalina durante la reanimación de un paro cardiaco extrahospitalario aumenta la supervivencia a 30 días en comparación con placebo.</summary>
+  </entry>
+  <entry>
+    <title>ATHOS-3: angiotensina II para el tratamiento del shock vasodilatador</title>
+    <id>https://resumenestrials.com/trials/athos-3-angiotensina-ii-shock-vasodilatador/</id>
+    <link href="https://resumenestrials.com/trials/athos-3-angiotensina-ii-shock-vasodilatador/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Evaluar si la angiotensina II intravenosa, añadida a los vasopresores convencionales en dosis altas, aumenta la presión arterial media en pacientes con shock vasodilatador que no responde a esos vasopresores.</summary>
+  </entry>
+  <entry>
+    <title>MIND-USA: haloperidol y ziprasidona para el tratamiento del delirium en la enfermedad crítica</title>
+    <id>https://resumenestrials.com/trials/mind-usa-haloperidol-ziprasidona-tratamiento-delirium-pacientes-criticos/</id>
+    <link href="https://resumenestrials.com/trials/mind-usa-haloperidol-ziprasidona-tratamiento-delirium-pacientes-criticos/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Evaluar si el haloperidol o la ziprasidona, comparados con placebo, reducen la duración del delirium y el coma en pacientes críticamente enfermos con insuficiencia respiratoria aguda o choque.</summary>
+  </entry>
+  <entry>
+    <title>CAPE COD: hidrocortisona en la neumonía grave adquirida en la comunidad</title>
+    <id>https://resumenestrials.com/trials/cape-cod-hidrocortisona-neumonia-grave-adquirida-comunidad/</id>
+    <link href="https://resumenestrials.com/trials/cape-cod-hidrocortisona-neumonia-grave-adquirida-comunidad/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Evaluar si la hidrocortisona en dosis bajas, comparada con placebo, reduce la mortalidad a 28 días en pacientes ingresados en cuidados intensivos por neumonía grave adquirida en la comunidad.</summary>
+  </entry>
+  <entry>
+    <title>REMAP-CAP: antagonistas del receptor de interleucina-6 en pacientes en estado crítico con Covid-19</title>
+    <id>https://resumenestrials.com/trials/remap-cap-tocilizumab-sarilumab-antagonistas-receptor-interleucina-6-pacientes-criticamente/</id>
+    <link href="https://resumenestrials.com/trials/remap-cap-tocilizumab-sarilumab-antagonistas-receptor-interleucina-6-pacientes-criticamente/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Evaluar si los antagonistas del receptor de interleucina-6 tocilizumab y sarilumab mejoran los desenlaces clínicos, incluida la supervivencia, en pacientes críticamente enfermos con Covid-19 que reciben soporte respiratorio o cardiovascular en la unidad de cuidados intensivos, en comparación con la…</summary>
+  </entry>
   <entry>
     <title>Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea</title>
     <id>https://resumenestrials.com/trials/impacto-de-la-broncoscopia-ensayo-clinico-aleatorizado/</id>
@@ -320,40 +355,5 @@
     <link href="https://resumenestrials.com/trials/rocket-af-rivaroxaban-warfarina-fibrilacion-auricular-no-valvular/"/>
     <updated>2026-12-23T00:00:00Z</updated>
     <summary>Determinar si el rivaroxabán es no inferior a la warfarina para prevenir el ictus o la embolia sistémica en pacientes con fibrilación auricular no valvular en riesgo moderado a alto de ictus.</summary>
-  </entry>
-  <entry>
-    <title>CLEAR: espironolactona sistemática en el infarto agudo de miocardio</title>
-    <id>https://resumenestrials.com/trials/clear-espironolactona-sistematica-infarto-agudo-miocardio/</id>
-    <link href="https://resumenestrials.com/trials/clear-espironolactona-sistematica-infarto-agudo-miocardio/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Determinar si la espironolactona añadida al tratamiento habitual reduce la muerte cardiovascular o la insuficiencia cardiaca nueva o que empeora tras un infarto de miocardio tratado con intervención coronaria percutánea.</summary>
-  </entry>
-  <entry>
-    <title>BROADWAY: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular</title>
-    <id>https://resumenestrials.com/trials/broadway-seguridad-eficacia-obicetrapib-pacientes-alto-riesgo-cardiovascular/</id>
-    <link href="https://resumenestrials.com/trials/broadway-seguridad-eficacia-obicetrapib-pacientes-alto-riesgo-cardiovascular/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Determinar la eficacia del obicetrapib para reducir el colesterol LDL, añadido al tratamiento hipolipemiante máximo tolerado, en pacientes de alto riesgo cardiovascular.</summary>
-  </entry>
-  <entry>
-    <title>TARGET-CTCA: uso dirigido de la angiografía coronaria por tomografía computarizada en el dolor torácico agudo</title>
-    <id>https://resumenestrials.com/trials/target-ctca-angiografia-coronaria-tomografia-computarizada-dirigida-dolor-toracico-agudo/</id>
-    <link href="https://resumenestrials.com/trials/target-ctca-angiografia-coronaria-tomografia-computarizada-dirigida-dolor-toracico-agudo/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Determinar si la angiografía coronaria por tomografía computarizada dirigida reduce el infarto de miocardio o la muerte de causa cardiaca, frente al cuidado estándar, en pacientes con sospecha de síndrome coronario agudo en quienes se ha descartado el infarto pero cuya troponina de alta sensibilidad…</summary>
-  </entry>
-  <entry>
-    <title>DAWN: trombectomía de 6 a 24 horas tras un ictus con discordancia entre el déficit y el infarto</title>
-    <id>https://resumenestrials.com/trials/dawn-trombectomia-6-24-horas-tras-ictus-cuidado-estandar/</id>
-    <link href="https://resumenestrials.com/trials/dawn-trombectomia-6-24-horas-tras-ictus-cuidado-estandar/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Determinar si la trombectomía mecánica realizada de 6 a 24 horas tras el inicio de un ictus isquémico, en pacientes con una discordancia entre la gravedad del déficit clínico y el tamaño del infarto, mejora la discapacidad funcional a los 90 días frente al cuidado médico estándar.</summary>
-  </entry>
-  <entry>
-    <title>DEFUSE 3: trombectomía en el ictus de 6 a 16 horas con selección por imagen de perfusión</title>
-    <id>https://resumenestrials.com/trials/defuse-3-trombectomia-6-16-horas-tras-ictus-seleccion-imagen-perfusion/</id>
-    <link href="https://resumenestrials.com/trials/defuse-3-trombectomia-6-16-horas-tras-ictus-seleccion-imagen-perfusion/"/>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Determinar si la trombectomía endovascular, realizada de 6 a 16 horas tras el inicio de un ictus isquémico en pacientes seleccionados por un patrón favorable en la imagen de perfusión, mejora el desenlace funcional a los 90 días frente al tratamiento médico estándar.</summary>
   </entry>
 </feed>
