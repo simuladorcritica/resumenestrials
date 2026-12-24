@@ -1,5 +1,154 @@
 [
  {
+  "id": 442,
+  "tipo": "razon",
+  "desenlace": "Muerte durante el seguimiento",
+  "medida": "HR ajustado",
+  "sentido": [
+   "Menos muertes con donantes mujeres",
+   "Más muertes con donantes mujeres"
+  ],
+  "filas": [
+   {
+    "valor": "0.98",
+    "inferior": "0.91",
+    "superior": "1.06",
+    "cita": "hazard ratio ajustado 0.98; IC 95% 0.91 a 1.06",
+    "pdf": {
+     "archivo": "iTADS - Effect of Donor Sex on Recipient Mortality in Transfusion.pdf",
+     "pagina": 1,
+     "texto": "the adjusted hazard ratio for death was 0.98 (95% CI, 0.91 to 1.06)"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "iTADS - Effect of Donor Sex on Recipient Mortality in Transfusion.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was survival, with the male donor group as the reference group"
+  }
+ },
+ {
+  "id": 441,
+  "tipo": "razon",
+  "desenlace": "Estado funcional a los 12 meses (escala de Glasgow extendida)",
+  "medida": "OR común",
+  "sentido": [
+   "Mejor con craneotomía",
+   "Mejor con craniectomía"
+  ],
+  "filas": [
+   {
+    "valor": "0.85",
+    "inferior": "0.60",
+    "superior": "1.18",
+    "cita": "odds ratio común, 0.85 (IC 95%, 0.60 a 1.18",
+    "pdf": {
+     "archivo": "RESCUE-ASDH - Decompressive Craniectomy versus Craniotomy for Acute Subdural Hematoma.pdf",
+     "pagina": 1,
+     "texto": "was 0.85 (95% confidence interval, 0.60 to 1.18"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "RESCUE-ASDH - Decompressive Craniectomy versus Craniotomy for Acute Subdural Hematoma.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the rating on the Extended Glasgow Outcome Scale"
+  }
+ },
+ {
+  "id": 440,
+  "tipo": "diferencia",
+  "desenlace": "Compuesto de eventos neonatales adversos, el primero de tres primarios, en puntos porcentuales",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Menos eventos con tratamiento inmediato",
+   "Más eventos con tratamiento inmediato"
+  ],
+  "filas": [
+   {
+    "valor": "-5.6",
+    "inferior": "-10.1",
+    "superior": "-1.2",
+    "cita": "−5.6 puntos porcentuales (IC 95%, −10.1 a −1.2",
+    "pdf": {
+     "archivo": "TOBOGM - Treatment of Gestational Diabetes Mellitus Diagnosed Early in Pregnancy.pdf",
+     "pagina": 1,
+     "texto": "−5.6 percentage points; 95% confidence interval [CI], −10.1 to −1.2"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "TOBOGM - Treatment of Gestational Diabetes Mellitus Diagnosed Early in Pregnancy.pdf",
+   "pagina": 1,
+   "texto": "a composite of adverse neonatal outcomes"
+  }
+ },
+ {
+  "id": 439,
+  "tipo": "diferencia",
+  "desenlace": "Ictus isquémico recurrente, embolia sistémica, hemorragia extracraneal mayor o intracraneal sintomática, o muerte vascular a 30 días, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Menos eventos con inicio temprano",
+   "Más eventos con inicio temprano"
+  ],
+  "filas": [
+   {
+    "valor": "-1.18",
+    "inferior": "-2.84",
+    "superior": "0.47",
+    "cita": "−1.18 puntos porcentuales (IC 95%, −2.84 a 0.47",
+    "pdf": {
+     "archivo": "ELAN - Early versus Later Anticoagulation for Stroke with Atrial Fibrillation.pdf",
+     "pagina": 1,
+     "texto": "−1.18 percentage points; 95% confidence interval [CI], −2.84 to 0.47"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ELAN - Early versus Later Anticoagulation for Stroke with Atrial Fibrillation.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a composite of recurrent ischemic stroke, systemic embolism, major extracranial bleeding, symptomatic intracranial hemorrhage, or vascular death within 30 days"
+  }
+ },
+ {
+  "id": 438,
+  "tipo": "diferencia",
+  "desenlace": "Respuesta (al menos un 50% menos de síntomas) al final de unas 3 semanas de tratamiento, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Más respuesta con terapia electroconvulsiva",
+   "Más respuesta con ketamina"
+  ],
+  "filas": [
+   {
+    "valor": "14.2",
+    "inferior": "3.9",
+    "superior": "24.2",
+    "cita": "diferencia 14.2 puntos porcentuales; IC 95% 3.9 a 24.2",
+    "pdf": {
+     "archivo": "ELEKT-D - Ketamine versus ECT for Nonpsychotic Treatment-Resistant Major Depression.pdf",
+     "pagina": 1,
+     "texto": "14.2 percentage points; 95% confidence interval, 3.9 to 24.2"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ELEKT-D - Ketamine versus ECT for Nonpsychotic Treatment-Resistant Major Depression.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a response to treatment"
+  },
+  "margen": {
+   "valor": "-10",
+   "cita": "con un margen de −10 puntos",
+   "pdf": {
+    "archivo": "ELEKT-D - Ketamine versus ECT for Nonpsychotic Treatment-Resistant Major Depression.pdf",
+    "pagina": 1,
+    "texto": "margin was −10 percentage points"
+   }
+  }
+ },
+ {
   "id": 437,
   "tipo": "razon",
   "desenlace": "Sangrado de grado 2 a 4 relacionado con el catéter, en 24 horas",

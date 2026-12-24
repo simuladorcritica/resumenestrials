@@ -75,8 +75,8 @@
     "title": "RSI: ketamina o etomidato para la intubación traqueal de adultos en estado crítico",
     "relacionados": [
       180,
-      11,
-      150
+      150,
+      11
     ],
     "seo_title": "RSI trial: ketamina o etomidato para la intubación traqueal de adultos en estado crítico | Resúmenes Trials",
     "description": "RSI: Mortalidad a 28 días sin diferencia significativa ( 28.1% vs 29.1% ; diferencia −0.8 puntos; IC 95%, −4.5 a 2.9; p=0.65) y colapso cardiovascular…",
@@ -858,7 +858,7 @@
     "relacionados": [
       351,
       282,
-      362
+      17
     ],
     "seo_title": "COBRRA trial: riesgo de hemorragia con apixabán frente a rivaroxabán en la tromboembolia venosa aguda | Resúmenes Trials",
     "description": "COBRRA: Apixabán fue superior: la hemorragia clínicamente relevante ocurrió en 3.3% con apixabán frente a 7.1% con rivaroxabán (riesgo relativo 0.46; IC 95%…",
@@ -986,7 +986,7 @@
     "relacionados": [
       423,
       32,
-      397
+      366
     ],
     "seo_title": "SNAP trial: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina | Resúmenes Trials",
     "description": "SNAP: La cefazolina fue no inferior a la flucloxacilina o la cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada…",
@@ -1419,8 +1419,7 @@
     "title": "NEURO-CONDA: sedación temprana con isoflurano inhalado en pacientes neurocríticos con monitorización invasiva de la presión intracraneal: ensayo piloto aleatorizado",
     "relacionados": [
       194,
-      134,
-      148
+      134
     ],
     "seo_title": "NEURO-CONDA trial: sedación temprana con isoflurano inhalado en pacientes neurocríticos con monitorización invasiva de la presión intracraneal: ensayo piloto aleatorizado | Resúmenes Trials",
     "description": "NEURO-CONDA: La sedación con isoflurano fue eficaz en el 100% de los pacientes, igual que con propofol , y no comprometió la presión intracraneal ni la…",
@@ -2980,8 +2979,8 @@
     "title": "MR CLEAN: ensayo aleatorizado de tratamiento intraarterial en el ictus isquémico agudo",
     "relacionados": [
       405,
-      118,
-      404
+      404,
+      118
     ],
     "seo_title": "MR CLEAN trial: ensayo aleatorizado de tratamiento intraarterial en el ictus isquémico agudo | Resúmenes Trials",
     "description": "MR CLEAN: El tratamiento intraarterial dentro de las 6 horas desplazó la escala de Rankin a los 90 días hacia mejores desenlaces (razón de momios común…",
@@ -3708,8 +3707,8 @@
     "title": "ROCKET AF: rivaroxabán frente a warfarina en la fibrilación auricular no valvular",
     "relacionados": [
       93,
-      362,
-      37
+      37,
+      362
     ],
     "seo_title": "ROCKET AF trial: rivaroxabán frente a warfarina en la fibrilación auricular no valvular | Resúmenes Trials",
     "description": "ROCKET AF: Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica ( HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin…",
@@ -3900,8 +3899,8 @@
     "title": "TAVI PCI: momento de la intervención coronaria percutánea en pacientes sometidos a implante percutáneo de válvula aórtica",
     "relacionados": [
       123,
-      392,
-      124
+      124,
+      392
     ],
     "seo_title": "TAVI PCI trial: momento de la intervención coronaria percutánea en pacientes sometidos a implante percutáneo de válvula aórtica | Resúmenes Trials",
     "description": "TAVI PCI: TAVI antes de la PCI fue no inferior a PCI antes del TAVI en el desenlace compuesto a un año (22.2% frente a 24.2%; diferencia de riesgo −2.0…",
@@ -4374,8 +4373,8 @@
     "title": "Eurotherm3235: hipotermia para la hipertensión intracraneal tras un traumatismo craneoencefálico",
     "relacionados": [
       148,
-      144,
-      214
+      441,
+      144
     ],
     "seo_title": "Eurotherm3235 trial: hipotermia para la hipertensión intracraneal tras un traumatismo craneoencefálico | Resúmenes Trials",
     "description": "Eurotherm3235: La hipotermia se asoció a peores desenlaces funcionales que la atención estándar: razón de momios común ajustada de 1.53 (IC 95%, 1.02 a 2.30…",
@@ -4704,8 +4703,8 @@
     "url": "https://resumenestrials.com/trials/attacc-activ-4a-y-remap-cap-anticoagulacion-terapeutica-heparina-pacientes-criticos-covid-19/",
     "title": "ATTACC, ACTIV-4a y REMAP-CAP: anticoagulación terapéutica con heparina en pacientes en estado crítico con Covid-19",
     "relacionados": [
-      196,
       136,
+      196,
       127
     ],
     "seo_title": "ATTACC, ACTIV-4a y REMAP-CAP trial: anticoagulación terapéutica con heparina en pacientes en estado crítico con Covid-19 | Resúmenes Trials",
@@ -4795,8 +4794,8 @@
     "title": "RESCUEicp: ensayo de craniectomía descompresiva en la hipertensión intracraneal traumática",
     "relacionados": [
       134,
-      244,
-      214
+      441,
+      244
     ],
     "seo_title": "RESCUEicp trial: ensayo de craniectomía descompresiva en la hipertensión intracraneal traumática | Resúmenes Trials",
     "description": "RESCUEicp: La distribución de la escala GOS-E a los 6 meses difirió entre los grupos (p<0.001): la craniectomía se asoció a una mortalidad menor (desenlace…",
@@ -6556,9 +6555,7 @@
     "path": "/trials/survive-levosimendan-dobutamina-insuficiencia-cardiaca-aguda-descompensada/",
     "url": "https://resumenestrials.com/trials/survive-levosimendan-dobutamina-insuficiencia-cardiaca-aguda-descompensada/",
     "title": "SURVIVE: levosimendán frente a dobutamina en pacientes con insuficiencia cardiaca aguda descompensada",
-    "relacionados": [
-      178
-    ],
+    "relacionados": [],
     "seo_title": "SURVIVE trial: levosimendán frente a dobutamina en pacientes con insuficiencia cardiaca aguda descompensada | Resúmenes Trials",
     "description": "SURVIVE: La mortalidad a 180 días fue del 26% con levosimendán frente al 28% con dobutamina (hazard ratio 0.91; IC 95%, 0.74 a 1.13; p = 0.40) , sin…",
     "clusters": [
@@ -6920,8 +6917,8 @@
     "url": "https://resumenestrials.com/trials/crash-3-efectos-acido-tranexamico-muerte-discapacidad-eventos-vasculares-oclusivos-otras/",
     "title": "CRASH-3: efectos del ácido tranexámico sobre la muerte, la discapacidad, los eventos vasculares oclusivos y otras morbilidades en pacientes con traumatismo craneoencefálico agudo",
     "relacionados": [
-      222,
       239,
+      222,
       177
     ],
     "seo_title": "CRASH-3 trial: efectos del ácido tranexámico sobre la muerte, la discapacidad, los eventos vasculares oclusivos y otras morbilidades en pacientes con traumatismo craneoencefálico agudo | Resúmenes Trials",
@@ -7034,8 +7031,8 @@
     "url": "https://resumenestrials.com/trials/convint-efecto-terapia-reemplazo-renal-continua-intermitente-desenlace-pacientes-estado/",
     "title": "CONVINT: efecto de la terapia de reemplazo renal continua frente a la intermitente sobre el desenlace de pacientes en estado crítico con insuficiencia renal aguda",
     "relacionados": [
-      193,
       226,
+      193,
       228
     ],
     "seo_title": "CONVINT trial: efecto de la terapia de reemplazo renal continua frente a la intermitente sobre el desenlace de pacientes en estado crítico con insuficiencia renal aguda | Resúmenes Trials",
@@ -7872,8 +7869,8 @@
     "title": "HEMOTION: estrategia de transfusión liberal o restrictiva en pacientes con traumatismo craneoencefálico",
     "relacionados": [
       365,
-      413,
-      245
+      245,
+      413
     ],
     "seo_title": "HEMOTION trial: estrategia de transfusión liberal o restrictiva en pacientes con traumatismo craneoencefálico | Resúmenes Trials",
     "description": "HEMOTION: La estrategia liberal no redujo de forma significativa el resultado neurológico desfavorable a los 6 meses: 68.4% con la estrategia liberal frente a…",
@@ -7910,7 +7907,7 @@
     "relacionados": [
       247,
       244,
-      365
+      413
     ],
     "seo_title": "MINT trial: estrategia de transfusión restrictiva o liberal en el infarto de miocardio y la anemia | Resúmenes Trials",
     "description": "MINT: La estrategia liberal no redujo de forma significativa el infarto o la muerte a 30 días: 16.9% con la restrictiva frente a 14.5% con la liberal (riesgo…",
@@ -8371,7 +8368,8 @@
     "title": "EMBOLISE: embolización adyuvante de la arteria meníngea media en el hematoma subdural",
     "relacionados": [
       411,
-      412
+      412,
+      441
     ],
     "seo_title": "EMBOLISE trial: embolización adyuvante de la arteria meníngea media en el hematoma subdural | Resúmenes Trials",
     "description": "EMBOLISE: La reoperación por recurrencia o progresión del hematoma a 90 días fue del 4.1% con embolización más cirugía frente al 11.3% con cirugía sola (RR…",
@@ -9014,7 +9012,7 @@
     "relacionados": [
       279,
       155,
-      393
+      378
     ],
     "seo_title": "BETAMI–DANBLOCK trial: betabloqueadores tras un infarto de miocardio en pacientes sin insuficiencia cardiaca | Resúmenes Trials",
     "description": "BETAMI–DANBLOCK: Tras una mediana de 3.5 años, el compuesto de muerte o eventos cardiovasculares mayores ocurrió en el 14.2% con betabloqueador frente al…",
@@ -12150,8 +12148,8 @@
     "url": "https://resumenestrials.com/trials/raise-reteplasa-alteplasa-ictus-isquemico-agudo/",
     "title": "RAISE: reteplasa frente a alteplasa en el ictus isquémico agudo",
     "relacionados": [
-      216,
       345,
+      216,
       236
     ],
     "seo_title": "RAISE trial: reteplasa frente a alteplasa en el ictus isquémico agudo | Resúmenes Trials",
@@ -12346,8 +12344,8 @@
     "title": "LASTE: trombectomía para el ictus con un infarto extenso de tamaño no restringido",
     "relacionados": [
       237,
-      404,
-      236
+      236,
+      404
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
     "description": "LASTE: A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios…",
@@ -12537,8 +12535,8 @@
     "title": "PITSTOP-Fluids: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis",
     "relacionados": [
       363,
-      333,
-      85
+      85,
+      333
     ],
     "seo_title": "PITSTOP-Fluids trial: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis | Resúmenes Trials",
     "description": "PITSTOP-Fluids: La mortalidad hospitalaria fue del 18.0% con la estrategia liberal frente al 18.3% con la habitual (149/830 frente a 149/816; riesgo relativo…",
@@ -13101,7 +13099,8 @@
     "title": "MAGIC-MT: embolización de la arteria meníngea media en el hematoma subdural no agudo",
     "relacionados": [
       260,
-      412
+      412,
+      441
     ],
     "seo_title": "MAGIC-MT trial: embolización de la arteria meníngea media en el hematoma subdural no agudo | Resúmenes Trials",
     "description": "MAGIC-MT: La recurrencia o progresión sintomática a 90 días fue del 6.7% con embolización y del 9.9% con tratamiento habitual , sin diferencia significativa…",
@@ -13131,7 +13130,8 @@
     "title": "STEM: embolización de la arteria meníngea media en el hematoma subdural crónico",
     "relacionados": [
       411,
-      260
+      260,
+      441
     ],
     "seo_title": "STEM trial: embolización de la arteria meníngea media en el hematoma subdural crónico | Resúmenes Trials",
     "description": "STEM: El tratamiento fracasó en 19 de 120 pacientes (16%) con embolización frente a 47 de 129 (36%) en el control (razón de momios 0.36 tras imputar los datos…",
@@ -13385,7 +13385,8 @@
     "title": "AiDAPT: administración automatizada de insulina en mujeres con embarazo complicado por diabetes tipo 1",
     "relacionados": [
       354,
-      175
+      175,
+      440
     ],
     "seo_title": "AiDAPT trial: administración automatizada de insulina en mujeres con embarazo complicado por diabetes tipo 1 | Resúmenes Trials",
     "description": "AiDAPT: Entre la semana 16 y el parto, el tiempo medio con la glucosa entre 63 y 140 mg/dl fue del 68.2% con circuito cerrado y del 55.6% con atención…",
@@ -13467,7 +13468,9 @@
     "path": "/trials/escape-trd-esketamina-aerosol-nasal-quetiapina-depresion-resistente-tratamiento/",
     "url": "https://resumenestrials.com/trials/escape-trd-esketamina-aerosol-nasal-quetiapina-depresion-resistente-tratamiento/",
     "title": "ESCAPE-TRD: esketamina en aerosol nasal frente a quetiapina para la depresión resistente al tratamiento",
-    "relacionados": [],
+    "relacionados": [
+      438
+    ],
     "seo_title": "ESCAPE-TRD trial: esketamina en aerosol nasal frente a quetiapina para la depresión resistente al tratamiento | Resúmenes Trials",
     "description": "ESCAPE-TRD: La remisión en la semana 8 ocurrió en el 27.1% con esketamina en aerosol nasal frente al 17.6% con quetiapina de liberación prolongada , ambas…",
     "clusters": [],
@@ -13909,6 +13912,150 @@
       "question": "Determinar si omitir la transfusión profiláctica de plaquetas antes de colocar un catéter venoso central guiado por ecografía no es inferior a transfundir una unidad, en el sangrado relacionado con el catéter de grado 2 a 4 a las 24 horas, en pacientes con 10,000 a 50,000 plaquetas por mm3.",
       "answer": "En pacientes de hematología o de cuidados intensivos con 10,000 a 50,000 plaquetas por mm3, omitir la transfusión antes de un catéter venoso central no cumplió la no inferioridad: en el análisis por protocolo hubo sangrado de grado 2 a 4 relacionado con el catéter, en 24 horas, en 9 de 188 catéteres (4.8%) con transfusión y en…",
       "population": "La población fueron adultos con trombocitopenia grave, de 10,000 a 50,000 plaquetas por mm3 en las 24 horas previas, atendidos en planta de hematología o unidad de cuidados intensivos (UCI), que necesitaban un catéter venoso central durante al menos 24 horas. La estrategia experimental fue no transfundir plaquetas antes del procedimiento, y el comparador, transfundir una unidad de concentrado de plaquetas, mezcla de cinco…"
+    },
+    "datePublished": "2026-12-23"
+  },
+  "438": {
+    "slug": "elekt-d-ketamina-terapia-electroconvulsiva-depresion-mayor-no-psicotica-resistente-tratamiento",
+    "path": "/trials/elekt-d-ketamina-terapia-electroconvulsiva-depresion-mayor-no-psicotica-resistente-tratamiento/",
+    "url": "https://resumenestrials.com/trials/elekt-d-ketamina-terapia-electroconvulsiva-depresion-mayor-no-psicotica-resistente-tratamiento/",
+    "title": "ELEKT-D: ketamina frente a terapia electroconvulsiva para la depresión mayor no psicótica resistente al tratamiento",
+    "relacionados": [
+      421
+    ],
+    "seo_title": "ELEKT-D trial: ketamina frente a terapia electroconvulsiva para la depresión mayor no psicótica resistente al tratamiento | Resúmenes Trials",
+    "description": "ELEKT-D: En adultos con depresión mayor resistente, sin psicosis y derivados a terapia electroconvulsiva, la ketamina intravenosa no fue inferior a esa…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/elekt-d-ketamina-terapia-electroconvulsiva-depresion-mayor-no-psicotica-resistente-tratamiento-16x9.jpg",
+      "https://resumenestrials.com/images/trials/elekt-d-ketamina-terapia-electroconvulsiva-depresion-mayor-no-psicotica-resistente-tratamiento-4x3.jpg",
+      "https://resumenestrials.com/images/trials/elekt-d-ketamina-terapia-electroconvulsiva-depresion-mayor-no-psicotica-resistente-tratamiento-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la ketamina intravenosa no es inferior a la terapia electroconvulsiva para lograr una respuesta en la depresión mayor resistente al tratamiento y sin psicosis.",
+      "answer": "En adultos con depresión mayor resistente, sin psicosis y derivados a terapia electroconvulsiva, la ketamina intravenosa no fue inferior a esa terapia: al final de unas 3 semanas de tratamiento respondieron (al menos un 50% menos de síntomas, según el propio paciente) el 55.4% con ketamina y el 41.2% con terapia…",
+      "population": "La terapia electroconvulsiva (TEC) es uno de los tratamientos más eficaces de la depresión resistente, pero se usa poco, en parte por temor a sus efectos cognitivos. La ketamina a dosis subanestésicas tiene un efecto antidepresivo rápido, no exige anestesia general y tiene potencial de abuso. El ensayo preguntó si la ketamina no es inferior a la TEC en depresión mayor resistente sin psicosis. Intervención: ketamina…"
+    },
+    "datePublished": "2026-12-23"
+  },
+  "439": {
+    "slug": "elan-anticoagulacion-temprana-mas-tardia-ictus-fibrilacion-auricular",
+    "path": "/trials/elan-anticoagulacion-temprana-mas-tardia-ictus-fibrilacion-auricular/",
+    "url": "https://resumenestrials.com/trials/elan-anticoagulacion-temprana-mas-tardia-ictus-fibrilacion-auricular/",
+    "title": "ELAN: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular",
+    "relacionados": [
+      29,
+      37,
+      167
+    ],
+    "seo_title": "ELAN trial: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular | Resúmenes Trials",
+    "description": "ELAN: En adultos con ictus isquémico agudo y fibrilación auricular se comparó empezar el anticoagulante oral directo temprano (primeras 48 horas desde el…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/elan-anticoagulacion-temprana-mas-tardia-ictus-fibrilacion-auricular-16x9.jpg",
+      "https://resumenestrials.com/images/trials/elan-anticoagulacion-temprana-mas-tardia-ictus-fibrilacion-auricular-4x3.jpg",
+      "https://resumenestrials.com/images/trials/elan-anticoagulacion-temprana-mas-tardia-ictus-fibrilacion-auricular-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Estimar el efecto de empezar antes, en lugar de más tarde, los anticoagulantes orales directos en personas con ictus isquémico agudo y fibrilación auricular, según el tamaño del infarto en la imagen.",
+      "answer": "En adultos con ictus isquémico agudo y fibrilación auricular se comparó empezar el anticoagulante oral directo temprano (primeras 48 horas desde el ictus si el infarto era menor o moderado; día 6 o 7 si era mayor) o más tarde (día 3 o 4 si era menor, 6 o 7 si era moderado y 12 a 14 si era mayor).",
+      "population": "En personas con fibrilación auricular que acaban de tener un ictus isquémico, ¿qué ocurre con las recurrencias, las embolias, las hemorragias y la muerte vascular si el anticoagulante oral directo (ACOD) se empieza antes de lo que aconsejan las guías? El riesgo de otro ictus isquémico y el de hemorragia intracraneal son máximos en los primeros días. Muchos países siguen la regla de los días 1, 3, 6 y 12, que retrasa el…"
+    },
+    "datePublished": "2026-12-23"
+  },
+  "440": {
+    "slug": "tobogm-tratamiento-diabetes-mellitus-gestacional-diagnosticada-principio-embarazo",
+    "path": "/trials/tobogm-tratamiento-diabetes-mellitus-gestacional-diagnosticada-principio-embarazo/",
+    "url": "https://resumenestrials.com/trials/tobogm-tratamiento-diabetes-mellitus-gestacional-diagnosticada-principio-embarazo/",
+    "title": "TOBOGM: tratamiento de la diabetes mellitus gestacional diagnosticada al principio del embarazo",
+    "relacionados": [
+      420
+    ],
+    "seo_title": "TOBOGM trial: tratamiento de la diabetes mellitus gestacional diagnosticada al principio del embarazo | Resúmenes Trials",
+    "description": "TOBOGM: Entre 802 embarazadas aleatorizadas, con factores de riesgo de hiperglucemia y diabetes gestacional diagnosticada antes de la semana 20, el primer…",
+    "clusters": [
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/tobogm-tratamiento-diabetes-mellitus-gestacional-diagnosticada-principio-embarazo-16x9.jpg",
+      "https://resumenestrials.com/images/trials/tobogm-tratamiento-diabetes-mellitus-gestacional-diagnosticada-principio-embarazo-4x3.jpg",
+      "https://resumenestrials.com/images/trials/tobogm-tratamiento-diabetes-mellitus-gestacional-diagnosticada-principio-embarazo-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si el tratamiento inmediato de la diabetes gestacional diagnosticada antes de la semana 20 mejora los resultados neonatales y maternos frente a aplazarlo o no tratar según una nueva prueba entre las semanas 24 y 28.",
+      "answer": "Entre 802 embarazadas aleatorizadas, con factores de riesgo de hiperglucemia y diabetes gestacional diagnosticada antes de la semana 20, el primer desenlace primario, un compuesto de siete eventos neonatales (de la fototerapia a la muerte), ocurrió en 94 de 378 (24.9%) con tratamiento inmediato y en 113 de 370 (30.5%) con…",
+      "population": "En embarazadas con algún factor de riesgo de hiperglucemia y diabetes gestacional diagnosticada antes de la semana 20, ¿tratarla de inmediato mejora los resultados del embarazo frente a esperar a repetir la prueba entre las semanas 24 y 28? Ya se trataba, pero faltaban ensayos aleatorizados que mostraran un beneficio. Hipótesis: el tratamiento temprano reduciría los resultados adversos del embarazo y se asociaría a peor…"
+    },
+    "datePublished": "2026-12-23"
+  },
+  "441": {
+    "slug": "rescue-asdh-craniectomia-descompresiva-craneotomia-hematoma-subdural-agudo",
+    "path": "/trials/rescue-asdh-craniectomia-descompresiva-craneotomia-hematoma-subdural-agudo/",
+    "url": "https://resumenestrials.com/trials/rescue-asdh-craniectomia-descompresiva-craneotomia-hematoma-subdural-agudo/",
+    "title": "RESCUE-ASDH: craniectomía descompresiva frente a craneotomía para el hematoma subdural agudo",
+    "relacionados": [
+      148,
+      134,
+      411
+    ],
+    "seo_title": "RESCUE-ASDH trial: craniectomía descompresiva frente a craneotomía para el hematoma subdural agudo | Resúmenes Trials",
+    "description": "RESCUE-ASDH: En adultos con hematoma subdural agudo traumático y sin hinchazón cerebral que impidiera reponer el hueso, el estado funcional a los 12 meses…",
+    "clusters": [
+      {
+        "name": "Neurocríticos",
+        "path": "/medicina-critica/neurocriticos/",
+        "url": "https://resumenestrials.com/medicina-critica/neurocriticos/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/rescue-asdh-craniectomia-descompresiva-craneotomia-hematoma-subdural-agudo-16x9.jpg",
+      "https://resumenestrials.com/images/trials/rescue-asdh-craniectomia-descompresiva-craneotomia-hematoma-subdural-agudo-4x3.jpg",
+      "https://resumenestrials.com/images/trials/rescue-asdh-craniectomia-descompresiva-craneotomia-hematoma-subdural-agudo-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Comparar la craneotomía y la craniectomía descompresiva en el estado funcional a los 12 meses de adultos operados de un hematoma subdural agudo traumático.",
+      "answer": "En adultos con hematoma subdural agudo traumático y sin hinchazón cerebral que impidiera reponer el hueso, el estado funcional a los 12 meses (escala de resultados de Glasgow extendida, que incluye la muerte) no difirió de forma significativa entre reponerlo (craneotomía) y dejarlo fuera (craniectomía): odds ratio común, 0.85…",
+      "population": "El hematoma subdural agudo es sangre acumulada entre la duramadre y el cerebro, aquí por un traumatismo. Para evacuarlo se levanta un colgajo óseo del cráneo. Si al terminar se repone, es una craneotomía; si se deja fuera, craniectomía descompresiva. Dejarlo fuera da espacio a un cerebro que puede hincharse después, pero obliga a otra operación para reconstruir el cráneo, la craneoplastia, con sus propios riesgos. La duda era…"
+    },
+    "datePublished": "2026-12-23"
+  },
+  "442": {
+    "slug": "itads-efecto-sexo-donante-mortalidad-receptor-transfusion",
+    "path": "/trials/itads-efecto-sexo-donante-mortalidad-receptor-transfusion/",
+    "url": "https://resumenestrials.com/trials/itads-efecto-sexo-donante-mortalidad-receptor-transfusion/",
+    "title": "iTADS: efecto del sexo del donante sobre la mortalidad del receptor en la transfusión",
+    "relacionados": [
+      247,
+      365,
+      224
+    ],
+    "seo_title": "iTADS trial: efecto del sexo del donante sobre la mortalidad del receptor en la transfusión | Resúmenes Trials",
+    "description": "iTADS: En este ensayo aleatorizado, con pacientes que recibieron hematíes en tres centros académicos canadienses, la supervivencia no mostró diferencia…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/itads-efecto-sexo-donante-mortalidad-receptor-transfusion-16x9.jpg",
+      "https://resumenestrials.com/images/trials/itads-efecto-sexo-donante-mortalidad-receptor-transfusion-4x3.jpg",
+      "https://resumenestrials.com/images/trials/itads-efecto-sexo-donante-mortalidad-receptor-transfusion-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si transfundir hematíes de donantes varones mejora la supervivencia frente a transfundir hematíes de donantes mujeres en pacientes hospitalizados o ambulatorios que reciben al menos una transfusión de hematíes.",
+      "answer": "En este ensayo aleatorizado, con pacientes que recibieron hematíes en tres centros académicos canadienses, la supervivencia no mostró diferencia significativa según el sexo del donante: en un seguimiento medio de 11.2 meses murieron 1141 de 3529 con donantes mujeres (32.3%) y 1712 de 5190 con donantes varones (33.0%) (hazard…",
+      "population": "La población fueron pacientes hospitalizados o ambulatorios que iban a recibir al menos una transfusión de hematíes en tres centros. Una estrategia consistió en transfundir hematíes de donantes mujeres; la otra, de referencia, hematíes de donantes varones. El desenlace primario fue la supervivencia desde la aleatorización hasta la muerte o el final del seguimiento del ensayo. Según los autores, los mecanismos biológicos no…"
     },
     "datePublished": "2026-12-23"
   }
