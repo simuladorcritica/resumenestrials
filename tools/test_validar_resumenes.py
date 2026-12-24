@@ -7,6 +7,9 @@ from validar_resumenes import (
     SUBESPECIALIDADES,
     Hallazgos,
     es_lista_ordenada_valida,
+    huella,
+    validar_constancia,
+    validar_contenido,
     validar_estilo_lexico,
 )
 
@@ -151,6 +154,37 @@ class FechaRevisionTests(unittest.TestCase):
     def test_orden_de_las_fechas_finales_es_fijo(self):
         invertido = {**self.base, "fecha_revision": "2026-11-04", "fecha_publicacion_resumen": "2026-10-24"}
         self.assertTrue(any("orden" in m for m in self.errores(invertido)))
+
+
+class ContenidoTests(unittest.TestCase):
+    BASE = {"cuerpo": "<h2>Resultados</h2><p>El 12.5% frente al 14.1% en los dos grupos.</p>", "corto": "<h2>Hallazgo principal</h2><p>El 12.5% frente al 14.1% en los grupos.</p>",
+            "hallazgo": "12.5% frente a 14.1%", "financiacion": "x", "tipo_estudio": "x", "temas": ["x"], "registro": "x", "fecha": "2026-01-01"}
+
+    def errores(self, **cambios):
+        h = Hallazgos()
+        validar_contenido({**self.BASE, **cambios}, h, 1)
+        return [m for _, m in h.errores]
+
+    def test_resumen_coherente_pasa(self):
+        self.assertEqual(self.errores(), [])
+
+    def test_cifra_ajena_al_cuerpo_se_rechaza(self):
+        self.assertTrue(self.errores(hallazgo="99.9% frente a 14.1%"))
+        self.assertTrue(self.errores(corto=self.BASE["corto"].replace("12.5", "125")))
+
+    def test_seccion_vacia_dato_ausente_y_fecha_futura_se_rechazan(self):
+        self.assertTrue(self.errores(cuerpo=self.BASE["cuerpo"] + "<h2>Conclusión</h2><p></p>"))
+        self.assertTrue(self.errores(financiacion=""))
+        self.assertTrue(self.errores(fecha="2999-01-01"))
+
+    def test_alta_sin_constancia_o_con_otro_texto_se_rechaza(self):
+        def con(e, c):
+            h = Hallazgos()
+            validar_constancia(e, h, 453, c)
+            return h.errores
+        self.assertTrue(con(self.BASE, {}))
+        self.assertTrue(con(self.BASE, {"453": {"huella": "otra"}}))
+        self.assertEqual(con(self.BASE, {"453": {"huella": huella(self.BASE)}}), [])
 
 
 if __name__ == "__main__":

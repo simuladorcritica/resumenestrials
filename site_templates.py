@@ -998,7 +998,7 @@ def corrections_page(items,manifest,data):
  """Cuerpo de /correcciones/: política, cifras de auditoria-editorial.json y lista completa de correcciones."""
  titles={trial_id(r["id"]):str(r.get("titulo") or "") for r in items if isinstance(r,dict) and "id" in r}
  content=('<h2>Política de correcciones</h2>'
-  '<p>Corregimos un resumen en cuanto confirmamos un error. Cada corrección lleva fecha y queda indicada en el propio resumen, en un apartado «Fe de erratas» al final del texto. Los resúmenes que ya compartimos en nuestros canales también se actualizan.</p>'
+  '<p>Corregimos un resumen lo antes posible después de confirmar un error. Cada corrección lleva fecha y queda indicada en el propio resumen, en un apartado «Fe de erratas» al final del texto. Los resúmenes que ya compartimos en nuestros canales también se actualizan.</p>'
   '<p>Mientras un resumen no se ha auditado con nuestro estándar editorial vigente, o mientras tiene errores confirmados que todavía estamos corrigiendo, su página lo indica al inicio con el aviso «Resumen en revisión».</p>'
   '<p>Si encuentras un error, escríbenos a <a href="mailto:resumenestrials@outlook.com">resumenestrials@outlook.com</a> con el enlace del resumen y, si puedes, la página o la tabla del artículo donde aparece el dato correcto. Cómo elaboramos y revisamos los resúmenes se explica en la <a href="/metodologia/">metodología</a>.</p>')
  if data:

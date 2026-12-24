@@ -137,7 +137,7 @@ class PaginaCorrecciones(unittest.TestCase):
 
     def test_sin_archivo_publica_la_politica(self):
         page = t.corrections_page(self.ITEMS, self.MANIFEST, None)
-        self.assertIn("Corregimos un resumen en cuanto confirmamos un error.", page)
+        self.assertIn("Corregimos un resumen lo antes posible después de confirmar un error.", page)
         self.assertIn("Todavía no hay correcciones publicadas.", page)
         self.assertNotIn("Estado de la revisión", page)
 

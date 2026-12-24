@@ -15,7 +15,7 @@ Código de salida: 0 si no hay ERRORES; 1 si hay al menos un ERROR.
 Las ADVERTENCIAS nunca cambian el código de salida (son para tu criterio).
 """
 
-import sys, os, re, json, unicodedata, argparse, html
+import sys, os, re, json, unicodedata, argparse, hashlib, html
 from datetime import date
 
 # ----------------------------------------------------------------------------
@@ -237,6 +237,51 @@ class Hallazgos:
     def error(self, idn, msg): self.errores.append((idn, msg))
     def aviso(self, idn, msg): self.avisos.append((idn, msg))
 
+def cifras(s):
+    """Cifras del texto visible; quita el espacio de millares."""
+    t = re.sub(r"(?<=\d)[ \u202f\u00a0](?=\d{3}\b)", "", html.unescape(re.sub(r"<[^>]+>", " ", s or "")))
+    return {float(x.replace(",", ".")): x for x in re.findall(r"(?<![\w.])\d+(?:[.,]\d+)?(?![\w]|[.,]\d)", t)}
+
+
+ULTIMO_SIN_CONSTANCIA = 452  # los publicados antes de exigir la constancia (2026-12-23)
+CONSTANCIAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "revisiones_publicacion.json")
+
+
+def huella(e):
+    """La misma huella que control_publicacion.py: todo menos el id y la fecha en que se publicó el resumen."""
+    limpio = {k: v for k, v in e.items() if k not in ("id", "fecha_publicacion_resumen")}
+    return hashlib.sha256(json.dumps(limpio, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+
+
+def validar_constancia(e, H, idn, constancias):
+    """Un resumen nuevo solo entra con la constancia de su segunda revisión, hecha sobre este mismo texto."""
+    if not isinstance(idn, int) or idn <= ULTIMO_SIN_CONSTANCIA:
+        return
+    c = constancias.get(str(idn))
+    if not c:
+        H.error(idn, "falta la constancia de la segunda revisión (tools/revisiones_publicacion.json)")
+    elif not e.get("fecha_revision") and c.get("huella") != huella(e):
+        H.error(idn, "el texto no es el que pasó la segunda revisión")
+
+
+def validar_contenido(e, H, idn):
+    """Lo que la forma no ve: cifras del breve o del hallazgo ausentes del cuerpo, secciones vacías, datos que faltan."""
+    del_cuerpo = cifras(e.get("cuerpo"))
+    for campo in ("hallazgo", "corto"):
+        sueltas = [t for v, t in cifras(e.get(campo)).items() if v not in del_cuerpo]
+        if sueltas:
+            H.error(idn, f"{campo}: cifras que no están en el cuerpo: {sorted(sueltas)}")
+    for campo in ("cuerpo", "corto"):
+        for titulo, texto in re.findall(r"<h2>(.*?)</h2>(.*?)(?=<h2>|$)", e.get(campo) or "", re.S):
+            if len(strip_html(texto).split()) < 6:
+                H.error(idn, f"{campo}: la sección «{strip_html(titulo)}» está vacía")
+    for campo in ("financiacion", "tipo_estudio", "temas", "registro"):
+        if not e.get(campo):
+            H.error(idn, f"falta el dato de «{campo}»")
+    if str(e.get("fecha") or "") > date.today().isoformat():
+        H.error(idn, f"fecha del artículo en el futuro: {e.get('fecha')}")
+
+
 def validar_entrada(e, H, if_vistos):
     idn = e.get("id", "?")
 
@@ -349,6 +394,8 @@ def validar_entrada(e, H, if_vistos):
     if [norm(x) for x in st] != [norm(x) for x in SECCIONES_CORTO]:
         H.error(idn, f"corto: secciones deben ser {SECCIONES_CORTO}, hay {st}")
 
+    validar_contenido(e, H, idn)
+
     # --- Longitud del corto (250–300 objetivo, tope 350) ---
     palabras = len(strip_html(e.get("corto", "")).split())
     if palabras > 350:
@@ -416,9 +463,14 @@ def validar(data):
         faltan = sorted(set(range(1, max(enteros) + 1)) - set(enteros))
         if faltan:
             H.aviso("-", f"huecos en la secuencia de IDs: {faltan}")
+    constancias = {}
+    if os.path.exists(CONSTANCIAS):
+        with open(CONSTANCIAS, encoding="utf-8") as f:
+            constancias = json.load(f)
     if_vistos = {}
     for e in sorted(data, key=lambda x: x.get("id", 0)):
         validar_entrada(e, H, if_vistos)
+        validar_constancia(e, H, e.get("id"), constancias)
     for rev, vs in if_vistos.items():
         if len(vs) > 1:
             # Es metadato bibliográfico protegido: se señala para revisión, pero no

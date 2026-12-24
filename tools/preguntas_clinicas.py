@@ -76,6 +76,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -142,6 +143,8 @@ def leer_revision(ruta, fecha):
     if malos:
         return None, "no están en VERDE las revisiones de: " + ", ".join(malos) + " (con un ROJO o una omisión sin resolver, tampoco leve, no se escribe nada)"
     out = {"fecha": fecha, **{k: "VERDE" for k in st.QUESTION_REVIEWERS}}
+    if isinstance(v.get("nota"), str) and re.search(r"\bleves?\b|sin resolver|\bgraves?\b", v["nota"], re.I):
+        return None, "la nota de la revisión habla de una omisión o de algo sin resolver: resuélvelo y vuelve a revisar"
     if isinstance(v.get("nota"), str) and v["nota"].strip():
         out["nota"] = v["nota"].strip()[:300]
     return out, None
