@@ -19,6 +19,16 @@ test('regresiones clínicas señaladas', () => {
   assert.equal(classify(item('A-CLOSE: clopidogrel tras stent farmacoactivo', ['Antiagregación plaquetaria'])).specialty, 'Cardiología');
 });
 
+test('el ictus que se previene no convierte en Neurología un ensayo de fibrilación auricular', () => {
+  const artesia = item('ARTESIA: apixabán para la prevención del ictus en la fibrilación auricular subclínica', ['Fibrilación auricular', 'Ictus', 'Anticoagulación oral']);
+  artesia.objetivo = 'Determinar si el apixabán reduce el ictus o la embolia sistémica en pacientes con fibrilación auricular subclínica y factores de riesgo de ictus.';
+  assert.equal(classify(artesia).specialty, 'Cardiología');
+  assert.equal(classify(item('SINGLE-AF: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus', ['Fibrilación auricular', 'Ictus'])).specialty, 'Cardiología');
+  // Si la enfermedad de los pacientes es el ictus, sigue siendo Neurología.
+  assert.equal(classify(item('OCEANIC-STROKE: asundexián para la prevención secundaria del ictus', ['Ictus isquémico'])).specialty, 'Neurología');
+  assert.equal(classify(item('Trombectomía en el ictus de 6 a 16 horas')).specialty, 'Neurología');
+});
+
 test('un mecanismo aislado no determina Hematología', () => {
   for (const word of ['anticoagulación', 'antiagregación', 'sangrado', 'trombosis', 'fibrinólisis']) {
     assert.equal(classify(item(`Ensayo sin enfermedad definida: ${word}`)).specialty, REVIEW);

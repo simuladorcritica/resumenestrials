@@ -396,10 +396,10 @@ def validar_entrada(e, H, if_vistos):
 
     validar_contenido(e, H, idn)
 
-    # --- Longitud del corto (250–300 objetivo, tope 350) ---
+    # --- Longitud del corto (250–300 objetivo, tope 400) ---
     palabras = len(strip_html(e.get("corto", "")).split())
-    if palabras > 350:
-        H.error(idn, f"corto excede el tope de 350 palabras ({palabras})")
+    if palabras > 400:
+        H.error(idn, f"corto excede el tope de 400 palabras ({palabras})")
     elif palabras < 250:
         H.error(idn, f"corto por debajo de 250 palabras ({palabras})")
 
