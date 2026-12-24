@@ -3373,7 +3373,7 @@
     "relacionados": [
       30,
       107,
-      276
+      18
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
@@ -4149,7 +4149,7 @@
     "relacionados": [
       131,
       297,
-      130
+      24
     ],
     "seo_title": "PARAMEDIC2 trial: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días frente a placebo ( 3.2% frente a 2.4%; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), pero no hubo…",
@@ -9700,7 +9700,7 @@
     "relacionados": [
       301,
       353,
-      102
+      58
     ],
     "seo_title": "ZEUS trial: inhibición de la interleucina-6 con ziltivekimab en la enfermedad aterosclerótica | Resúmenes Trials",
     "description": "ZEUS: Con una mediana de seguimiento de 33 meses, la muerte cardiovascular, el infarto no mortal o el ictus no mortal ocurrieron en el 17.6% con ziltivekimab…",
@@ -12347,8 +12347,8 @@
     "url": "https://resumenestrials.com/trials/laste-trombectomia-ictus-infarto-extenso-tamano-no-restringido/",
     "title": "LASTE: trombectomía para el ictus con un infarto extenso de tamaño no restringido",
     "relacionados": [
+      448,
       447,
-      237,
       404
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
@@ -14193,9 +14193,9 @@
     "url": "https://resumenestrials.com/trials/angel-aspect-ensayo-tratamiento-endovascular-ictus-isquemico-agudo-infarto-extenso/",
     "title": "ANGEL-ASPECT: ensayo de tratamiento endovascular para el ictus isquémico agudo con infarto extenso",
     "relacionados": [
+      448,
       388,
-      236,
-      237
+      236
     ],
     "seo_title": "ANGEL-ASPECT trial: ensayo de tratamiento endovascular para el ictus isquémico agudo con infarto extenso | Resúmenes Trials",
     "description": "ANGEL-ASPECT: El ensayo incluyó en China a pacientes de 18 a 80 años con ictus isquémico de menos de 24 horas, oclusión de un vaso grande de la circulación…",
@@ -14313,6 +14313,63 @@
       "question": "Evaluar, en el seguimiento a 3 años del ensayo EARLY-AF, si iniciar el control del ritmo con ablación con criobalón, en lugar de con antiarrítmicos, cambia la progresión a fibrilación auricular persistente en adultos con fibrilación auricular paroxística sintomática.",
       "answer": "En un ensayo abierto con 303 pacientes aleatorizados con fibrilación auricular paroxística sintomática, que al entrar no tomaban antiarrítmicos diarios a dosis terapéuticas y fueron seguidos 3 años, tuvieron fibrilación auricular persistente (7 días o más, o de 48 horas a 7 días con cardioversión), el desenlace primario de este…",
       "population": "En adultos con fibrilación auricular paroxística sintomática que no tomaban antiarrítmicos diarios a dosis terapéuticas, ¿empezar con ablación con criobalón, en lugar de con fármacos, reduce el paso a fibrilación auricular persistente en 3 años? La forma paroxística dura menos de 7 días seguidos; la persistente, 7 o más. Los autores recuerdan que pasa de una a otra entre el 8 y el 15% de los pacientes en 12 meses, y que ese…"
+    },
+    "datePublished": "2026-12-23"
+  },
+  "448": {
+    "slug": "select2-ensayo-trombectomia-endovascular-ictus-isquemicos-extensos",
+    "path": "/trials/select2-ensayo-trombectomia-endovascular-ictus-isquemicos-extensos/",
+    "url": "https://resumenestrials.com/trials/select2-ensayo-trombectomia-endovascular-ictus-isquemicos-extensos/",
+    "title": "SELECT2: ensayo de la trombectomía endovascular en los ictus isquémicos extensos",
+    "relacionados": [
+      447,
+      388,
+      237
+    ],
+    "seo_title": "SELECT2 trial: ensayo de la trombectomía endovascular en los ictus isquémicos extensos | Resúmenes Trials",
+    "description": "SELECT2: En 352 pacientes aleatorizados, de 18 a 85 años, con ictus isquémico de menos de 24 horas, sin discapacidad previa, con infarto extenso en la imagen…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/select2-ensayo-trombectomia-endovascular-ictus-isquemicos-extensos-16x9.jpg",
+      "https://resumenestrials.com/images/trials/select2-ensayo-trombectomia-endovascular-ictus-isquemicos-extensos-4x3.jpg",
+      "https://resumenestrials.com/images/trials/select2-ensayo-trombectomia-endovascular-ictus-isquemicos-extensos-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si añadir trombectomía endovascular en las primeras 24 horas al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus isquémico agudo por oclusión de un vaso grande e infarto extenso.",
+      "answer": "En 352 pacientes aleatorizados, de 18 a 85 años, con ictus isquémico de menos de 24 horas, sin discapacidad previa, con infarto extenso en la imagen (ASPECTS, puntuación tomográfica, de 3 a 5, o núcleo de 50 ml o más) y oclusión de la carótida interna o del primer segmento de la cerebral media, añadir trombectomía al tratamiento…",
+      "population": "En un ictus isquémico agudo por oclusión de un vaso grande con infarto extenso, ¿añadir trombectomía en las primeras 24 horas mejora el resultado funcional frente al tratamiento médico solo? Un ensayo japonés (RESCUE-Japan LIMIT) había mostrado eficacia, con selección sobre todo por resonancia."
+    },
+    "datePublished": "2026-12-23"
+  },
+  "450": {
+    "slug": "dupilumab-en-adultos-y-adolescentes-con-esofagitis-eosinofilica",
+    "path": "/trials/dupilumab-en-adultos-y-adolescentes-con-esofagitis-eosinofilica/",
+    "url": "https://resumenestrials.com/trials/dupilumab-en-adultos-y-adolescentes-con-esofagitis-eosinofilica/",
+    "title": "Dupilumab en adultos y adolescentes con esofagitis eosinofílica",
+    "relacionados": [],
+    "seo_title": "Dupilumab en adultos y adolescentes con esofagitis eosinofílica | Resúmenes Trials",
+    "description": "Dupilumab en adultos y adolescentes con esofagitis eosinofílica: En personas de 12 años o más con esofagitis eosinofílica activa pese a un inhibidor de la…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/dupilumab-en-adultos-y-adolescentes-con-esofagitis-eosinofilica-16x9.jpg",
+      "https://resumenestrials.com/images/trials/dupilumab-en-adultos-y-adolescentes-con-esofagitis-eosinofilica-4x3.jpg",
+      "https://resumenestrials.com/images/trials/dupilumab-en-adultos-y-adolescentes-con-esofagitis-eosinofilica-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar la eficacia y la seguridad del dupilumab subcutáneo de 300 mg, cada semana o cada 2 semanas, frente a placebo en personas de 12 años o más con esofagitis eosinofílica.",
+      "answer": "En personas de 12 años o más con esofagitis eosinofílica activa pese a un inhibidor de la bomba de protones a dosis alta, el dupilumab de 300 mg cada semana logró más remisión histológica que el placebo a las 24 semanas en dos ensayos ( 25 de 42 frente a 2 de 39 pacientes y 47 de 80 frente a 5 de 79 ) y más alivio de la disfagia…",
+      "population": "La esofagitis eosinofílica es una inflamación crónica del esófago que causa disfagia. El anticuerpo dupilumab bloquea la señalización de las interleucinas 4 y 13. El ensayo evaluó si 300 mg subcutáneos, cada semana o cada 2 semanas, superaban al placebo en remisión histológica y alivio de la disfagia en personas de 12 años o más con enfermedad activa pese a un inhibidor de la bomba de protones (IBP) a dosis alta. Para dar por…"
     },
     "datePublished": "2026-12-23"
   }
