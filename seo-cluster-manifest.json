@@ -43,7 +43,7 @@
     "category": "Medicina Crítica",
     "path": "/medicina-critica/ventilacion-respiratoria/",
     "url": "https://resumenestrials.com/medicina-critica/ventilacion-respiratoria/",
-    "count": 52,
+    "count": 53,
     "trial_ids": [
       "1",
       "3",
@@ -96,7 +96,8 @@
       "259",
       "290",
       "297",
-      "409"
+      "409",
+      "453"
     ]
   },
   "sdra-ecmo": {
@@ -241,7 +242,7 @@
     "category": "Medicina Crítica",
     "path": "/medicina-critica/paro-resucitacion/",
     "url": "https://resumenestrials.com/medicina-critica/paro-resucitacion/",
-    "count": 13,
+    "count": 14,
     "trial_ids": [
       "4",
       "23",
@@ -255,7 +256,8 @@
       "144",
       "251",
       "252",
-      "297"
+      "297",
+      "453"
     ]
   },
   "infecciones-antibioticos": {

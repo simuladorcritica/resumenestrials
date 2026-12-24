@@ -725,7 +725,7 @@
     "relacionados": [
       144,
       130,
-      128
+      83
     ],
     "seo_title": "VITaCCA trial: vitamina C temprana a dosis altas en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "VITaCCA: Sin diferencia significativa en la disfunción orgánica a las 96 horas (p global=0.04, por encima del alfa bilateral de 0.01 fijado en el protocolo)…",
@@ -760,8 +760,8 @@
     "url": "https://resumenestrials.com/trials/reboarrest-oclusion-aortica-balon-reboa-prehospitalaria-paro-cardiaco-extrahospitalario-no/",
     "title": "REBOARREST: oclusión endovascular aórtica con balón para reanimación prehospitalaria en el paro cardiaco extrahospitalario no traumático",
     "relacionados": [
-      131,
       213,
+      131,
       128
     ],
     "seo_title": "REBOARREST trial: oclusión endovascular aórtica con balón para reanimación prehospitalaria en el paro cardiaco extrahospitalario no traumático | Resúmenes Trials",
@@ -4147,8 +4147,8 @@
     "title": "PARAMEDIC2: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario",
     "relacionados": [
       131,
-      297,
-      130
+      453,
+      297
     ],
     "seo_title": "PARAMEDIC2 trial: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días frente a placebo ( 3.2% frente a 2.4%; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), pero no hubo…",
@@ -4672,7 +4672,7 @@
     "relacionados": [
       83,
       90,
-      23
+      131
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
     "description": "HYPERION: La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos…",
@@ -8264,8 +8264,7 @@
     "title": "VICTAS: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis",
     "relacionados": [
       87,
-      406,
-      195
+      406
     ],
     "seo_title": "VICTAS trial: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis | Resúmenes Trials",
     "description": "VICTAS: La mediana de días libres de ventilador y vasopresores a 30 días fue de 25 con la combinación frente a 26 con placebo (diferencia de medianas −1 día…",
@@ -9534,9 +9533,9 @@
     "url": "https://resumenestrials.com/trials/race-cars-intervenciones-comunitarias-servicios-emergencias-medicas-mejorar-supervivencia-paro/",
     "title": "RACE-CARS: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco",
     "relacionados": [
-      131,
+      453,
       128,
-      24
+      131
     ],
     "seo_title": "RACE-CARS trial: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco | Resúmenes Trials",
     "description": "RACE-CARS: Sin diferencia significativa en la supervivencia al alta con buena función neurológica ( 9.0% vs 9.4% , intervención frente a atención habitual; OR…",
@@ -14373,5 +14372,41 @@
       "population": "La esofagitis eosinofílica es una inflamación crónica del esófago que causa disfagia. El anticuerpo dupilumab bloquea la señalización de las interleucinas 4 y 13. El ensayo evaluó si 300 mg subcutáneos, cada semana o cada 2 semanas, superaban al placebo en remisión histológica y alivio de la disfagia en personas de 12 años o más con enfermedad activa pese a un inhibidor de la bomba de protones (IBP) a dosis alta. Para dar por…"
     },
     "datePublished": "2026-12-23"
+  },
+  "453": {
+    "slug": "dose-vf-estrategias-desfibrilacion-fibrilacion-ventricular-refractaria",
+    "path": "/trials/dose-vf-estrategias-desfibrilacion-fibrilacion-ventricular-refractaria/",
+    "url": "https://resumenestrials.com/trials/dose-vf-estrategias-desfibrilacion-fibrilacion-ventricular-refractaria/",
+    "title": "DOSE VF: estrategias de desfibrilación en la fibrilación ventricular refractaria",
+    "relacionados": [
+      297,
+      128,
+      131
+    ],
+    "seo_title": "DOSE VF trial: estrategias de desfibrilación en la fibrilación ventricular refractaria | Resúmenes Trials",
+    "description": "DOSE VF: Sobrevivieron al alta el 30.4% con desfibrilación secuencial doble, el 21.7% con cambio de vector y el 13.3% con desfibrilación estándar (p…",
+    "clusters": [
+      {
+        "name": "Ventilación e insuficiencia respiratoria",
+        "path": "/medicina-critica/ventilacion-respiratoria/",
+        "url": "https://resumenestrials.com/medicina-critica/ventilacion-respiratoria/"
+      },
+      {
+        "name": "Paro cardiaco y resucitación",
+        "path": "/medicina-critica/paro-resucitacion/",
+        "url": "https://resumenestrials.com/medicina-critica/paro-resucitacion/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/dose-vf-estrategias-desfibrilacion-fibrilacion-ventricular-refractaria-16x9.jpg",
+      "https://resumenestrials.com/images/trials/dose-vf-estrategias-desfibrilacion-fibrilacion-ventricular-refractaria-4x3.jpg",
+      "https://resumenestrials.com/images/trials/dose-vf-estrategias-desfibrilacion-fibrilacion-ventricular-refractaria-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la desfibrilación secuencial doble o la desfibrilación con cambio de vector aumentan la supervivencia al alta hospitalaria frente a la desfibrilación estándar en adultos con fibrilación ventricular refractaria durante un paro cardiaco extrahospitalario.",
+      "answer": "Sobrevivieron al alta el 30.4% con desfibrilación secuencial doble, el 21.7% con cambio de vector y el 13.3% con desfibrilación estándar (p global=0.009).",
+      "population": "La población fueron adultos con un paro cardiaco extrahospitalario de causa presuntamente cardiaca y fibrilación ventricular refractaria. Se consideró refractaria la fibrilación ventricular, o la taquicardia ventricular sin pulso, que era el ritmo inicial y seguía presente tras tres análisis del ritmo y tres descargas estándar consecutivas, separadas por ciclos de 2 minutos de reanimación cardiopulmonar (RCP). Según el…"
+    },
+    "datePublished": "2026-12-24"
   }
 }
