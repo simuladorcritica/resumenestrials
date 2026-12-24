@@ -1,5 +1,33 @@
 [
  {
+  "id": 455,
+  "tipo": "diferencia",
+  "desenlace": "Filtrado glomerular estimado a los 3 años, en ml/min/1.73 m2",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Filtrado menor al suspender",
+   "Filtrado mayor al suspender"
+  ],
+  "filas": [
+   {
+    "valor": "-0.7",
+    "inferior": "-2.5",
+    "superior": "1.0",
+    "cita": "−0.7 (IC 95%, −2.5 a 1.0",
+    "pdf": {
+     "archivo": "STOP ACEi - Renin–Angiotensin System Inhibition in Advanced Chronic Kidney Disease.pdf",
+     "pagina": 1,
+     "texto": "−0.7; 95% confidence interval [CI], −2.5 to 1.0"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "STOP ACEi - Renin–Angiotensin System Inhibition in Advanced Chronic Kidney Disease.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the eGFR at 3 years"
+  }
+ },
+ {
   "id": 453,
   "tipo": "razon",
   "desenlace": "Supervivencia al alta hospitalaria, frente a la desfibrilación estándar",
