@@ -792,8 +792,8 @@
     "url": "https://resumenestrials.com/trials/ventsetfib-ajustes-ventilador-optimizados-broncoscopia-flexible-ventilacion-mecanica/",
     "title": "VentSetFib: ajustes del ventilador para la fibrobroncoscopia durante la ventilación mecánica",
     "relacionados": [
-      205,
       174,
+      205,
       232
     ],
     "seo_title": "VentSetFib trial: ajustes del ventilador para la fibrobroncoscopia durante la ventilación mecánica | Resúmenes Trials",
@@ -3577,8 +3577,8 @@
     "title": "PROSEVA: posición prona en el síndrome de dificultad respiratoria aguda grave",
     "relacionados": [
       78,
-      170,
-      191
+      201,
+      174
     ],
     "seo_title": "PROSEVA trial: posición prona en el síndrome de dificultad respiratoria aguda grave | Resúmenes Trials",
     "description": "PROSEVA: La mortalidad a los 28 días fue mucho menor con posición prona: 16.0% frente a 32.8% con posición supina (hazard ratio, 0.39; IC95%, 0.25 a 0.63…",
@@ -4818,7 +4818,7 @@
       "population": "La población fueron pacientes de 10 a 65 años con traumatismo craneoencefálico y un monitor de presión intracraneal ya colocado, con presión intracraneal elevada por encima de 25 mmHg durante 1 a 12 horas pese a las medidas médicas de primera y segunda línea; la raza o el grupo étnico no se reportó. El estudio se realizó en 52 centros de 20 países, con un 71.1% de los pacientes reclutados en el Reino Unido."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-29"
+    "dateModified": "2026-12-23"
   },
   "149": {
     "slug": "promise-reanimacion-temprana-dirigida-objetivos-shock-septico",
@@ -5224,7 +5224,7 @@
       322
     ],
     "seo_title": "MAJESTY trial: obinutuzumab o tacrolimus en la nefropatía membranosa primaria | Resúmenes Trials",
-    "description": "MAJESTY: Remisión completa mucho más frecuente con obinutuzumab ( 37% vs 6% ; diferencia 31 pp; p<0.001; NNT 4), sin diferencia significativa en la reducción…",
+    "description": "MAJESTY: Remisión completa a las 104 semanas mucho más frecuente con obinutuzumab ( 37% frente a 6% con tacrolimus ; diferencia 31 pp; p<0.001; NNT 4), sin…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/majesty-obinutuzumab-tacrolimus-nefropatia-membranosa-primaria-16x9.jpg",
@@ -5233,11 +5233,11 @@
     ],
     "intent": {
       "question": "Determinar si obinutuzumab es superior a tacrolimus para inducir remisión completa en pacientes con nefropatía membranosa primaria a las 104 semanas.",
-      "answer": "Remisión completa mucho más frecuente con obinutuzumab ( 37% vs 6% ; diferencia 31 pp; p<0.001; NNT 4), sin diferencia significativa en la reducción sostenida de la función renal.",
+      "answer": "Remisión completa a las 104 semanas mucho más frecuente con obinutuzumab ( 37% frente a 6% con tacrolimus ; diferencia 31 pp; p<0.001; NNT 4), sin diferencia significativa en la reducción sostenida de la función renal.",
       "population": "Población. Adultos de 18 a 75 años con nefropatía membranosa primaria confirmada por biopsia y proteinuria persistente pese al mejor tratamiento de soporte, con una tasa de filtración glomerular estimada de 40 ml/min/1.73 m² o más. Reclutados en 49 centros de 11 países; alrededor del 70% de los pacientes era de raza blanca, cerca de una cuarta parte asiática, y una minoría de raza negra. Intervención. Obinutuzumab intravenoso…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-23"
   },
   "163": {
     "slug": "epcat-iii-acido-acetilsalicilico-solo-rivaroxaban-seguido-acido-acetilsalicilico-tras",
@@ -5246,7 +5246,8 @@
     "title": "EPCAT III: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla",
     "relacionados": [
       308,
-      274
+      274,
+      219
     ],
     "seo_title": "EPCAT III trial: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla | Resúmenes Trials",
     "description": "EPCAT III: El ácido acetilsalicílico solo fue no inferior para prevenir el tromboembolismo venoso sintomático a 90 días: 0.48% con ácido acetilsalicílico solo…",
@@ -5582,7 +5583,7 @@
       170
     ],
     "seo_title": "ACURASYS trial: bloqueantes neuromusculares en el síndrome de dificultad respiratoria aguda temprano | Resúmenes Trials",
-    "description": "ACURASYS: En el análisis primario ajustado, el cisatracurio redujo el riesgo de muerte a 90 días: HR 0.68 (IC 95%, 0.48 a 0.98; p=0.04) . La mortalidad cruda…",
+    "description": "ACURASYS: En el análisis primario ajustado, el cisatracurio redujo el riesgo de muerte a 90 días, con una razón de riesgos instantáneos (HR) de 0.68 (IC 95%…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -5607,11 +5608,11 @@
     ],
     "intent": {
       "question": "Determinar si dos días de bloqueo neuromuscular con cisatracurio al inicio del síndrome de dificultad respiratoria aguda grave reducen la mortalidad a 90 días frente a placebo.",
-      "answer": "En el análisis primario ajustado, el cisatracurio redujo el riesgo de muerte a 90 días: HR 0.68 (IC 95%, 0.48 a 0.98; p=0.04) .",
-      "population": "La población fueron adultos ventilados por insuficiencia respiratoria hipoxémica aguda que cumplían, desde hacía no más de 48 horas, todas estas condiciones: un cociente PaO2/FiO2 menor de 150 con una PEEP de 5 cmH2O o más y un volumen corriente de 6 a 8 ml/kg de peso predicho, infiltrados bilaterales compatibles con edema y ausencia de signos de hipertensión de la aurícula izquierda, con una presión de enclavamiento menor de…"
+      "answer": "En el análisis primario ajustado, el cisatracurio redujo el riesgo de muerte a 90 días, con una razón de riesgos instantáneos (HR) de 0.68 (IC 95%, 0.48 a 0.98; p=0.04) .",
+      "population": "La población fueron adultos ventilados por insuficiencia respiratoria hipoxémica aguda que cumplían, desde hacía no más de 48 horas, todas estas condiciones: un cociente PaO2/FiO2 menor de 150 con una presión positiva al final de la espiración (PEEP) de 5 cmH2O o más y un volumen corriente de 6 a 8 ml/kg de peso predicho, infiltrados bilaterales compatibles con edema y ausencia de signos de hipertensión de la aurícula…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-23"
   },
   "175": {
     "slug": "connect-monitoreo-continuo-glucosa-cuidado-habitual-diabetes-tipo-2-no",
@@ -5857,7 +5858,7 @@
     "relacionados": [
       171,
       205,
-      192
+      201
     ],
     "seo_title": "OSCAR trial: ventilación oscilatoria de alta frecuencia en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
     "description": "OSCAR: Sin diferencia significativa en la mortalidad a 30 días ( 41.7% con oscilación de alta frecuencia frente a 41.1% con ventilación convencional ; p =…",
@@ -5897,7 +5898,7 @@
       141
     ],
     "seo_title": "IABP-SHOCK II trial: soporte con balón intraaórtico en el infarto de miocardio con shock cardiogénico | Resúmenes Trials",
-    "description": "IABP-SHOCK II: Sin diferencia significativa en la mortalidad a 30 días ( 39.7% frente a 41.3% ; riesgo relativo 0.96; IC 95%, 0.79 a 1.17; p = 0.69 ), sin…",
+    "description": "IABP-SHOCK II: Sin diferencia significativa en la mortalidad a 30 días ( 39.7% con balón intraaórtico frente a 41.3% sin él ; riesgo relativo 0.96; IC 95%…",
     "clusters": [
       {
         "name": "Hemodinámica y cardiovascular",
@@ -5912,11 +5913,11 @@
     ],
     "intent": {
       "question": "Determinar si la contrapulsación con balón intraaórtico, añadida a la revascularización temprana, reduce la mortalidad a 30 días en el infarto agudo de miocardio con shock cardiogénico.",
-      "answer": "Sin diferencia significativa en la mortalidad a 30 días ( 39.7% frente a 41.3% ; riesgo relativo 0.96; IC 95%, 0.79 a 1.17; p = 0.69 ), sin diferencias significativas en hemorragia grave, isquemia periférica, sepsis ni ictus.",
+      "answer": "Sin diferencia significativa en la mortalidad a 30 días ( 39.7% con balón intraaórtico frente a 41.3% sin él ; riesgo relativo 0.96; IC 95%, 0.79 a 1.17; p = 0.69 ), sin diferencias significativas en hemorragia grave, isquemia periférica, sepsis ni ictus.",
       "population": "La población fueron pacientes con infarto agudo de miocardio, con o sin elevación del segmento ST, complicado con shock cardiogénico y en quienes se planeaba una revascularización temprana, por intervención coronaria percutánea (ICP) o cirugía de revascularización. El shock se definió por la suma de tres elementos: presión sistólica menor de 90 mm Hg durante más de 30 minutos o necesidad de catecolaminas para mantenerla por…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-23"
   },
   "185": {
     "slug": "sonic-infliximab-azatioprina-ambos-enfermedad-crohn-tratamiento-inmunosupresor-previo",
@@ -6202,7 +6203,7 @@
       "population": "Población. Adultos intubados y en ventilación mecánica con lesión pulmonar aguda o síndrome de dificultad respiratoria aguda (SDRA), atendidos en 10 centros universitarios de la red del National Heart, Lung, and Blood Institute en Estados Unidos. En el grupo con volumen bajo y en el tradicional, respectivamente, el 75% y el 71% eran de raza blanca, el 16% y el 19% de raza negra, el 5% y el 7% hispanos, y el 4% y el 3% de otro…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-23"
   },
   "193": {
     "slug": "icraki-hemodialisis-intermitente-terapia-reemplazo-renal-continua-lesion-renal-aguda",
@@ -6300,10 +6301,10 @@
     "intent": {
       "question": "Determinar si una estrategia hospitalaria que recomienda iniciar vasopresina con un umbral bajo de otros vasopresores reduce la mortalidad a 28 días frente a un umbral alto en adultos con shock séptico.",
       "answer": "La mortalidad a 28 días fue del 31.8% con el umbral bajo frente al 33.0% con el umbral alto , con una razón de momios ajustada de 0.98 (IC 95%, 0.87 a 1.06; p = 0.62) , sin diferencia significativa; los días libres de reemplazo renal tampoco difirieron.",
-      "population": "La población fueron todos los adultos de 18 años o más ingresados en 13 hospitales de Idaho y Utah, o en sus servicios de urgencias, que recibieron vasopresores por shock séptico, identificados por la indicación registrada en la orden médica del vasopresor; no hubo criterios de exclusión. La raza y etnia se tomaron de la autodeclaración en el expediente: el 82.3% y el 81.2% eran blancos no hispanos y el 9.8% y el 11.4%…"
+      "population": "La población fueron todos los adultos de 18 años o más ingresados en 13 hospitales de Idaho y Utah, o en sus servicios de urgencias, que recibieron vasopresores por shock séptico, identificados por la indicación registrada en la orden médica del vasopresor; no hubo criterios de exclusión. La raza y etnia se tomaron de la autodeclaración en el expediente: en los grupos de umbral bajo y de umbral alto, respectivamente, el 82.3%…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-23"
   },
   "197": {
     "slug": "save-o2-ai-titulacion-autonoma-oxigeno-titulacion-manual-adultos-hospitalizados",
@@ -6579,7 +6580,7 @@
       "population": "La población fueron adultos de 18 años o más hospitalizados por insuficiencia cardiaca aguda descompensada, con una fracción de eyección del 30% o menos en los 12 meses previos y necesidad de un inotrópico intravenoso por respuesta insuficiente a diuréticos o vasodilatadores intravenosos. Además debían tener al menos uno de tres criterios: disnea en reposo o ventilación mecánica por la descompensación; oliguria no debida a…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-15"
+    "dateModified": "2026-12-23"
   },
   "208": {
     "slug": "hidrocortisona-y-fludrocortisona-en-dosis-bajas-en-el-shock-septico-con-insuficiencia",
@@ -6612,11 +6613,11 @@
     ],
     "intent": {
       "question": "Evaluar si la hidrocortisona y la fludrocortisona en dosis bajas durante 7 días mejoran la supervivencia a 28 días en el shock séptico con insuficiencia suprarrenal relativa.",
-      "answer": "En los no respondedores a la corticotropina, la mortalidad a 28 días fue del 53% con corticoides frente al 63% con placebo (HR 0.67; IC 95%, 0.47 a 0.95; p = 0.02) ; en los respondedores no hubo diferencia significativa (p = 0.81).",
+      "answer": "En los no respondedores a la corticotropina, la mortalidad a 28 días fue del 53% con corticoides frente al 63% con placebo (hazard ratio [HR] 0.67; IC 95%, 0.47 a 0.95; p = 0.02) ; en los respondedores no hubo diferencia significativa (p = 0.81).",
       "population": "La población fueron adultos de 18 años o más con shock séptico, ingresados en 19 unidades de cuidados intensivos de Francia, que debían cumplir siete criterios a la vez: una infección documentada o con sospecha fuerte; temperatura mayor de 38.3 °C o menor de 35.6 °C; frecuencia cardiaca mayor de 90 latidos por minuto; presión sistólica menor de 90 mm Hg durante al menos 1 hora pese a una reposición adecuada de líquidos y más…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-15"
+    "dateModified": "2026-12-23"
   },
   "209": {
     "slug": "pelican-terapia-hemodinamica-individualizada-guiada-indice-cardiaco-pacientes-alto-riesgo",
@@ -6864,10 +6865,10 @@
     "relacionados": [
       351,
       196,
-      27
+      308
     ],
     "seo_title": "PREVENT CLOT trial: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura | Resúmenes Trials",
-    "description": "PREVENT CLOT: La mortalidad a 90 días fue del 0.78% con aspirina frente al 0.73% con heparina de bajo peso molecular (diferencia 0.05 puntos porcentuales; IC…",
+    "description": "PREVENT CLOT: La mortalidad a 90 días fue del 0.78% con ácido acetilsalicílico frente al 0.73% con heparina de bajo peso molecular (diferencia 0.05 puntos…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -6881,12 +6882,12 @@
       "https://resumenestrials.com/images/trials/prevent-clot-aspirina-heparina-peso-molecular-tromboprofilaxis-despues-fractura-1x1.jpg"
     ],
     "intent": {
-      "question": "Evaluar si la aspirina no es inferior a la heparina de bajo peso molecular como tromboprofilaxis para prevenir la muerte por cualquier causa a 90 días en pacientes con fracturas de extremidades operadas o de pelvis o acetábulo.",
-      "answer": "La mortalidad a 90 días fue del 0.78% con aspirina frente al 0.73% con heparina de bajo peso molecular (diferencia 0.05 puntos porcentuales; IC 96.2%, −0.27 a 0.38; p < 0.001 para no inferioridad) , por lo que la aspirina no fue inferior, aunque la trombosis venosa profunda, un secundario sin ajuste por multiplicidad, fue más…",
+      "question": "Evaluar si el ácido acetilsalicílico no es inferior a la heparina de bajo peso molecular como tromboprofilaxis para prevenir la muerte por cualquier causa a 90 días en pacientes con fracturas de extremidades operadas o de pelvis o acetábulo.",
+      "answer": "La mortalidad a 90 días fue del 0.78% con ácido acetilsalicílico frente al 0.73% con heparina de bajo peso molecular (diferencia 0.05 puntos porcentuales; IC 96.2%, −0.27 a 0.38; p < 0.001 para no inferioridad) , por lo que el ácido acetilsalicílico no fue inferior, aunque la trombosis venosa profunda, un secundario sin ajuste…",
       "population": "La población fueron adultos de 18 años o más con una fractura de una extremidad tratada con cirugía, desde la cadera hasta el mediopié o desde el hombro hasta la muñeca, o con cualquier fractura de pelvis o de acetábulo, operada o no; además, debían tener un riesgo aumentado de trombosis por la lesión e indicación de tromboprofilaxis farmacológica según la práctica habitual. Se atendieron en 21 centros de trauma de Estados…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-23"
   },
   "220": {
     "slug": "avert-shock-efecto-suplementacion-dosis-bajas-arginina-vasopresina-necesidad-transfusiones",
@@ -6970,7 +6971,7 @@
       "population": "La población fueron mujeres de 16 años o más con diagnóstico clínico de hemorragia posparto tras un parto vaginal o una cesárea, atendidas en 193 hospitales de 21 países, sobre todo de África y Asia; Nigeria y Pakistán aportaron más de la mitad de las pacientes. El diagnóstico era clínico y podía basarse en una pérdida estimada de más de 500 mL tras un parto vaginal o de 1000 mL tras una cesárea, o en cualquier pérdida…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-11-17"
+    "dateModified": "2026-12-23"
   },
   "223": {
     "slug": "avert-eficacia-seguridad-movilizacion-muy-precoz-primeras-24-h-tras",
@@ -7230,7 +7231,7 @@
       199
     ],
     "seo_title": "ART trial: efecto del reclutamiento pulmonar y la PEEP titulada frente a PEEP baja sobre la mortalidad en pacientes con síndrome de dificultad respiratoria aguda | Resúmenes Trials",
-    "description": "ART: La mortalidad a 28 días fue mayor con reclutamiento y PEEP titulada que con PEEP baja, 55.3% frente a 49.3% (HR 1.20; IC 95%, 1.01 a 1.42; p = 0.041)…",
+    "description": "ART: La mortalidad a 28 días fue mayor con reclutamiento y PEEP titulada que con PEEP baja, 55.3% frente a 49.3% (hazard ratio 1.20; IC 95%, 1.01 a 1.42; p =…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -7250,11 +7251,11 @@
     ],
     "intent": {
       "question": "Determinar si el reclutamiento alveolar con PEEP titulada según la mejor distensibilidad reduce la mortalidad a 28 días frente a una estrategia de PEEP baja en el síndrome de dificultad respiratoria aguda moderado o grave.",
-      "answer": "La mortalidad a 28 días fue mayor con reclutamiento y PEEP titulada que con PEEP baja, 55.3% frente a 49.3% (HR 1.20; IC 95%, 1.01 a 1.42; p = 0.041) , con más barotrauma y menos días sin ventilador como desenlaces secundarios exploratorios.",
+      "answer": "La mortalidad a 28 días fue mayor con reclutamiento y PEEP titulada que con PEEP baja, 55.3% frente a 49.3% (hazard ratio 1.20; IC 95%, 1.01 a 1.42; p = 0.041) , con más barotrauma y menos días sin ventilador como desenlaces secundarios exploratorios.",
       "population": "La población fueron adultos con ventilación mecánica invasiva y síndrome de dificultad respiratoria aguda moderado o grave de menos de 72 horas de evolución, atendidos en 120 unidades de cuidados intensivos de 9 países: Brasil, Argentina, Colombia, Italia, Polonia, Portugal, Malasia, España y Uruguay. La raza o etnia: No reportado."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-23"
   },
   "202": {
     "slug": "impress-in-severe-shock-soporte-circulatorio-mecanico-percutaneo-balon-contrapulsacion",
@@ -7787,9 +7788,9 @@
     "url": "https://resumenestrials.com/trials/iconic-objetivos-oxigenacion-conservadores-liberales-pacientes-unidad-cuidados-intensivos/",
     "title": "ICONIC: objetivos de oxigenación conservadores frente a liberales en pacientes de la unidad de cuidados intensivos",
     "relacionados": [
+      201,
       191,
-      232,
-      201
+      232
     ],
     "seo_title": "ICONIC trial: objetivos de oxigenación conservadores frente a liberales en pacientes de la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "ICONIC: La mortalidad a 28 días fue del 38.5% con oxigenación conservadora frente al 34.7% con la liberal , sin diferencia significativa (riesgo relativo…",
@@ -8059,7 +8060,7 @@
       "population": "La población fueron todos los pacientes de 18 años o más ingresados en las unidades de cuidados intensivos participantes del Sistema de Salud de la Universidad de Pensilvania, en Estados Unidos. La muestra analítica principal la formaron quienes recibieron ventilación mecánica continua durante 48 horas o más y podían caminar, solos o con ayuda, antes del ingreso hospitalario. En esa muestra, el 55.5% se identificó como blanco…"
     },
     "datePublished": "2026-11-01",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-23"
   },
   "250": {
     "slug": "aid-icu-haloperidol-tratamiento-delirium-pacientes-uci",
@@ -9491,11 +9492,11 @@
     ],
     "intent": {
       "question": "Evaluar si el inhalador de dosis fija de albuterol-budesonida usado a demanda, frente al albuterol solo a demanda, reduce el riesgo de una primera exacerbación grave en personas de 12 años o más con asma no controlada pese al tratamiento para asma leve.",
-      "answer": "En el análisis intermedio, en la población de eficacia durante el tratamiento, tuvo una exacerbación grave el 5.1% con albuterol-budesonida frente al 9.1% con albuterol (HR 0.53; IC 95% 0.39 a 0.73; P<0.001) , y el ensayo se detuvo por eficacia.",
-      "population": "Se estudió a personas de 12 años o más con asma no controlada pese al tratamiento de los escalones 1 o 2 del programa estadounidense NAEPP: agonista beta-2 de acción corta (SABA) a demanda solo o con un glucocorticoide inhalado a dosis baja o un antileucotrieno de mantenimiento. Según su propio informe, el 70.1% eran blancos, el 18.1% negros y el 2.3% asiáticos, y el 12.1%, hispanos o latinos."
+      "answer": "En el análisis intermedio, en la población de eficacia durante el tratamiento, tuvo una exacerbación grave el 5.1% con albuterol-budesonida frente al 9.1% con albuterol (hazard ratio [HR] 0.53; IC 95% 0.39 a 0.73; P<0.001) , y el ensayo se detuvo por eficacia.",
+      "population": "Se estudió a personas de 12 años o más con asma no controlada pese al tratamiento de los escalones 1 o 2 del Programa Nacional de Educación y Prevención del Asma (NAEPP) de Estados Unidos: agonista beta-2 de acción corta (SABA) a demanda solo o con un glucocorticoide inhalado a dosis baja o un antileucotrieno de mantenimiento. Según su propio informe, el 70.1% eran blancos, el 18.1% negros y el 2.3% asiáticos, y el 12.1%…"
     },
     "datePublished": "2026-11-08",
-    "dateModified": "2026-11-10"
+    "dateModified": "2026-12-23"
   },
   "296": {
     "slug": "triumph-4-y-triumph-1-oa-retatrutida-vez-semana-adultos-dolor-artrosis-rodilla-obesidad",
@@ -11193,13 +11194,13 @@
     "slug": "api-cat-apixaban-extendido-dosis-reducida-tromboembolia-venosa-asociada-cancer",
     "path": "/trials/api-cat-apixaban-extendido-dosis-reducida-tromboembolia-venosa-asociada-cancer/",
     "url": "https://resumenestrials.com/trials/api-cat-apixaban-extendido-dosis-reducida-tromboembolia-venosa-asociada-cancer/",
-    "title": "API-CAT: apixabán extendido a dosis reducida en la tromboembolia venosa asociada al cáncer",
+    "title": "API-CAT: tratamiento extendido con apixabán a dosis reducida en la tromboembolia venosa asociada al cáncer",
     "relacionados": [
       282,
       27,
       219
     ],
-    "seo_title": "API-CAT trial: apixabán extendido a dosis reducida en la tromboembolia venosa asociada al cáncer | Resúmenes Trials",
+    "seo_title": "API-CAT trial: tratamiento extendido con apixabán a dosis reducida en la tromboembolia venosa asociada al cáncer | Resúmenes Trials",
     "description": "API-CAT: El apixabán a dosis reducida fue no inferior a la dosis plena: la tromboembolia venosa recurrente ocurrió en 18 pacientes con 2.5 mg (2.1%) y en 24…",
     "clusters": [
       {
@@ -11219,7 +11220,7 @@
       "population": "La población fueron adultos con cáncer activo, es decir, con enfermedad medible o tratamiento oncológico en curso o previsto, que habían tenido una trombosis venosa profunda (TVP) proximal de miembro inferior o una embolia pulmonar (EP) segmentaria o mayor, sintomática o incidental, y que ya habían completado al menos 6 meses de anticoagulación con heparina de bajo peso molecular (HBPM), un anticoagulante oral directo (ACOD) o…"
     },
     "datePublished": "2026-11-23",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-23"
   },
   "352": {
     "slug": "dapatavi-dapagliflozina-pacientes-sometidos-implante-transcateter-valvula-aortica",
@@ -11443,7 +11444,8 @@
       "answer": "La respuesta renal completa a la semana 76 se logró en el 46.4% de los pacientes con obinutuzumab frente al 33.1% con placebo, ambos sobre micofenolato y prednisona (diferencia ajustada 13.4 puntos porcentuales; IC 95% 2.0 a 24.8; p=0.02).",
       "population": "Participaron adultos de 18 a 75 años con lupus eritematoso sistémico y nefritis lúpica proliferativa activa de clase III o IV, con o sin clase V, confirmada por biopsia, de 15 países de África, Europa, Norteamérica y Sudamérica. Por autoinforme, el 47.6% eran blancos, el 18.8% indígenas americanos o de Alaska, el 14.8% negros y el 5.9% asiáticos, y el 57.6%, hispanos o latinos."
     },
-    "datePublished": "2026-11-24"
+    "datePublished": "2026-11-24",
+    "dateModified": "2026-12-23"
   },
   "359": {
     "slug": "distal-tratamiento-endovascular-ictus-debido-oclusion-vasos-medianos-distales",
@@ -11663,7 +11665,8 @@
       "answer": "Sin diferencia significativa en el mal resultado neurológico a 12 meses (Rankin modificada de 4 o más): 33.5% con la estrategia liberal frente a 37.7% con la restrictiva (riesgo relativo 0.88; IC 95%, 0.72 a 1.09; p = 0.22).",
       "population": "La población fueron adultos en estado crítico con una primera hemorragia subaracnoidea aneurismática y anemia, definida como hemoglobina de 10.0 g/dl o menos en los primeros 10 días tras el ingreso. Procedían sobre todo de Canadá (el 75.1% del grupo liberal y el 74.6% del restrictivo), además de Australia y Estados Unidos. La etnia se registró: eran blancos el 55.5% y el 59.6%, respectivamente."
     },
-    "datePublished": "2026-11-25"
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-12-23"
   },
   "366": {
     "slug": "balance-tratamiento-antibiotico-7-14-dias-pacientes-infecciones-torrente-sanguineo",
@@ -12536,13 +12539,13 @@
     "slug": "pitstop-fluids-reanimacion-prehospitalaria-liquidos-pacientes-sospecha-sepsis",
     "path": "/trials/pitstop-fluids-reanimacion-prehospitalaria-liquidos-pacientes-sospecha-sepsis/",
     "url": "https://resumenestrials.com/trials/pitstop-fluids-reanimacion-prehospitalaria-liquidos-pacientes-sospecha-sepsis/",
-    "title": "PITSTOP-Fluids: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis",
+    "title": "PITSTOP-Fluids: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis (ensayo factorial)",
     "relacionados": [
       363,
-      85,
-      333
+      333,
+      85
     ],
-    "seo_title": "PITSTOP-Fluids trial: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis | Resúmenes Trials",
+    "seo_title": "PITSTOP-Fluids trial: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis (ensayo factorial) | Resúmenes Trials",
     "description": "PITSTOP-Fluids: La mortalidad hospitalaria fue del 18.0% con la estrategia liberal frente al 18.3% con la habitual (149/830 frente a 149/816; riesgo relativo…",
     "clusters": [
       {
@@ -12567,7 +12570,7 @@
       "population": "La población fueron adultos atendidos por paramédicos en Ontario, Canadá, con sospecha de sepsis, definida por tres elementos a la vez: infección sospechada por el paramédico, fiebre de 38.0 °C o más medida o registrada en las 24 horas previas, y presión arterial sistólica menor de 100 mm Hg; para entrar en esta aleatorización, además, el paramédico tenía que haber canalizado una vía intravenosa. Raza u origen étnico: No…"
     },
     "datePublished": "2026-12-01",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-23"
   },
   "394": {
     "slug": "bridge-timi-73a-olezarsen-hipertrigliceridemia-pacientes-alto-riesgo-cardiovascular",
@@ -12771,11 +12774,11 @@
     "title": "INSPIRES: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico",
     "relacionados": [
       325,
-      237,
-      345
+      274,
+      237
     ],
     "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
-    "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008). El…",
+    "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel más ácido acetilsalicílico frente al 9.2% con ácido acetilsalicílico (HR 0.79; IC 95%…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -12794,12 +12797,12 @@
       "https://resumenestrials.com/images/trials/inspires-tratamiento-antiagregante-doble-72-horas-despues-ictus-isquemico-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si el clopidogrel sumado a la aspirina, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente a la aspirina sola en pacientes con ictus isquémico leve o ataque isquémico transitorio de alto riesgo de presunto origen aterosclerótico.",
-      "answer": "El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel-aspirina frente al 9.2% con aspirina (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008).",
+      "question": "Determinar si el clopidogrel sumado al ácido acetilsalicílico, iniciado hasta 72 horas después del inicio de los síntomas, reduce el ictus nuevo a 90 días frente al ácido acetilsalicílico solo en pacientes con ictus isquémico leve o ataque isquémico transitorio de alto riesgo de presunto origen aterosclerótico.",
+      "answer": "El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel más ácido acetilsalicílico frente al 9.2% con ácido acetilsalicílico (HR 0.79; IC 95% 0.66 a 0.94; P = 0.008).",
       "population": "La población fueron adultos de 35 a 80 años de 222 hospitales de China, el 98.5% de etnia Han, con un ictus isquémico leve o un ataque isquémico transitorio (AIT) de alto riesgo de presunto origen aterosclerótico, sin trombólisis ni trombectomía. La NIHSS (escala de ictus de los Institutos Nacionales de Salud, de 0 a 42) mide la gravedad y la ABCD2 (edad, presión arterial, rasgos clínicos, duración y diabetes; de 0 a 7) el…"
     },
     "datePublished": "2026-12-02",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-23"
   },
   "401": {
     "slug": "dpep-profilaxis-doxiciclina-prevenir-infecciones-transmision-sexual-mujeres",
