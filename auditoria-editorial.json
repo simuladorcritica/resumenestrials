@@ -4,57 +4,10 @@
   "estandar": "noviembre de 2026",
   "archivo": {
     "total": 452,
-    "auditados": 398,
-    "sin_auditar": 54
+    "auditados": 445,
+    "sin_auditar": 7
   },
   "en_revision": [
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    110,
-    111,
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    118,
-    119,
-    120,
-    121,
     122,
     123,
     124,
@@ -66,57 +19,9 @@
     132,
     133,
     136,
-    145,
     153
   ],
   "sin_auditar": [
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    110,
-    111,
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    118,
-    119,
-    120,
-    121,
     122,
     123,
     124,
@@ -126,43 +31,35 @@
     128
   ],
   "con_errores_abiertos": [
-    73,
-    75,
-    76,
-    77,
-    78,
-    79,
-    93,
-    94,
-    95,
-    97,
-    98,
-    99,
-    111,
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    118,
-    119,
-    120,
-    121,
     128,
     129,
     132,
     133,
     136,
-    145,
     153
   ],
   "errores_abiertos": {
     "CRÍTICO": 0,
-    "MAYOR": 73,
-    "MENOR": 509
+    "MAYOR": 8,
+    "MENOR": 227
   },
   "correcciones": [
+    {
+      "id": 432,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 1,
+        "MENOR": 7
+      },
+      "texto": "Corregimos 8 errores (1 mayor y 7 menores) que encontró nuestro equipo crítico: redacción. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
     {
       "id": 400,
       "fecha": "2026-12-23",
@@ -241,6 +138,22 @@
       "texto": "Corregimos 1 error (1 menor) que encontró nuestro equipo crítico: redacción clínica. Cambió: título."
     },
     {
+      "id": 310,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 2,
+        "MENOR": 14
+      },
+      "texto": "Corregimos 16 errores (2 mayores y 14 menores) que encontró nuestro equipo crítico: omisiones y redacción. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
       "id": 295,
       "fecha": "2026-12-23",
       "pr": 539,
@@ -255,6 +168,37 @@
         "MENOR": 1
       },
       "texto": "Corregimos 1 error (1 menor) que encontró nuestro equipo crítico: redacción clínica. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 289,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 14
+      },
+      "texto": "Corregimos 14 errores (14 menores) que encontró nuestro equipo crítico: redacción. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 257,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 2,
+        "MENOR": 15
+      },
+      "texto": "Corregimos 17 errores (2 mayores y 15 menores) que encontró nuestro equipo crítico: redacción. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
     },
     {
       "id": 249,
@@ -306,6 +250,37 @@
       "texto": "Corregimos 1 error (1 menor) que encontró nuestro equipo crítico: redacción. Cambió: objetivo, hallazgo principal, resumen completo y resumen breve."
     },
     {
+      "id": 215,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 20
+      },
+      "texto": "Corregimos 20 errores (20 menores) que encontró nuestro equipo crítico: redacción. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 213,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 17
+      },
+      "texto": "Corregimos 17 errores (17 menores) que encontró nuestro equipo crítico: redacción. Cambió: resumen completo y resumen breve."
+    },
+    {
       "id": 208,
       "fecha": "2026-12-23",
       "pr": 539,
@@ -351,6 +326,22 @@
         "MENOR": 1
       },
       "texto": "Corregimos 1 error (1 menor) que encontró nuestro equipo crítico: redacción. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 198,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 2,
+        "MENOR": 14
+      },
+      "texto": "Corregimos 16 errores (2 mayores y 14 menores) que encontró nuestro equipo crítico: omisiones y redacción. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
     },
     {
       "id": 195,
@@ -444,6 +435,87 @@
         "MENOR": 1
       },
       "texto": "Corregimos 1 error (1 menor) que encontró nuestro equipo crítico: redacción. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 135,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 2,
+        "MENOR": 14
+      },
+      "texto": "Corregimos 16 errores (2 mayores y 14 menores) que encontró nuestro equipo crítico: redacción. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 109,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 6,
+        "MENOR": 23
+      },
+      "texto": "Corregimos 29 errores (6 mayores y 23 menores) que encontró nuestro equipo crítico: redacción. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
+    {
+      "id": 108,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 1,
+        "MAYOR": 0,
+        "MENOR": 22
+      },
+      "texto": "Corregimos 23 errores (1 crítico y 22 menores) que encontró nuestro equipo crítico: cifras y redacción. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 60,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 3,
+        "MENOR": 11
+      },
+      "texto": "Corregimos 14 errores (3 mayores y 11 menores) que encontró nuestro equipo crítico: intervención, omisiones y redacción. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 48,
+      "fecha": "2026-12-23",
+      "pr": 543,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 1,
+        "MENOR": 9
+      },
+      "texto": "Corregimos 10 errores (1 mayor y 9 menores) que encontró nuestro equipo crítico: omisiones y redacción. Cambió: hallazgo principal, resumen completo y resumen breve."
     },
     {
       "id": 403,
