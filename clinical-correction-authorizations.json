@@ -1,17 +1,24 @@
 {
   "schema_version": 1,
-  "base_sha": "2b1f2c8d827bb0461323f6b357375961d1f08b75",
+  "base_sha": "9516099622c5121d82a66d5e8a1f90ce8d20b585",
   "authorizations": [
     {
-      "id": 404,
+      "id": 74,
       "fields": [
-        "financiacion",
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección del equipo crítico (EC-404-20261224-H16, AU-404-20261224-R1X-1, EC-404-20261224-H14, EC-404-20261224-H24, AU-404-20261224-R15, EC-404-20261224-H1, AU-404-20261224-R1X-2, EC-404-20261224-H13, AU-404-20261224-R1X-3, EC-404-20261224-H7, EC-404-20261224-H12, EC-404-20261224-H20, EC-404-20261224-H28, EC-404-20261224-H27, EC-404-20261224-H9, EC-404-20261224-H6, EC-404-20261224-H5, EC-404-20261224-H3, EC-404-20261224-H21, EC-404-20261224-H4, EC-404-20261224-H2, EC-404-20261224-H25, EC-404-20261224-H26, EC-404-20261224-H10, EC-404-20261224-H18, AU-404-20261224-R1X-4, AU-404-20261224-R1X-5, EC-404-20261224-H19, EC-404-20261224-H17, EC-404-20261224-H8, EC-404-20261224-H11, AU-404-20261224-R1X-7, EC-404-20261224-H23, EC-404-20261224-H15, AU-404-20261223-R2-404-r3-1, AU-404-20261223-R2-404-r3-2, AU-404-20261223-R2-404-r3-3, AU-404-20261223-R2-404-r3-4, AU-404-20261223-R2-404-r2-3, AU-404-20261223-R2-404-r2-6, AU-404-20261223-R2-404-r2-1, AU-404-20261223-R2-404-r2-5); contrainteligencia APROBADA"
+      "reason": "Decisión del editor (2026-12-24): resultado por subgrupos de albuminuria, con sus intervalos y la pendiente del eGFR; dos revisores y verificador final"
+    },
+    {
+      "id": 363,
+      "fields": [
+        "titulo",
+        "fecha_revision"
+      ],
+      "reason": "Decisión del editor (2026-12-24): el título indica que el ensayo es factorial, como PITSTOP-Fluids"
     }
   ]
 }
