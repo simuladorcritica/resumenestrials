@@ -890,7 +890,7 @@
     "relacionados": [
       29,
       367,
-      114
+      37
     ],
     "seo_title": "CLOSURE-AF trial: cierre de la orejuela auricular izquierda o tratamiento médico en la fibrilación auricular | Resúmenes Trials",
     "description": "CLOSURE-AF: El cierre de la orejuela no demostró no inferioridad: 16.8 eventos por 100 pacientes-año con el cierre de la orejuela frente a 13.3 con el…",
@@ -952,8 +952,8 @@
     "url": "https://resumenestrials.com/trials/ez-pave-objetivo-intensivo-colesterol-ldl-menor-55-mg-dl-menor/",
     "title": "Ez-PAVE: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica",
     "relacionados": [
-      102,
       153,
+      102,
       103
     ],
     "seo_title": "Ez-PAVE trial: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica | Resúmenes Trials",
@@ -1513,8 +1513,7 @@
     "url": "https://resumenestrials.com/trials/impacto-de-la-broncoscopia-ensayo-clinico-aleatorizado/",
     "title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea",
     "relacionados": [
-      25,
-      80
+      25
     ],
     "seo_title": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea | Resúmenes Trials",
     "description": "Impacto de la broncoscopia en la seguridad de la traqueostomía percutánea: El desenlace compuesto principal de complicaciones a las 24 horas de la…",
@@ -1707,7 +1706,7 @@
       "population": "La población estudiada fueron adultos de 18 años o más ingresados en cinco unidades de cuidados intensivos de un centro académico estadounidense, sin restricción por diagnóstico de ingreso."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-23"
   },
   "54": {
     "slug": "salt-ed-cristaloides-balanceados-solucion-salina-adultos-no-criticamente-enfermos",
@@ -2157,7 +2156,7 @@
     "relacionados": [
       56,
       90,
-      83
+      251
     ],
     "seo_title": "BOX trial: duración de la prevención de la fiebre con dispositivo tras un paro cardiaco | Resúmenes Trials",
     "description": "BOX: Prolongar la prevención de la fiebre con dispositivo hasta 72 horas, frente a 36 horas, no produjo una diferencia significativa en la muerte o la…",
@@ -2344,7 +2343,7 @@
     "relacionados": [
       59,
       73,
-      101
+      76
     ],
     "seo_title": "EMPACT-MI trial: empagliflozina tras un infarto agudo de miocardio | Resúmenes Trials",
     "description": "EMPACT-MI: La empagliflozina no redujo de forma significativa el compuesto de hospitalización por insuficiencia cardiaca o muerte por cualquier causa frente a…",
@@ -2380,11 +2379,11 @@
     "title": "EMPEROR-Preserved: empagliflozina en la insuficiencia cardiaca con fracción de eyección preservada",
     "relacionados": [
       76,
-      369,
-      72
+      72,
+      369
     ],
     "seo_title": "EMPEROR-Preserved trial: empagliflozina en la insuficiencia cardiaca con fracción de eyección preservada | Resúmenes Trials",
-    "description": "EMPEROR-Preserved: La empagliflozina redujo el desenlace primario compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca ( 13.8% vs…",
+    "description": "EMPEROR-Preserved: La empagliflozina redujo el desenlace primario compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca ( 13.8% con…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2404,11 +2403,11 @@
     ],
     "intent": {
       "question": "Determinar si la empagliflozina, añadida al tratamiento habitual, reduce el riesgo combinado de muerte cardiovascular u hospitalización por insuficiencia cardiaca en pacientes con insuficiencia cardiaca y fracción de eyección preservada.",
-      "answer": "La empagliflozina redujo el desenlace primario compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca ( 13.8% vs 17.1%; razón de riesgo 0.79; IC 95%, 0.69 a 0.90; p<0.001; NNT 31 ), un beneficio impulsado sobre todo por menos hospitalizaciones, sin diferencia significativa en la muerte cardiovascular ni…",
-      "population": "Población. Adultos de 18 años o más con insuficiencia cardiaca crónica en clase funcional II a IV de la New York Heart Association y una fracción de eyección del ventrículo izquierdo mayor del 40%, con un nivel de NT-proBNP mayor de 300 pg/ml (o mayor de 900 pg/ml si tenían fibrilación auricular basal). La distribución racial fue de aproximadamente 76% blancos, 4% negros, 14% asiáticos y 6% de otra raza u origen no reportado…"
+      "answer": "La empagliflozina redujo el desenlace primario compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca ( 13.8% con empagliflozina vs 17.1% con placebo; hazard ratio 0.79; IC 95%, 0.69 a 0.90; p<0.001; NNT 31, IC 95%, 20 a 69, en una mediana de 26 meses ), un beneficio impulsado sobre todo por menos…",
+      "population": "Población. Adultos de 18 años o más con insuficiencia cardiaca crónica en clase funcional II a IV de la New York Heart Association y una fracción de eyección del ventrículo izquierdo mayor del 40%, con un nivel del fragmento aminoterminal del propéptido natriurético cerebral (NT-proBNP) mayor de 300 pg/ml (o mayor de 900 pg/ml si tenían fibrilación auricular basal). La distribución racial fue de aproximadamente 76% blancos, 4%…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-23"
   },
   "74": {
     "slug": "empa-kidney-empagliflozina-pacientes-enfermedad-renal-cronica",
@@ -2421,7 +2420,7 @@
       73
     ],
     "seo_title": "EMPA-KIDNEY trial: empagliflozina en pacientes con enfermedad renal crónica | Resúmenes Trials",
-    "description": "EMPA-KIDNEY: La empagliflozina redujo la progresión de la enfermedad renal o la muerte cardiovascular frente a placebo ( 13.1% vs 16.9%; razón de riesgo 0.72…",
+    "description": "EMPA-KIDNEY: La empagliflozina redujo la progresión de la enfermedad renal o la muerte cardiovascular frente a placebo ( 13.1% con empagliflozina frente a…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -2436,11 +2435,11 @@
     ],
     "intent": {
       "question": "Determinar si la empagliflozina reduce el riesgo de progresión de la enfermedad renal o de muerte cardiovascular en un amplio espectro de pacientes con enfermedad renal crónica, con o sin diabetes.",
-      "answer": "La empagliflozina redujo la progresión de la enfermedad renal o la muerte cardiovascular frente a placebo ( 13.1% vs 16.9%; razón de riesgo 0.72; IC 95%, 0.64 a 0.82; p<0.001 ), un beneficio consistente con o sin diabetes y en todos los rangos de función renal, sin diferencia significativa en la mortalidad total.",
+      "answer": "La empagliflozina redujo la progresión de la enfermedad renal o la muerte cardiovascular frente a placebo ( 13.1% con empagliflozina frente a 16.9% con placebo; hazard ratio 0.72; IC 95%, 0.64 a 0.82; p<0.001 ), un beneficio consistente con o sin diabetes y en todos los rangos de función renal, aunque posiblemente mayor con…",
       "population": "Población. Adultos con enfermedad renal crónica y una tasa de filtración glomerular estimada (eGFR) de al menos 20 pero menor de 45 ml/min/1.73 m2, sin importar el grado de albuminuria, o con un eGFR de al menos 45 pero menor de 90 ml/min/1.73 m2 junto con una razón albúmina-creatinina urinaria de al menos 200, reclutados en 241 centros de ocho países. Se incluyeron pacientes con y sin diabetes. Intervención. Empagliflozina…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-23"
   },
   "75": {
     "slug": "empa-reg-outcome-empagliflozina-progresion-enfermedad-renal-diabetes-tipo-2",
@@ -2453,7 +2452,7 @@
       96
     ],
     "seo_title": "EMPA-REG OUTCOME trial: empagliflozina y progresión de la enfermedad renal en la diabetes tipo 2 | Resúmenes Trials",
-    "description": "EMPA-REG OUTCOME: En este desenlace secundario preespecificado, analizado con valores de p nominales sin corrección por multiplicidad, la empagliflozina se…",
+    "description": "EMPA-REG OUTCOME: En este componente preespecificado del compuesto microvascular secundario, analizado con valores de p nominales sin corrección por…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -2468,11 +2467,11 @@
     ],
     "intent": {
       "question": "Determinar el efecto a largo plazo de la empagliflozina sobre desenlaces renales en pacientes con diabetes tipo 2 y alto riesgo cardiovascular, como componente preespecificado del desenlace microvascular secundario del ensayo EMPA-REG OUTCOME.",
-      "answer": "En este desenlace secundario preespecificado, analizado con valores de p nominales sin corrección por multiplicidad, la empagliflozina se asoció con menos nefropatía incidente o en progresión frente a placebo ( 12.7% vs 18.8%; razón de riesgo 0.61; IC 95%, 0.53 a 0.70; p<0.001 ), con menos duplicación de creatinina y menos…",
-      "population": "Población. Adultos con diabetes tipo 2, enfermedad cardiovascular establecida y una tasa de filtración glomerular estimada (eGFR) de al menos 30 ml/min/1.73 m2, reclutados en 590 centros de 42 países para el ensayo EMPA-REG OUTCOME. Intervención. Empagliflozina, en dosis de 10 mg o 25 mg por vía oral una vez al día, añadida al tratamiento habitual. Comparador. Placebo una vez al día, añadido al tratamiento habitual. Desenlace…"
+      "answer": "En este componente preespecificado del compuesto microvascular secundario, analizado con valores de p nominales sin corrección por multiplicidad, la empagliflozina se asoció con menos nefropatía incidente o en progresión frente a placebo ( 12.7% con empagliflozina vs 18.8% con placebo; hazard ratio 0.61; IC 95%, 0.53 a 0.70…",
+      "population": "Población. Adultos con diabetes tipo 2, enfermedad cardiovascular establecida y una tasa de filtración glomerular estimada (eGFR) de al menos 30 ml/min/1.73 m2, reclutados en 590 centros de 42 países para el ensayo EMPA-REG OUTCOME. Se exigía hemoglobina glucosilada de 7 a 9% sin tratamiento hipoglucemiante o de 7 a 10% con tratamiento estable, e índice de masa corporal de 45 kg/m2 o menos. Se excluyó, entre otros, a pacientes…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-23"
   },
   "76": {
     "slug": "empa-reg-outcome-empagliflozina-desenlaces-cardiovasculares-mortalidad-diabetes-tipo-2",
@@ -2482,10 +2481,10 @@
     "relacionados": [
       75,
       73,
-      125
+      74
     ],
     "seo_title": "EMPA-REG OUTCOME trial: empagliflozina, desenlaces cardiovasculares y mortalidad en la diabetes tipo 2 | Resúmenes Trials",
-    "description": "EMPA-REG OUTCOME: La empagliflozina redujo el desenlace cardiovascular compuesto frente a placebo ( 10.5% vs 12.1%; razón de riesgo 0.86; IC 95.02%, 0.74 a…",
+    "description": "EMPA-REG OUTCOME: La empagliflozina redujo el desenlace cardiovascular compuesto frente a placebo ( 10.5% con empagliflozina vs 12.1% con placebo; hazard…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2505,11 +2504,11 @@
     ],
     "intent": {
       "question": "Determinar el efecto de la empagliflozina, añadida al tratamiento habitual, sobre la morbimortalidad cardiovascular en pacientes con diabetes tipo 2 y alto riesgo cardiovascular.",
-      "answer": "La empagliflozina redujo el desenlace cardiovascular compuesto frente a placebo ( 10.5% vs 12.1%; razón de riesgo 0.86; IC 95.02%, 0.74 a 0.99; p=0.04 para superioridad ), impulsado por menos muerte cardiovascular, sin diferencia en infarto ni en accidente cerebrovascular.",
-      "population": "Población. Adultos de 18 años o más con diabetes tipo 2, enfermedad cardiovascular establecida, índice de masa corporal de 45 o menos y eGFR de al menos 30 ml/min/1.73 m2, sin tratamiento hipoglucemiante reciente o con terapia estable, y hemoglobina glucosilada entre 7.0% y 9.0% o 10.0% según el caso, reclutados en 590 centros de 42 países. Intervención. Empagliflozina, 10 mg o 25 mg por vía oral una vez al día, añadida al…"
+      "answer": "La empagliflozina redujo el desenlace cardiovascular compuesto frente a placebo ( 10.5% con empagliflozina vs 12.1% con placebo; hazard ratio 0.86; IC 95.02%, 0.74 a 0.99; p=0.04 para superioridad ), impulsado por menos muerte cardiovascular, sin diferencia significativa en infarto ni en accidente cerebrovascular.",
+      "population": "Población. Adultos de 18 años o más con diabetes tipo 2, enfermedad cardiovascular establecida, índice de masa corporal de 45 kg/m2 o menos y tasa de filtración glomerular estimada (eGFR) de al menos 30 ml/min/1.73 m2, sin tratamiento hipoglucemiante reciente o con terapia estable, y hemoglobina glucosilada entre 7.0% y 9.0% o 10.0% según el caso, reclutados en 590 centros de 42 países. Intervención. Empagliflozina, 10 mg o 25…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-23"
   },
   "77": {
     "slug": "ecls-shock-soporte-vital-extracorporeo-shock-cardiogenico-infarto",
@@ -2541,7 +2540,7 @@
       "population": "Población. Adultos de 18 a 80 años con infarto agudo de miocardio complicado por shock cardiogénico (definido por presión sistólica menor de 90 mmHg por más de 30 minutos o necesidad de catecolaminas para mantenerla por encima de ese umbral, lactato arterial mayor de 3 mmol/l, y signos de hipoperfusión orgánica) con revascularización temprana planeada, reclutados en 44 centros de Alemania y Eslovenia. Intervención…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-23"
   },
   "78": {
     "slug": "eolia-oxigenacion-membrana-extracorporea-sindrome-dificultad-respiratoria-aguda-grave",
@@ -2574,11 +2573,11 @@
     ],
     "intent": {
       "question": "Determinar si el inicio temprano de la oxigenación por membrana extracorpórea (ECMO) venovenosa reduce la mortalidad a 60 días frente al tratamiento convencional con ECMO de rescate, en pacientes con síndrome de dificultad respiratoria aguda muy grave.",
-      "answer": "La mortalidad a 60 días no difirió significativamente entre ECMO temprano y tratamiento convencional ( 35% vs 46%; riesgo relativo 0.76; IC 95%, 0.55 a 1.04; p=0.09 ), aunque el reclutamiento se detuvo antes de lo previsto por futilidad; el fracaso del tratamiento (muerte o necesidad de ECMO de rescate) fue menor con ECMO, en un…",
+      "answer": "La mortalidad a 60 días no difirió significativamente entre ECMO temprano y tratamiento convencional ( 35% vs 46%; riesgo relativo 0.76; IC 95%, 0.55 a 1.04; p=0.09 ), aunque el reclutamiento se detuvo antes de lo previsto por futilidad; el fracaso del tratamiento (muerte o necesidad de ECMO de rescate) fue menor con ECMO (35%…",
       "population": "Población. Adultos con síndrome de dificultad respiratoria aguda (SDRA) muy grave, definido por una relación PaO2:FiO2 menor de 50 mmHg por más de 3 horas, menor de 80 mmHg por más de 6 horas, o un pH arterial menor de 7.25 con PaCO2 de al menos 60 mmHg por más de 6 horas, con menos de 7 días de ventilación mecánica y a pesar de optimización del ventilador, reclutados en centros internacionales, la mayoría en Francia…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-23"
   },
   "79": {
     "slug": "florali-oxigeno-alto-flujo-insuficiencia-respiratoria-hipoxemica-aguda",
@@ -2588,7 +2587,7 @@
     "relacionados": [
       1,
       409,
-      80
+      139
     ],
     "seo_title": "FLORALI trial: oxígeno de alto flujo por cánula nasal en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
     "description": "FLORALI: Sin diferencia significativa en la intubación entre las tres estrategias ( 38% alto flujo vs 47% oxígeno estándar vs 50% ventilación no invasiva…",
@@ -2610,7 +2609,7 @@
       "population": "Población. Adultos de 18 años o más con insuficiencia respiratoria hipoxémica aguda sin hipercapnia, ingresados en 23 unidades de cuidados intensivos de Francia y Bélgica. No se reportó la raza o etnia de los participantes. Intervención. Oxígeno de alto flujo administrado por cánula nasal binasal de gran calibre (sistema Optiflow, Fisher and Paykel), con el gas calentado y humidificado mediante un humidificador activo (MR850)…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-23"
   },
   "80": {
     "slug": "redecap-alto-flujo-capado-succion-decanulacion-traqueostomia",
@@ -2620,10 +2619,10 @@
     "relacionados": [
       40,
       79,
-      1
+      409
     ],
     "seo_title": "REDECAP trial: oxígeno de alto flujo con oclusión de la cánula o con aspiración para la decanulación de la traqueostomía | Resúmenes Trials",
-    "description": "REDECAP: La decanulación fue el doble de rápida con el protocolo de succión que con el de capado ( mediana de 6 vs 13 días; diferencia absoluta de 7 días, IC…",
+    "description": "REDECAP: Decidir la decanulación por la frecuencia de aspiración, con oxígeno de alto flujo continuo, acortó el tiempo hasta la decanulación frente a la…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -2638,11 +2637,11 @@
     ],
     "intent": {
       "question": "Determinar si basar la decanulación de la traqueostomía en la frecuencia de aspiración de secreciones, con oxígeno de alto flujo continuo, acorta el tiempo hasta la decanulación frente a las pruebas de capado de 24 horas con alto flujo intermitente.",
-      "answer": "La decanulación fue el doble de rápida con el protocolo de succión que con el de capado ( mediana de 6 vs 13 días; diferencia absoluta de 7 días, IC 95%, 5 a 9; p<0.001 ), sin evidencia de diferencia en el fracaso de la decanulación.",
+      "answer": "Decidir la decanulación por la frecuencia de aspiración, con oxígeno de alto flujo continuo, acortó el tiempo hasta la decanulación frente a la prueba de capado de 24 horas con alto flujo intermitente ( mediana de 6 días con aspiración vs 13 días con capado; diferencia absoluta de 7 días, IC 95%, 5 a 9; p<0.001 ), sin evidencia…",
       "population": "Población. Adultos críticos, conscientes, con una primera traqueostomía realizada durante su estancia en cuidados intensivos, elegibles tras completar el destete de la ventilación mecánica, en cinco unidades de cuidados intensivos de España. No se reportó la raza o etnia de los participantes. Intervención. Decanulación guiada por la frecuencia de aspiración de secreciones: se decanulaba al paciente cuando había recibido dos o…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-20"
+    "dateModified": "2026-12-23"
   },
   "81": {
     "slug": "aprocchss-hidrocortisona-mas-fludrocortisona-shock-septico",
@@ -2655,7 +2654,7 @@
       203
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
-    "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% vs 49.1%; razón de riesgo 0.88, IC 95%, 0.78 a…",
+    "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% con corticosteroides vs 49.1% con placebo; razón…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -2670,11 +2669,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir hidrocortisona más fludrocortisona al tratamiento habitual reduce la mortalidad a 90 días en adultos con shock séptico.",
-      "answer": "La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% vs 49.1%; razón de riesgo 0.88, IC 95%, 0.78 a 0.99; p=0.03 ), con más días libres de vasopresores y de falla orgánica, a costa de más hiperglucemia.",
+      "answer": "La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% con corticosteroides vs 49.1% con placebo; razón de riesgo 0.88, IC 95%, 0.78 a 0.99; p=0.03 ), con más días libres de vasopresores y de falla orgánica, a costa de más hiperglucemia.",
       "population": "Población. Adultos en shock séptico indiscutible o probable de menos de 24 horas, con una infección documentada clínica o microbiológicamente, disfunción de al menos dos órganos según la escala SOFA durante al menos 6 horas, y que recibían vasopresores a dosis relevantes durante al menos 6 horas para mantener la presión arterial, ingresados en unidades de cuidados intensivos de Francia. No reportado por normativa la raza o…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-25"
+    "dateModified": "2026-12-23"
   },
   "82": {
     "slug": "chest-hidroxietil-almidon-solucion-salina-reanimacion-liquidos-cuidados-intensivos",
@@ -2687,7 +2686,7 @@
       253
     ],
     "seo_title": "CHEST trial: hidroxietil almidón o solución salina para la reanimación con líquidos en cuidados intensivos | Resúmenes Trials",
-    "description": "CHEST: No hubo diferencia significativa en la mortalidad a 90 días entre hidroxietil almidón y solución salina ( 18.0% vs 17.0%; riesgo relativo 1.06; IC 95%…",
+    "description": "CHEST: No hubo diferencia significativa en la mortalidad a 90 días entre hidroxietil almidón y solución salina ( 18.0% con almidón vs 17.0% con salina; riesgo…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -2702,11 +2701,11 @@
     ],
     "intent": {
       "question": "Evaluar la seguridad y la eficacia de la reanimación con hidroxietil almidón al 6% (130/0.4), comparada con solución salina, en una población heterogénea de pacientes de cuidados intensivos, con la mortalidad a 90 días como desenlace primario.",
-      "answer": "No hubo diferencia significativa en la mortalidad a 90 días entre hidroxietil almidón y solución salina ( 18.0% vs 17.0%; riesgo relativo 1.06; IC 95%, 0.96 a 1.18; p=0.26 ), pero el almidón se asoció a más uso de terapia de reemplazo renal y más eventos adversos.",
+      "answer": "No hubo diferencia significativa en la mortalidad a 90 días entre hidroxietil almidón y solución salina ( 18.0% con almidón vs 17.0% con salina; riesgo relativo 1.06; IC 95%, 0.96 a 1.18; p=0.26 ), pero el almidón se asoció a más uso de terapia de reemplazo renal y más eventos adversos.",
       "population": "Población. Adultos de 18 años o más ingresados en una unidad de cuidados intensivos que, según el criterio del clínico tratante, requerían reanimación con líquidos, definida como la administración de un bolo de líquido intravenoso adicional al de mantenimiento, con al menos un criterio fisiológico objetivo de hipovolemia, reclutados en 32 hospitales de Australia y Nueva Zelanda. Intervención. Hidroxietil almidón al 6% con peso…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "83": {
     "slug": "ttm2-hipotermia-normotermia-tras-paro-cardiaco-extrahospitalario",
@@ -2719,7 +2718,7 @@
       67
     ],
     "seo_title": "TTM2 trial: hipotermia frente a normotermia tras un paro cardiaco extrahospitalario | Resúmenes Trials",
-    "description": "TTM2: La hipotermia no redujo la mortalidad a 6 meses frente a la normotermia ( 50% vs 48%; riesgo relativo 1.04; IC 95%, 0.94 a 1.14; p=0.37 ) ni mejoró el…",
+    "description": "TTM2: No hubo diferencia significativa en la mortalidad a 6 meses entre hipotermia y normotermia ( 50% con hipotermia vs 48% con normotermia; riesgo relativo…",
     "clusters": [
       {
         "name": "Paro cardiaco y resucitación",
@@ -2734,11 +2733,11 @@
     ],
     "intent": {
       "question": "Determinar si la hipotermia dirigida a 33°C, comparada con normotermia con tratamiento temprano de la fiebre, reduce la mortalidad a 6 meses en pacientes en coma tras un paro cardiaco extrahospitalario.",
-      "answer": "La hipotermia no redujo la mortalidad a 6 meses frente a la normotermia ( 50% vs 48%; riesgo relativo 1.04; IC 95%, 0.94 a 1.14; p=0.37 ) ni mejoró el resultado funcional, y se asoció a más arritmias con compromiso hemodinámico.",
+      "answer": "No hubo diferencia significativa en la mortalidad a 6 meses entre hipotermia y normotermia ( 50% con hipotermia vs 48% con normotermia; riesgo relativo 1.04; IC 95%, 0.94 a 1.14; p=0.37 ) ni en el resultado funcional, y la hipotermia se asoció a más arritmias con compromiso hemodinámico.",
       "population": "Población. Adultos en coma tras un paro cardiaco extrahospitalario de causa presumiblemente cardiaca o desconocida, incapaces de obedecer órdenes verbales (puntuación motora FOUR menor de 4) y sin respuesta verbal al dolor, con más de 20 minutos de circulación espontánea sostenida tras la reanimación, independientemente del ritmo inicial. Intervención. Hipotermia dirigida a 33°C durante 28 horas desde la aleatorización…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-25"
+    "dateModified": "2026-12-23"
   },
   "84": {
     "slug": "activ-6-furoato-fluticasona-inhalado-tratamiento-ambulatorio-covid-19",
@@ -2750,7 +2749,7 @@
       295
     ],
     "seo_title": "ACTIV-6 trial: furoato de fluticasona inhalado para el tratamiento ambulatorio de la Covid-19 | Resúmenes Trials",
-    "description": "ACTIV-6: El furoato de fluticasona inhalado no acortó el tiempo hasta la recuperación frente a placebo ( razón de riesgos instantáneos 1.01; intervalo de…",
+    "description": "ACTIV-6: No hubo diferencia significativa en el tiempo hasta la recuperación entre furoato de fluticasona inhalado y placebo ( hazard ratio 1.01; intervalo de…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -2765,11 +2764,11 @@
     ],
     "intent": {
       "question": "Determinar si el furoato de fluticasona inhalado, comparado con placebo, acorta el tiempo hasta la recuperación sostenida en pacientes ambulatorios con covid-19 leve a moderado.",
-      "answer": "El furoato de fluticasona inhalado no acortó el tiempo hasta la recuperación frente a placebo ( razón de riesgos instantáneos 1.01; intervalo de credibilidad del 95%, 0.91 a 1.12; probabilidad posterior de beneficio 0.56 ), sin diferencias relevantes en hospitalización, muerte o eventos adversos.",
+      "answer": "No hubo diferencia significativa en el tiempo hasta la recuperación entre furoato de fluticasona inhalado y placebo ( hazard ratio 1.01; intervalo de credibilidad del 95%, 0.91 a 1.12; probabilidad posterior de beneficio 0.56 ).",
       "population": "Población. Adultos ambulatorios de 30 años o más, con infección por SARS-CoV-2 confirmada en los 10 días previos y al menos dos síntomas de covid-19 de hasta 7 días de evolución, reclutados en 91 sitios de Estados Unidos. Intervención. Furoato de fluticasona inhalada a dosis de 200 μg una vez al día durante 14 días, autoadministrada con un inhalador de polvo seco enviado a domicilio. Comparador. Placebo inhalado idéntico, con…"
     },
     "datePublished": "2026-08-31",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "85": {
     "slug": "interact4-reduccion-intensiva-presion-arterial-ambulancia-accidente-cerebrovascular-hiperagudo",
@@ -2778,11 +2777,11 @@
     "title": "INTERACT4: reducción intensiva de la presión arterial en la ambulancia en el ictus hiperagudo",
     "relacionados": [
       303,
-      239,
-      376
+      376,
+      333
     ],
     "seo_title": "INTERACT4 trial: reducción intensiva de la presión arterial en la ambulancia en el ictus hiperagudo | Resúmenes Trials",
-    "description": "INTERACT4: Sin diferencia en el desenlace funcional a los 90 días entre la reducción intensiva de la presión arterial en la ambulancia y el manejo habitual…",
+    "description": "INTERACT4: Sin diferencia significativa en el desenlace funcional a los 90 días entre la reducción intensiva de la presión arterial en la ambulancia y el…",
     "clusters": [
       {
         "name": "Neurología",
@@ -2797,11 +2796,11 @@
     ],
     "intent": {
       "question": "Determinar si la reducción intensiva de la presión arterial sistólica, iniciada en la ambulancia dentro de las 2 horas tras el inicio de los síntomas, mejora el desenlace funcional a los 90 días en pacientes con sospecha de accidente cerebrovascular agudo, frente al manejo habitual iniciado al llegar al hospital.",
-      "answer": "Sin diferencia en el desenlace funcional a los 90 días entre la reducción intensiva de la presión arterial en la ambulancia y el manejo habitual (razón de momios común 1.00; IC 95%, 0.87 a 1.15), aunque el efecto exploratorio difirió según el tipo de ictus: posible beneficio en la hemorragia intracerebral y posible perjuicio en…",
-      "population": "Población. Adultos de 18 años o más con sospecha de accidente cerebrovascular agudo, valorados en la ambulancia dentro de las dos horas tras el inicio de los síntomas o desde que se les vio bien por última vez, con presión arterial sistólica elevada. El 99.0% de los pacientes eran de etnia han; todos procedían de 51 hospitales en China, en las regiones de Chengdu y Shanghai. Intervención. Tratamiento antihipertensivo…"
+      "answer": "Sin diferencia significativa en el desenlace funcional a los 90 días entre la reducción intensiva de la presión arterial en la ambulancia y el manejo habitual (razón de momios común 1.00; IC 95%, 0.87 a 1.15), aunque el efecto exploratorio difirió según el tipo de ictus: posible beneficio en el ictus hemorrágico y posible…",
+      "population": "Población. Adultos de 18 años o más con sospecha de accidente cerebrovascular agudo, valorados en la ambulancia dentro de las dos horas tras el inicio de los síntomas o desde que se les vio bien por última vez, con presión arterial sistólica elevada. El 99.0% de los pacientes eran de etnia han; todos procedían de 51 hospitales de China, coordinados desde los centros regionales de Shanghai y Chengdu. Intervención. Tratamiento…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "86": {
     "slug": "bproad-control-intensivo-presion-arterial-pacientes-diabetes-tipo-2",
@@ -2835,10 +2834,10 @@
     "intent": {
       "question": "Determinar si un objetivo intensivo de presión arterial sistólica, menor de 120 mm Hg, reduce el riesgo de eventos cardiovasculares mayores frente a un objetivo estándar menor de 140 mm Hg, en pacientes con diabetes tipo 2 y riesgo cardiovascular aumentado.",
       "answer": "El control intensivo de la presión arterial redujo el desenlace primario compuesto de ictus, infarto, insuficiencia cardiaca y muerte cardiovascular frente al control estándar (hazard ratio 0.79; IC 95%, 0.69 a 0.90; p menor de 0.001), a costa de más casos de potasio sérico elevado y de una mayor frecuencia de hipotensión…",
-      "population": "Población. Adultos de 50 años o más con diabetes tipo 2, presión arterial sistólica elevada (de 130 a 180 mm Hg si tomaban antihipertensivos, o de 140 mm Hg o más si no los tomaban) y riesgo cardiovascular aumentado, definido por antecedente de enfermedad cardiovascular clínica, enfermedad cardiovascular subclínica reciente, dos o más factores de riesgo cardiovascular, o enfermedad renal crónica con una tasa de filtración…"
+      "population": "Población. Adultos de 50 años o más con diabetes tipo 2, presión arterial sistólica elevada (140 mm Hg o más sin antihipertensivos; con tratamiento, de 130 a 180 mm Hg con un fármaco, hasta 170 con dos, hasta 160 con tres y hasta 150 con cuatro, lo que dejaba fuera la hipertensión mal controlada con varios fármacos) y riesgo cardiovascular aumentado, definido por antecedente de enfermedad cardiovascular clínica, enfermedad…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-23"
   },
   "87": {
     "slug": "lovit-vitamina-c-intravenosa-adultos-sepsis-unidad-cuidados-intensivos",
@@ -2868,7 +2867,7 @@
       "population": "Población. Adultos de 18 años o más con sepsis probada o sospechada como diagnóstico principal, que llevaban 24 horas o menos en la unidad de cuidados intensivos y recibían un vasopresor. Los pacientes procedían de 35 unidades de cuidados intensivos médico-quirúrgicas de adultos en Canadá, Francia y Nueva Zelanda; la raza o etnia no se reportó. Intervención. Vitamina C intravenosa en dosis de 50 mg por kilogramo de peso…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "88": {
     "slug": "hot-icu-objetivos-oxigenacion-bajos-altos-insuficiencia-respiratoria-hipoxemica-aguda",
@@ -2881,7 +2880,7 @@
       232
     ],
     "seo_title": "HOT-ICU trial: objetivos de oxigenación más bajos o más altos en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
-    "description": "HOT-ICU: Sin diferencia en la mortalidad a 90 días entre el objetivo de oxigenación bajo y el alto ( 42.9% vs 42.4% ; razón de riesgo 1.02; IC 95%, 0.94 a…",
+    "description": "HOT-ICU: Sin diferencia significativa en la mortalidad a 90 días entre el objetivo de oxigenación bajo y el alto ( 42.9% con el bajo frente a 42.4% con el…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -2896,11 +2895,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo de oxigenación más bajo (PaO2 de 60 mmHg) reduce la mortalidad a 90 días, en comparación con un objetivo más alto (PaO2 de 90 mmHg), en adultos con insuficiencia respiratoria hipoxémica aguda ingresados en la unidad de cuidados intensivos.",
-      "answer": "Sin diferencia en la mortalidad a 90 días entre el objetivo de oxigenación bajo y el alto ( 42.9% vs 42.4% ; razón de riesgo 1.02; IC 95%, 0.94 a 1.11; p=0.64), ni en los eventos adversos graves.",
+      "answer": "Sin diferencia significativa en la mortalidad a 90 días entre el objetivo de oxigenación bajo y el alto ( 42.9% con el bajo frente a 42.4% con el alto ; razón de riesgo 1.02; IC 95%, 0.94 a 1.11; p=0.64), ni en los eventos adversos graves.",
       "population": "Población. Adultos de 18 años o más ingresados en la unidad de cuidados intensivos (UCI) por insuficiencia respiratoria hipoxémica aguda, que recibían al menos 10 litros de oxígeno por minuto en un sistema abierto o una fracción inspirada de oxígeno (FiO2) de al menos 0.50 en un sistema cerrado, con un catéter arterial ya colocado. El estudio se realizó en Dinamarca, Suiza, Finlandia, los Países Bajos, Noruega, el Reino Unido…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "89": {
     "slug": "crest-2-manejo-medico-intensivo-revascularizacion-carotidea-estenosis-carotidea-asintomatica",
@@ -2924,11 +2923,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir revascularización carotídea, mediante colocación de stent o mediante endarterectomía, al manejo médico intensivo reduce el riesgo de ictus o muerte frente al manejo médico intensivo solo, en pacientes con estenosis carotídea asintomática de alto grado.",
-      "answer": "En el ensayo de stent, añadir colocación de stent carotídeo redujo el compuesto de ictus perioperatorio o muerte, o ictus isquémico ipsilateral a 4 años ( 2.8% vs 6.0% ; diferencia absoluta 3.2 puntos; p=0.02); en el ensayo de endarterectomía, añadir cirugía no mostró un beneficio significativo (3.7% vs 5.3%; p=0.24).",
+      "answer": "En el ensayo de stent, añadir colocación de stent carotídeo redujo el compuesto de ictus perioperatorio o muerte, o ictus isquémico ipsilateral a 4 años ( 2.8% con stent frente a 6.0% con manejo médico solo ; diferencia absoluta 3.2 puntos; IC 95.3%, 0.6 a 5.9; p=0.02); en el ensayo de endarterectomía, añadir cirugía no mostró…",
       "population": "Población. Adultos de 35 años o más con estenosis carotídea de alto grado (70% o más), sin ictus, ataque isquémico transitorio ni amaurosis fugaz en el territorio de la arteria carotídea en los 180 días previos a la aleatorización. Los participantes se reclutaron en 155 centros de Australia, Canadá, Israel, España y Estados Unidos; alrededor del 90% eran de raza blanca, cerca del 6% de raza negra y un 4% de otra raza, no…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "90": {
     "slug": "tame-hipercapnia-leve-normocapnia-tras-paro-cardiaco-extrahospitalario",
@@ -2941,7 +2940,7 @@
       67
     ],
     "seo_title": "TAME trial: hipercapnia leve o normocapnia tras un paro cardiaco extrahospitalario | Resúmenes Trials",
-    "description": "TAME: Sin diferencia en el resultado neurológico favorable a 6 meses entre la hipercapnia leve y la normocapnia ( 43.5% vs 44.6% ; razón de riesgo 0.98; IC…",
+    "description": "TAME: Sin diferencia significativa en el resultado neurológico favorable a 6 meses entre la hipercapnia leve y la normocapnia ( 43.5% vs 44.6% ; razón de…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -2966,11 +2965,11 @@
     ],
     "intent": {
       "question": "Determinar si la hipercapnia leve dirigida, comparada con la normocapnia dirigida, mejora el resultado neurológico a 6 meses en adultos con coma tras la reanimación de un paro cardiaco extrahospitalario.",
-      "answer": "Sin diferencia en el resultado neurológico favorable a 6 meses entre la hipercapnia leve y la normocapnia ( 43.5% vs 44.6% ; razón de riesgo 0.98; IC 95%, 0.87 a 1.11; p=0.76), ni en la mortalidad ni en los eventos adversos.",
+      "answer": "Sin diferencia significativa en el resultado neurológico favorable a 6 meses entre la hipercapnia leve y la normocapnia ( 43.5% vs 44.6% ; razón de riesgo 0.98; IC 95%, 0.87 a 1.11; p=0.76), ni en la mortalidad (48.2% vs 45.9%; razón de riesgo 1.05; IC 95%, 0.94 a 1.16) ni en los eventos adversos.",
       "population": "Población. Adultos hospitalizados en coma tras la reanimación de un paro cardiaco extrahospitalario de causa presuntamente cardiaca o desconocida, con retorno sostenido de la circulación espontánea (al menos 20 minutos sin compresiones torácicas). El ensayo reclutó pacientes en 63 UCI de 17 países; la raza o etnia de los participantes no fue reportada. Intervención. Hipercapnia leve dirigida, con un objetivo de presión…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "91": {
     "slug": "mr-clean-tratamiento-intraarterial-ictus-isquemico-agudo-oclusion-proximal",
@@ -2979,8 +2978,8 @@
     "title": "MR CLEAN: ensayo aleatorizado de tratamiento intraarterial en el ictus isquémico agudo",
     "relacionados": [
       405,
-      118,
-      404
+      404,
+      118
     ],
     "seo_title": "MR CLEAN trial: ensayo aleatorizado de tratamiento intraarterial en el ictus isquémico agudo | Resúmenes Trials",
     "description": "MR CLEAN: El tratamiento intraarterial dentro de las 6 horas desplazó la escala de Rankin a los 90 días hacia mejores desenlaces (razón de momios común…",
@@ -3002,7 +3001,7 @@
       "population": "Población. Adultos de 18 años o más, sin límite superior de edad, con ictus isquémico agudo causado por una oclusión intracraneal de la circulación anterior (arteria carótida interna distal, segmento M1 o M2 de la arteria cerebral media, o segmento A1 o A2 de la arteria cerebral anterior), confirmada mediante angiotomografía, angiorresonancia o angiografía por sustracción digital. La raza o etnia de los participantes no se…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-23"
   },
   "92": {
     "slug": "paradigm-hf-sacubitrilo-valsartan-enalapril-insuficiencia-cardiaca-fraccion-eyeccion-reducida",
@@ -3010,12 +3009,12 @@
     "url": "https://resumenestrials.com/trials/paradigm-hf-sacubitrilo-valsartan-enalapril-insuficiencia-cardiaca-fraccion-eyeccion-reducida/",
     "title": "PARADIGM-HF: inhibición de la angiotensina y la neprilisina frente a enalapril en la insuficiencia cardiaca",
     "relacionados": [
-      59,
       101,
-      73
+      59,
+      66
     ],
     "seo_title": "PARADIGM-HF trial: inhibición de la angiotensina y la neprilisina frente a enalapril en la insuficiencia cardiaca | Resúmenes Trials",
-    "description": "PARADIGM-HF: LCZ696 redujo la mortalidad cardiovascular u hospitalización por insuficiencia cardiaca frente a enalapril ( 21.8% frente a 26.5% ; razón de…",
+    "description": "PARADIGM-HF: LCZ696 redujo el compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca frente a enalapril ( 21.8% con LCZ696 frente a…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3030,11 +3029,11 @@
     ],
     "intent": {
       "question": "Determinar si LCZ696 (sacubitrilo-valsartán), un inhibidor combinado del receptor de angiotensina y de la neprilisina, es superior a enalapril para reducir la muerte cardiovascular o la hospitalización por insuficiencia cardiaca en pacientes con insuficiencia cardiaca y fracción de eyección reducida.",
-      "answer": "LCZ696 redujo la mortalidad cardiovascular u hospitalización por insuficiencia cardiaca frente a enalapril ( 21.8% frente a 26.5% ; razón de riesgo 0.80; IC 95%, 0.73 a 0.87; p<0.001), con menor mortalidad total y menos hospitalizaciones, y el ensayo se detuvo antes de tiempo por beneficio abrumador.",
-      "population": "Población. Adultos de 18 años o más con insuficiencia cardiaca clase funcional II, III o IV de la New York Heart Association (NYHA) y una fracción de eyección del 40% o menos (criterio que se modificó a 35% o menos mediante enmienda del protocolo), con péptido natriurético tipo B (BNP) de al menos 150 pg/ml, o su fracción N-terminal (NT-proBNP) de al menos 600 pg/ml, o cifras menores si el paciente había sido hospitalizado por…"
+      "answer": "LCZ696 redujo el compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca frente a enalapril ( 21.8% con LCZ696 frente a 26.5% con enalapril ; hazard ratio 0.80; IC 95%, 0.73 a 0.87; p<0.001), con menor mortalidad total (17.0% con LCZ696 frente a 19.8% con enalapril) y menos hospitalizaciones por…",
+      "population": "Población. Adultos de 18 años o más con insuficiencia cardiaca clase funcional II, III o IV de la New York Heart Association (NYHA) y una fracción de eyección del 40% o menos (criterio que se modificó a 35% o menos en la enmienda del 15 de diciembre de 2010, por lo que solo 961 de los 8399 pacientes analizados tenían más de 35%), con péptido natriurético tipo B (BNP) de al menos 150 pg/ml, o su fracción N-terminal (NT-proBNP)…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "93": {
     "slug": "aristotle-apixaban-warfarina-fibrilacion-auricular",
@@ -3047,7 +3046,7 @@
       416
     ],
     "seo_title": "ARISTOTLE trial: apixabán frente a warfarina en pacientes con fibrilación auricular | Resúmenes Trials",
-    "description": "ARISTOTLE: Apixabán redujo el ictus o la embolia sistémica frente a warfarina ( 1.27% frente a 1.60% por año ; hazard ratio 0.79; IC 95%, 0.66 a 0.95; p=0.01…",
+    "description": "ARISTOTLE: Apixabán redujo el compuesto de ictus o embolia sistémica frente a warfarina ( 1.27% por año con apixabán frente a 1.60% con warfarina ; hazard…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3062,24 +3061,24 @@
     ],
     "intent": {
       "question": "Determinar si apixabán es no inferior, y en un análisis jerárquico posterior superior, a warfarina para reducir el ictus o la embolia sistémica en pacientes con fibrilación auricular y al menos un factor de riesgo adicional de ictus, y comparar además el sangrado mayor y la mortalidad por cualquier causa entre ambos.",
-      "answer": "Apixabán redujo el ictus o la embolia sistémica frente a warfarina ( 1.27% frente a 1.60% por año ; hazard ratio 0.79; IC 95%, 0.66 a 0.95; p=0.01 para superioridad), con menos sangrado mayor y menor mortalidad total.",
+      "answer": "Apixabán redujo el compuesto de ictus o embolia sistémica frente a warfarina ( 1.27% por año con apixabán frente a 1.60% con warfarina ; hazard ratio 0.79; IC 95%, 0.66 a 0.95; p=0.01 para superioridad), con menos sangrado mayor y menor mortalidad total.",
       "population": "Población. Adultos con fibrilación auricular o flutter auricular al momento de la inclusión, o con al menos dos episodios documentados por electrocardiograma, separados por al menos 2 semanas, en los 12 meses previos, más al menos un factor de riesgo adicional de ictus: edad de 75 años o más, ictus o accidente isquémico transitorio o embolia sistémica previos, insuficiencia cardiaca sintomática en los últimos 3 meses o…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-23"
   },
   "94": {
     "slug": "premium-monoterapia-prasugrel-doble-antiagregacion-infarto-elevacion-st-tratado-angioplastia",
     "path": "/trials/premium-monoterapia-prasugrel-doble-antiagregacion-infarto-elevacion-st-tratado-angioplastia/",
     "url": "https://resumenestrials.com/trials/premium-monoterapia-prasugrel-doble-antiagregacion-infarto-elevacion-st-tratado-angioplastia/",
-    "title": "PREMIUM: omisión del ácido acetilsalicílico en el momento de la intervención coronaria percutánea primaria en el infarto con elevación del ST",
+    "title": "PREMIUM: omisión de la aspirina en el momento de la intervención coronaria percutánea primaria en el infarto con elevación del ST",
     "relacionados": [
       276,
       99,
       277
     ],
-    "seo_title": "PREMIUM trial: omisión del ácido acetilsalicílico en el momento de la intervención coronaria percutánea primaria en el infarto con elevación del ST | Resúmenes Trials",
-    "description": "PREMIUM: La monoterapia con prasugrel iniciada antes de la angioplastia primaria no demostró ser no inferior a la doble antiagregación a 12 meses ( 11.0%…",
+    "seo_title": "PREMIUM trial: omisión de la aspirina en el momento de la intervención coronaria percutánea primaria en el infarto con elevación del ST | Resúmenes Trials",
+    "description": "PREMIUM: La monoterapia con prasugrel iniciada antes de la angioplastia primaria no demostró ser no inferior a la doble antiagregación a 12 meses ( 11.0% con…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3094,11 +3093,11 @@
     ],
     "intent": {
       "question": "Determinar si la monoterapia con prasugrel a dosis baja, iniciada antes de la angioplastia primaria y sin ácido acetilsalicílico de entrada, es no inferior a la doble antiagregación con ácido acetilsalicílico y prasugrel a dosis baja durante 12 meses, respecto a un compuesto de muerte por cualquier causa, ictus o infarto de miocardio, en pacientes con infarto con elevación del ST sometidos a angioplastia primaria.",
-      "answer": "La monoterapia con prasugrel iniciada antes de la angioplastia primaria no demostró ser no inferior a la doble antiagregación a 12 meses ( 11.0% frente a 8.5% de muerte, ictus o infarto; razón de riesgo 1.34; IC 95%, 1.02 a 1.75); el sangrado mayor fue menor con monoterapia (5.6% frente a 8.4%), pero esta diferencia no se…",
+      "answer": "La monoterapia con prasugrel iniciada antes de la angioplastia primaria no demostró ser no inferior a la doble antiagregación a 12 meses ( 11.0% con monoterapia frente a 8.5% con doble antiagregación de muerte, ictus o infarto; hazard ratio 1.34; IC 95%, 1.02 a 1.75); el sangrado mayor fue menor con monoterapia (5.6% frente a…",
       "population": "Población. Adultos de 18 años o más con infarto de miocardio con elevación del segmento ST, que se presentaban dentro de las 12 horas posteriores al inicio de los síntomas, eran sometidos a angioplastia primaria con implante planeado del stent Synergy, y eran candidatos a recibir 12 meses de doble antiagregación. La raza o etnia no se reportó; el ensayo se realizó íntegramente en Japón. Intervención. Monoterapia con prasugrel…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "95": {
     "slug": "canvas-program-canagliflozina-eventos-cardiovasculares-renales-diabetes-tipo-2",
@@ -3111,7 +3110,7 @@
       76
     ],
     "seo_title": "CANVAS Program trial: canagliflozina y eventos cardiovasculares y renales en la diabetes tipo 2 | Resúmenes Trials",
-    "description": "CANVAS Program: La canagliflozina redujo el compuesto de muerte cardiovascular, infarto no fatal o ictus no fatal frente a placebo ( 26.9 frente a 31.5…",
+    "description": "CANVAS Program: La canagliflozina redujo el compuesto de muerte cardiovascular, infarto no fatal o ictus no fatal ( 26.9 participantes con evento por 1000…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3131,11 +3130,11 @@
     ],
     "intent": {
       "question": "Evaluar los efectos de la canagliflozina, un inhibidor del cotransportador de sodio-glucosa tipo 2, sobre los desenlaces cardiovasculares, renales y de seguridad en personas con diabetes tipo 2 y riesgo cardiovascular alto o enfermedad cardiovascular establecida.",
-      "answer": "La canagliflozina redujo el compuesto de muerte cardiovascular, infarto no fatal o ictus no fatal frente a placebo ( 26.9 frente a 31.5 participantes con evento por 1000 pacientes-año ; razón de riesgo 0.86; IC 95%, 0.75 a 0.97), pero casi duplicó el riesgo de amputación.",
+      "answer": "La canagliflozina redujo el compuesto de muerte cardiovascular, infarto no fatal o ictus no fatal ( 26.9 participantes con evento por 1000 pacientes-año con canagliflozina frente a 31.5 con placebo ; hazard ratio 0.86; IC 95%, 0.75 a 0.97), pero casi duplicó el riesgo de amputación.",
       "population": "Población. Adultos con diabetes tipo 2 (hemoglobina glucosilada de 7.0% a 10.5%) y alto riesgo cardiovascular: de 30 años o más con antecedente de enfermedad cardiovascular aterosclerótica sintomática, o de 50 años o más con al menos dos factores de riesgo cardiovascular adicionales, como diabetes de al menos 10 años de evolución, presión sistólica mayor de 140 mmHg pese a tratamiento, tabaquismo activo, albuminuria o…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "96": {
     "slug": "credence-canagliflozina-enfermedad-renal-cronica-diabetes-tipo-2",
@@ -3163,11 +3162,11 @@
     ],
     "intent": {
       "question": "Determinar si la canagliflozina, un inhibidor del cotransportador de sodio-glucosa tipo 2, reduce el riesgo de enfermedad renal terminal, duplicación de la creatinina sérica, o muerte de causa renal o cardiovascular, en pacientes con diabetes tipo 2 y enfermedad renal crónica albuminúrica ya tratados con bloqueo del sistema renina-angiotensina.",
-      "answer": "La canagliflozina redujo el compuesto de enfermedad renal terminal, duplicación de la creatinina o muerte renal o cardiovascular frente a placebo ( 43.2 frente a 61.2 eventos por 1000 pacientes-año ; razón de riesgo 0.70; IC 95%, 0.59 a 0.82; p=0.00001), con un número necesario a tratar de 22 pacientes durante 2.5 años; el…",
+      "answer": "La canagliflozina redujo el compuesto de enfermedad renal terminal, duplicación de la creatinina o muerte renal o cardiovascular frente a placebo ( 43.2 eventos por 1000 pacientes-año con canagliflozina frente a 61.2 con placebo ; hazard ratio 0.70; IC 95%, 0.59 a 0.82; p=0.00001), con un número necesario a tratar de 22…",
       "population": "Población. Adultos de 30 años o más con diabetes tipo 2 (hemoglobina glucosilada de 6.5% a 12.0%, o de 6.5% a 10.5% en Alemania), enfermedad renal crónica con una tasa de filtrado glomerular estimada de 30 a menos de 90 ml/min/1.73 m2 y albuminuria (razón de albúmina a creatinina en orina mayor de 300 y hasta 5000), tratados con una dosis estable de un inhibidor de la enzima convertidora de angiotensina o un antagonista del…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "97": {
     "slug": "reduce-it-etil-icosapento-hipertrigliceridemia-riesgo-cardiovascular",
@@ -3180,7 +3179,7 @@
       30
     ],
     "seo_title": "REDUCE-IT trial: reducción del riesgo cardiovascular con icosapento de etilo en la hipertrigliceridemia | Resúmenes Trials",
-    "description": "REDUCE-IT: El etil-icosapento redujo el compuesto de muerte cardiovascular, infarto no fatal, ictus no fatal, revascularización coronaria o angina inestable…",
+    "description": "REDUCE-IT: El icosapento de etilo redujo el compuesto de muerte cardiovascular, infarto no fatal, ictus no fatal, revascularización coronaria o angina…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3194,12 +3193,12 @@
       "https://resumenestrials.com/images/trials/reduce-it-etil-icosapento-hipertrigliceridemia-riesgo-cardiovascular-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si el etil-icosapento, un éster etílico purificado de ácido eicosapentaenoico, reduce el riesgo de eventos isquémicos cardiovasculares frente a placebo en pacientes con hipertrigliceridemia persistente pese al tratamiento con estatinas.",
-      "answer": "El etil-icosapento redujo el compuesto de muerte cardiovascular, infarto no fatal, ictus no fatal, revascularización coronaria o angina inestable frente a placebo ( 17.2% frente a 22.0% ; razón de riesgo 0.75; IC 95%, 0.68 a 0.83; p<0.001), con un número necesario a tratar de 21.",
+      "question": "Determinar si el icosapento de etilo, un éster etílico purificado de ácido eicosapentaenoico, reduce el riesgo de eventos isquémicos cardiovasculares frente a placebo en pacientes con hipertrigliceridemia persistente pese al tratamiento con estatinas.",
+      "answer": "El icosapento de etilo redujo el compuesto de muerte cardiovascular, infarto no fatal, ictus no fatal, revascularización coronaria o angina inestable ( 17.2% con icosapento de etilo frente a 22.0% con placebo ; hazard ratio 0.75; IC 95%, 0.68 a 0.83; p<0.001), con un número necesario a tratar de 21.",
       "population": "Población. Adultos de 45 años o más con enfermedad cardiovascular establecida (prevención secundaria) o de 50 años o más con diabetes mellitus y al menos un factor de riesgo cardiovascular adicional (prevención primaria, limitada al 30% de los pacientes inscritos), con un nivel de triglicéridos en ayuno de 150 a 499 mg/dl (por la variabilidad individual, el protocolo inicial admitía un valor hasta 10% inferior, es decir, desde…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "98": {
     "slug": "prague-26-trombolisis-dirigida-cateter-tromboembolismo-pulmonar-riesgo-intermedio-alto",
@@ -3225,11 +3224,11 @@
     ],
     "intent": {
       "question": "Determinar si la trombolisis dirigida por catéter, sumada a la anticoagulación, reduce el riesgo de muerte, recurrencia del tromboembolismo pulmonar, o descompensación o colapso cardiorrespiratorio a los 7 días, frente a la anticoagulación sola, en pacientes con tromboembolismo pulmonar agudo de riesgo intermedio-alto.",
-      "answer": "La trombolisis dirigida por catéter redujo el compuesto de muerte por cualquier causa, recurrencia del tromboembolismo pulmonar, o descompensación o colapso cardiorrespiratorio a los 7 días, frente a la anticoagulación sola ( 0.7% frente a 6.8% ; razón de riesgo 0.10; IC 95%, 0.02 a 0.44; p<0.001).",
-      "population": "Población. Adultos de 18 a 80 años con tromboembolismo pulmonar agudo proximal de riesgo intermedio-alto, definido por estabilidad hemodinámica, un índice de gravedad del tromboembolismo pulmonar simplificado (PESI) de al menos 1, y disfunción del ventrículo derecho junto con un nivel elevado de troponina cardiaca o péptido natriurético. Reclutados en 11 centros cardiovasculares de tercer nivel de la República Checa, con una…"
+      "answer": "La trombolisis dirigida por catéter redujo el compuesto de muerte por cualquier causa, recurrencia del tromboembolismo pulmonar, o descompensación o colapso cardiorrespiratorio a los 7 días, frente a la anticoagulación sola ( 0.7% con trombolisis frente a 6.8% con anticoagulación sola ; riesgo relativo 0.10; IC 95%, 0.02 a 0.44…",
+      "population": "Población. Adultos de 18 a 80 años con tromboembolismo pulmonar agudo proximal de riesgo intermedio-alto e inicio de los síntomas menos de 14 días antes de la aleatorización. La versión final del protocolo (marzo de 2025) y el plan estadístico piden solo más de 18 años, sin el límite de 80 que figura en el protocolo original y en el artículo, y el resumen de cambios no lo explica. El riesgo intermedio-alto estaba definido por…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "99": {
     "slug": "a-close-clopidogrel-monoterapia-doble-antiagregacion-prolongada-tras-stent-farmacoactivo",
@@ -3242,7 +3241,7 @@
       277
     ],
     "seo_title": "A-CLOSE trial: clopidogrel o doble antiagregación plaquetaria en pacientes con alto riesgo isquémico | Resúmenes Trials",
-    "description": "A-CLOSE: El clopidogrel en monoterapia fue no inferior a la doble antiagregación prolongada en el compuesto de eventos clínicos adversos netos ( 5.0% frente a…",
+    "description": "A-CLOSE: El clopidogrel en monoterapia fue no inferior a la doble antiagregación prolongada en el compuesto de eventos clínicos adversos netos ( 5.0% con…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3257,11 +3256,11 @@
     ],
     "intent": {
       "question": "Determinar si el clopidogrel en monoterapia es no inferior a la doble antiagregación prolongada con clopidogrel y aspirina, con respecto a un compuesto de eventos clínicos adversos netos a los 24 meses, en pacientes de alto riesgo isquémico a los 12 meses de la implantación de un stent farmacoactivo.",
-      "answer": "El clopidogrel en monoterapia fue no inferior a la doble antiagregación prolongada en el compuesto de eventos clínicos adversos netos ( 5.0% frente a 5.1% ; diferencia de riesgo -0.1 puntos porcentuales; IC 90%, -1.3 a 1.2; p=0.001 para no inferioridad), aunque este resultado global oculta efectos divergentes en dirección y peso…",
-      "population": "Población. Adultos mayores de 19 años a quienes se les había implantado un stent farmacoactivo 12 meses antes (ventana de 11 a 17 meses) y que presentaban al menos una característica clínica o de la lesión asociada a alto riesgo isquémico, como síndrome coronario agudo, diabetes tratada farmacológicamente, enfermedad renal crónica, insuficiencia cardiaca, ictus previo, enfermedad del tronco coronario izquierdo no protegido…"
+      "answer": "El clopidogrel en monoterapia fue no inferior a la doble antiagregación prolongada en el compuesto de eventos clínicos adversos netos ( 5.0% con monoterapia frente a 5.1% con doble antiagregación ; diferencia de riesgo -0.1 puntos porcentuales; IC 90%, -1.3 a 1.2; p=0.001 para no inferioridad), aunque este resultado global…",
+      "population": "Población. Adultos mayores de 19 años a quienes se les había implantado un stent farmacoactivo 12 meses antes (ventana de 11 a 17 meses) y que presentaban al menos una característica clínica o de la lesión asociada a alto riesgo isquémico, como síndrome coronario agudo, diabetes tratada farmacológicamente, enfermedad renal crónica, insuficiencia cardiaca (fracción de eyección de 40% o menos), ictus previo, revascularización…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "100": {
     "slug": "dapa-ckd-dapagliflozina-enfermedad-renal-cronica",
@@ -3271,7 +3270,7 @@
     "relacionados": [
       101,
       35,
-      291
+      57
     ],
     "seo_title": "DAPA-CKD trial: dapagliflozina en pacientes con enfermedad renal crónica | Resúmenes Trials",
     "description": "DAPA-CKD: La dapagliflozina redujo el compuesto de descenso sostenido del 50% o más en la tasa de filtrado glomerular, enfermedad renal terminal, o muerte de…",
@@ -3289,11 +3288,11 @@
     ],
     "intent": {
       "question": "Determinar si la dapagliflozina, un inhibidor del cotransportador de sodio-glucosa tipo 2, reduce el riesgo de un compuesto de deterioro renal grave o muerte de causa renal o cardiovascular, en pacientes con enfermedad renal crónica, con o sin diabetes tipo 2.",
-      "answer": "La dapagliflozina redujo el compuesto de descenso sostenido del 50% o más en la tasa de filtrado glomerular, enfermedad renal terminal, o muerte de causa renal o cardiovascular, frente a placebo ( 9.2% frente a 14.5% ; razón de riesgo 0.61; IC 95%, 0.51 a 0.72; p<0.001), con un número necesario a tratar de 19 según reporta el…",
-      "population": "Población. Adultos con o sin diabetes tipo 2, con una tasa de filtrado glomerular estimada de 25 a 75 ml/min/1.73 m2 y una razón de albúmina a creatinina en orina de 200 a 5000, tratados con una dosis estable de un inhibidor de la enzima convertidora de angiotensina o un antagonista del receptor de angiotensina durante al menos 4 semanas cuando fuera tolerado. Reclutados en 386 centros de 21 países. Intervención…"
+      "answer": "La dapagliflozina redujo el compuesto de descenso sostenido del 50% o más en la tasa de filtrado glomerular, enfermedad renal terminal, o muerte de causa renal o cardiovascular, frente a placebo ( 9.2% con dapagliflozina frente a 14.5% con placebo ; hazard ratio 0.61; IC 95%, 0.51 a 0.72; p<0.001), con un número necesario a…",
+      "population": "Población. Adultos con o sin diabetes tipo 2, con una tasa de filtrado glomerular estimada de 25 a 75 ml/min/1.73 m2 y una razón de albúmina a creatinina en orina de 200 a 5000 mg/g, tratados con una dosis estable de un inhibidor de la enzima convertidora de angiotensina o un antagonista del receptor de angiotensina durante al menos 4 semanas cuando fuera tolerado. Reclutados en 386 centros de 21 países. Intervención…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "101": {
     "slug": "dapa-hf-dapagliflozina-insuficiencia-cardiaca-fraccion-eyeccion-reducida",
@@ -3306,7 +3305,7 @@
       96
     ],
     "seo_title": "DAPA-HF trial: dapagliflozina en pacientes con insuficiencia cardiaca y fracción de eyección reducida | Resúmenes Trials",
-    "description": "DAPA-HF: La dapagliflozina redujo el compuesto de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular frente a placebo ( 16.3% frente a 21.2%…",
+    "description": "DAPA-HF: La dapagliflozina redujo el compuesto de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular frente a placebo ( 16.3% con…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3326,11 +3325,11 @@
     ],
     "intent": {
       "question": "Determinar si la dapagliflozina, un inhibidor del cotransportador de sodio-glucosa tipo 2, reduce el riesgo de un compuesto de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular, en pacientes con insuficiencia cardiaca y fracción de eyección reducida, con o sin diabetes tipo 2.",
-      "answer": "La dapagliflozina redujo el compuesto de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular frente a placebo ( 16.3% frente a 21.2% ; razón de riesgo 0.74; IC 95%, 0.65 a 0.85; p<0.001), con un número necesario a tratar de 21 según reporta el propio artículo, con beneficio consistente independientemente de la…",
+      "answer": "La dapagliflozina redujo el compuesto de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular frente a placebo ( 16.3% con dapagliflozina frente a 21.2% con placebo ; hazard ratio 0.74; IC 95%, 0.65 a 0.85; p<0.001), con un número necesario a tratar de 21 según reporta el propio artículo, con beneficio consistente…",
       "population": "Población. Adultos de al menos 18 años con insuficiencia cardiaca en clase funcional II, III o IV de la New York Heart Association, fracción de eyección del 40% o menos, y un nivel elevado de péptido natriurético N-terminal pro-BNP, tratados con terapia estándar recomendada (inhibidor de la enzima convertidora de angiotensina, antagonista del receptor de angiotensina, o sacubitrilo-valsartán, más un betabloqueante). Reclutados…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "102": {
     "slug": "fourier-evolocumab-enfermedad-cardiovascular-aterosclerotica",
@@ -3340,7 +3339,7 @@
     "relacionados": [
       18,
       30,
-      153
+      97
     ],
     "seo_title": "FOURIER trial: evolocumab y desenlaces clínicos en pacientes con enfermedad cardiovascular | Resúmenes Trials",
     "description": "FOURIER: El evolocumab redujo el compuesto de muerte cardiovascular, infarto, ictus, hospitalización por angina inestable, o revascularización coronaria…",
@@ -3358,11 +3357,11 @@
     ],
     "intent": {
       "question": "Determinar si el evolocumab, un anticuerpo monoclonal inhibidor de PCSK9, reduce el riesgo de eventos cardiovasculares mayores en pacientes con enfermedad cardiovascular aterosclerótica y colesterol LDL elevado pese al tratamiento con estatinas.",
-      "answer": "El evolocumab redujo el compuesto de muerte cardiovascular, infarto, ictus, hospitalización por angina inestable, o revascularización coronaria, frente a placebo ( 9.8% frente a 11.3% ; razón de riesgo 0.85; IC 95%, 0.79 a 0.92; p<0.001), y el propio artículo reporta que habría que tratar a 74 pacientes durante 2 años para…",
-      "population": "Población. Adultos de 40 a 85 años con enfermedad cardiovascular aterosclerótica clínicamente evidente (infarto de miocardio previo, ictus no hemorrágico, o enfermedad arterial periférica sintomática) y un nivel de colesterol LDL de 70 mg/dl o más (o colesterol no-HDL de 100 mg/dl o más), en tratamiento optimizado con estatinas, preferiblemente de alta intensidad. Reclutados en 1242 centros de 49 países. Intervención…"
+      "answer": "El evolocumab redujo el compuesto de muerte cardiovascular, infarto, ictus, hospitalización por angina inestable, o revascularización coronaria, frente a placebo ( 9.8% con evolocumab frente a 11.3% con placebo ; hazard ratio 0.85; IC 95%, 0.79 a 0.92; p<0.001), y el propio artículo reporta que habría que tratar a 74 pacientes…",
+      "population": "Población. Adultos de 40 a 85 años con enfermedad cardiovascular aterosclerótica clínicamente evidente (infarto de miocardio previo, ictus no hemorrágico, o enfermedad arterial periférica sintomática) y un nivel de colesterol LDL de 70 mg/dl o más (o colesterol no-HDL de 100 mg/dl o más), en tratamiento optimizado con estatinas, preferiblemente de alta intensidad. Además se exigía al menos un factor de riesgo mayor o dos…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "103": {
     "slug": "improve-it-ezetimiba-anadida-estatinas-tras-sindrome-coronario-agudo",
@@ -3371,11 +3370,11 @@
     "title": "IMPROVE-IT: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos",
     "relacionados": [
       30,
-      107,
-      276
+      276,
+      18
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
-    "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
+    "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% con la combinación frente a 34.7% con simvastatina sola a los 7 años (hazard…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3390,11 +3389,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir ezetimiba a la simvastatina, en pacientes estables tras un síndrome coronario agudo con un colesterol LDL ya dentro del rango recomendado por las guías, reduce más los eventos cardiovasculares que la simvastatina sola.",
-      "answer": "El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016) , con menos infartos y menos ictus isquémicos en desenlaces terciarios analizados sin ajuste por comparaciones múltiples, y sin diferencia en la mortalidad por cualquier causa ni en la…",
+      "answer": "El desenlace primario compuesto mejoró con la combinación: 32.7% con la combinación frente a 34.7% con simvastatina sola a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016) , con menos infartos y menos ictus isquémicos en desenlaces terciarios analizados sin ajuste por comparaciones múltiples, y sin diferencia…",
       "population": "La población fueron hombres y mujeres de 50 años o más, hospitalizados en los 10 días previos por un síndrome coronario agudo, ya fuera un infarto de miocardio con o sin elevación del segmento ST o una angina inestable de alto riesgo, y con un colesterol LDL de entre 50 y 100 mg/dl si ya recibían tratamiento hipolipemiante, o de entre 50 y 125 mg/dl si no lo recibían. El 84% se identificó como de raza blanca, según la…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "104": {
     "slug": "aspired-monitorizacion-electrocardiografica-ambulatoria-inmediata-sincope",
@@ -3403,7 +3402,7 @@
     "title": "ASPIRED: monitorización electrocardiográfica ambulatoria inmediata en el síncope",
     "relacionados": [],
     "seo_title": "ASPIRED trial: monitorización electrocardiográfica ambulatoria inmediata en el síncope | Resúmenes Trials",
-    "description": "ASPIRED: El número de episodios de síncope reportados por el paciente al año no difirió significativamente con la monitorización: 1.37 frente a 1.58 episodios…",
+    "description": "ASPIRED: El número de episodios de síncope reportados por el paciente al año no difirió significativamente con la monitorización: 1.37 episodios con la…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/aspired-monitorizacion-electrocardiografica-ambulatoria-inmediata-sincope-16x9.jpg",
@@ -3412,11 +3411,11 @@
     ],
     "intent": {
       "question": "Determinar si la monitorización electrocardiográfica ambulatoria de 14 días, iniciada de inmediato tras la evaluación en urgencias, reduce los episodios de síncope reportados por el paciente al año en personas con síncope sin explicación.",
-      "answer": "El número de episodios de síncope reportados por el paciente al año no difirió significativamente con la monitorización: 1.37 frente a 1.58 episodios (razón de tasas de incidencia, 0.89; IC 95%, 0.68 a 1.18; p=0.42) .",
+      "answer": "El número de episodios de síncope reportados por el paciente al año no difirió significativamente con la monitorización: 1.37 episodios con la monitorización frente a 1.58 con la atención estándar (razón de tasas de incidencia, 0.89; IC 95%, 0.68 a 1.18; p=0.42) .",
       "population": "La población fueron adultos de 16 años o más que acudieron a un servicio de urgencias o a una unidad médica de agudos por un síncope que permanecía sin explicación tras la evaluación inicial. El 89.6% de los participantes se identificó como de raza blanca, el 5.1% como asiático o asiático británico, el 2.4% como negro o negro británico, y el resto como de raza mixta u otra, según el propio reporte del paciente."
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "105": {
     "slug": "pipeline-rehabilitacion-multidominio-pacientes-mayores-tras-infarto-miocardio",
@@ -3427,7 +3426,7 @@
       374
     ],
     "seo_title": "PIpELINe trial: rehabilitación multidominio en pacientes mayores con infarto de miocardio | Resúmenes Trials",
-    "description": "PIpELINe: El desenlace primario compuesto fue menor con la rehabilitación multidominio: 12.6% frente a 20.6% a 1 año (hazard ratio, 0.57; IC 95%, 0.36 a 0.89…",
+    "description": "PIpELINe: El desenlace primario compuesto fue menor con la rehabilitación multidominio: 12.6% con la rehabilitación frente a 20.6% con la atención usual a 1…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3442,11 +3441,11 @@
     ],
     "intent": {
       "question": "Determinar si un programa de rehabilitación multidominio, que combina control de factores de riesgo cardiovascular, asesoría nutricional y ejercicio individualizado, reduce la muerte cardiovascular o la hospitalización cardiovascular no planeada a 1 año en pacientes de 65 años o más con deterioro físico un mes después de un infarto de miocardio, frente a la atención usual.",
-      "answer": "El desenlace primario compuesto fue menor con la rehabilitación multidominio: 12.6% frente a 20.6% a 1 año (hazard ratio, 0.57; IC 95%, 0.36 a 0.89; p=0.01) , impulsado sobre todo por menos hospitalizaciones cardiovasculares, sin diferencia significativa en la muerte cardiovascular por separado.",
+      "answer": "El desenlace primario compuesto fue menor con la rehabilitación multidominio: 12.6% con la rehabilitación frente a 20.6% con la atención usual a 1 año (hazard ratio, 0.57; IC 95%, 0.36 a 0.89; p=0.01) , impulsado sobre todo por menos hospitalizaciones cardiovasculares, sin diferencia significativa en la muerte cardiovascular por…",
       "population": "La población fueron pacientes de 65 años o más, hospitalizados por un infarto de miocardio con o sin elevación del segmento ST, sometidos a revascularización coronaria exitosa, que un mes después del alta obtenían entre 4 y 9 puntos en la Short Physical Performance Battery, un rango que identifica un deterioro físico moderado; más del 90% de los participantes eran caucásicos. Todos procedían de la región italiana de…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "106": {
     "slug": "step-1-semaglutida-semanal-adultos-sobrepeso-u-obesidad",
@@ -3454,12 +3453,12 @@
     "url": "https://resumenestrials.com/trials/step-1-semaglutida-semanal-adultos-sobrepeso-u-obesidad/",
     "title": "STEP 1: semaglutida semanal en adultos con sobrepeso u obesidad",
     "relacionados": [
-      121,
       270,
+      121,
       288
     ],
     "seo_title": "STEP 1 trial: semaglutida semanal en adultos con sobrepeso u obesidad | Resúmenes Trials",
-    "description": "STEP 1: El peso corporal se redujo mucho más con semaglutida: -14.9% frente a -2.4% a la semana 68 (diferencia de tratamiento, -12.4 puntos porcentuales; IC…",
+    "description": "STEP 1: El peso corporal se redujo mucho más con semaglutida: -14.9% con semaglutida frente a -2.4% con placebo a la semana 68 (diferencia de tratamiento…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -3474,11 +3473,11 @@
     ],
     "intent": {
       "question": "Determinar si la semaglutida subcutánea semanal, a una dosis de 2.4 mg, junto con una intervención de estilo de vida, produce una mayor pérdida de peso a las 68 semanas que el placebo con la misma intervención de estilo de vida, en adultos con sobrepeso u obesidad sin diabetes.",
-      "answer": "El peso corporal se redujo mucho más con semaglutida: -14.9% frente a -2.4% a la semana 68 (diferencia de tratamiento, -12.4 puntos porcentuales; IC 95%, -13.4 a -11.5; p<0.001) , con más eventos gastrointestinales y discontinuaciones por esa causa en el grupo de semaglutida.",
+      "answer": "El peso corporal se redujo mucho más con semaglutida: -14.9% con semaglutida frente a -2.4% con placebo a la semana 68 (diferencia de tratamiento, -12.4 puntos porcentuales; IC 95%, -13.4 a -11.5; p<0.001) , con más eventos gastrointestinales y discontinuaciones por esa causa en el grupo de semaglutida.",
       "population": "La población fueron adultos de 18 años o más, sin diabetes, con un índice de masa corporal de 30 o más, o de 27 o más si tenían al menos una condición coexistente relacionada con el peso, como hipertensión, dislipidemia, apnea obstructiva del sueño o enfermedad cardiovascular, y con al menos un intento dietético previo fallido para perder peso, según su propio reporte. El 75.1% de los participantes se identificó como de raza…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "107": {
     "slug": "switch-swedeheart-prasugrel-ticagrelor-sindromes-coronarios-agudos",
@@ -3488,7 +3487,7 @@
     "relacionados": [
       276,
       274,
-      103
+      94
     ],
     "seo_title": "SWITCH-SWEDEHEART trial: prasugrel frente a ticagrelor en los síndromes coronarios agudos | Resúmenes Trials",
     "description": "SWITCH-SWEDEHEART: El compuesto de muerte, infarto o ictus a 1 año no difirió significativamente entre políticas: 11.8% con ticagrelor frente a 11.1% con…",
@@ -3506,11 +3505,11 @@
     ],
     "intent": {
       "question": "Determinar si una política regional de prasugrel como inhibidor P2Y12 por defecto, frente a una política de ticagrelor por defecto, reduce el compuesto de muerte, infarto de miocardio o ictus a 1 año en una población no seleccionada de pacientes con un síndrome coronario agudo sometidos a intervención coronaria percutánea.",
-      "answer": "El compuesto de muerte, infarto o ictus a 1 año no difirió significativamente entre políticas: 11.8% con ticagrelor frente a 11.1% con prasugrel (odds ratio ajustado, 0.90; IC 95%, 0.77 a 1.06; p=0.22) .",
+      "answer": "El compuesto de muerte, infarto o ictus a 1 año no difirió significativamente entre políticas: 11.8% con ticagrelor frente a 11.1% con prasugrel (odds ratio ajustado de prasugrel frente a ticagrelor, 0.90; IC 95%, 0.77 a 1.06; p=0.22) .",
       "population": "La población fueron adultos de 18 años o más, incluidos sin selección previa (a diferencia de ensayos explicativos anteriores, se retuvo a quienes recibían anticoagulación oral o tenían un ictus previo), inscritos en el registro SWEDEHEART de Suecia por haber sido sometidos a una intervención coronaria percutánea durante la hospitalización índice por un síndrome coronario agudo; el artículo no reporta la raza o etnia de los…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "108": {
     "slug": "iprex-profilaxis-preexposicion-emtricitabina-tenofovir-prevencion-vih-hombres-tienen-sexo",
@@ -3604,7 +3603,7 @@
       "population": "La población fueron adultos con síndrome de dificultad respiratoria aguda grave, intubados y en ventilación mecánica por menos de 36 horas, con una relación entre la presión parcial de oxígeno arterial y la fracción inspirada de oxígeno (PaO2:FiO2) menor de 150 mm Hg, con una FiO2 de al menos 0.6, una presión positiva al final de la espiración (PEEP) de al menos 5 cm de agua, y un volumen corriente cercano a 6 ml por kilogramo…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-23"
   },
   "111": {
     "slug": "padn-hf-ph-denervacion-arteria-pulmonar-hipertension-pulmonar-asociada-insuficiencia-cardiaca",
@@ -3616,7 +3615,7 @@
       424
     ],
     "seo_title": "PADN-HF-PH trial: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca | Resúmenes Trials",
-    "description": "PADN-HF-PH: El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (25.7% a 2 años) frente a 42 de 130…",
+    "description": "PADN-HF-PH: El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (18.7%; 25.7% estimado por…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3636,11 +3635,11 @@
     ],
     "intent": {
       "question": "Evaluar si sumar la denervación de la arteria pulmonar por catéter al tratamiento médico dirigido por las guías reduce el empeoramiento clínico, frente al tratamiento médico solo, en pacientes con hipertensión pulmonar asociada a cardiopatía izquierda e insuficiencia cardiaca sintomática.",
-      "answer": "El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (25.7% a 2 años) frente a 42 de 130 (51.5%), con un cociente de riesgos de 0.49 (IC95%, 0.30 a 0.82; p=0.006) .",
+      "answer": "El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (18.7%; 25.7% estimado por Kaplan-Meier a 2 años) frente a 42 de 130 con tratamiento médico solo (32.3%; 51.5% estimado), con un hazard ratio de 0.49 (IC95%, 0.30 a 0.82; p=0.006) .",
       "population": "La población fueron adultos de 18 a 75 años con hipertensión pulmonar secundaria a cardiopatía izquierda e insuficiencia cardiaca sintomática, en clase funcional II a IVa de la New York Heart Association, es decir, con una limitación de la actividad física por síntomas que iba de leve a intensa, con cualquier fracción de eyección, que llevaban al menos 3 meses de insuficiencia cardiaca y al menos 1 mes con dosis máxima estable…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "112": {
     "slug": "nlst-cribado-cancer-pulmon-tomografia-computarizada-baja-dosis",
@@ -3653,7 +3652,7 @@
       242
     ],
     "seo_title": "NLST trial: reducción de la mortalidad por cáncer de pulmón con el cribado mediante tomografía computarizada de baja dosis | Resúmenes Trials",
-    "description": "NLST: La mortalidad por cáncer de pulmón fue menor con la tomografía de baja dosis: 247 frente a 309 muertes por 100,000 personas-año, una reducción relativa…",
+    "description": "NLST: La mortalidad por cáncer de pulmón fue menor con la tomografía de baja dosis: 247 muertes por 100,000 personas-año frente a 309 con radiografía de…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/nlst-cribado-cancer-pulmon-tomografia-computarizada-baja-dosis-16x9.jpg",
@@ -3662,11 +3661,11 @@
     ],
     "intent": {
       "question": "Determinar si el cribado anual con tomografía computarizada de baja dosis reduce la mortalidad por cáncer de pulmón, frente al cribado con radiografía de tórax, en personas con alto riesgo de la enfermedad por tabaquismo intenso.",
-      "answer": "La mortalidad por cáncer de pulmón fue menor con la tomografía de baja dosis: 247 frente a 309 muertes por 100,000 personas-año, una reducción relativa de 20.0% (IC95%, 6.8 a 26.7; p=0.004) .",
+      "answer": "La mortalidad por cáncer de pulmón fue menor con la tomografía de baja dosis: 247 muertes por 100,000 personas-año frente a 309 con radiografía de tórax, una reducción relativa de 20.0% (IC95%, 6.8 a 26.7; p=0.004) .",
       "population": "La población fueron personas de 55 a 74 años con alto riesgo de cáncer de pulmón, definido como un antecedente de tabaquismo de al menos 30 paquetes-año y, si eran exfumadores, haber dejado de fumar en los 15 años previos; se excluyó a quienes tenían un diagnóstico previo de cáncer de pulmón, se habían hecho una tomografía de tórax en los 18 meses anteriores, presentaban hemoptisis o habían perdido más de 6.8 kilogramos de…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "113": {
     "slug": "classic-restriccion-fluidos-intravenosos-pacientes-uci-shock-septico",
@@ -3698,7 +3697,7 @@
       "population": "La población fueron adultos de 18 años o más, ingresados en la unidad de cuidados intensivos con shock séptico, definido como infección sospechada o confirmada, un nivel de lactato plasmático de 2 mmol por litro o más, el uso de un vasopresor o inotrópico en infusión continua, y haber recibido al menos 1 litro de fluidos intravenosos en las 24 horas previas al cribado, siempre que el inicio del shock hubiera ocurrido en las 12…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "114": {
     "slug": "rocket-af-rivaroxaban-warfarina-fibrilacion-auricular-no-valvular",
@@ -3711,7 +3710,7 @@
       362
     ],
     "seo_title": "ROCKET AF trial: rivaroxabán frente a warfarina en la fibrilación auricular no valvular | Resúmenes Trials",
-    "description": "ROCKET AF: Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica ( HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin…",
+    "description": "ROCKET AF: Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica en la población por protocolo ( 1.7% al año con rivaroxabán frente…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3726,11 +3725,11 @@
     ],
     "intent": {
       "question": "Determinar si el rivaroxabán es no inferior a la warfarina para prevenir el ictus o la embolia sistémica en pacientes con fibrilación auricular no valvular en riesgo moderado a alto de ictus.",
-      "answer": "Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica ( HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin diferencia significativa en el sangrado mayor y no mayor clínicamente relevante, pero con menos hemorragia intracraneal y mortal y más hemorragia digestiva.",
+      "answer": "Rivaroxabán fue no inferior a warfarina para prevenir ictus o embolia sistémica en la población por protocolo ( 1.7% al año con rivaroxabán frente a 2.2% con warfarina; HR 0.79; IC 95% 0.66-0.96; p<0.001 para no inferioridad ), sin que se estableciera la superioridad por intención de tratar (p=0.12); sin diferencia significativa…",
       "population": "La población fueron adultos con fibrilación auricular no valvular documentada por electrocardiograma, en riesgo moderado a alto de ictus, definido como un antecedente de ictus, ataque isquémico transitorio o embolia sistémica, o al menos dos de los siguientes factores: insuficiencia cardiaca o fracción de eyección ventricular izquierda del 35% o menos, hipertensión, edad de 75 años o más, o diabetes mellitus, es decir, una…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "115": {
     "slug": "clear-espironolactona-sistematica-infarto-agudo-miocardio",
@@ -3743,7 +3742,7 @@
       72
     ],
     "seo_title": "CLEAR trial: espironolactona sistemática en el infarto agudo de miocardio | Resúmenes Trials",
-    "description": "CLEAR: Sin diferencia significativa en el desenlace primario ( 1.7 vs 2.1 eventos por 100 pacientes-año; HR ajustada 0.91; IC95% 0.69-1.21; p=0.51 ): la…",
+    "description": "CLEAR: Sin diferencia significativa en el desenlace primario ( 1.7 con espironolactona vs 2.1 eventos por 100 pacientes-año con placebo; HR ajustada 0.91…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3758,11 +3757,11 @@
     ],
     "intent": {
       "question": "Determinar si la espironolactona añadida al tratamiento habitual reduce la muerte cardiovascular o la insuficiencia cardiaca nueva o que empeora tras un infarto de miocardio tratado con intervención coronaria percutánea.",
-      "answer": "Sin diferencia significativa en el desenlace primario ( 1.7 vs 2.1 eventos por 100 pacientes-año; HR ajustada 0.91; IC95% 0.69-1.21; p=0.51 ): la espironolactona tras un infarto no mostró diferencia significativa en muerte cardiovascular o insuficiencia cardiaca, sin poder descartarse una reducción relativa de alrededor del 30%…",
-      "population": "La población fueron adultos con infarto de miocardio sometidos a intervención coronaria percutánea: inicialmente solo pacientes con infarto con elevación del segmento ST, y desde abril de 2020 también pacientes con infarto sin elevación del ST de alto riesgo, definido por al menos uno de los siguientes factores, fracción de eyección ventricular izquierda del 45% o menos, diabetes mellitus, enfermedad coronaria multivaso…"
+      "answer": "Sin diferencia significativa en el desenlace primario ( 1.7 con espironolactona vs 2.1 eventos por 100 pacientes-año con placebo; HR ajustada 0.91; IC95% 0.69-1.21; p=0.51 , con ajuste post hoc por riesgo competitivo; en el análisis preespecificado, HR 0.89; IC95% 0.73-1.08; p=0.23): la espironolactona tras un infarto no mostró…",
+      "population": "La población fueron adultos con infarto de miocardio sometidos a intervención coronaria percutánea: inicialmente solo pacientes con infarto con elevación del segmento ST, con la intervención en las primeras 24 horas de síntomas, ampliadas a 48 en agosto de 2019, y desde abril de 2020 también pacientes con infarto sin elevación del ST grande (troponina ultrasensible de al menos 200 veces el límite superior normal, o 100 veces…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "116": {
     "slug": "broadway-seguridad-eficacia-obicetrapib-pacientes-alto-riesgo-cardiovascular",
@@ -3771,8 +3770,8 @@
     "title": "BROADWAY: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular",
     "relacionados": [
       153,
-      102,
-      30
+      30,
+      102
     ],
     "seo_title": "BROADWAY trial: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular | Resúmenes Trials",
     "description": "BROADWAY: El obicetrapib redujo el colesterol LDL un 29.9% frente a un aumento de 2.7% con placebo (diferencia -32.6 puntos; IC95% -35.8 a -29.5; p<0.001)…",
@@ -3794,7 +3793,7 @@
       "population": "La población fueron adultos de 18 años o más con enfermedad cardiovascular aterosclerótica establecida o hipercolesterolemia familiar heterocigota, en tratamiento con dosis máximas toleradas de terapia hipolipemiante, con un colesterol LDL de 100 mg/dl o más, o un colesterol no HDL de 130 mg/dl o más, o bien con un colesterol LDL de 55 a 100 mg/dl, o un colesterol no HDL de 85 a 130 mg/dl, más al menos un factor de riesgo…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "117": {
     "slug": "target-ctca-angiografia-coronaria-tomografia-computarizada-dirigida-dolor-toracico-agudo",
@@ -3807,7 +3806,7 @@
       138
     ],
     "seo_title": "TARGET-CTCA trial: uso dirigido de la angiografía coronaria por tomografía computarizada en el dolor torácico agudo | Resúmenes Trials",
-    "description": "TARGET-CTCA: Sin diferencia significativa en el desenlace primario: 7.1% frente a 7.3% a una mediana de 3 años (HR ajustado 0.95; IC 95%, 0.73 a 1.23…",
+    "description": "TARGET-CTCA: Sin diferencia significativa en el desenlace primario: 7.1% con angiografía por tomografía frente a 7.3% con cuidado estándar a una mediana de 3…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3822,11 +3821,11 @@
     ],
     "intent": {
       "question": "Determinar si la angiografía coronaria por tomografía computarizada dirigida reduce el infarto de miocardio o la muerte de causa cardiaca, frente al cuidado estándar, en pacientes con sospecha de síndrome coronario agudo en quienes se ha descartado el infarto pero cuya troponina de alta sensibilidad indica riesgo intermedio.",
-      "answer": "Sin diferencia significativa en el desenlace primario: 7.1% frente a 7.3% a una mediana de 3 años (HR ajustado 0.95; IC 95%, 0.73 a 1.23; p=0.71).",
+      "answer": "Sin diferencia significativa en el desenlace primario: 7.1% con angiografía por tomografía frente a 7.3% con cuidado estándar a una mediana de 3 años (HR ajustado 0.95; IC 95%, 0.73 a 1.23; p=0.71).",
       "population": "La población fueron adultos de 18 años o más que acudieron a un servicio de urgencias o de evaluación médica aguda con sospecha de síndrome coronario agudo, en quienes ya se había descartado el infarto de miocardio pero cuya troponina cardiaca de alta sensibilidad indicaba un riesgo intermedio, definido como una concentración máxima de troponina I o T por encima del umbral de bajo riesgo de 5 ng por litro y por debajo del…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "118": {
     "slug": "dawn-trombectomia-6-24-horas-tras-ictus-cuidado-estandar",
@@ -3834,12 +3833,12 @@
     "url": "https://resumenestrials.com/trials/dawn-trombectomia-6-24-horas-tras-ictus-cuidado-estandar/",
     "title": "DAWN: trombectomía de 6 a 24 horas tras un ictus con discordancia entre el déficit y el infarto",
     "relacionados": [
-      91,
       236,
+      91,
       388
     ],
     "seo_title": "DAWN trial: trombectomía de 6 a 24 horas tras un ictus con discordancia entre el déficit y el infarto | Resúmenes Trials",
-    "description": "DAWN: Beneficio claro: independencia funcional del 49% frente al 13% a los 90 días (diferencia ajustada 33 puntos; intervalo de credibilidad 95%, 21 a 44…",
+    "description": "DAWN: Independencia funcional a los 90 días en el 49% con trombectomía frente al 13% con cuidado médico solo (diferencia ajustada 33 puntos; intervalo de…",
     "clusters": [
       {
         "name": "Neurología",
@@ -3854,11 +3853,11 @@
     ],
     "intent": {
       "question": "Determinar si la trombectomía mecánica realizada de 6 a 24 horas tras el inicio de un ictus isquémico, en pacientes con una discordancia entre la gravedad del déficit clínico y el tamaño del infarto, mejora la discapacidad funcional a los 90 días frente al cuidado médico estándar.",
-      "answer": "Beneficio claro: independencia funcional del 49% frente al 13% a los 90 días (diferencia ajustada 33 puntos; intervalo de credibilidad 95%, 21 a 44; probabilidad posterior de superioridad mayor de 0.999), sin diferencias significativas en la mortalidad (19% frente a 18%) ni en la hemorragia intracraneal sintomática (6% frente a…",
+      "answer": "Independencia funcional a los 90 días en el 49% con trombectomía frente al 13% con cuidado médico solo (diferencia ajustada 33 puntos; intervalo de credibilidad 95%, 21 a 44; probabilidad posterior de superioridad mayor de 0.999), sin diferencias significativas en la mortalidad (19% con trombectomía frente a 18% con cuidado…",
       "population": "La población fueron adultos de 18 años o más con un ictus isquémico agudo por oclusión de la arteria carótida interna intracraneal o del primer segmento de la arteria cerebral media, que habían sido vistos por última vez sin síntomas entre 6 y 24 horas antes, y que presentaban una discordancia entre la gravedad del déficit clínico y el tamaño del infarto cerebral, es decir, un déficit neurológico mucho más grave de lo que el…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "119": {
     "slug": "defuse-3-trombectomia-6-16-horas-tras-ictus-seleccion-imagen-perfusion",
@@ -3871,7 +3870,7 @@
       91
     ],
     "seo_title": "DEFUSE 3 trial: trombectomía en el ictus de 6 a 16 horas con selección por imagen de perfusión | Resúmenes Trials",
-    "description": "DEFUSE 3: Beneficio claro en el desenlace primario: desplazamiento favorable en toda la escala de discapacidad (razón de momios 2.77; IC 95%, 1.63 a 4.70; p…",
+    "description": "DEFUSE 3: La trombectomía desplazó de forma favorable la distribución de la discapacidad a los 90 días frente al tratamiento médico solo (razón de momios…",
     "clusters": [
       {
         "name": "Neurología",
@@ -3886,11 +3885,11 @@
     ],
     "intent": {
       "question": "Determinar si la trombectomía endovascular, realizada de 6 a 16 horas tras el inicio de un ictus isquémico en pacientes seleccionados por un patrón favorable en la imagen de perfusión, mejora el desenlace funcional a los 90 días frente al tratamiento médico estándar.",
-      "answer": "Beneficio claro en el desenlace primario: desplazamiento favorable en toda la escala de discapacidad (razón de momios 2.77; IC 95%, 1.63 a 4.70; p menor de 0.001); en el desenlace secundario, independencia funcional del 45% frente al 17% a los 90 días (razón de riesgo 2.67; p menor de 0.001).",
-      "population": "La población fueron adultos con un ictus isquémico agudo por oclusión de la arteria cerebral media proximal o de la carótida interna, que podían iniciar el tratamiento endovascular entre 6 y 16 horas después de haber sido vistos por última vez sin síntomas, incluidos los que despertaron ya con el ictus. Debían tener, además, un patrón favorable en la imagen de perfusión: un volumen de infarto ya establecido (núcleo isquémico)…"
+      "answer": "La trombectomía desplazó de forma favorable la distribución de la discapacidad a los 90 días frente al tratamiento médico solo (razón de momios 2.77; IC 95%, 1.63 a 4.70; p menor de 0.001); la independencia funcional, desenlace secundario, fue del 45% con trombectomía frente al 17% con tratamiento médico solo (razón de riesgo…",
+      "population": "La población fueron personas de 18 a 90 años con un ictus isquémico agudo de al menos 6 puntos en la escala NIHSS por oclusión de la arteria cerebral media proximal o de la carótida interna, que podían iniciar el tratamiento endovascular entre 6 y 16 horas después de haber sido vistos por última vez sin síntomas, incluidos los que despertaron ya con el ictus. Debían tener, además, un patrón favorable en la imagen de perfusión…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "120": {
     "slug": "tavi-pci-momento-optimo-intervencion-coronaria-percutanea-implante-valvular-aortico-transcateter",
@@ -3903,7 +3902,7 @@
       392
     ],
     "seo_title": "TAVI PCI trial: momento de la intervención coronaria percutánea en pacientes sometidos a implante percutáneo de válvula aórtica | Resúmenes Trials",
-    "description": "TAVI PCI: TAVI antes de la PCI fue no inferior a PCI antes del TAVI en el desenlace compuesto a un año (22.2% frente a 24.2%; diferencia de riesgo −2.0…",
+    "description": "TAVI PCI: TAVI antes de la PCI fue no inferior a PCI antes del TAVI en el desenlace compuesto a un año (22.2% con TAVI primero frente a 24.2% con PCI primero…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -3918,11 +3917,11 @@
     ],
     "intent": {
       "question": "Determinar si, en pacientes con estenosis aórtica grave y enfermedad coronaria candidatos a TAVI y a intervención coronaria percutánea, una estrategia de TAVI antes de la PCI es no inferior a una estrategia de PCI antes del TAVI respecto a un desenlace compuesto a un año.",
-      "answer": "TAVI antes de la PCI fue no inferior a PCI antes del TAVI en el desenlace compuesto a un año (22.2% frente a 24.2%; diferencia de riesgo −2.0 puntos; IC 95%, −7.4 a 3.4; p < 0.001 para no inferioridad), sin superioridad de una secuencia sobre la otra (p=0.47).",
-      "population": "La población fueron adultos con estenosis aórtica grave y enfermedad coronaria concomitante, en quienes un equipo cardiológico interdisciplinario ya había establecido la indicación de implantar una válvula aórtica transcatéter (TAVI), con las prótesis Edwards SAPIEN 3, SAPIEN 3 Ultra o SAPIEN 3 Ultra RESILIA, y de realizar además una intervención coronaria percutánea (PCI). El estudio se hizo en 48 centros de Austria, Francia…"
+      "answer": "TAVI antes de la PCI fue no inferior a PCI antes del TAVI en el desenlace compuesto a un año (22.2% con TAVI primero frente a 24.2% con PCI primero; diferencia de riesgo −2.0 puntos; IC 95%, −7.4 a 3.4; p < 0.001 para no inferioridad), sin superioridad de una secuencia sobre la otra (p=0.47).",
+      "population": "La población fueron adultos con estenosis aórtica grave y enfermedad coronaria concomitante, en quienes un equipo cardiológico interdisciplinario ya había establecido la indicación de implantar una válvula aórtica transcatéter (TAVI), con las prótesis Edwards SAPIEN 3, SAPIEN 3 Ultra o SAPIEN 3 Ultra RESILIA, y de realizar además una intervención coronaria percutánea (PCI); aun así, 43 de las válvulas implantadas (19 con TAVI…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-28"
+    "dateModified": "2026-12-23"
   },
   "121": {
     "slug": "surmount-1-tirzepatida-semanal-tratamiento-obesidad",
@@ -3935,7 +3934,7 @@
       381
     ],
     "seo_title": "SURMOUNT-1 trial: tirzepatida semanal para el tratamiento de la obesidad | Resúmenes Trials",
-    "description": "SURMOUNT-1: La tirzepatida produjo una pérdida de peso muy superior a la del placebo (−15.0% a −20.9% frente a −3.1%; p < 0.001 para todas las comparaciones)…",
+    "description": "SURMOUNT-1: La tirzepatida produjo una pérdida de peso superior a la del placebo (−15.0% a −20.9% frente a −3.1%; p < 0.001 para todas las comparaciones)…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -3950,11 +3949,11 @@
     ],
     "intent": {
       "question": "Determinar si la tirzepatida subcutánea semanal, en dosis de 5, 10 o 15 mg, reduce más el peso corporal que el placebo en adultos con obesidad o sobrepeso con complicaciones asociadas, sin diabetes, a las 72 semanas de tratamiento.",
-      "answer": "La tirzepatida produjo una pérdida de peso muy superior a la del placebo (−15.0% a −20.9% frente a −3.1%; p < 0.001 para todas las comparaciones) , con mejoras adicionales en presión arterial, insulina y lípidos, a costa de más eventos gastrointestinales.",
+      "answer": "La tirzepatida produjo una pérdida de peso superior a la del placebo (−15.0% a −20.9% frente a −3.1%; p < 0.001 para todas las comparaciones) , con mejoras adicionales en presión arterial, insulina y lípidos, a costa de más eventos gastrointestinales.",
       "population": "La población fueron adultos de 18 años o más con un índice de masa corporal de 30 o más, o de 27 o más si además tenían al menos una complicación asociada al peso como hipertensión, dislipidemia, apnea obstructiva del sueño o enfermedad cardiovascular, con exclusión expresa de la diabetes, y que ya habían intentado sin éxito al menos una vez perder peso mediante dieta. El estudio se hizo en 119 centros de nueve países; el…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-23"
   },
   "122": {
     "slug": "covacta-tocilizumab-pacientes-hospitalizados-neumonia-grave-covid-19",
@@ -4148,7 +4147,7 @@
     "relacionados": [
       131,
       297,
-      24
+      130
     ],
     "seo_title": "PARAMEDIC2 trial: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días frente a placebo ( 3.2% frente a 2.4%; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), pero no hubo…",
@@ -4342,7 +4341,7 @@
     "relacionados": [
       49,
       52,
-      208
+      81
     ],
     "seo_title": "CAPE COD trial: hidrocortisona en la neumonía grave adquirida en la comunidad | Resúmenes Trials",
     "description": "CAPE COD: La mortalidad a 28 días fue menor con hidrocortisona, 6.2% frente a 11.9% con placebo (diferencia absoluta −5.6 puntos porcentuales; IC 95%, −9.6 a…",
@@ -4483,10 +4482,10 @@
     "intent": {
       "question": "Determinar si el uso sistemático de una bomba de flujo microaxial percutánea, añadida a la atención estándar, reduce la mortalidad por cualquier causa a 180 días en pacientes con infarto de miocardio con elevación del segmento ST complicado por shock cardiogénico, en comparación con la atención estándar sola.",
       "answer": "La muerte por cualquier causa a 180 días fue menor con la bomba de flujo microaxial que con la atención estándar sola, 45.8% frente a 58.5% (hazard ratio, 0.74; intervalo de confianza del 95%, 0.55 a 0.99; p=0.04) , aunque a costa de más eventos adversos, incluidos sangrado, isquemia de miembro y necesidad de terapia de…",
-      "population": "La población fueron adultos de 18 años o más con infarto de miocardio con elevación del segmento ST y shock cardiogénico, definido este último por hipotensión, con presión arterial sistólica menor de 100 mmHg o necesidad continua de vasopresor, hipoperfusión de órganos con un nivel de lactato arterial de 2.5 mmol por litro o mayor, y una fracción de eyección del ventrículo izquierdo menor del 45%. La raza o etnia no se recogió…"
+      "population": "La población fueron adultos de 18 años o más con infarto de miocardio con elevación del segmento ST y shock cardiogénico, definido este último por hipotensión, con presión arterial sistólica menor de 100 mmHg o necesidad continua de vasopresor, hipoperfusión de órganos con un nivel de lactato arterial de 2.5 mmol por litro o mayor, y una fracción de eyección del ventrículo izquierdo menor del 45%. El infarto debía tener menos…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-18"
+    "dateModified": "2026-12-23"
   },
   "138": {
     "slug": "librexia-acs-milvexian-anadido-terapia-antiplaquetaria-tras-sindrome-coronario-agudo",
@@ -4708,7 +4707,7 @@
       127
     ],
     "seo_title": "ATTACC, ACTIV-4a y REMAP-CAP trial: anticoagulación terapéutica con heparina en pacientes en estado crítico con Covid-19 | Resúmenes Trials",
-    "description": "ATTACC, ACTIV-4a y REMAP-CAP: La anticoagulación terapéutica con heparina, comparada con la tromboprofilaxis habitual, se asoció a días libres de soporte de…",
+    "description": "ATTACC, ACTIV-4a y REMAP-CAP: La anticoagulación terapéutica con heparina, comparada con la tromboprofilaxis habitual, no se asoció a más días libres de…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/attacc-activ-4a-y-remap-cap-anticoagulacion-terapeutica-heparina-pacientes-criticos-covid-19-16x9.jpg",
@@ -4717,11 +4716,11 @@
     ],
     "intent": {
       "question": "Determinar si, en pacientes críticamente enfermos con Covid-19 grave, una estrategia inicial de anticoagulación a dosis terapéutica con heparina mejora la supervivencia hospitalaria y el número de días libres de soporte cardiovascular o respiratorio, en comparación con la tromboprofilaxis farmacológica habitual.",
-      "answer": "La anticoagulación terapéutica con heparina, comparada con la tromboprofilaxis habitual, se asoció a días libres de soporte de órganos y a supervivencia sin diferencia significativa en pacientes críticos con Covid-19: razón de momios proporcional ajustada de 0.83 (intervalo de credibilidad del 95%, 0.67 a 1.03) , con 95% de…",
+      "answer": "La anticoagulación terapéutica con heparina, comparada con la tromboprofilaxis habitual, no se asoció a más días libres de soporte de órganos ni a mayor supervivencia en pacientes críticos con Covid-19: razón de momios proporcional ajustada de 0.83 (intervalo de credibilidad del 95%, 0.67 a 1.03) , con 95% de probabilidad…",
       "population": "La población fueron adultos hospitalizados por Covid-19 confirmado por laboratorio que requerían soporte de órganos de nivel de cuidados intensivos, ya fuera oxígeno de alto flujo, ventilación no invasiva o invasiva, soporte vital extracorpóreo, vasopresores o inotrópicos, dentro de las 48 horas siguientes al ingreso a la unidad de cuidados intensivos (en REMAP-CAP) o las 72 horas siguientes al ingreso hospitalario (en…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-23"
   },
   "146": {
     "slug": "starrt-aki-momento-inicio-terapia-reemplazo-renal-lesion-renal-aguda",
@@ -4891,7 +4890,7 @@
     "relacionados": [
       125,
       61,
-      95
+      76
     ],
     "seo_title": "SURPASS-CVOT trial: desenlaces cardiovasculares con tirzepatida frente a dulaglutida en la diabetes tipo 2 | Resúmenes Trials",
     "description": "SURPASS-CVOT: El desenlace primario, el compuesto de muerte cardiovascular, infarto de miocardio o accidente cerebrovascular, ocurrió en el 12.2% de los…",
@@ -4964,8 +4963,8 @@
     "title": "CORALreef Lipids: ensayo controlado con placebo del inhibidor oral de PCSK9 enlicitide",
     "relacionados": [
       30,
-      102,
-      18
+      18,
+      102
     ],
     "seo_title": "CORALreef Lipids trial: ensayo controlado con placebo del inhibidor oral de PCSK9 enlicitide | Resúmenes Trials",
     "description": "CORALreef Lipids: El colesterol de lipoproteínas de baja densidad (LDL) cambió −57.1% con enlicitide frente a 3.0% con placebo (diferencia ajustada entre…",
@@ -5245,7 +5244,6 @@
     "title": "EPCAT III: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla",
     "relacionados": [
       308,
-      274,
       219
     ],
     "seo_title": "EPCAT III trial: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla | Resúmenes Trials",
@@ -5341,8 +5339,8 @@
     "title": "STAREE: atorvastatina, eventos cardiovasculares y supervivencia libre de discapacidad en adultos mayores",
     "relacionados": [
       430,
-      300,
-      97
+      97,
+      300
     ],
     "seo_title": "STAREE trial: atorvastatina, eventos cardiovasculares y supervivencia libre de discapacidad en adultos mayores | Resúmenes Trials",
     "description": "STAREE: Menos eventos cardiovasculares mayores con atorvastatina ( 10.9 con atorvastatina frente a 15.5 con placebo por 1000 personas-año ; hazard ratio (HR)…",
@@ -6864,7 +6862,7 @@
     "relacionados": [
       351,
       196,
-      308
+      145
     ],
     "seo_title": "PREVENT CLOT trial: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura | Resúmenes Trials",
     "description": "PREVENT CLOT: La mortalidad a 90 días fue del 0.78% con ácido acetilsalicílico frente al 0.73% con heparina de bajo peso molecular (diferencia 0.05 puntos…",
@@ -7910,7 +7908,7 @@
     "relacionados": [
       247,
       244,
-      413
+      365
     ],
     "seo_title": "MINT trial: estrategia de transfusión restrictiva o liberal en el infarto de miocardio y la anemia | Resúmenes Trials",
     "description": "MINT: La estrategia liberal no redujo de forma significativa el infarto o la muerte a 30 días: 16.9% con la restrictiva frente a 14.5% con la liberal (riesgo…",
@@ -8265,8 +8263,7 @@
     "title": "VICTAS: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis",
     "relacionados": [
       87,
-      406,
-      195
+      406
     ],
     "seo_title": "VICTAS trial: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis | Resúmenes Trials",
     "description": "VICTAS: La mediana de días libres de ventilador y vasopresores a 30 días fue de 25 con la combinación frente a 26 con placebo (diferencia de medianas −1 día…",
@@ -8428,7 +8425,7 @@
     "relacionados": [
       296,
       395,
-      311
+      106
     ],
     "seo_title": "STEP 9 trial: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla | Resúmenes Trials",
     "description": "STEP 9: A las 68 semanas, el peso cambió −13.7% con semaglutida frente a −3.2% con placebo (diferencia −10.5 puntos porcentuales; IC 95% −12.3 a −8.6…",
@@ -8760,7 +8757,7 @@
     "relacionados": [
       276,
       275,
-      107
+      94
     ],
     "seo_title": "TACSI trial: ticagrelor y aspirina o aspirina sola tras la cirugía coronaria por síndrome coronario agudo | Resúmenes Trials",
     "description": "TACSI: El compuesto de muerte, infarto, ictus o nueva revascularización ocurrió en el 4.8% con ticagrelor más ácido acetilsalicílico frente al 4.6% con ácido…",
@@ -9472,8 +9469,8 @@
     "title": "BATURA: albuterol-budesonida a demanda en el asma leve",
     "relacionados": [
       338,
-      84,
-      336
+      336,
+      84
     ],
     "seo_title": "BATURA trial: albuterol-budesonida a demanda en el asma leve | Resúmenes Trials",
     "description": "BATURA: En el análisis intermedio, en la población de eficacia durante el tratamiento, tuvo una exacerbación grave el 5.1% con albuterol-budesonida frente al…",
@@ -10426,7 +10423,7 @@
     "relacionados": [
       298,
       51,
-      303
+      86
     ],
     "seo_title": "IMPACTS-BP trial: estrategias multifacéticas para el control de la hipertensión en pacientes de bajos ingresos | Resúmenes Trials",
     "description": "IMPACTS-BP: A los 18 meses, la presión sistólica bajó en promedio 15.5 mm Hg con la estrategia multifacética frente a 9.1 mm Hg con la atención habitual…",
@@ -11165,7 +11162,7 @@
     "relacionados": [
       305,
       301,
-      379
+      394
     ],
     "seo_title": "ALPACA trial: lepodisiran, un ARN pequeño de interferencia de larga duración dirigido contra la lipoproteína(a) | Resúmenes Trials",
     "description": "ALPACA: Entre los días 60 y 180, el cambio porcentual de la lipoproteína(a) promediado en el tiempo frente a placebo fue de −93.9 puntos porcentuales con 400…",
@@ -12257,7 +12254,7 @@
     "relacionados": [
       291,
       353,
-      35
+      395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
     "description": "FLOW: La semaglutida semanal redujo el compuesto de insuficiencia renal, descenso del filtrado glomerular de 50% o más o muerte renal o cardiovascular: 18.7%…",
@@ -12541,8 +12538,8 @@
     "title": "PITSTOP-Fluids: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis (ensayo factorial)",
     "relacionados": [
       363,
-      333,
-      85
+      85,
+      333
     ],
     "seo_title": "PITSTOP-Fluids trial: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis (ensayo factorial) | Resúmenes Trials",
     "description": "PITSTOP-Fluids: La mortalidad hospitalaria fue del 18.0% con la estrategia liberal frente al 18.3% con la habitual (149/830 frente a 149/816; riesgo relativo…",
@@ -13593,8 +13590,8 @@
     "title": "HEART-FID: carboximaltosa férrica en la insuficiencia cardiaca con deficiencia de hierro",
     "relacionados": [
       92,
-      169,
-      62
+      73,
+      169
     ],
     "seo_title": "HEART-FID trial: carboximaltosa férrica en la insuficiencia cardiaca con deficiencia de hierro | Resúmenes Trials",
     "description": "HEART-FID: Sin diferencia significativa en el compuesto jerárquico de muerte y hospitalizaciones por insuficiencia cardiaca a los 12 meses y marcha de 6…",
@@ -13661,7 +13658,7 @@
     "relacionados": [
       395,
       369,
-      262
+      106
     ],
     "seo_title": "STEP-HFpEF trial: semaglutida en pacientes con insuficiencia cardiaca con fracción de eyección preservada y obesidad | Resúmenes Trials",
     "description": "STEP-HFpEF: A las 52 semanas la puntuación de síntomas y función física (KCCQ-CSS) subió 16.6 puntos con semaglutida y 8.7 con placebo ( diferencia 7.8; IC…",
@@ -13905,8 +13902,8 @@
     "url": "https://resumenestrials.com/trials/pacer-transfusion-plaquetas-antes-colocacion-cateter-venoso-central-pacientes-trombocitopenia/",
     "title": "PACER: transfusión de plaquetas antes de la colocación de un catéter venoso central en pacientes con trombocitopenia",
     "relacionados": [
-      330,
-      221
+      221,
+      330
     ],
     "seo_title": "PACER trial: transfusión de plaquetas antes de la colocación de un catéter venoso central en pacientes con trombocitopenia | Resúmenes Trials",
     "description": "PACER: En pacientes de hematología o de cuidados intensivos con 10,000 a 50,000 plaquetas por mm3, omitir la transfusión antes de un catéter venoso central no…",
@@ -14106,8 +14103,8 @@
     "title": "CLEAR Outcomes: ácido bempedoico y desenlaces cardiovasculares en pacientes con intolerancia a las estatinas",
     "relacionados": [
       430,
-      102,
-      30
+      30,
+      102
     ],
     "seo_title": "CLEAR Outcomes trial: ácido bempedoico y desenlaces cardiovasculares en pacientes con intolerancia a las estatinas | Resúmenes Trials",
     "description": "CLEAR Outcomes: En el análisis por intención de tratar de 13,970 pacientes de alto riesgo cardiovascular (el 69.9% con un evento previo) que no podían o no…",
