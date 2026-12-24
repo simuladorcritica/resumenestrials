@@ -1,5 +1,290 @@
 [
  {
+  "id": 452,
+  "tipo": "razon",
+  "desenlace": "Primera fibrilación auricular persistente en 3 años",
+  "medida": "HR",
+  "sentido": [
+   "Menos con ablación",
+   "Más con ablación"
+  ],
+  "filas": [
+   {
+    "valor": "0.25",
+    "inferior": "0.09",
+    "superior": "0.70",
+    "cita": "hazard ratio 0.25; IC 95% 0.09 a 0.70",
+    "pdf": {
+     "archivo": "EARLY-AF - Progression of Atrial Fibrillation after Cryoablation or Drug Therapy.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.25; 95% confidence interval [CI], 0.09 to 0.70"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "EARLY-AF - Progression of Atrial Fibrillation after Cryoablation or Drug Therapy.pdf",
+   "pagina": 4,
+   "texto": "our primary objective was to assess, in a time-to-event"
+  }
+ },
+ {
+  "id": 451,
+  "tipo": "razon",
+  "desenlace": "Infarto no mortal, ictus, hospitalización por insuficiencia cardiaca, revascularización urgente por angina inestable o muerte no debida a cáncer",
+  "medida": "HR",
+  "sentido": [
+   "Menos eventos con clortalidona",
+   "Más eventos con clortalidona"
+  ],
+  "filas": [
+   {
+    "valor": "1.04",
+    "inferior": "0.94",
+    "superior": "1.16",
+    "cita": "HR 1.04 (IC 95%, 0.94 a 1.16",
+    "pdf": {
+     "archivo": "Diuretic Comparison Project - Chlorthalidone vs. Hydrochlorothiazide for.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 1.04; 95% confidence interval, 0.94 to 1.16"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Diuretic Comparison Project - Chlorthalidone vs. Hydrochlorothiazide for.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a composite of nonfatal myocardial infarction"
+  }
+ },
+ {
+  "id": 449,
+  "tipo": "diferencia",
+  "desenlace": "Muerte, fracaso o suspensión del tratamiento, pérdida de seguimiento o recurrencia a 72 semanas (intención de tratar modificada), en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Menos eventos con BPaLM",
+   "Más eventos con BPaLM"
+  ],
+  "filas": [
+   {
+    "valor": "-37",
+    "inferior": "-53",
+    "superior": "-22",
+    "cita": "−37 puntos (IC 96.6% −53 a −22",
+    "pdf": {
+     "archivo": "TB-PRACTECAL - A 24-Week, All-Oral Regimen for Rifampin-Resistant Tuberculosis.pdf",
+     "pagina": 1,
+     "texto": "−37 percentage points; 96.6% confidence interval [CI], −53 to −22"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "TB-PRACTECAL - A 24-Week, All-Oral Regimen for Rifampin-Resistant Tuberculosis.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was an unfavorable status"
+  },
+  "margen": {
+   "valor": "12",
+   "cita": "quedaba bajo un margen de 12 puntos porcentuales",
+   "pdf": {
+    "archivo": "TB-PRACTECAL - A 24-Week, All-Oral Regimen for Rifampin-Resistant Tuberculosis.pdf",
+    "pagina": 1,
+    "texto": "The noninferiority margin was 12 percentage points"
+   }
+  },
+  "intervalo": "IC 96.6%",
+  "nota": "Por protocolo, el análisis que el protocolo tenía por principal, fueron 2 de 57 con BPaLM (4%) y 4 de 33 con el estándar (12%) (−9 puntos; −22 a 4)."
+ },
+ {
+  "id": 447,
+  "tipo": "razon",
+  "desenlace": "Discapacidad a 90 días (escala de Rankin modificada, de 0 a 6)",
+  "medida": "OR generalizada",
+  "sentido": [
+   "Mejor con tratamiento médico solo",
+   "Mejor con tratamiento endovascular"
+  ],
+  "filas": [
+   {
+    "valor": "1.37",
+    "inferior": "1.11",
+    "superior": "1.69",
+    "cita": "razón de momios generalizada 1.37; IC 95% 1.11 a 1.69",
+    "pdf": {
+     "archivo": "ANGEL-ASPECT - Trial of Endovascular Therapy for Acute Ischemic Stroke with Large Infarct.pdf",
+     "pagina": 1,
+     "texto": "generalized odds ratio, 1.37; 95% confidence interval, 1.11 to 1.69"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ANGEL-ASPECT - Trial of Endovascular Therapy for Acute Ischemic Stroke with Large Infarct.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the score on the modified Rankin scale at 90 days"
+  }
+ },
+ {
+  "id": 446,
+  "tipo": "diferencia",
+  "desenlace": "Muerte, tratamiento en curso o tuberculosis activa en la semana 96, en puntos porcentuales, frente al tratamiento estándar",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Menos eventos con la estrategia",
+   "Más eventos con la estrategia"
+  ],
+  "filas": [
+   {
+    "grupo": "Con bedaquilina y linezolid",
+    "valor": "0.8",
+    "inferior": "-3.4",
+    "superior": "5.1",
+    "cita": "0.8 puntos porcentuales (IC 97.5% −3.4 a 5.1",
+    "pdf": {
+     "archivo": "TRUNCATE-TB - Treatment Strategy for Rifampin-Susceptible Tuberculosis.pdf",
+     "pagina": 1,
+     "texto": "0.8 percentage points; 97.5% CI, −3.4 to 5.1"
+    }
+   },
+   {
+    "grupo": "Con rifampicina en dosis alta y linezolid",
+    "valor": "7.4",
+    "inferior": "1.7",
+    "superior": "13.2",
+    "cita": "diferencia de 7.4 puntos (IC 97.5% 1.7 a 13.2",
+    "pdf": {
+     "archivo": "TRUNCATE-TB - Treatment Strategy for Rifampin-Susceptible Tuberculosis.pdf",
+     "pagina": 1,
+     "texto": "7.4 percentage points; 97.5% confidence inter- val [CI], 1.7 to 13.2"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "TRUNCATE-TB - Treatment Strategy for Rifampin-Susceptible Tuberculosis.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a composite of death, ongoing treatment, or active disease at week 96"
+  },
+  "margen": {
+   "valor": "12",
+   "cita": "El margen de no inferioridad fue de 12 puntos porcentuales",
+   "pdf": {
+    "archivo": "TRUNCATE-TB - Treatment Strategy for Rifampin-Susceptible Tuberculosis.pdf",
+    "pagina": 1,
+    "texto": "The noninferiority margin was 12 percentage points"
+   }
+  },
+  "intervalo": "IC 97.5%"
+ },
+ {
+  "id": 445,
+  "tipo": "diferencia",
+  "desenlace": "Cambio del bienestar en unas 10 semanas, primera etapa, en puntos, frente a cambiar a bupropión",
+  "medida": "Diferencia",
+  "sentido": [
+   "Mejor al cambiar a bupropión",
+   "Mejor al añadir el fármaco"
+  ],
+  "filas": [
+   {
+    "grupo": "Aripiprazol añadido",
+    "valor": "2.79",
+    "inferior": "0.56",
+    "superior": "5.02",
+    "cita": "2.79 puntos a favor de añadirlo (IC 95% 0.56 a 5.02",
+    "pdf": {
+     "archivo": "OPTIMUM - Antidepressant Augmentation versus Switch in Treatment-Resistant Geriatric Depression.pdf",
+     "pagina": 1,
+     "texto": "was 2.79 points (95% CI, 0.56 to 5.02"
+    }
+   },
+   {
+    "grupo": "Bupropión añadido",
+    "valor": "2.29",
+    "inferior": "0.01",
+    "superior": "4.57",
+    "cita": "2.29 puntos (IC 95% 0.01 a 4.57",
+    "pdf": {
+     "archivo": "OPTIMUM - Antidepressant Augmentation versus Switch in Treatment-Resistant Geriatric Depression.pdf",
+     "pagina": 7,
+     "texto": "2.29 points (95% CI, 0.01 to 4.57"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "OPTIMUM - Antidepressant Augmentation versus Switch in Treatment-Resistant Geriatric Depression.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the change from baseline in psychological well-being"
+  },
+  "nota": "La diferencia entre añadir bupropión y cambiar fue de 2.29 puntos (IC 95% 0.01 a 4.57; P=0.049), pero no alcanzó el umbral de 0.025: no fue significativa. Entre aripiprazol y bupropión añadidos, la diferencia fue de 0.50 puntos (IC 95% −1.69 a 2.69), no significativa."
+ },
+ {
+  "id": 444,
+  "tipo": "razon",
+  "desenlace": "Muerte cardiovascular, infarto o ictus no mortales, o revascularización coronaria",
+  "medida": "HR",
+  "sentido": [
+   "Menos eventos con ácido bempedoico",
+   "Más eventos con ácido bempedoico"
+  ],
+  "filas": [
+   {
+    "valor": "0.87",
+    "inferior": "0.79",
+    "superior": "0.96",
+    "cita": "hazard ratio (HR) 0.87 (IC 95%, 0.79 a 0.96",
+    "pdf": {
+     "archivo": "CLEAR Outcomes - Bempedoic Acid and Cardiovascular Outcomes in Statin-Intolerant Patients.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.87; 95% confidence interval [CI], 0.79 to 0.96"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "CLEAR Outcomes - Bempedoic Acid and Cardiovascular Outcomes in Statin-Intolerant Patients.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was a four-component composite of major adverse cardiovascular events"
+  }
+ },
+ {
+  "id": 443,
+  "tipo": "razon",
+  "desenlace": "Trimestres con gonorrea, clamidia o sífilis, por cohorte",
+  "medida": "RR",
+  "sentido": [
+   "Menos infecciones con doxiciclina",
+   "Más infecciones con doxiciclina"
+  ],
+  "filas": [
+   {
+    "grupo": "Con PrEP",
+    "valor": "0.34",
+    "inferior": "0.24",
+    "superior": "0.46",
+    "cita": "riesgo relativo 0.34 (IC 95%, 0.24 a 0.46",
+    "pdf": {
+     "archivo": "DoxyPEP - Postexposure Doxycycline to Prevent Bacterial Sexually Transmitted Infections.pdf",
+     "pagina": 1,
+     "texto": "relative risk of 0.34 (95% confidence interval [CI], 0.24 to 0.46"
+    }
+   },
+   {
+    "grupo": "Con VIH",
+    "valor": "0.38",
+    "inferior": "0.24",
+    "superior": "0.60",
+    "cita": "riesgo relativo 0.38 (IC 95%, 0.24 a 0.60",
+    "pdf": {
+     "archivo": "DoxyPEP - Postexposure Doxycycline to Prevent Bacterial Sexually Transmitted Infections.pdf",
+     "pagina": 1,
+     "texto": "relative risk of 0.38 (95% CI, 0.24 to 0.60"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "DoxyPEP - Postexposure Doxycycline to Prevent Bacterial Sexually Transmitted Infections.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was the incidence of at least one STI per follow-up quarter"
+  }
+ },
+ {
   "id": 442,
   "tipo": "razon",
   "desenlace": "Muerte durante el seguimiento",
