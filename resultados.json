@@ -1,5 +1,137 @@
 [
  {
+  "id": 437,
+  "tipo": "razon",
+  "desenlace": "Sangrado de grado 2 a 4 relacionado con el catéter, en 24 horas",
+  "medida": "RR",
+  "sentido": [
+   "Menos sangrado sin transfusión",
+   "Más sangrado sin transfusión"
+  ],
+  "filas": [
+   {
+    "valor": "2.45",
+    "inferior": "1.27",
+    "superior": "4.70",
+    "cita": "riesgo relativo 2.45; IC 90% 1.27 a 4.70",
+    "pdf": {
+     "archivo": "PACER - Platelet Transfusion before CVC Placement in Patients with Thrombocytopenia.pdf",
+     "pagina": 1,
+     "texto": "relative risk, 2.45; 90% confidence interval [CI], 1.27 to 4.70"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "PACER - Platelet Transfusion before CVC Placement in Patients with Thrombocytopenia.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was catheter-related bleeding of grade 2 to 4"
+  },
+  "margen": {
+   "valor": "3.5",
+   "cita": "el límite superior rebasó el margen de 3.5",
+   "pdf": {
+    "archivo": "PACER - Platelet Transfusion before CVC Placement in Patients with Thrombocytopenia.pdf",
+    "pagina": 1,
+    "texto": "confidence interval of 3.5 for the relative risk"
+   }
+  },
+  "intervalo": "IC 90%"
+ },
+ {
+  "id": 436,
+  "tipo": "razon",
+  "desenlace": "Rankin modificado de 0 o 1 a 90 días",
+  "medida": "RR ajustado",
+  "sentido": [
+   "Más pacientes con aspirina",
+   "Más pacientes con tirofibán"
+  ],
+  "filas": [
+   {
+    "valor": "1.26",
+    "inferior": "1.04",
+    "superior": "1.53",
+    "cita": "riesgo relativo ajustado 1.26; IC 95% 1.04 a 1.53",
+    "pdf": {
+     "archivo": "RESCUE BT2 - Tirofiban for Stroke without Large or Medium-Sized Vessel Occlusion.pdf",
+     "pagina": 1,
+     "texto": "adjusted risk ratio, 1.26; 95% confidence interval, 1.04 to 1.53"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "RESCUE BT2 - Tirofiban for Stroke without Large or Medium-Sized Vessel Occlusion.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy end point was an excellent outcome, defined as a score of 0 or 1 on the modified Rankin scale"
+  }
+ },
+ {
+  "id": 435,
+  "tipo": "diferencia",
+  "desenlace": "Supervivencia ajustada a los 6 meses, donante encefálico menos circulatorio, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Más supervivencia con donante circulatorio",
+   "Más supervivencia con donante encefálico"
+  ],
+  "filas": [
+   {
+    "valor": "-3",
+    "inferior": "-10",
+    "superior": "3",
+    "cita": "−3 puntos porcentuales; IC 90%, −10 a 3",
+    "pdf": {
+     "archivo": "Transplantation Outcomes with Donor Hearts after Circulatory Death.pdf",
+     "pagina": 1,
+     "texto": "−3 percentage points; 90% CI, −10 to 3"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Transplantation Outcomes with Donor Hearts after Circulatory Death.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was the risk-adjusted survival at 6 months in the as-treated circulatory-death group"
+  },
+  "margen": {
+   "valor": "20",
+   "cita": "un margen de 20 puntos",
+   "pdf": {
+    "archivo": "Transplantation Outcomes with Donor Hearts after Circulatory Death.pdf",
+    "pagina": 1,
+    "texto": "20 percentage points"
+   }
+  },
+  "intervalo": "IC 90%"
+ },
+ {
+  "id": 434,
+  "tipo": "razon",
+  "desenlace": "Muerte por cualquier causa, con una mediana de 30 meses de seguimiento",
+  "medida": "HR",
+  "sentido": [
+   "Menos muertes con hemodiafiltración",
+   "Más muertes con hemodiafiltración"
+  ],
+  "filas": [
+   {
+    "valor": "0.77",
+    "inferior": "0.65",
+    "superior": "0.93",
+    "cita": "hazard ratio (HR) 0.77 (IC 95%, 0.65 a 0.93",
+    "pdf": {
+     "archivo": "CONVINCE - Effect of Hemodiafiltration or Hemodialysis on Mortality in Kidney Failure.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.77; 95% confidence interval, 0.65 to 0.93"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "CONVINCE - Effect of Hemodiafiltration or Hemodialysis on Mortality in Kidney Failure.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was death from any cause"
+  }
+ },
+ {
   "id": 432,
   "tipo": "diferencia",
   "desenlace": "Cambio de la HbA1c a 52 semanas, en puntos porcentuales",
