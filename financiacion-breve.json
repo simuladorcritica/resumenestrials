@@ -1,17 +1,17 @@
 {
- "_nota": "Financiación en tres renglones para la ficha de las tarjetas: quién pagó, papel de la empresa y conflictos de interés. Se redacta solo con lo que dice el campo `financiacion` de cada resumen, sin añadir nada; lo que el resumen no dice se escribe «No consta en el resumen.». `de` es la huella de ese texto: si cambia, la tarjeta muestra el texto completo hasta que se reescriba la ficha. Se cambia con tools/financiacion_breve.py, nunca a mano.",
+ "_nota": "Financiación en tres renglones para la ficha de las tarjetas: quién pagó, papel de la empresa y conflictos de interés. Se redacta solo con lo que dice el campo `financiacion` de cada resumen, sin añadir nada; lo que ese campo no dice se escribe «No consta en el apartado de financiación.» y, si los conflictos están en el cuerpo, «Se tratan en el texto del resumen.». `de` es la huella de ese texto: si cambia, la tarjeta muestra el texto completo hasta que se reescriba la ficha. Se cambia con tools/financiacion_breve.py, nunca a mano.",
  "fichas": {
   "1": {
    "de": "9c85f7828a12",
    "pago": "Ministerio de Salud de Francia y Fisher & Paykel Healthcare, fabricante del dispositivo.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "2": {
    "de": "15554f6193a9",
    "pago": "Medical Research Future Fund de Australia y Consejo de Investigación en Salud de Nueva Zelanda.",
    "papel": "Sin apoyo comercial; ensayo iniciado por investigadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "3": {
    "de": "ccb7b622e7c8",
@@ -23,25 +23,25 @@
    "de": "65682a58922f",
    "pago": "Health Research Council de Nueva Zelanda, Alpha Charitable Trust, David and Cassie Anderson Medical Charitable Trust, NHMRC (Australia) e Irish Critical Care Clinical Trials Network.",
    "papel": "Sin apoyo comercial.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "5": {
    "de": "4f783a734100",
    "pago": "NIHR Health Technology Assessment Programme y Belfast Health and Social Care Trust Charitable Trust Fund (Reino Unido): financiación pública y benéfica.",
    "papel": "Los financiadores no participaron en el diseño, el análisis, la redacción ni el envío para publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "6": {
    "de": "1f7608671f7c",
    "pago": "National Health and Medical Research Council de Australia, organismo público; patrocinado por el Australian and New Zealand Intensive Care Research Centre.",
    "papel": "Los financiadores no intervinieron en el diseño ni en la conducción del ensayo ni en el plan de análisis estadístico.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "7": {
    "de": "3206e0571f3e",
    "pago": "Fondos públicos: Consejo Nacional de Salud e Investigación Médica de Australia e Institutos Canadienses de Investigación en Salud.",
    "papel": "Sin patrocinio comercial del producto estudiado.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "8": {
    "de": "ff2b1816148a",
@@ -100,8 +100,8 @@
   "17": {
    "de": "9ddc3f198b6b",
    "pago": "Boston Scientific, fabricante del sistema EkoSonic empleado en la intervención.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "18": {
    "de": "ed77d8e09db7",
@@ -239,103 +239,103 @@
    "de": "96eeed7e43c3",
    "pago": "Ninguna financiación externa, según declaran los autores.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "41": {
    "de": "763cb6757538",
    "pago": "El Centro Hospitalario Universitario de Orleans (Francia), sin ninguna subvención específica.",
    "papel": "Ninguna empresa figura entre los financiadores; el financiador no tuvo ningún papel en el diseño, la conducción, el análisis ni la aprobación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "42": {
    "de": "549026c48a00",
    "pago": "BeterKeten y DSW, con becas de Stichting Theia y Stichting SGS.",
    "papel": "Los financiadores no participaron en el diseño del estudio, la recogida, el análisis ni la interpretación de los datos, ni en la redacción del manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "43": {
    "de": "37bde32d760e",
    "pago": "Fondo de Investigaciones Sanitarias del Instituto de Salud Carlos III, cofinanciado por la Unión Europea a través del Fondo Europeo de Desarrollo Regional (FEDER).",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "44": {
    "de": "c767ed32dbed",
    "pago": "Fondazione Policlinico Universitario A. Gemelli IRCCS y Medinat Srl cubrieron costes de seguro, cuaderno electrónico de datos y disponibilidad de dispositivos; el ensayo no tuvo patrocinador.",
    "papel": "No participaron en el diseño, la recogida ni la interpretación de los datos ni en la decisión de publicar.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "45": {
    "de": "4a89c4ef4fa3",
    "pago": "Sin subvención específica de agencias de financiación públicas, comerciales o sin ánimo de lucro.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "46": {
    "de": "0a8c8fb36e43",
    "pago": "Medical Science Research Project of Hebei (proyecto 20230158).",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "47": {
    "de": "81d0a25927ad",
    "pago": "Three-Year Action Plan for Clinical Skills Improvement and Clinical Innovation in Municipal Hospitals, Naval Medical University y Changhai Hospital.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "48": {
    "de": "4a89c4ef4fa3",
    "pago": "Sin subvención específica de agencias de financiación públicas, comerciales o sin ánimo de lucro.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "49": {
    "de": "8d2ad7976f79",
    "pago": "Wellcome Trust, la Oficina de Relaciones Exteriores, Commonwealth y Desarrollo del Reino Unido, la Fundación Bill y Melinda Gates, el programa DELTAS Africa y el National Institute for Health and Care Research.",
    "papel": "Ninguna empresa figura entre los financiadores; no participaron en el diseño, la recolección, el análisis o la interpretación de los datos, ni en la redacción del manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "50": {
    "de": "bf095dcbfae9",
    "pago": "Las propias instituciones participantes, entre ellas el Hospital Italiano de Buenos Aires; no se recibió financiamiento externo.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "51": {
    "de": "af2cc2760106",
    "pago": "Institutos Nacionales de Salud de Estados Unidos (NIH), con el NHLBI como patrocinador; financiamiento público, no de la industria farmacéutica.",
    "papel": "Takeda Pharmaceuticals International y Arbor Pharmaceuticals donaron azilsartán, sin otra participación en el diseño, el análisis o la publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "52": {
    "de": "4b159a3186b7",
    "pago": "Fondos públicos: National Health and Medical Research Council de Australia, Health Research Council de Nueva Zelanda y, de forma indirecta, el National Institute for Health Research del Reino Unido.",
    "papel": "Pfizer suministró la hidrocortisona y Radpharm Scientific el placebo; ninguna participó en el diseño, la conducción, el análisis o la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "53": {
    "de": "548d673b6c84",
    "pago": "Instituto Vanderbilt para la Investigación Clínica y Traslacional, con fondos públicos del Centro Nacional para el Avance de las Ciencias Traslacionales.",
    "papel": "No hubo financiamiento de ningún fabricante de soluciones cristaloides.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "54": {
    "de": "ba56fda6c823",
    "pago": "Vanderbilt Institute for Clinical and Translational Research, con fondos de los Institutos Nacionales de Salud (NIH) de Estados Unidos y del Departamento de Asuntos de los Veteranos.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "55": {
    "de": "a8ef9d87ba4e",
    "pago": "National Health and Medical Research Council de Australia y Health Research Council de Nueva Zelanda.",
    "papel": "Baxter Healthcare Corporation, fabricante de Plasma-Lyte 148, y su filial fabricaron, suministraron y distribuyeron los líquidos; no participaron en el diseño, el análisis ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "56": {
    "de": "2a4557b08a57",
    "pago": "Fundación Novo Nordisk; el salario del último autor lo financió en un 50% la Fundación Lundbeck.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "57": {
    "de": "e0f2675094ac",
@@ -401,13 +401,13 @@
    "de": "b94536eb9792",
    "pago": "Fundación Novo Nordisk, con becas individuales de la Fundación Lundbeck y de la propia Fundación Novo Nordisk.",
    "papel": "El artículo no reporta financiamiento ni suministro gratuito de los dispositivos de control de temperatura por parte de sus fabricantes.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "68": {
    "de": "c4d5e7136c09",
    "pago": "Fondos públicos del National Heart, Lung, and Blood Institute (NHLBI), mediante trece subvenciones.",
    "papel": "Ninguna empresa figura entre los financiadores; el artículo no reporta que el fabricante del cisatracurio haya donado el medicamento ni financiado el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "69": {
    "de": "1756f89d3f90",
@@ -473,13 +473,13 @@
    "de": "36b7cbc66cbe",
    "pago": "Programme Hospitalier de Recherche Clinique Interrégional 2010 del Ministerio de Salud francés, con apoyo de la beca SRLF-SPLF 2010, La Mutuelle de Poitiers y AADAIRC.",
    "papel": "Fisher and Paykel Healthcare, fabricante del sistema de alto flujo Optiflow, donó mascarillas, humidificadores y cánulas y proporcionó los mezcladores, sin ninguna otra participación en el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "80": {
    "de": "252f88a3f599",
    "pago": "El único apoyo comercial fue de Fisher and Paykel Healthcare, fabricante del sistema de alto flujo Airvo 2 empleado en la intervención.",
    "papel": "La empresa pagó la asistencia de redacción del manuscrito, sin participar en el diseño, la conducción del ensayo ni en la decisión de publicarlo.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "81": {
    "de": "5c2a96ea67ea",
@@ -503,7 +503,7 @@
    "de": "279418efb1f1",
    "pago": "National Center for Advancing Translational Sciences (NCATS) y un contrato con la Biomedical Advanced Research and Development Authority (BARDA).",
    "papel": "GSK donó el furoato de fluticasona inhalado utilizado en el ensayo.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "85": {
    "de": "4d6d63915f32",
@@ -527,7 +527,7 @@
    "de": "3b67bd74586c",
    "pago": "Innovation Fund Denmark, Aalborg University Hospital, las Regiones de Dinamarca, la Fundación Obel Family y otras entidades: financiación pública y filantrópica danesa.",
    "papel": "Según el protocolo, las fuentes de financiación no tendrían influencia en el diseño, la realización, el análisis ni la publicación del ensayo.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "89": {
    "de": "a079dde74479",
@@ -551,13 +551,13 @@
    "de": "6f07a1bb99e2",
    "pago": "Novartis, fabricante de LCZ696 (sacubitrilo-valsartán), el fármaco en investigación, en su totalidad.",
    "papel": "El patrocinador participó en el diseño, la recolección y el análisis de los datos; un estadístico académico independiente replicó los análisis.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "93": {
    "de": "a52cdce3ad10",
    "pago": "Bristol-Myers Squibb y Pfizer, que codesarrollan y comercializan apixabán, el fármaco en investigación.",
    "papel": "Representantes de ambos patrocinadores integraron el comité directivo; los análisis primarios se hicieron en paralelo en Bristol-Myers Squibb y en el Duke Clinical Research Institute.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "94": {
    "de": "145dcc4b85cd",
@@ -569,7 +569,7 @@
    "de": "58ccaef563ea",
    "pago": "Janssen Research and Development, fabricante de la canagliflozina.",
    "papel": "Los análisis los hicieron de forma independiente el patrocinador y George Clinical, una organización académica de investigación; el patrocinador financió también el apoyo de redacción médica.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "96": {
    "de": "9c22f0397daa",
@@ -611,7 +611,7 @@
    "de": "18fdec524513",
    "pago": "Amgen, fabricante del evolocumab.",
    "papel": "Amgen colaboró en el diseño y recolectó los datos; los análisis los realizó el grupo académico TIMI Study Group de forma independiente del patrocinador.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "103": {
    "de": "d49dba50be37",
@@ -695,7 +695,7 @@
    "de": "845b3822463b",
    "pago": "NewAmsterdam Pharma, la empresa fabricante del obicetrapib.",
    "papel": "Participó en el diseño y la conducción del ensayo, incluida la recolección de datos.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "117": {
    "de": "76952c7b9a59",
@@ -719,7 +719,7 @@
    "de": "6d3557e46a15",
    "pago": "Fondos institucionales del Hospital Universitario de Zúrich y la Universidad de Zúrich, con una subvención adicional de Edwards Lifesciences, fabricante de las válvulas transcatéter empleadas.",
    "papel": "Edwards Lifesciences no participó en el diseño, la conducción, el análisis, la redacción ni la decisión de publicar.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "121": {
    "de": "445f34dd3bb3",
@@ -731,37 +731,37 @@
    "de": "5695933f4a1f",
    "pago": "F. Hoffmann-La Roche, fabricante del tocilizumab, y una subvención de la Autoridad de Investigación y Desarrollo Biomédico Avanzado (BARDA) del Departamento de Salud y Servicios Humanos de los Estados Unidos.",
    "papel": "El patrocinador diseñó y supervisó el estudio, diseñó y mantuvo la base de datos, analizó los datos y financió la redacción del primer borrador del manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "123": {
    "de": "8f3ea0b57fde",
    "pago": "Edwards Lifesciences, fabricante de la válvula Edwards SAPIEN empleada en el grupo de intervención.",
    "papel": "El patrocinador diseñó el ensayo con el comité ejecutivo, participó en la selección de los centros y en la recolección y el monitoreo de los datos y, según el apéndice, los gestionó.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "124": {
    "de": "f6afa92b6304",
    "pago": "Edwards Lifesciences, fabricante de la válvula SAPIEN 3 empleada en el grupo de intervención, en su totalidad.",
    "papel": "El patrocinador diseñó el protocolo junto con el comité directivo y participó en la selección de los sitios, la recolección y el monitoreo de los datos y el análisis estadístico.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "125": {
    "de": "b3f4814e3175",
    "pago": "Novo Nordisk, fabricante de liraglutida, y los Institutos Nacionales de Salud de Estados Unidos.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "126": {
    "de": "180d2aed0f06",
    "pago": "National Heart, Lung, and Blood Institute y otras becas de los Institutos Nacionales de Salud de Estados Unidos.",
    "papel": "Las instituciones financiadoras no participaron en el diseño, la realización, el análisis ni la presentación de los resultados.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "127": {
    "de": "cbc64ecc0674",
    "pago": "Múltiples consorcios públicos y organizaciones sin ánimo de lucro de varios países, entre ellos PREPARE y RECOVER de la Unión Europea, el National Institute for Health and Care Research británico y el Wellcome Trust.",
    "papel": "Los financiadores no participaron en el diseño, el análisis, la redacción ni la decisión de enviar el manuscrito para publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "128": {
    "de": "19c207a94d85",
@@ -785,7 +785,7 @@
    "de": "d8ec58fc073a",
    "pago": "Netherlands Organization for Health Research and Development y Maquet Cardiopulmonary (Getinge), cuyo sistema Cardiohelp se usó en el ensayo.",
    "papel": "Ninguno de los dos patrocinadores participó en el diseño, la recolección y el análisis de los datos ni la redacción de los borradores, ni tuvo acceso a los datos.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "132": {
    "de": "d8addb9bc45c",
@@ -797,13 +797,13 @@
    "de": "117a317e1360",
    "pago": "Ministerio de Salud de Francia, a través del Programme Hospitalier de Recherche Clinique 2014.",
    "papel": "SERB Specialty Pharmaceuticals suministró la hidrocortisona y el placebo en envases idénticos; el artículo no describe ningún otro papel de esta empresa.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "134": {
    "de": "f1c3efb6b568",
    "pago": "Programa de Evaluación de Tecnologías Sanitarias del National Institute for Health Research del Reino Unido y Sociedad Europea de Medicina Intensiva, que financió la fase piloto.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "135": {
    "de": "fdbfaa4608be",
@@ -815,7 +815,7 @@
    "de": "d1286b55e71c",
    "pago": "Múltiples financiadores internacionales, entre ellos la Unión Europea, el National Health and Medical Research Council de Australia, el NIHR británico, el Wellcome Trust, Amgen y Eisai.",
    "papel": "Roche Products y Sanofi, fabricantes de tocilizumab y sarilumab, suministraron ambos fármacos en el Reino Unido; ningún financiador participó en el diseño, el análisis, la redacción ni la decisión de enviarlo a publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "137": {
    "de": "122f57bc672d",
@@ -833,37 +833,37 @@
    "de": "7d115987b3c6",
    "pago": "Departamento de Defensa de Estados Unidos (Defense Health Agency, programa Restoral, en colaboración con la 59ª Ala Médica de la Fuerza Aérea).",
    "papel": "Ninguna empresa figura entre los financiadores; el financiador no tuvo ningún papel en el diseño, los datos, el análisis ni el manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "140": {
    "de": "68f9997c7f6b",
    "pago": "Innovation Fund Denmark, Rigshospitalet, la Región Capital de Dinamarca, las Regiones de Dinamarca y varias fundaciones y sociedades académicas.",
    "papel": "No hubo patrocinio comercial; Innovation Fund Denmark no tuvo ningún papel en el protocolo, la realización ni el análisis o la comunicación de los datos.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "141": {
    "de": "bfc13aa60d52",
    "pago": "Unión Europea (7º Programa Marco), Fundación Alemana de Investigación Cardíaca y Sociedad Alemana de Cardiología.",
    "papel": "Ninguna empresa figura entre los financiadores; ensayo iniciado por los investigadores, sin participación de las instituciones financiadoras en su conducción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "142": {
    "de": "9fe73499efc1",
    "pago": "U.S. Army Medical Research and Materiel Command, un organismo militar de investigación.",
    "papel": "No hubo apoyo comercial; el ensayo lo diseñaron los autores y nadie ajeno a ellos participó en la redacción o revisión del manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "143": {
    "de": "9c124c33088c",
    "pago": "Institutos Canadienses de Investigación en Salud, Consejo Nacional de Salud e Investigación Médica de Australia, Instituto Nacional de Investigación en Salud del Reino Unido y otras entidades públicas.",
    "papel": "Ninguna empresa figura entre los financiadores; sin participación comercial.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "144": {
    "de": "7f8722a1b694",
    "pago": "Ministerio de Salud de Francia, centro hospitalario departamental de Vendée y Fundación Laerdal.",
    "papel": "Ninguna empresa figura entre los financiadores; ninguno participó en el diseño, la recolección o el análisis de los datos ni en la redacción del manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "145": {
    "de": "9d55b26aeb73",
@@ -875,43 +875,43 @@
    "de": "7f80d118cdde",
    "pago": "Canadian Institutes of Health Research, incluida una beca en asociación con Baxter, más agencias públicas de Australia, Nueva Zelanda y el Reino Unido.",
    "papel": "Según el artículo, financiadores y socios no participaron en el diseño, la ejecución, el análisis ni la decisión de publicar; una persona de Baxter formó parte, sin voto, del comité directivo internacional.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "147": {
    "de": "b02a06dbc478",
    "pago": "Una beca del Programme Hospitalier de Recherche Clinique National del Ministerio de Salud de Francia, con cofinanciación pública de Inserm, el Consejo Regional de Borgoña, FEDER y la ANR.",
    "papel": "El artículo declara que no hubo apoyo comercial; la versión 9 del protocolo prevé que bioMérieux contribuya a los gastos de la validación de biomarcadores y de la logística de las muestras.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "148": {
    "de": "c75ca85412dc",
    "pago": "El Medical Research Council (MRC) del Reino Unido, mediante la asociación MRC-NIHR, con apoyo del NIHR Cambridge Biomedical Research Centre, la Academy of Medical Sciences and Health Foundation y el Evelyn Trust.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "149": {
    "de": "aca9bac6eae2",
    "pago": "Una beca del National Institute for Health Research (NIHR) Health Technology Assessment Programme del Reino Unido.",
    "papel": "Edwards Lifesciences, fabricante de los monitores usados en el protocolo, prestó los equipos y ofreció formación y soporte técnico, sin ningún otro papel en el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "150": {
    "de": "f55df68d1b6a",
    "pago": "El Departamento de Defensa de Estados Unidos, mediante fondos de la Defense Health Agency y del 59th Medical Wing de la Fuerza Aérea.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "151": {
    "de": "275690a169fa",
    "pago": "Eli Lilly and Company, que fabrica tirzepatida y dulaglutida.",
    "papel": "Diseñó el ensayo con el comité académico, supervisó su conducción, recolectó los datos, hizo el análisis inicial, revisó el manuscrito y prestó asistencia editorial.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "152": {
    "de": "f552f05d7ed5",
    "pago": "Hospital Universitario de Oslo, Klinbeforsk, la Autoridad Regional de Salud del Sureste de Noruega y Odd Fellows, con una donación de Boehringer Ingelheim Norway, fabricante de la tenecteplasa.",
    "papel": "Boehringer Ingelheim Norway cubrió el costo del fármaco; según el artículo, los patrocinadores no tuvieron papel en el diseño, los datos ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "153": {
    "de": "f02bbb96188f",
@@ -923,19 +923,19 @@
    "de": "450b18dbf0a0",
    "pago": "Korean Institute of Medicine.",
    "papel": "Ninguna empresa figura entre los financiadores; el financiador apoyó a los coordinadores durante los primeros dos años y no tuvo papel en los datos ni en el manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "155": {
    "de": "be869129e952",
    "pago": "Los financiadores de cada ensayo incluido, entre ellos el Centro Nacional de Investigaciones Cardiovasculares Carlos III, la Fundación Danesa del Corazón y la Fundación Novo Nordisk.",
    "papel": "Ninguna empresa figura entre los financiadores; los patrocinadores de los ensayos no tuvieron papel en el diseño, los datos, el análisis ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "156": {
    "de": "5c8dcbf7ae7a",
    "pago": "Ionis Pharmaceuticals, la empresa que desarrolla el olezarsén.",
    "papel": "Los ensayos se diseñaron en colaboración entre el TIMI Study Group y el patrocinador; todos los análisis los realizó el TIMI Study Group.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "157": {
    "de": "449482309a75",
@@ -947,13 +947,13 @@
    "de": "82b0c587e26e",
    "pago": "El Heart and Stroke Foundation of Canada, el Lawson Health Research Institute, el Peter Munk Cardiac Care Innovation Fund, la Kidney CARE Network International, un consejo de investigación de Australia y una donación privada.",
    "papel": "La empresa DSM, fabricante de las cápsulas de aceite de pescado y de placebo, aportó ambos productos en especie.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "159": {
    "de": "785ad6a3bb94",
    "pago": "Canadian Institutes of Health Research, Health Sciences Centre Foundation, Gobierno de Manitoba e Innovation Fund del Ministerio de Salud de Ontario.",
    "papel": "Ninguna empresa figura entre los financiadores; no tuvieron papel en el diseño, la recogida de datos, el análisis, la interpretación, la redacción ni la decisión de publicar.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "160": {
    "de": "228e26e35d33",
@@ -995,12 +995,12 @@
    "de": "673ee67ec80b",
    "pago": "National Health and Medical Research Council de Australia, Heart Foundation de Australia y Monash University.",
    "papel": "El artículo declara que el ensayo no tuvo participación comercial ni de la industria.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "167": {
    "de": "821924efdcf0",
    "pago": "Korea Health Technology Research and Development Project del Ministerio de Salud y Bienestar de Corea del Sur, con financiamiento adicional de Samjin Pharmaceutical y Hanmi Pharmaceutical.",
-   "papel": "No consta en el resumen.",
+   "papel": "No consta en el apartado de financiación.",
    "conflictos": "Sí: un coautor declara subvenciones de fabricantes de anticoagulantes orales directos (Bayer, Pfizer, Daiichi-Sankyo) y dos coautores, de Samjin o de Hanmi, cofinanciadores del ensayo."
   },
   "168": {
@@ -1079,31 +1079,31 @@
    "de": "696f90e85231",
    "pago": "National Center for Advancing Translational Sciences (NIH), mediante el Vanderbilt Institute for Clinical and Translational Research, y becas individuales de los NIH y el NHLBI.",
    "papel": "Solo se declaró financiamiento público.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "181": {
    "de": "d2d337549e46",
    "pago": "Ministerio de Salud de Francia, con el CHU de Angers como promotor.",
    "papel": "Los fármacos se compraron a los fabricantes, que no participaron en el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "182": {
    "de": "7f02c7219e22",
    "pago": "Centers for Disease Control and Prevention y Sage Products, fabricante de las toallitas de clorhexidina y control.",
    "papel": "Sage Products suministró los productos y apoyó la conducción del estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "183": {
    "de": "d56c6dddc235",
    "pago": "National Institute for Health Research del Reino Unido (programa Health Technology Assessment).",
    "papel": "Los ventiladores se compraron a Inspiration Healthcare, que además dio servicio técnico y suministró los consumibles; no participó en el diseño, la recogida de datos, el análisis ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "184": {
    "de": "7e23f2d17219",
    "pago": "Fundación Alemana de Investigación, Fundación Alemana de Investigación Cardiaca, Sociedad Alemana de Cardiología y otras entidades, más becas sin restricciones de Maquet Cardiopulmonary y Teleflex Medical.",
    "papel": "Según el artículo, Maquet Cardiopulmonary y Teleflex Medical no tuvieron participación en el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "185": {
    "de": "890da1bad41b",
@@ -1114,44 +1114,44 @@
   "186": {
    "de": "7a4ccdb4e671",
    "pago": "Apoyo parcial de la European Society of Intensive Care, a través de la European Critical Care Research Network; el artículo no detalla otras fuentes.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "187": {
    "de": "ca00bdf375ea",
    "pago": "Apoyo parcial de una beca del National Heart, Lung, and Blood Institute.",
    "papel": "Según los autores, ninguna empresa de equipos o dispositivos participó en el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "188": {
    "de": "9cf2a12a91ba",
    "pago": "Beca de los Canadian Institutes of Health Research.",
-   "papel": "No consta en el resumen.",
+   "papel": "No consta en el apartado de financiación.",
    "conflictos": "Sí: Russell, Walley y Gordon eran directivos y accionistas de Sirius Genomics e inventores en una patente sobre el uso de la vasopresina en el shock séptico; Russell y Walley recibieron honorarios de Ferring, que la fabrica."
   },
   "189": {
    "de": "cc7effbb7232",
    "pago": "Comisión Europea, European Society of Intensive Care Medicine, European Critical Care Research Network, International Sepsis Forum y Gorham Foundation.",
    "papel": "Roche Diagnostics aportó el ensayo de cortisol; el fabricante de la hidrocortisona (Rotexmedica) no figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "190": {
    "de": "dd517992477e",
    "pago": "No reportado en el artículo; estudio de la red de ensayos clínicos sobre SDRA del National Heart, Lung, and Blood Institute.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "191": {
    "de": "908cb87e499c",
    "pago": "Contratos de los National Institutes of Health a través de la red de ensayos clínicos sobre SDRA del National Heart, Lung, and Blood Institute.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "192": {
    "de": "50e71b3094a3",
    "pago": "Contratos del National Heart, Lung, and Blood Institute de Estados Unidos, a través de su red de ensayos clínicos sobre SDRA.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "193": {
    "de": "118379e0395a",
@@ -1193,19 +1193,19 @@
    "de": "1f52020f62ea",
    "pago": "National Heart, Lung, and Blood Institute de Estados Unidos.",
    "papel": "Sin financiamiento de la industria; el financiador no participó en el diseño, el análisis ni la publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "200": {
    "de": "9930d8723176",
    "pago": "Beca pública INSERM-DHOS (Francia); diseñado y patrocinado por el Centro Hospitalario Universitario de Nancy.",
    "papel": "Sin financiamiento declarado de la industria.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "201": {
    "de": "66a20de4a8b7",
    "pago": "Programa de Apoyo al Desarrollo Institucional del Sistema Único de Salud (PROADI) del Ministerio de Salud de Brasil.",
    "papel": "Ninguna empresa figura entre los financiadores; según el protocolo, el Instituto de Investigación HCor es el patrocinador y responsable del análisis de los datos.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "202": {
    "de": "9c839ef11f18",
@@ -1217,25 +1217,25 @@
    "de": "4b269e99c76c",
    "pago": "National Institute for Health Research del Reino Unido, con apoyo del NIHR Comprehensive Biomedical Research Centre del Imperial College y de la UK Intensive Care Foundation.",
    "papel": "Investigación independiente; los financiadores no intervinieron en el diseño, el análisis ni la publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "204": {
    "de": "e581d44d8e3c",
    "pago": "Fundación Else Kröner-Fresenius-Stiftung.",
    "papel": "Los financiadores no intervinieron en el diseño, el análisis ni la publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "205": {
    "de": "35fb0f475499",
    "pago": "Canadian Institutes of Health Research y Hamilton Health Sciences Foundation.",
    "papel": "Ninguna empresa figura entre los financiadores; los financiadores no participaron en el diseño, los datos ni el manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "206": {
    "de": "9cfcf9154ddd",
    "pago": "Hospital Universitario de Angers, Ministerio de Salud de Francia y ANTADIR.",
    "papel": "Los financiadores no participaron en el diseño, la conducción, el análisis ni la preparación del manuscrito. El artículo no reporta financiamiento de la industria.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "207": {
    "de": "85a4aea97e87",
@@ -1247,43 +1247,43 @@
    "de": "5a6195c70661",
    "pago": "Fondos públicos: beca del Groupe d'Etude et de Recherche sur le Médicament (GERMED), de la Assistance Publique-Hôpitaux de París.",
    "papel": "Sin financiación declarada de la industria.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "209": {
    "de": "c534c7c0e6d9",
    "pago": "Baxter, fabricante del sistema de bioreactancia Starling usado para medir el índice cardiaco.",
    "papel": "Ensayo iniciado por los investigadores, sin participación del financiador en el diseño, el análisis ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "210": {
    "de": "e65854003d18",
    "pago": "Institutos Canadienses de Investigación en Salud y Organización Médica Académica del Hospital de Ottawa.",
    "papel": "Baxter Healthcare garantizó existencias del líquido sin intervenir en el diseño, el análisis ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "211": {
    "de": "090b74b6da43",
    "pago": "Ministerio de Salud de Italia.",
    "papel": "Baxter, fabricante, proporcionó los aminoácidos y el placebo sin intervenir en el diseño, el análisis ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "212": {
    "de": "360d47d11bdf",
    "pago": "Programa Hospitalario de Investigación Clínica Nacional del Ministerio de Salud de Francia y la asociación ATOUMIR.",
    "papel": "Ensayo iniciado por los investigadores, con amikacina genérica de Merck génériques.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "213": {
    "de": "6fc61b989a87",
    "pago": "Programa de Evaluación de Tecnologías Sanitarias del Instituto Nacional de Investigación en Salud y Atención del Reino Unido (fondos públicos), con apoyo de la Oficina del Científico Jefe de Escocia.",
    "papel": "Prytime Medical aportó catéteres con descuento; según el protocolo, no tendría papel en el diseño, la conducción, el análisis ni la publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "214": {
    "de": "db2e2a28bb1e",
    "pago": "Fondos públicos y benéficos: JP Moulton Charitable Trust, programa de Evaluación de Tecnologías Sanitarias del NIHR del Reino Unido, Wellcome Trust y otras entidades.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "215": {
    "de": "d7a53040af46",
@@ -1295,31 +1295,31 @@
    "de": "f7428e9d331e",
    "pago": "Fondos de Investigación Fundamental para las Universidades Centrales de China; el tirofibán y el placebo los fabricó y suministró Lunan Pharmaceutical Group.",
    "papel": "Según el artículo, el patrocinador no intervino en el diseño ni en la conducción del ensayo, en la recogida ni en el análisis de los datos ni en la comunicación de los resultados.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "217": {
    "de": "2bc2d9cb183d",
    "pago": "Programa de Evaluación de Tecnologías Sanitarias del Instituto Nacional de Investigación en Salud y Atención del Reino Unido y Barts Charity.",
    "papel": "Ninguna empresa figura entre los financiadores, que según el artículo no intervinieron en el estudio; la gestión del ensayo y el análisis estadístico fueron de NHS Blood and Transplant, que fabrica el crioprecipitado.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "218": {
    "de": "0c1f32bc8a48",
    "pago": "Programa hospitalario de investigación clínica interregional de 2015 del Ministerio de Salud francés.",
    "papel": "El fabricante LFB distribuyó gratis el concentrado; según el artículo, los financiadores no intervinieron en el diseño, la conducción, los datos, el manuscrito ni la decisión de publicar.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "219": {
    "de": "e6302bc4eb60",
    "pago": "Instituto de Investigación de Resultados Centrados en el Paciente (PCORI).",
    "papel": "Ninguna empresa figura entre los financiadores; según el protocolo, el patrocinador respaldó el cambio del desenlace principal y del margen de no inferioridad.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "220": {
    "de": "7e20e0bdaff6",
    "pago": "National Trauma Institute y Departamento del Ejército de Estados Unidos.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "221": {
    "de": "61bb78e7d149",
@@ -1348,7 +1348,7 @@
   "225": {
    "de": "22346a3d992e",
    "pago": "No reportado: el artículo no incluye una declaración de financiamiento.",
-   "papel": "No consta en el resumen.",
+   "papel": "No consta en el apartado de financiación.",
    "conflictos": "No: los autores declaran no tener conflictos de interés."
   },
   "226": {
@@ -1379,19 +1379,19 @@
    "de": "c5ff0f0b8f51",
    "pago": "Ensayo iniciado por investigadores, con apoyo logístico académico, respaldo de la plataforma SCReN del Instituto de Salud Carlos III (cofinanciada por la Unión Europea) y beca PHRC-N 2021 para los centros franceses.",
    "papel": "Ninguna empresa figura entre los financiadores, que no participaron en el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "231": {
    "de": "853112f2f97c",
    "pago": "Consejo Neerlandés de Investigación (NWO).",
    "papel": "Ninguna empresa figura entre los financiadores; el financiador no participó en el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "232": {
    "de": "fa0fda96b702",
    "pago": "National Institute for Health Research del Reino Unido, con fondos del Health Research Board de Irlanda.",
    "papel": "El fabricante, ALung Technologies, donó los dispositivos y consumibles sin papel en el estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "233": {
    "de": "f3dbdc0d3acf",
@@ -1415,13 +1415,13 @@
    "de": "0704df12ad3e",
    "pago": "Hospital Unión de la Universidad Médica de Fujian, Asociación de Promoción de la Salud de Pekín y MicroPort NeuroTech, fabricante del stent retriever Neurohawk que el protocolo recomendaba.",
    "papel": "Según los autores, los financiadores no intervinieron en el diseño, el análisis ni la publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "237": {
    "de": "015376e9a965",
    "pago": "Fondos públicos chinos y Union Strong Tech (Beijing), fabricante del programa de perfusión U-Guard usado para seleccionar a la mayoría de los pacientes.",
    "papel": "Union Strong Tech aparece además como organización de gestión de los centros; según los autores, los financiadores no intervinieron en el diseño, el análisis ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "238": {
    "de": "da7e6c1b2769",
@@ -1433,19 +1433,19 @@
    "de": "f34328ae3dbc",
    "pago": "Programa Health Technology Assessment del National Institute for Health Research del Reino Unido y Fundación Suiza del Corazón.",
    "papel": "Ninguna empresa figura entre los financiadores; el financiador no intervino en el diseño, la recogida, el análisis ni la interpretación de los datos, ni en la redacción del informe.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "240": {
    "de": "51bdbfa7f8f9",
    "pago": "Subvenciones sin restricciones de Sygeforsikringen \"danmark\", Danmarks Frie Forskningsfond, la Fundación Augustinus y otras siete entidades.",
    "papel": "Ninguna empresa figura entre los financiadores; no hubo colaboración con la industria.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "241": {
    "de": "e8f1105af7f1",
    "pago": "Subvenciones sin restricciones de la Fundación Danesa del Corazón, el Consejo de Investigación de la Región Capital, la Fundación Hartmann, la Fundación Svend Aage Andersen y la Fundación Novo Nordisk.",
    "papel": "Ninguna empresa figura entre los financiadores; el ensayo fue iniciado por los investigadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "242": {
    "de": "1497f03c84ee",
@@ -1499,19 +1499,19 @@
    "de": "ef0a3a85902e",
    "pago": "Innovation Fund Denmark, Regional Medicines Fund, Zealand Region Research Fund, Intensive Care Symposium Hindsgavl y Foghts Foundation.",
    "papel": "El fabricante no figura entre los financiadores: una farmacia hospitalaria compró el haloperidol a Janssen-Cilag. Los financiadores no influyeron en el diseño, la conducción ni los datos.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "251": {
    "de": "bcbfd1343560",
    "pago": "Novo Nordisk Foundation; el trabajo de Christian Hassager, financiado por la Lundbeck Foundation.",
    "papel": "Ensayo iniciado por los investigadores; el papel del financiador no se reporta.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "252": {
    "de": "876d34fc3e23",
    "pago": "German Center for Cardiovascular Research (DZHK), que financió el ensayo por completo.",
    "papel": "Ninguna empresa figura entre los financiadores. El artículo no describe el papel del DZHK; según el protocolo, la gestión central de datos correspondía a subproyectos del propio DZHK.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "253": {
    "de": "08ae774a25db",
@@ -1577,7 +1577,7 @@
    "de": "7f1c712acfa4",
    "pago": "Fundación Crafoord, Fundación Sueca del Corazón y el Pulmón, Consejo Sueco de Investigación, Sociedad Sueca de Investigación Médica, Sociedad Sueca de Medicina y Comité de Investigación de Örebro.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "264": {
    "de": "dfddea5cb78e",
@@ -1595,7 +1595,7 @@
    "de": "a591ae3f9e29",
    "pago": "Medical Research Council del Reino Unido, Department of Health and Social Care, Foreign, Commonwealth and Development Office y programa Wellcome Trust Medical Research Council Joint Global Health Trials, con apoyo europeo.",
    "papel": "No consta financiación de la industria; según el protocolo, los fármacos y el placebo se comprarían al proveedor Svizera.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "267": {
    "de": "5e9a1d8b2c26",
@@ -1613,7 +1613,7 @@
    "de": "8216f081d832",
    "pago": "National Institute for Health and Care Research (NIHR), programa Health Technology Assessment, y fondos benéficos del Belfast Health and Social Care Trust, que supervisó el ensayo como promotor.",
    "papel": "PARI Pharma aportó en especie equipos y consumibles; según el artículo, no participó en el diseño ni el análisis; según la documentación del ensayo, formó a los centros y recibió los datos de espirometría.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "270": {
    "de": "b0bb3b7987b9",
@@ -1637,31 +1637,31 @@
    "de": "ead82ff5d577",
    "pago": "National Institute of Allergy and Infectious Diseases (NIAID) de los National Institutes of Health, a través del Sexually Transmitted Infections Clinical Trials Group.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "274": {
    "de": "39c72c84e71e",
    "pago": "Consejo Sueco de Investigación, Fundación Sueca del Corazón y el Pulmón y Estado sueco.",
    "papel": "El artículo declara que no hubo implicación ni apoyo de la industria; los financiadores no tuvieron papel en el diseño, los datos ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "275": {
    "de": "522989b164cd",
    "pago": "Beca del Ministerio de Sanidad de Francia y beca no restringida de Bayer Healthcare.",
    "papel": "Según el protocolo, la aspirina del estudio la fabricó Bayer Healthcare SAS; según el artículo, ningún financiador participó en el diseño, la conducción ni la recogida o gestión de los datos.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "276": {
    "de": "a643ce431c5e",
    "pago": "Ministerio de Salud de Brasil, mediante el programa PROADI-SUS.",
    "papel": "El artículo no menciona financiación de la industria; ensayo iniciado por los investigadores y dirigido por un comité directivo académico.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "277": {
    "de": "99c75bc00523",
    "pago": "MicroPort (Francia); el stent Firehawk Liberty que recibieron todos los pacientes tiene como fabricante legal a Shanghai MicroPort Medical.",
    "papel": "El patrocinador tenía representantes en el comité directivo, que diseñó el protocolo; supervisó la conducción y la monitorización del ensayo y participó en el análisis estadístico junto con un proveedor externo.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "278": {
    "de": "d093f1193bf6",
@@ -1673,13 +1673,13 @@
    "de": "9900fa9d6deb",
    "pago": "Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), con apoyo del Centro de Investigación Biomédica en Red en Enfermedades Cardiovasculares.",
    "papel": "Ninguna empresa figura entre los financiadores; según el protocolo, el estudio no suministró medicación y no consta financiamiento de la industria.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "280": {
    "de": "608f2d5bca5d",
    "pago": "Becas no restringidas del programa Health South-East de Noruega, el Consejo de Investigación de Noruega, la Danish Heart Foundation y la Novo Nordisk Foundation.",
    "papel": "Los documentos no identifican a ningún fabricante que financiara el estudio o suministrara el fármaco; los financiadores no intervinieron en la interpretación ni en la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "281": {
    "de": "5188dbe86fd1",
@@ -1697,7 +1697,7 @@
    "de": "6090fb64f19c",
    "pago": "Sanofi, mediante una beca de investigación al Instituto de Investigación Sanitaria de Santiago.",
    "papel": "Sanofi aportó gratis sus dosis según el protocolo y participó en el diseño y la redacción; según el artículo no condujo el ensayo ni analizó los datos, aunque los autores reconocen su asesoría científica y bioestadística.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "284": {
    "de": "197364665dbb",
@@ -1739,7 +1739,7 @@
    "de": "269fc2cf6b54",
    "pago": "Canadian Institutes of Health Research, incluida una beca colaborativa cuyo socio industrial fue Covidien, una compañía de Medtronic, y Program of Experimental Medicine de la University of Western Ontario.",
    "papel": "Medtronic, fabricante de los ventiladores usados, aportó apoyo económico independiente y prestó ventiladores a algunos centros; los financiadores no intervinieron en el diseño, los datos, el análisis ni la publicación.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "291": {
    "de": "bb0dedfd8f6b",
@@ -1781,13 +1781,13 @@
    "de": "3a09ac5499de",
    "pago": "National Heart, Lung, and Blood Institute de los NIH.",
    "papel": "Defibtech y Stryker donaron los desfibriladores; el comité directivo diseñó el estudio y los datos los analizaron estadísticos independientes del Duke Clinical Research Institute.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "298": {
    "de": "4b5aee66473e",
    "pago": "National Heart, Lung, and Blood Institute de los National Institutes of Health.",
    "papel": "Según el artículo, los National Institutes of Health no tuvieron papel en el estudio; según el protocolo, el NHLBI fue socio en el diseño y la implementación y votaba en el comité directivo.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "299": {
    "de": "e755a23bf6a8",
@@ -1799,7 +1799,7 @@
    "de": "acab1c8a23ba",
    "pago": "Swiss National Science Foundation, mediante una subvención para ensayos iniciados por investigadores, con apoyo en especie del Instituto de Atención Primaria de la Universidad de Berna.",
    "papel": "Los documentos no nombran ningún fabricante de estatinas; cada participante siguió o dejó la estatina que ya tomaba.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "301": {
    "de": "81414eb4ab35",
@@ -1817,7 +1817,7 @@
    "de": "9e762c22a150",
    "pago": "Hospital Israelita Albert Einstein, con la aprobación y el apoyo del Ministerio de Salud de Brasil (programa PROADI-SUS).",
    "papel": "Servier donó los antihipertensivos suministrados por el estudio y, según los autores, no tuvo otro papel ni acceso a los datos.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "304": {
    "de": "bdb72094d61b",
@@ -1877,7 +1877,7 @@
    "de": "aecd0029083c",
    "pago": "Research Council of Norway, Fundación Kristian Gerhard Jebsen, Instituto de Salud Carlos III, Dutch Cancer Society, Danish Cancer Society y otras entidades, mediante becas de investigación de los países participantes.",
    "papel": "Ninguna empresa figura entre los financiadores; según el artículo, no influyeron en el diseño ni en la conducción, ni participaron en la recogida de datos, el análisis o la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "314": {
    "de": "830958219e1d",
@@ -1955,19 +1955,19 @@
    "de": "718de140f9f0",
    "pago": "National Heart, Lung, and Blood Institute de los Institutos Nacionales de Salud de Estados Unidos, con becas adicionales de otros institutos nacionales: financiación pública.",
    "papel": "Sin fármaco ni dispositivo de un fabricante en estudio; el artículo no describe el papel de los NIH en el diseño, el análisis ni la decisión de publicar.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "327": {
    "de": "8e343175b0fc",
    "pago": "Boston Scientific, con una beca de investigación sin restricciones y los catéteres de ecografía intravascular; también fabrica los stents Synergy usados en ambos grupos.",
    "papel": "Ensayo iniciado por los investigadores, con el European Cardiovascular Research Institute como patrocinador regulador; Cardialysis coordinó el ensayo e hizo el análisis estadístico.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "328": {
    "de": "7ad531c83dcf",
    "pago": "CathWorks, fabricante del programa FFRangio evaluado.",
    "papel": "CathWorks participó en la selección de centros, la recogida de datos y la monitorización; el análisis lo hizo de forma independiente la Cardiovascular Research Foundation, a la que CathWorks apoyó para preparar el manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "329": {
    "de": "8c601173cf6b",
@@ -2177,31 +2177,31 @@
    "de": "e05da03349aa",
    "pago": "Institutos Canadienses de Investigación en Salud (CIHR, beca de proyecto MOP142343) e ICES, financiado por los ministerios de Salud y de Cuidados de Larga Duración de Ontario.",
    "papel": "Ninguna empresa figura entre los financiadores; según el artículo, no participaron en el diseño, la conducción, el análisis ni la decisión de enviar el manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "364": {
    "de": "c5b9269ad289",
    "pago": "Health Research Council of New Zealand (HRC), con tres subvenciones de proyecto consecutivas (12/147, 16/078 y 20/140).",
    "papel": "Ninguna empresa figura entre los financiadores; según el artículo, el HRC no tuvo ningún papel en el diseño, la realización, el análisis ni la decisión de enviar el manuscrito.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "365": {
    "de": "f8e4e75d6f9b",
    "pago": "Canadian Institutes of Health Research (ensayo principal y piloto, este con fondos de Health Canada y Canadian Blood Services), Medical Research Futures Fund de Australia y Heart and Stroke Foundation.",
    "papel": "Ninguna empresa figura entre los financiadores; según el artículo, los financiadores no intervinieron en el diseño, el análisis, la interpretación ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "366": {
    "de": "790ce73a7f0c",
    "pago": "Institutos Canadienses de Investigación en Salud, Physicians Services, un fondo del Ministerio de Salud de Ontario, Canadian Frailty Network y los consejos de investigación en salud de Australia y de Nueva Zelanda.",
    "papel": "Ninguna empresa figura entre los financiadores; el ensayo lo iniciaron los investigadores, sin un producto comercial en estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "367": {
    "de": "93aafaccee71",
    "pago": "Boston Scientific, fabricante del dispositivo WATCHMAN FLX, sin financiación extramural.",
    "papel": "Un comité directivo diseñó el ensayo con el patrocinador y la FDA; el patrocinador recogió y monitorizó los datos e hizo los análisis de los desenlaces, validados por estadísticos de C5R, Cleveland Clinic.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "368": {
    "de": "edd114a0de6e",
@@ -2218,8 +2218,8 @@
   "370": {
    "de": "20a7939fa8e5",
    "pago": "Edwards Lifesciences, fabricante del sistema EVOQUE de reemplazo valvular tricuspídeo que se puso a prueba.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "371": {
    "de": "c27ab269d38f",
@@ -2237,13 +2237,13 @@
    "de": "389b4719858f",
    "pago": "Beca de la CardioVascular Research Foundation de Corea del Sur, con un contrato con Daiichi Sankyo, fabricante del edoxabán según el protocolo, y Daewoong Pharmaceutical.",
    "papel": "Según el artículo, los financiadores no participaron en el diseño, la conducción, el análisis ni la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "374": {
    "de": "84d908292bae",
    "pago": "British Heart Foundation; patrocinador: Newcastle upon Tyne Hospitals NHS Foundation Trust.",
    "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "375": {
    "de": "b3d779606e58",
@@ -2255,13 +2255,13 @@
    "de": "d818f25be058",
    "pago": "Beca de proyecto MOP 142343 de los Canadian Institutes of Health Research e ICES, financiado por el Ministerio de Salud de Ontario y el Ministerio de Cuidados de Larga Duración.",
    "papel": "Ninguna empresa figura entre los financiadores; los financiadores no tuvieron ningún papel en el diseño, la realización, el análisis ni la publicación del estudio.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "377": {
    "de": "74eed14bfae8",
    "pago": "Netherlands Organization for Health Research and Development y St. Antonius Research Fund.",
    "papel": "Ninguna empresa figura entre los financiadores; según el artículo, ninguno tuvo papel en el diseño, la ejecución ni el análisis.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "378": {
    "de": "dc4fc41d46aa",
@@ -2338,8 +2338,8 @@
   "390": {
    "de": "44b740a930e9",
    "pago": "Nico (Indianápolis), fabricante del puerto BrainPath y del dispositivo Myriad usados en la cirugía.",
-   "papel": "No consta en el resumen.",
-   "conflictos": "No consta en el resumen."
+   "papel": "No consta en el apartado de financiación.",
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "391": {
    "de": "6affcaef9a65",
@@ -2459,7 +2459,7 @@
    "de": "0f04e266e868",
    "pago": "Sobre todo financiación pública y filantrópica (Institutos Canadienses de Investigación en Salud, programa Horizon 2020 de la Unión Europea y otros); Shionogi financió centros en Japón.",
    "papel": "Roche suministró baloxavir marboxilo y tocilizumab, sin otro apoyo; según el artículo, los financiadores no participaron en el diseño, la recogida, el análisis o la interpretación de los datos ni en la redacción.",
-   "conflictos": "No consta en el resumen."
+   "conflictos": "Se tratan en el texto del resumen."
   },
   "411": {
    "de": "0f25ec8620bf",
