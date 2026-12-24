@@ -725,7 +725,7 @@
     "relacionados": [
       144,
       130,
-      83
+      128
     ],
     "seo_title": "VITaCCA trial: vitamina C temprana a dosis altas en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "VITaCCA: Sin diferencia significativa en la disfunción orgánica a las 96 horas (p global=0.04, por encima del alfa bilateral de 0.01 fijado en el protocolo)…",
@@ -1573,7 +1573,8 @@
     "title": "PlasmAr: ensayo aleatorizado de plasma de convalecientes en la neumonía grave por Covid-19",
     "relacionados": [
       122,
-      408
+      408,
+      133
     ],
     "seo_title": "PlasmAr trial: ensayo aleatorizado de plasma de convalecientes en la neumonía grave por Covid-19 | Resúmenes Trials",
     "description": "PlasmAr: El plasma convaleciente no mostró diferencia significativa frente al placebo en el estado clínico a los 30 días (razón de momios 0,83 ; IC 95%, 0,52…",
@@ -2087,7 +2088,7 @@
     "relacionados": [
       22,
       259,
-      132
+      194
     ],
     "seo_title": "MENDS2 trial: dexmedetomidina o propofol para la sedación de adultos con sepsis en ventilación mecánica | Resúmenes Trials",
     "description": "MENDS2: Sin diferencia significativa entre dexmedetomidina y propofol en los días vivos sin delirio ni coma (mediana ajustada de 10.7 frente a 10.8 días…",
@@ -2649,9 +2650,9 @@
     "url": "https://resumenestrials.com/trials/aprocchss-hidrocortisona-mas-fludrocortisona-shock-septico/",
     "title": "APROCCHSS: hidrocortisona más fludrocortisona en adultos con shock séptico",
     "relacionados": [
-      133,
       181,
-      203
+      203,
+      188
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
     "description": "APROCCHSS: La mortalidad a 90 días fue menor con hidrocortisona más fludrocortisona que con placebo ( 43.0% con corticosteroides vs 49.1% con placebo; razón…",
@@ -4189,7 +4190,7 @@
       "population": "La población fueron adultos que sufrieron un paro cardiaco extrahospitalario, recibieron soporte vital avanzado por paramédicos entrenados para el ensayo y no respondieron a los intentos iniciales de reanimación (RCP y desfibrilación). La raza o el grupo étnico no se reportó. El estudio se realizó en el Reino Unido. Se excluyó a quienes tenían embarazo conocido o sospechado, menos de 16 años, paro cardiaco por anafilaxia o…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-10-29"
+    "dateModified": "2026-12-24"
   },
   "129": {
     "slug": "athos-3-angiotensina-ii-shock-vasodilatador",
@@ -4222,11 +4223,11 @@
     ],
     "intent": {
       "question": "Evaluar si la angiotensina II intravenosa, añadida a los vasopresores convencionales en dosis altas, aumenta la presión arterial media en pacientes con shock vasodilatador que no responde a esos vasopresores.",
-      "answer": "La angiotensina II logró la respuesta objetivo de presión arterial media a las 3 horas en más pacientes que el placebo ( 69.9% frente a 23.4%; odds ratio 7.95; IC95% 4.76 a 13.3; p<0.001 ), pero no redujo de forma significativa la mortalidad a 28 días.",
+      "answer": "La angiotensina II logró la respuesta objetivo de presión arterial media a las 3 horas en más pacientes que el placebo ( 69.9% frente a 23.4%; odds ratio ajustado 7.95; IC95% 4.76 a 13.3; p<0.001 ), pero no redujo de forma significativa la mortalidad a 28 días.",
       "population": "La población fueron adultos de 18 años o más con shock vasodilatador que persistía a pesar de una reanimación intravenosa con al menos 25 ml por kilogramo de peso en las 24 horas previas y del uso de vasopresores en dosis altas, definidas como más de 0.2 microgramos de noradrenalina por kilogramo por minuto o la dosis equivalente de otro vasopresor durante al menos 6 horas y no más de 48. El shock vasodilatador se definió por…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-24"
   },
   "130": {
     "slug": "coact-angiografia-coronaria-tras-paro-cardiaco-elevacion-st",
@@ -4314,11 +4315,10 @@
     "title": "MIND-USA: haloperidol y ziprasidona para el tratamiento del delirium en la enfermedad crítica",
     "relacionados": [
       250,
-      65,
       259
     ],
     "seo_title": "MIND-USA trial: haloperidol y ziprasidona para el tratamiento del delirium en la enfermedad crítica | Resúmenes Trials",
-    "description": "MIND-USA: El número de días vivo y libre de delirium o coma no difirió entre grupos, con una mediana ajustada de 8.5 días con placebo, 7.9 con haloperidol y…",
+    "description": "MIND-USA: No hubo diferencia significativa entre grupos en los días vivo y libre de delirium o coma: mediana ajustada de 8.5 días con placebo (IC 95%, 5.6 a…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/mind-usa-haloperidol-ziprasidona-tratamiento-delirium-pacientes-criticos-16x9.jpg",
@@ -4327,11 +4327,11 @@
     ],
     "intent": {
       "question": "Evaluar si el haloperidol o la ziprasidona, comparados con placebo, reducen la duración del delirium y el coma en pacientes críticamente enfermos con insuficiencia respiratoria aguda o choque.",
-      "answer": "El número de días vivo y libre de delirium o coma no difirió entre grupos, con una mediana ajustada de 8.5 días con placebo, 7.9 con haloperidol y 8.7 con ziprasidona (p=0.26 para el efecto global) , sin significancia estadística.",
+      "answer": "No hubo diferencia significativa entre grupos en los días vivo y libre de delirium o coma: mediana ajustada de 8.5 días con placebo (IC 95%, 5.6 a 9.9), 7.9 con haloperidol (IC 95%, 4.4 a 9.6) y 8.7 con ziprasidona (IC 95%, 5.9 a 10.0); p=0.26 para el efecto global .",
       "population": "La población fueron adultos de 18 años o más ingresados en una unidad de cuidados intensivos médica o quirúrgica de Estados Unidos, que recibían ventilación con presión positiva invasiva o no invasiva, vasopresores o un balón de contrapulsación intraaórtico, y que presentaban delirium hipoactivo o hiperactivo detectado con el Método de Evaluación de la Confusión para la unidad de cuidados intensivos. La raza se autorreportó o…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-24"
   },
   "133": {
     "slug": "cape-cod-hidrocortisona-neumonia-grave-adquirida-comunidad",
@@ -4340,8 +4340,8 @@
     "title": "CAPE COD: hidrocortisona en la neumonía grave adquirida en la comunidad",
     "relacionados": [
       49,
-      52,
-      81
+      1,
+      52
     ],
     "seo_title": "CAPE COD trial: hidrocortisona en la neumonía grave adquirida en la comunidad | Resúmenes Trials",
     "description": "CAPE COD: La mortalidad a 28 días fue menor con hidrocortisona, 6.2% frente a 11.9% con placebo (diferencia absoluta −5.6 puntos porcentuales; IC 95%, −9.6 a…",
@@ -4363,7 +4363,7 @@
       "population": "La población fueron adultos de 18 años o más ingresados en la unidad de cuidados intensivos por neumonía grave adquirida en la comunidad, definida por al menos uno de cuatro criterios: inicio de ventilación mecánica invasiva o no invasiva con una presión positiva al final de la espiración de al menos 5 cm de agua; inicio de oxígeno de alto flujo por cánula nasal con una relación entre la presión parcial de oxígeno arterial y…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-24"
   },
   "134": {
     "slug": "eurotherm3235-hipotermia-terapeutica-hipertension-intracraneal-tras-traumatismo-craneoencefalico",
@@ -4440,7 +4440,7 @@
       410
     ],
     "seo_title": "REMAP-CAP trial: antagonistas del receptor de interleucina-6 en pacientes en estado crítico con Covid-19 | Resúmenes Trials",
-    "description": "REMAP-CAP: Tanto tocilizumab como sarilumab aumentaron los días libres de soporte de órganos frente a la atención estándar, con razones de posibilidades…",
+    "description": "REMAP-CAP: Tanto tocilizumab como sarilumab aumentaron los días libres de soporte de órganos frente a la atención estándar (mediana de 10 días con tocilizumab…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/remap-cap-tocilizumab-sarilumab-antagonistas-receptor-interleucina-6-pacientes-criticamente-16x9.jpg",
@@ -4449,11 +4449,11 @@
     ],
     "intent": {
       "question": "Evaluar si los antagonistas del receptor de interleucina-6 tocilizumab y sarilumab mejoran los desenlaces clínicos, incluida la supervivencia, en pacientes críticamente enfermos con Covid-19 que reciben soporte respiratorio o cardiovascular en la unidad de cuidados intensivos, en comparación con la atención estándar.",
-      "answer": "Tanto tocilizumab como sarilumab aumentaron los días libres de soporte de órganos frente a la atención estándar, con razones de posibilidades ajustadas de 1.64 (intervalo de credibilidad del 95%, 1.25 a 2.14) y 1.76 (intervalo de credibilidad del 95%, 1.17 a 2.91) respectivamente, ambas con una probabilidad posterior de…",
+      "answer": "Tanto tocilizumab como sarilumab aumentaron los días libres de soporte de órganos frente a la atención estándar (mediana de 10 días con tocilizumab y 11 con sarilumab, frente a 0 con control), con razones de posibilidades ajustadas de 1.64 (intervalo de credibilidad del 95%, 1.25 a 2.14) y 1.76 (intervalo de credibilidad del…",
       "population": "La población fueron adultos de 18 años o más con Covid-19 sospechada o confirmada microbiológicamente, ingresados en una unidad de cuidados intensivos y que recibían soporte respiratorio, definido como ventilación mecánica invasiva o no invasiva, o cánula nasal de alto flujo con un caudal mayor de 30 litros por minuto y una fracción inspirada de oxígeno mayor de 0.4, o soporte cardiovascular, definido como la infusión…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-18"
+    "dateModified": "2026-12-24"
   },
   "137": {
     "slug": "danger-shock-bomba-flujo-microaxial-atencion-estandar-shock-cardiogenico-infarto",
@@ -5244,6 +5244,7 @@
     "title": "EPCAT III: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla",
     "relacionados": [
       308,
+      274,
       219
     ],
     "seo_title": "EPCAT III trial: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla | Resúmenes Trials",
@@ -8263,7 +8264,8 @@
     "title": "VICTAS: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis",
     "relacionados": [
       87,
-      406
+      406,
+      195
     ],
     "seo_title": "VICTAS trial: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis | Resúmenes Trials",
     "description": "VICTAS: La mediana de días libres de ventilador y vasopresores a 30 días fue de 25 con la combinación frente a 26 con placebo (diferencia de medianas −1 día…",
@@ -8337,7 +8339,7 @@
     "relacionados": [
       22,
       194,
-      65
+      132
     ],
     "seo_title": "NONSEDA trial: ausencia de sedación o sedación ligera en pacientes críticos con ventilación mecánica | Resúmenes Trials",
     "description": "NONSEDA: La mortalidad a 90 días no difirió de forma significativa entre no sedar y la sedación ligera con interrupción diaria: 42.4% frente a 37.0%…",
@@ -10246,8 +10248,8 @@
     "url": "https://resumenestrials.com/trials/b-well-1-and-b-well-2-resultados-fase-3-tratamiento-bepirovirsen-infeccion-cronica-virus/",
     "title": "B-Well 1 and B-Well 2: resultados de fase 3 del tratamiento con bepirovirsén en la infección crónica por el virus de la hepatitis B",
     "relacionados": [
-      301,
-      394
+      394,
+      301
     ],
     "seo_title": "B-Well 1 and B-Well 2 trial: resultados de fase 3 del tratamiento con bepirovirsén en la infección crónica por el virus de la hepatitis B | Resúmenes Trials",
     "description": "B-Well 1 and B-Well 2: En la semana 72, la curación funcional fue del 20% (127 de 650) con bepirovirsén frente al 0% (0 de 328) con placebo en B-Well 1, con…",
@@ -12644,8 +12646,7 @@
     "title": "LIXIPARK: ensayo de lixisenatida en la enfermedad de Parkinson temprana",
     "relacionados": [
       317,
-      395,
-      353
+      395
     ],
     "seo_title": "LIXIPARK trial: ensayo de lixisenatida en la enfermedad de Parkinson temprana | Resúmenes Trials",
     "description": "LIXIPARK: A los 12 meses, el cambio medio de la puntuación motora fue de -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86…",
@@ -14262,7 +14263,7 @@
     "relacionados": [
       444,
       51,
-      303
+      166
     ],
     "seo_title": "DCP trial: clortalidona frente a hidroclorotiazida para la hipertensión (eventos cardiovasculares) | Resúmenes Trials",
     "description": "DCP: En un ensayo abierto se aleatorizó a 13,523 pacientes del sistema sanitario de veteranos de Estados Unidos, de 65 años o más (el 97% hombres), con…",
