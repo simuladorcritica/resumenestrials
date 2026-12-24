@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "base_sha": "9516099622c5121d82a66d5e8a1f90ce8d20b585",
+  "base_sha": "b81232955464fc540b882503eb6470677b02f830",
   "authorizations": [
     {
-      "id": 74,
+      "id": 406,
       "fields": [
-        "hallazgo",
+        "financiacion",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Decisión del editor (2026-12-24): resultado por subgrupos de albuminuria, con sus intervalos y la pendiente del eGFR; dos revisores y verificador final"
+      "reason": "Corrección con documentos del ensayo (AU-406-20261224-D1, AU-406-20261224-D2, AU-406-20261224-D3, AU-406-20261224-D4, AU-406-20261224-D5, AU-406-20261224-D6, AU-406-20261224-D7, AU-406-20261224-D8, AU-406-20261224-D9, AU-406-20261224-D10, AU-406-20261224-D11, AU-406-20261224-D12, AU-406-20261224-D13, AU-406-20261224-D14, AU-406-20261224-D15, AU-406-20261224-D16, AU-406-20261224-D17, AU-406-20261224-D18, AU-406-20261224-D19, AU-406-20261224-D20, AU-406-20261224-D21, AU-406-20261224-D22, AU-406-20261224-D23, AU-406-20261224-D24); contrainteligencia APROBADA"
     },
     {
-      "id": 363,
+      "id": 410,
       "fields": [
-        "titulo",
+        "cuerpo",
         "fecha_revision"
       ],
-      "reason": "Decisión del editor (2026-12-24): el título indica que el ensayo es factorial, como PITSTOP-Fluids"
+      "reason": "Corrección con documentos del ensayo (AU-410-20261224-D1, AU-410-20261224-D2, AU-410-20261224-D3); contrainteligencia APROBADA"
+    },
+    {
+      "id": 414,
+      "fields": [
+        "cuerpo",
+        "fecha_revision"
+      ],
+      "reason": "Corrección con documentos del ensayo (AU-414-20261224-D1); contrainteligencia APROBADA"
     }
   ]
 }
