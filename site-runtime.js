@@ -16,6 +16,11 @@
     .toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 
+  // El ictus que se previene es el desenlace, no la enfermedad de los pacientes:
+  // «prevención del ictus en la fibrilación auricular» es Cardiología.
+  const STROKE_AS_OUTCOME = /\b(?:prevencion|prevenir|previene|riesgo(?:\s+(?:bajo|intermedio|moderado|alto|elevado))?|reducir|reduce|reduccion)\s+(?:del?\s+|el\s+|la\s+|los\s+)*(?:ictus|accidente cerebrovascular)\b/g;
+  const withoutOutcomes = (text) => text.replace(STROKE_AS_OUTCOME, ' ');
+
   const match = (text, patterns) => patterns.some((pattern) => pattern.test(text));
   const CANONICAL_SPECIALTY = Object.freeze({
     'Enfermedades Infecciosas': 'Infectolog\u00eda',
@@ -106,9 +111,9 @@
     }
 
     const fields = [
-      [normalize(record?.titulo), 8],
+      [withoutOutcomes(normalize(record?.titulo)), 8],
       [normalize(Array.isArray(record?.temas) ? record.temas.join(' ') : ''), 5],
-      [normalize(record?.objetivo), 3],
+      [withoutOutcomes(normalize(record?.objetivo)), 3],
       [normalize(record?.cuerpo), 1]
     ];
     const scores = RULES.map(([specialty, patterns], order) => ({

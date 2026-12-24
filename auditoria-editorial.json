@@ -21,6 +21,23 @@
   },
   "correcciones": [
     {
+      "id": 404,
+      "fecha": "2026-12-24",
+      "pr": 552,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 3,
+        "MENOR": 39
+      },
+      "texto": "Corregimos 42 errores (3 mayores y 39 menores) que encontró nuestro equipo crítico: cifras, conflictos de interés, estadística, interpretación de resultados, omisiones, redacción y redacción clínica. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
       "id": 265,
       "fecha": "2026-12-24",
       "pr": 550,
