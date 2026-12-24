@@ -17,7 +17,7 @@ const open=[...withErrors].find(id=>manifest[id]);
 const fixes=new Map();for(const c of audit?.correcciones||[])fixes.set(String(c.id),(fixes.get(String(c.id))||0)+1);
 const corrected=[...fixes.keys()].find(id=>manifest[id]&&!withErrors.has(id)&&!(audit?.sin_auditar||[]).map(String).includes(id));
 const clean=Object.keys(manifest).find(id=>!withErrors.has(id)&&!(audit?.sin_auditar||[]).map(String).includes(id)&&!fixes.has(id));
-const cases=[[pending,'revision',0],[open,'errores',fixes.get(open)||0],[corrected,'',fixes.get(corrected)||0],[clean,'',0]].filter(([id])=>id);
+const cases=[[pending,'revision',fixes.get(pending)||0],[open,'errores',fixes.get(open)||0],[corrected,'',fixes.get(corrected)||0],[clean,'',0]].filter(([id])=>id);
 assert(cases.length>=2,'Los datos versionados deben cubrir al menos un aviso y una fe de erratas');
 let checks=0;
 async function noOverflow(page,label){const o=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);assert(o<=1,label+' desborda '+o+' px')}

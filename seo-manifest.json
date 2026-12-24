@@ -760,8 +760,8 @@
     "url": "https://resumenestrials.com/trials/reboarrest-oclusion-aortica-balon-reboa-prehospitalaria-paro-cardiaco-extrahospitalario-no/",
     "title": "REBOARREST: oclusión endovascular aórtica con balón para reanimación prehospitalaria en el paro cardiaco extrahospitalario no traumático",
     "relacionados": [
-      213,
       131,
+      213,
       128
     ],
     "seo_title": "REBOARREST trial: oclusión endovascular aórtica con balón para reanimación prehospitalaria en el paro cardiaco extrahospitalario no traumático | Resúmenes Trials",
@@ -1526,11 +1526,11 @@
     ],
     "intent": {
       "question": "Evaluar si el uso de broncoscopio durante la traqueostomía percutánea dilatacional (PCT) mejora la seguridad del procedimiento, en comparación con su realización sin broncoscopio, en pacientes en ventilación mecánica.",
-      "answer": "El desenlace compuesto principal de complicaciones a las 24 horas de la traqueostomía percutánea no difirió significativamente entre grupos, y las complicaciones mayores no difirieron significativamente entre grupos (p = 0,8): 5,2% en ambos según el artículo, pero su recuento da 10 sin broncoscopio frente a 8 con broncoscopio…",
+      "answer": "El desenlace compuesto principal de complicaciones a las 24 horas de la traqueostomía percutánea no difirió significativamente entre grupos, y las complicaciones mayores no difirieron significativamente entre grupos (p = 0.8): 5.2% en ambos según el artículo, pero su recuento da 10 sin broncoscopio frente a 8 con broncoscopio…",
       "population": "En pacientes en ventilación mecánica que requieren traqueostomía percutánea dilatacional (PCT), ¿mejora la guía broncoscópica la seguridad del procedimiento, en comparación con su realización sin broncoscopio, en términos de complicaciones periprocedimiento a las 24 horas?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-23"
   },
   "49": {
     "slug": "sonia-glucocorticoides-orales-dosis-bajas-atencion-estandar-neumonia-adquirida-comunidad",
@@ -1932,8 +1932,7 @@
     "url": "https://resumenestrials.com/trials/icu-rox-oxigenoterapia-conservadora-no-mejora-dias-libres-ventilador/",
     "title": "ICU-ROX: oxigenoterapia conservadora durante la ventilación mecánica en la UCI",
     "relacionados": [
-      4,
-      79
+      4
     ],
     "seo_title": "ICU-ROX trial: oxigenoterapia conservadora durante la ventilación mecánica en la UCI | Resúmenes Trials",
     "description": "ICU-ROX: La oxigenoterapia conservadora no mostró diferencia significativa frente a la habitual en los días libres de ventilador (mediana de 21.3 frente a…",
@@ -1951,11 +1950,11 @@
     ],
     "intent": {
       "question": "Determinar si la oxigenoterapia conservadora aumenta el número de días libres de ventilador a los 28 días, en comparación con la oxigenoterapia habitual, en adultos que requieren ventilación mecánica en la unidad de cuidados intensivos.",
-      "answer": "La oxigenoterapia conservadora no mostró diferencia significativa frente a la habitual en los días libres de ventilador (mediana de 21.3 frente a 22.1 días ; diferencia -0.3; IC 95%, -2.1 a 1.6; P=0.80), ni en la mortalidad a 180 días ( 35.7% frente a 34.5% ; odds ratio 1.05; IC 95%, 0.81 a 1.37).",
+      "answer": "La oxigenoterapia conservadora no mostró diferencia significativa frente a la habitual en los días libres de ventilador (mediana de 21.3 frente a 22.1 días , respectivamente; diferencia ajustada por centro -0.3; IC 95%, -2.1 a 1.6; P=0.80), ni en la mortalidad a 180 días ( 35.7% frente a 34.5% ; odds ratio 1.05; IC 95%, 0.81 a…",
       "population": "La población fueron adultos de 18 años o más ingresados en unidades de cuidados intensivos de Australia y Nueva Zelanda con expectativa de requerir ventilación mecánica más allá del día siguiente al reclutamiento; la etnia solo se recogió en los participantes de Nueva Zelanda (299 en el grupo conservador y 303 en el habitual) y la informa el apéndice: europeos, 65.6% frente a 64.4%, y maoríes, 15.1% frente a 11.6%…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-23"
   },
   "61": {
     "slug": "declare-timi-58-dapagliflozina-no-reduce-eventos-cardiovasculares-mayores-pero-si-evita",
@@ -3373,7 +3372,7 @@
     "relacionados": [
       30,
       107,
-      18
+      276
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% frente a 34.7% a los 7 años (hazard ratio, 0.936; IC 95%, 0.89 a 0.99; p=0.016)…",
@@ -3524,7 +3523,7 @@
       109
     ],
     "seo_title": "iPrEx trial: quimioprofilaxis preexposición para la prevención del VIH en hombres que tienen sexo con hombres | Resúmenes Trials",
-    "description": "iPrEx: La incidencia de VIH fue menor con FTC-TDF: 36 infecciones entre 1251 asignados a FTC-TDF frente a 64 entre 1248 asignados a placebo, una reducción del…",
+    "description": "iPrEx: La incidencia de VIH fue menor con FTC-TDF en el análisis por intención de tratar modificada: 36 infecciones entre 1224 participantes seguidos con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/iprex-profilaxis-preexposicion-emtricitabina-tenofovir-prevencion-vih-hombres-tienen-sexo-16x9.jpg",
@@ -3533,11 +3532,11 @@
     ],
     "intent": {
       "question": "Evaluar la seguridad y la eficacia de la profilaxis preexposición oral diaria con emtricitabina y tenofovir disoproxil fumarato (FTC-TDF), frente a placebo, para prevenir la adquisición del VIH en hombres y mujeres transgénero VIH-seronegativos que tienen sexo con hombres y presentan alto riesgo de infección.",
-      "answer": "La incidencia de VIH fue menor con FTC-TDF: 36 infecciones entre 1251 asignados a FTC-TDF frente a 64 entre 1248 asignados a placebo, una reducción del 44% en la incidencia (IC95%, 15 a 63; p=0.005) , sin que se pudiera descartar una eficacia menor del 30% (p=0.15).",
+      "answer": "La incidencia de VIH fue menor con FTC-TDF en el análisis por intención de tratar modificada: 36 infecciones entre 1224 participantes seguidos con FTC-TDF frente a 64 entre 1217 con placebo, una reducción del 44% en la incidencia (IC95%, 15 a 63; p=0.005) , sin que se pudiera descartar una eficacia menor del 30% (p=0.15).",
       "population": "La población fueron hombres y mujeres transgénero VIH-seronegativos que tienen sexo con hombres (solo 29 participantes, el 1%, refirieron una identidad de género femenina), de 18 años o más, con evidencia de alto riesgo de adquisición del VIH en los 6 meses previos, definida como sexo anal con 4 o más parejas masculinas (o 6 o más según el sitio), diagnóstico de una infección de transmisión sexual, antecedente de sexo…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-23"
   },
   "109": {
     "slug": "hptn-052-inicio-temprano-tratamiento-antirretroviral-prevenir-transmision-vih-1-parejas",
@@ -3568,7 +3567,7 @@
       "population": "La población fueron parejas serodiscordantes para el VIH-1, con una relación estable de al menos 3 meses y al menos tres relaciones sexuales en ese periodo; el 97% de las parejas era heterosexual y el 94% estaba casada o convivía, con el miembro infectado siendo hombre en el 50% de los casos. El artículo no reporta la raza o el grupo étnico de los participantes; procedían de 13 centros en nueve países, con el 54% en África, el…"
     },
     "datePublished": "2026-09-02",
-    "dateModified": "2026-10-27"
+    "dateModified": "2026-12-23"
   },
   "110": {
     "slug": "proseva-posicion-prona-prolongada-temprana-sindrome-dificultad-respiratoria-aguda-grave",
@@ -4429,7 +4428,7 @@
       "population": "La población fueron adultos de 18 años o más, ingresados en cuidados intensivos con una lesión renal aguda compatible con necrosis tubular aguda de origen isquémico o tóxico, en el estadio 3 de la clasificación KDIGO (Kidney Disease: Improving Global Outcomes, Enfermedad Renal: Mejora de los Resultados Globales; creatinina sérica al menos 3 veces el valor basal o de 4.0 mg/dl o más, o diuresis menor de 0.3 ml por kilogramo de…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-23"
   },
   "136": {
     "slug": "remap-cap-tocilizumab-sarilumab-antagonistas-receptor-interleucina-6-pacientes-criticamente",
@@ -6365,7 +6364,7 @@
       "population": "La población fueron pacientes de 65 años o más ingresados en 65 unidades de cuidados intensivos generales del Servicio Nacional de Salud del Reino Unido, en Inglaterra, Gales e Irlanda del Norte, que recibían vasopresores por hipotensión vasodilatadora según el criterio del clínico. La raza o etnia de los participantes no se reportó."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-23"
   },
   "199": {
     "slug": "epvent-2-peep-guiada-presion-esofagica-tabla-empirica-peep-alta-sindrome",
@@ -6768,10 +6767,10 @@
     "intent": {
       "question": "Determinar si añadir la oclusión endovascular aórtica con balón para reanimación en el servicio de urgencias a la atención estándar reduce la mortalidad por cualquier causa a 90 días en pacientes traumatizados con hemorragia exanguinante.",
       "answer": "La mortalidad a 90 días fue del 54% con REBOA frente al 42% con atención estándar (razón de momios 1.58; IC creíble 95%, 0.72 a 3.52) , con una probabilidad posterior del 86.9% de mayor mortalidad con la técnica; el ensayo se detuvo por la regla de parada por daño.",
-      "population": "La población fueron pacientes traumatizados de 16 años o más, o que aparentaban esa edad, atendidos en 16 centros de trauma mayor del Reino Unido, con una hemorragia del torso confirmada o sospechada que ponía en riesgo su vida y que el equipo consideraba susceptible de tratarse con oclusión aórtica. La raza o etnia no se reporta."
+      "population": "La población fueron pacientes traumatizados de 16 años o más, o que aparentaban esa edad, atendidos en 16 centros de trauma mayor del Reino Unido, con una hemorragia del torso confirmada o sospechada que ponía en riesgo su vida y que el equipo consideraba susceptible de tratarse con oclusión aórtica. La versión 4 del protocolo, de abril de 2019, con el reclutamiento en marcha, precisó que solo eran elegibles quienes estaban en…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-23"
   },
   "216": {
     "slug": "asset-it-infusion-temprana-tirofiban-despues-trombolisis-intravenosa-ictus",
@@ -7313,7 +7312,7 @@
       "population": "La población fueron pacientes de 16 años o más con un traumatismo que obligó a activar el protocolo de hemorragia masiva en la primera hora tras su llegada, atendidos en 6 centros de trauma de nivel I de Canadá, cada uno con sus propios criterios de activación. La raza y la etnia se recogieron según lo que declaraban el paciente o su representante: el 30.7% era de raza blanca, el 17.5% del sur de Asia, el 7.3% de raza negra…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-23"
   },
   "221": {
     "slug": "verrou-rea-citrato-trisodico-4-heparina-como-solucion-sellado-cateteres-hemodialisis",
@@ -8299,7 +8298,7 @@
       "population": "La población fueron adultos con disfunción respiratoria o cardiovascular aguda por una infección sospechada y con ingreso previsto en la unidad de cuidados intensivos (UCI), reclutados en urgencias o en la UCI de 43 hospitales de Estados Unidos. Entre quienes tenían el dato, el 64.2% y el 58.2% eran blancos, el 30.2% y el 34.5% negros, y el 13.2% y el 10.0% hispanos o latinos, en el grupo de intervención y en el de placebo."
     },
     "datePublished": "2026-11-02",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-23"
   },
   "258": {
     "slug": "ischemia-estrategia-inicial-invasiva-conservadora-enfermedad-coronaria-estable",
@@ -9250,7 +9249,7 @@
     "relacionados": [
       287,
       106,
-      270
+      310
     ],
     "seo_title": "REDEFINE 2 trial: cagrilintida–semaglutida en adultos con sobrepeso u obesidad y diabetes tipo 2 | Resúmenes Trials",
     "description": "REDEFINE 2: Con el estimando de política de tratamiento, la media estimada del cambio de peso a las 68 semanas fue de −13.7% con cagrilintida–semaglutida…",
@@ -9304,7 +9303,7 @@
       "population": "La población fueron adultos de 18 años o más con diabetes tipo 2 mal controlada solo con dieta y ejercicio, sin hipoglucemiantes en los 3 meses previos ni insulina previa, con una hemoglobina glucosilada (HbA1c) de 7.0% a 9.5%, un índice de masa corporal de 23.0 o más y peso estable. Según su propio informe, el 43.8% eran asiáticos, el 25.9% blancos, el 25.6% indígenas americanos y el 4.3% negros, y el 39.9% se identificó como…"
     },
     "datePublished": "2026-11-08",
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-23"
   },
   "290": {
     "slug": "promizing-ventilacion-asistida-proporcional-minimizar-duracion-ventilacion-mecanica",
@@ -9949,7 +9948,7 @@
     "relacionados": [
       319,
       292,
-      341
+      288
     ],
     "seo_title": "SYNCHRONIZE-2 trial: survodutida una vez a la semana en adultos con obesidad y diabetes tipo 2 | Resúmenes Trials",
     "description": "SYNCHRONIZE-2: Con el estimando primario de régimen de tratamiento, el peso cambió un −8.2% con 3.6 mg y un −9.8% con 6.0 mg, frente a −3.9% con placebo…",
@@ -9968,10 +9967,10 @@
     "intent": {
       "question": "Evaluar si la survodutida semanal, a dosis de 3.6 mg o 6.0 mg, reduce el peso corporal a las 76 semanas más que el placebo en adultos con obesidad o sobrepeso y diabetes tipo 2.",
       "answer": "Con el estimando primario de régimen de tratamiento, el peso cambió un −8.2% con 3.6 mg y un −9.8% con 6.0 mg, frente a −3.9% con placebo: diferencias de −4.3 puntos porcentuales (IC 95%, −5.7 a −2.9) y −5.9 (IC 95%, −7.3 a −4.5) , P<0.001.",
-      "population": "La población fueron adultos con diabetes tipo 2, un índice de masa corporal (IMC) de 27 o más y una hemoglobina glucosilada (HbA1c) de 6.5% a menos de 10%, tratados con dieta y ejercicio o con antidiabéticos orales, sin insulina, de 133 centros de 19 países de Asia, Europa, Norteamérica y Oceanía. Según su propio informe, alrededor del 65% eran blancos, del 26% asiáticos y del 5% al 7% negros."
+      "population": "La población fueron adultos con diabetes tipo 2, un índice de masa corporal (IMC) de 27 o más y una hemoglobina glucosilada (HbA1c) de 6.5% a menos de 10%, tratados con dieta y ejercicio o con antidiabéticos orales, sin insulina, y con al menos un intento previo fallido de adelgazar con dieta, de 133 centros de 19 países de Asia, Europa, Norteamérica y Oceanía. Según su propio informe, alrededor del 65% eran blancos, del 26%…"
     },
     "datePublished": "2026-11-12",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-23"
   },
   "311": {
     "slug": "triumph-1-retatrutida-agonista-triple-receptores-hormonales-tratamiento-obesidad",
@@ -13782,7 +13781,8 @@
       "answer": "A la semana 52, la HbA1c bajó 1.55 puntos con icodec y 1.35 con glargina, una diferencia de −0.19 puntos porcentuales (IC 95%, −0.36 a −0.03; p < 0.001 para no inferioridad y p = 0.02 para superioridad) ; a la semana 78 ya no era significativa (−0.11; IC 95%, −0.22 a 0.00).",
       "population": "En adultos con diabetes tipo 2 que nunca habían usado insulina y tenían una hemoglobina glucosilada (HbA1c) de 7 a 11%, ¿la insulina icodec una vez por semana baja la HbA1c a las 52 semanas al menos tanto como la insulina glargina U100 una vez al día? La icodec es una insulina basal: una inyección subcutánea cubre la semana; cuando se publicó el ensayo era un producto en investigación. Un ensayo previo de fase 2 había dado un…"
     },
-    "datePublished": "2026-12-23"
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23"
   },
   "433": {
     "slug": "gzgi-agonista-oral-diario-receptor-glp-1-orforglipron-adultos-obesidad",
