@@ -4596,7 +4596,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "comparador",
@@ -4605,7 +4605,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "poblacion",
@@ -4614,7 +4614,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "desenlace",
@@ -4623,7 +4623,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "tamano",
@@ -4632,7 +4632,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "pacientes",
@@ -4641,7 +4641,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "separacion",
@@ -4650,7 +4650,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "limitacion",
@@ -4659,7 +4659,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "no_informa",
@@ -4742,8 +4742,13 @@
               "cita": "El grupo temprano empezó la hemodiafiltración continua en las 8 horas siguientes al estadio 2; el diferido, en las 12 horas siguientes al estadio 3 o ante una indicación absoluta."
             },
             "poblacion": {
-              "frase": "ELAIN incluyó pacientes críticos con lesión renal aguda y NGAL plasmática mayor de 150 ng/mL, en un hospital universitario de Alemania.",
-              "cita": "Pacientes críticos con lesión renal aguda en estadio 2 de la clasificación KDIGO (Kidney Disease: Improving Global Outcomes) y lipocalina asociada a la gelatinasa de neutrófilos (NGAL) plasmática mayor de 150 ng/mL, casi todos quirúrgicos, en un hospital universitario de Alemania."
+              "frase": "ELAIN incluyó pacientes críticos con lesión renal aguda pese a una reanimación optimizada, NGAL plasmática mayor de 150 ng/mL y al menos una condición: sepsis grave, vasopresores o catecolaminas por encima de 0.1 μg/kg/min, sobrecarga hídrica refractaria o disfunción de un órgano no renal con SOFA de 2 o más, en un hospital universitario de Alemania.",
+              "cita": [
+                "pese a una reanimación optimizada, atendidos en un hospital universitario de Alemania",
+                "Pacientes críticos con lesión renal aguda en estadio 2 de la clasificación KDIGO (Kidney Disease: Improving Global Outcomes) y lipocalina asociada a la gelatinasa de neutrófilos (NGAL) plasmática mayor de 150 ng/mL, casi todos quirúrgicos, en un hospital universitario de Alemania.",
+                "Además del estadio 2 y la NGAL elevada, se exigía al menos una de estas condiciones: sepsis grave, vasopresores o catecolaminas por encima de 0.1 μg/kg/min, sobrecarga hídrica refractaria",
+                "o disfunción de un órgano no renal con SOFA de 2 o más"
+              ]
             },
             "desenlace": {
               "frase": "ELAIN midió como desenlace primario la mortalidad a 90 días.",
@@ -4754,8 +4759,11 @@
               "cita": "con 231 pacientes, 112 en el grupo temprano y 119 en el diferido, analizado por intención de tratar."
             },
             "pacientes": {
-              "frase": "ELAIN incluyó pacientes que, según los autores, eran casi todos quirúrgicos: cerca de la mitad ingresó por causa cardiaca, sobre todo tras cirugía, y cerca de un tercio por causa abdominal.",
-              "cita": "cerca de la mitad ingresó por causa cardiaca, el 50.0% con inicio temprano frente al 43.7% con inicio diferido, sobre todo tras cirugía, y cerca de un tercio por causa abdominal; según los autores, casi todos eran quirúrgicos"
+              "frase": "ELAIN incluyó pacientes que, según los autores, eran casi todos quirúrgicos: cerca de la mitad ingresó por causa cardiaca, sobre todo tras cirugía, y cerca de un tercio por causa abdominal; la gravedad fue muy alta, con un SOFA medio de 15.6 con inicio temprano y de 16.0 con inicio diferido.",
+              "cita": [
+                "cerca de la mitad ingresó por causa cardiaca, el 50.0% con inicio temprano frente al 43.7% con inicio diferido, sobre todo tras cirugía, y cerca de un tercio por causa abdominal; según los autores, casi todos eran quirúrgicos",
+                "La gravedad fue muy alta: la puntuación media de la escala SOFA, que mide la disfunción de órganos y donde más puntos indican más disfunción, fue de 15.6 con inicio temprano frente a 16.0 con inicio diferido"
+              ]
             },
             "separacion": {
               "frase": "ELAIN inició la terapia a una mediana de 6.0 horas en el grupo temprano y de 25.5 horas en el diferido, y la recibieron todos los pacientes del grupo temprano y 108 de 119 del diferido.",
@@ -4780,7 +4788,8 @@
             "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE"
+            "omisiones": "VERDE",
+            "nota": "Sustituye la frase publicada de: poblacion, pacientes."
           }
         },
         {
@@ -4953,7 +4962,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "poblacion",
@@ -4962,7 +4971,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "desenlace",
@@ -4971,7 +4980,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "tamano",
@@ -4980,7 +4989,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "pacientes",
@@ -4989,7 +4998,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "separacion",
@@ -4999,7 +5008,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "limitacion",
@@ -5008,7 +5017,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "no_informa",
@@ -5275,7 +5284,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "poblacion",
@@ -5284,7 +5293,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "desenlace",
@@ -5293,7 +5302,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "tamano",
@@ -5302,7 +5311,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "pacientes",
@@ -5311,7 +5320,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "separacion",
@@ -5321,7 +5330,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "limitacion",
@@ -5330,7 +5339,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "no_informa",
@@ -5427,10 +5436,10 @@
               ]
             },
             "limitacion": {
-              "frase": "LOCO2 fue un ensayo abierto que se interrumpió con menos de una cuarta parte de la muestra prevista, lo que, según su resumen, lo deja sin poder para su pregunta principal y vuelve inestables las estimaciones.",
+              "frase": "LOCO2, abierto, se interrumpió con menos de una cuarta parte de la muestra prevista, lo que, según su resumen, lo deja sin poder para su pregunta principal y vuelve inestables las estimaciones; el grupo conservador recibió menos decúbito prono (34.3% frente al 51.0%), pero el liberal tuvo más pacientes bajo el umbral de PaO2/FiO2 para indicarlo, y los autores no lo atribuyen a un sesgo.",
               "cita": [
-                "La primera es la interrupción precoz, con menos de una cuarta parte de la muestra prevista, que deja al ensayo sin poder para su pregunta principal y vuelve inestables las estimaciones, tanto la diferencia a 28 días como la señal de daño a los 90.",
-                "La segunda es el riesgo de sesgo de desempeño propio del diseño abierto"
+                "La primera es la interrupción precoz, con menos de una cuarta parte de la muestra prevista, que deja al ensayo sin poder para su pregunta principal y vuelve inestables las estimaciones",
+                "La segunda es el riesgo de sesgo de desempeño propio del diseño abierto: el grupo conservador recibió menos decúbito prono (34.3% frente al 51.0% del liberal), aunque el grupo liberal tuvo más pacientes con una PaO2/FiO2 menor de 150 mmHg, el umbral del protocolo para indicarlo; los autores no atribuyen esa diferencia a un sesgo."
               ]
             }
           },
@@ -5438,7 +5447,8 @@
             "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE"
+            "omisiones": "VERDE",
+            "nota": "Sustituye la frase publicada de: limitacion."
           }
         },
         {
@@ -5644,7 +5654,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "comparador",
@@ -5653,7 +5663,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "poblacion",
@@ -5662,7 +5672,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "desenlace",
@@ -5671,7 +5681,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "tamano",
@@ -5680,7 +5690,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "pacientes",
@@ -5689,7 +5699,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "separacion",
@@ -5698,7 +5708,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "limitacion",
@@ -5707,7 +5717,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "no_informa",
@@ -5781,10 +5791,11 @@
           "id": 69,
           "diseno": {
             "intervencion": {
-              "frase": "CLOVERS, en su estrategia restrictiva, suspendía los líquidos, salvo bolos a criterio clínico hasta un total de 2 litros (incluido el previo a la aleatorización) y de rescate de 500 ml ante criterios preespecificados, e iniciaba o ajustaba norepinefrina.",
+              "frase": "CLOVERS, en su estrategia restrictiva, priorizaba vasopresores tempranos (norepinefrina) y suspendía los líquidos, salvo bolos a criterio clínico hasta 2 litros en total (incluido el previo a la aleatorización) y de rescate de 500 ml ante criterios preespecificados; en ambos grupos, el equipo clínico podía dar líquidos o vasopresores en cualquier momento si lo consideraba en interés del paciente.",
               "cita": [
                 "La intervención fue una estrategia restrictiva de fluidos con priorización temprana de vasopresores: se suspendían los líquidos de mantenimiento y en bolo, permitiendo, a criterio del equipo clínico y sin necesidad de cumplir criterios, bolos hasta un total de 2 litros (incluido el líquido previo a la aleatorización), y bolos de rescate de 500 ml ante criterios preespecificados",
-                "mientras se iniciaba o ajustaba norepinefrina"
+                "mientras se iniciaba o ajustaba norepinefrina",
+                "aunque en ambos brazos el equipo clínico podía administrar fluidos o vasopresores en cualquier momento si lo consideraba en el mejor interés del paciente"
               ]
             },
             "comparador": {
@@ -5839,7 +5850,8 @@
             "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE"
+            "omisiones": "VERDE",
+            "nota": "Sustituye la frase publicada de: intervencion."
           }
         },
         {
@@ -5944,11 +5956,11 @@
               ]
             },
             "separacion": {
-              "frase": "PITSTOP-Fluids registró en la ambulancia una mediana de 1500 mL en el grupo liberal frente a 500 mL en el habitual; en las primeras 24 horas del hospital los volúmenes fueron similares (1225 frente a 1500 mL) y recibieron vasopresores el 22.0% frente al 18.2%.",
+              "frase": "PITSTOP-Fluids registró en la ambulancia una mediana de 1500 mL en el grupo liberal frente a 500 mL en el habitual, y de 3000 frente a 2030 mL al sumar las primeras 24 horas del hospital, en las que recibieron vasopresores el 22.0% del liberal y el 18.2% del habitual (diferencia 3.8 puntos; IC 95%, −0.5 a 8.2).",
               "cita": [
                 "En la ambulancia, el grupo liberal recibió una mediana de 1500 mL frente a 500 mL el habitual.",
-                "En las primeras 24 horas del hospital, los volúmenes de líquidos fueron similares, con una mediana de 1225 mL (RIC 960-2275) en el grupo liberal frente a 1500 mL (RIC 930-2500) en el habitual",
-                "y recibieron vasopresores el 22.0% del grupo liberal frente al 18.2% del habitual"
+                "En las primeras 24 horas del hospital, los volúmenes de líquidos fueron similares, con una mediana de 1225 mL (RIC 960-2275) en el grupo liberal frente a 1500 mL (RIC 930-2500) en el habitual; sumado lo recibido en la ambulancia, la mediana del total fue de 3000 mL (RIC 2000-4000) en el liberal frente a 2030 mL (RIC 1100-3100) en el habitual",
+                "y recibieron vasopresores el 22.0% del grupo liberal frente al 18.2% del habitual (diferencia 3.8 puntos; IC 95%, −0.5 a 8.2)"
               ]
             },
             "limitacion": {
@@ -5965,7 +5977,8 @@
             "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE"
+            "omisiones": "VERDE",
+            "nota": "Sustituye la frase publicada de: separacion."
           }
         }
       ],
@@ -6008,7 +6021,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "El cristaloide balanceado y la forma de usarlo no son iguales en estos ensayos.",
           "guia": "El cristaloide balanceado con el nombre que le da el resumen, contra qué se comparó, para qué usos y durante cuánto tiempo debía emplearse y, si el resumen lo da, cómo se entregaba (bolsas idénticas, asignación por unidad y mes): «SIGLA comparó <cristaloide balanceado> con solución salina …». Reglas del protocolo, nunca los volúmenes recibidos. Una oración breve."
         },
@@ -6017,7 +6030,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Los criterios de entrada son distintos.",
           "guia": "Criterios de inclusión tal como los da el apartado de población del resumen (no las características de la muestra reclutada) y, al final, si el resumen los da, el número y el tipo de centros (unidades, centros u hospitales) y el país o países, con sus mismas palabras: «SIGLA incluyó …, en N unidades de <país>.» Un centro único se escribe «en un centro …», sin «solo» ni «único». Una oración breve."
         },
@@ -6026,7 +6039,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "El desenlace primario no es el mismo en todos.",
           "guia": "El desenlace o los desenlaces primarios, con la palabra del resumen («primario» o «principal»), el plazo solo si la cita lo da y el subgrupo si se definió en uno; sin resultado: «SIGLA midió como desenlace primario …[, a N días].» Si hay coprimarios, se nombran todos. Una oración breve."
         },
@@ -6035,7 +6048,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "",
           "guia": "Pacientes analizados (o aleatorizados o incluidos, si el resumen no da los analizados), con el mismo verbo que la cita: «SIGLA analizó N pacientes.» El tamaño previsto va solo si el resumen dice que no se alcanzó o que el ensayo terminó antes de tiempo; el motivo, solo si el resumen lo da, copiado como hecho y con sus palabras (futilidad, señales de daño, pandemia, reclutamiento lento, fin de la financiación): «SIGLA analizó N pacientes de los M previstos[, <motivo>].» Nunca su consecuencia ni su interpretación: ni «poco poder», ni a qué grupo afectaba, ni a qué lo atribuyen los autores. Una oración breve."
         },
@@ -6044,7 +6057,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "A quién se incluyó de verdad, en lo decisivo: el rasgo que más condiciona a qué pacientes se parece el ensayo (médicos o quirúrgicos, sepsis, gravedad, líquido recibido antes de entrar, a quién se excluyó), con una o dos cifras. «SIGLA incluyó pacientes …». No se enumeran todas las características basales. Sin resultados de subgrupo, con una sola excepción: si el resumen destaca una señal de seguridad (posible daño) en un subgrupo, se nombra al final, con su proporción si el resumen la da, la intervención con la que se observó y la cautela que el resumen le pone, atribuida y sin las cifras de cada grupo. Un subgrupo de eficacia no se nombra, aunque su interacción sea significativa."
         },
@@ -6053,7 +6066,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "Cómo se aplicó la comparación en la práctica, en lo esencial: cuánto del líquido asignado se usó y cuánto del otro líquido o de cristaloides ajenos al estudio se recibió, antes o después de la asignación, como lo dé el resumen. Una oración con las cifras clave y cada cifra en su grupo, tal como las da la cita."
         },
@@ -6062,7 +6075,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "La limitación o las dos limitaciones principales que señala la evaluación crítica del resumen (centro único, estudio abierto, cierre anticipado, falta de poder, contaminación entre grupos, validez externa), en una oración y atribuyendo lo que sea valoración («según su resumen», «sus autores advierten»). La cita son las oraciones del resumen que las enuncian."
         },
@@ -6110,10 +6123,11 @@
               ]
             },
             "separacion": {
-              "frase": "SMART mantuvo en el análisis principal la exposición a cristaloide no asignado tras un cruce mensual en pacientes que permanecían ingresados, y en el grupo balanceado podía usarse salina ante hiperpotasemia o lesión cerebral.",
+              "frase": "SMART mantuvo en el análisis principal la exposición a cristaloide no asignado tras un cruce mensual (sin quienes pasaron un cruce o cambiaron de unidad, razón de momios del desenlace primario 0,93; IC 95%, 0,83 a 1,05); ambos grupos podían pedir el no asignado si el clínico lo consideraba necesario para un tratamiento seguro, y el balanceado, usar salina ante hiperpotasemia o lesión cerebral.",
               "cita": [
-                "la única fuente de contaminación identificada, la exposición a cristaloide no asignado tras un cruce mensual en pacientes que permanecían ingresados, se mantuvo en el análisis principal",
-                "en ambos grupos el cristaloide no asignado podía pedirse a farmacia si el clínico lo consideraba necesario para un tratamiento seguro, y en el grupo balanceado podía usarse salina ante hiperpotasemia o lesión cerebral, con el umbral de gravedad que fijara el clínico"
+                "la exposición a cristaloide no asignado tras un cruce mensual en pacientes que permanecían ingresados, se mantuvo en el análisis principal y se abordó en análisis de sensibilidad con razones de momios en la misma dirección, aunque con un IC 95% que incluyó el 1: 0,91 (IC 95%, 0,82 a 1,02) simulando un periodo de lavado y 0,93 (IC 95%, 0,83 a 1,05) excluyendo a quienes pasaron un cruce o cambiaron de unidad.",
+                "en ambos grupos el cristaloide no asignado podía pedirse a farmacia si el clínico lo consideraba necesario para un tratamiento seguro, y en el grupo balanceado podía usarse salina ante hiperpotasemia o lesión cerebral",
+                "El desenlace primario ocurrió en 1139 de 7942 pacientes del grupo de cristaloides balanceados (14,3%) frente a 1211 de 7860 del grupo salino (15,4%), con una razón de momios condicional de 0,90 (IC 95%, 0,82 a 0,99; p = 0,04)"
               ]
             },
             "limitacion": {
@@ -6129,7 +6143,8 @@
             "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE"
+            "omisiones": "VERDE",
+            "nota": "Sustituye la frase publicada de: separacion."
           }
         },
         {
@@ -6170,8 +6185,11 @@
               ]
             },
             "separacion": {
-              "frase": "PLUS registró que, tras la aleatorización, el 63.0% del grupo BMES recibió 500 ml o más de salino abierto, sobre todo para administrar medicamentos de compatibilidad no probada con la balanceada, frente al 3.5% de cruce en sentido contrario en el grupo salino.",
-              "cita": "tras la aleatorización, el 63.0% de los pacientes del grupo BMES recibió 500 ml o más de salino de forma abierta, sobre todo para administrar medicamentos cuya compatibilidad con la solución balanceada no se había probado, frente a solo el 3.5% de cruce en sentido contrario en el grupo salino"
+              "frase": "PLUS registró que, tras la aleatorización, el 63.0% del grupo BMES recibió 500 ml o más de salino abierto, sobre todo para administrar medicamentos de compatibilidad no probada con la balanceada, frente al 3.5% de cruce en sentido contrario en el grupo salino; fuera de la unidad no se dictaba el líquido, que sus autores reconocen no haber controlado ni registrado por completo.",
+              "cita": [
+                "tras la aleatorización, el 63.0% de los pacientes del grupo BMES recibió 500 ml o más de salino de forma abierta, sobre todo para administrar medicamentos cuya compatibilidad con la solución balanceada no se había probado, frente a solo el 3.5% de cruce en sentido contrario en el grupo salino",
+                "fuera de la unidad el protocolo no dictaba el líquido, que los autores reconocen no haber controlado ni registrado por completo"
+              ]
             },
             "limitacion": {
               "frase": "PLUS detuvo el reclutamiento antes de lo previsto por la pandemia de COVID-19 y, según su resumen, existió una contaminación relevante entre los brazos, aunque los análisis de sensibilidad arrojaron resultados similares a los del análisis principal.",
@@ -6186,7 +6204,8 @@
             "fecha": "2026-12-23",
             "cotejo": "VERDE",
             "fiscal": "VERDE",
-            "omisiones": "VERDE"
+            "omisiones": "VERDE",
+            "nota": "Sustituye la frase publicada de: separacion."
           }
         },
         {
@@ -6289,7 +6308,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "poblacion",
@@ -6298,7 +6317,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "desenlace",
@@ -6307,7 +6326,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "tamano",
@@ -6317,7 +6336,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "pacientes",
@@ -6326,7 +6345,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "separacion",
@@ -6335,7 +6354,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "limitacion",
@@ -6344,7 +6363,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260
+          "max": 400
         },
         {
           "clave": "no_informa",
@@ -6561,7 +6580,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "El fármaco no es el mismo en estos ensayos.",
           "guia": "El fármaco con el nombre, la dosis y la vía que da el resumen, y contra qué se comparó, con lo que el resumen diga del tratamiento al que se sumaba el placebo: «SIGLA comparó <fármaco> oral, N mg una vez al día, frente a placebo equivalente[, sumado a …].» Lo que establecía el protocolo, nunca lo que ocurrió en la práctica. Una oración breve."
         },
@@ -6570,7 +6589,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "La exigencia de diabetes y los límites de filtrado glomerular y de albuminuria son distintos.",
           "guia": "Criterios de inclusión tal como los da el apartado de población del resumen (no las características de la muestra reclutada): si se exigía diabetes tipo 2 o se admitía a pacientes con y sin diabetes, el intervalo de la tasa de filtrado glomerular estimada y el de albuminuria (razón de albúmina a creatinina en orina) con sus cifras, y el tratamiento con bloqueo del sistema renina-angiotensina que se pedía, con las palabras del resumen: «SIGLA incluyó adultos con …, una tasa de filtrado glomerular estimada de N a M ml/min/1.73 m2 y …». Una oración breve."
         },
@@ -6579,7 +6598,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Los componentes del desenlace primario no son los mismos en todos.",
           "guia": "El desenlace primario, con la palabra del resumen («primario»), y todos sus componentes como los nombra el resumen, incluido el que mide el deterioro de la función renal (duplicación de la creatinina o descenso del filtrado glomerular, con su umbral); sin resultado: «SIGLA midió como desenlace primario un compuesto de …». Una oración breve."
         },
@@ -6588,7 +6607,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "",
           "guia": "Pacientes aleatorizados, con el mismo verbo que la cita, y, si el resumen los da, el número de centros y de países, con sus mismas palabras: «SIGLA aleatorizó N pacientes en M centros de P países.» Si el resumen dice que el ensayo terminó antes de tiempo, se dice, con los eventos primarios acumulados o revisados y los previstos si el resumen los da, y con el hecho que el resumen da como motivo, copiado con sus palabras. Nunca su consecuencia ni su interpretación: ni «poco poder», ni a qué grupo favorecía, ni a qué lo atribuyen los autores. Una oración breve."
         },
@@ -6597,7 +6616,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "A quién se incluyó de verdad, en lo decisivo: la función renal de la muestra reclutada (tasa de filtrado glomerular media y, si el resumen la da, la proporción por debajo de 30 ml/min/1.73 m2), la albuminuria (razón mediana de albúmina a creatinina) y qué proporción tenía o no tenía diabetes, con sus cifras. «SIGLA incluyó pacientes con …». No se enumeran todas las características basales. Sin resultados de subgrupo, con una sola excepción: si el resumen destaca una señal de seguridad (posible daño) en un subgrupo, se nombra al final, con su proporción si el resumen la da, la intervención con la que se observó y la cautela que el resumen le pone, atribuida y sin las cifras de cada grupo. Un subgrupo de eficacia no se nombra, aunque su interacción sea significativa."
         },
@@ -6606,7 +6625,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "rotulo": "Cómo se aplicó la comparación",
           "entrada": "Para interpretarlo.",
           "guia": "Cómo se aplicó la comparación en la práctica, en lo esencial: cuánto duró el seguimiento, si hubo una fase de preinclusión y qué se exigía en ella, y los cambios del protocolo o del reclutamiento durante el ensayo que el resumen describa. Una oración con las cifras clave, tal como las da la cita. El cumplimiento o las suspensiones del tratamiento asignado van aquí si el resumen los da; si no los da, se anota en `no_informa`."
@@ -6616,7 +6635,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "La limitación o las dos limitaciones principales que señala la evaluación crítica del resumen (cierre anticipado, a quién se excluyó, desenlace dominado por marcadores subrogados, datos que no se recogieron), en una oración y atribuyendo lo que sea valoración («según su resumen», «según sus autores»). Si el resumen acota a quién se aplica el resultado con una lista de condiciones, se nombran todas o ninguna. La cita son las oraciones del resumen que las enuncian."
         },
@@ -6857,7 +6876,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "El dispositivo no es el mismo en estos ensayos.",
           "guia": "El dispositivo con el nombre que le da el resumen (soporte vital extracorpóreo, bomba de flujo microaxial, contrapulsación con balón intraaórtico), cuándo debía colocarse y cuánto debía mantenerse, si el resumen lo da, y a qué tratamiento se añadía, con el nombre que el resumen da a ese tratamiento: «SIGLA añadió a … el/la …». Reglas del protocolo, nunca lo que ocurrió en la práctica. Una oración breve."
         },
@@ -6866,7 +6885,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Lo que el protocolo permitía al grupo de comparación tampoco es igual.",
           "guia": "El grupo sin el dispositivo, con el nombre que el resumen da a su tratamiento (tratamiento médico habitual solo, atención estándar sola, no usar balón) y lo que el protocolo le permitía o le prohibía (el cruce al dispositivo, la escalada a otro soporte): «SIGLA comparó con …». Reglas del protocolo, nunca cuántos pacientes cruzaron o recibieron otro soporte (eso va en `separacion`). Una oración breve."
         },
@@ -6875,7 +6894,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Los criterios de entrada son distintos.",
           "guia": "Criterios de inclusión tal como los da el apartado de población del resumen (no las características de la muestra reclutada): la edad si era criterio, el tipo de infarto (con o sin elevación del segmento ST) y si se exigía una revascularización temprana planeada. Cómo se definió el choque y a quién se excluyó va en `pacientes`: «SIGLA incluyó … con infarto … y choque cardiogénico …». Una oración breve."
         },
@@ -6884,7 +6903,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "El plazo del desenlace primario no es el mismo en todos.",
           "guia": "El desenlace o los desenlaces primarios, con la palabra del resumen («primario» o «principal») y el plazo solo si la cita lo da; sin resultado: «SIGLA midió como desenlace primario …[, a los N días].» Si hay coprimarios, se nombran todos. Una oración breve."
         },
@@ -6893,7 +6912,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "",
           "guia": "Pacientes aleatorizados y, si el resumen los da, los analizados, con el mismo verbo que la cita, y el número de centros y el país o países, con sus mismas palabras: «SIGLA aleatorizó N pacientes en M centros de <país>[; se analizaron K].» El tamaño previsto va solo si el resumen dice que no se alcanzó o que el ensayo terminó antes de tiempo; el motivo, solo si el resumen lo da, copiado como hecho y con sus palabras. Nunca su consecuencia ni su interpretación: ni «poco poder», ni a qué grupo afectaba, ni a qué lo atribuyen los autores. Una oración breve."
         },
@@ -6902,7 +6921,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "A quién se incluyó de verdad, en lo decisivo: lo que el ensayo exigía para definir el choque o a quién excluyó, cuando el resumen lo destaca (lactato, fracción de eyección, coma tras un paro cardiaco, reanimación prolongada, horas en choque), y uno o dos rasgos de la muestra reclutada que condicionen a qué pacientes se parece (reanimación antes de la aleatorización, catecolaminas), con sus cifras. «SIGLA exigía … ; …». No se enumeran todas las características basales. Sin resultados de subgrupo, con una sola excepción: si el resumen destaca una señal de seguridad (posible daño) en un subgrupo, se nombra al final, con su proporción si el resumen la da, la intervención con la que se observó y la cautela que el resumen le pone, atribuida y sin las cifras de cada grupo. Un subgrupo de eficacia no se nombra, aunque su interacción sea significativa."
         },
@@ -6911,7 +6930,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "Cómo se aplicó la comparación en la práctica, en lo esencial: en cuántos pacientes del grupo del dispositivo se colocó o no se colocó, y cuántos del grupo de comparación recibieron ese dispositivo u otro soporte circulatorio mecánico, como lo dé el resumen. Una oración con las cifras clave y cada cifra en su grupo, tal como las da la cita."
         },
@@ -6920,7 +6939,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "La limitación o las dos limitaciones principales que señala la evaluación crítica del resumen (estudio abierto, cruces entre grupos, falta de poder, criterios de inclusión estrictos, validez externa) y, si el resumen la destaca, la financiación por el fabricante del dispositivo, en una oración y atribuyendo lo que sea valoración («según su resumen», «sus autores advierten»). La cita son las oraciones del resumen que las enuncian."
         },
@@ -7148,7 +7167,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "El fármaco no es el mismo en estos ensayos.",
           "guia": "El fármaco con el nombre, la dosis y la vía que da el resumen, y contra qué se comparó, con lo que el resumen diga del tratamiento al que se añadían: «SIGLA comparó <fármaco> oral, N mg una vez al día, frente a placebo[, añadidos a …].» Ese tratamiento se nombra con las palabras del resumen («terapia», «tratamiento habitual», «tratamiento estándar»), sin el calificativo «recomendada», que la página no usa. Lo que establecía el protocolo, nunca lo que ocurrió en la práctica. Una oración breve."
         },
@@ -7157,7 +7176,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "La fracción de eyección exigida no es la misma en todos.",
           "guia": "Criterios de inclusión tal como los da el resumen en su pregunta de investigación o en sus criterios de inclusión (no las características de la muestra reclutada): la clase funcional, el límite de la fracción de eyección con su cifra, lo que se exigía del péptido natriurético y, si el resumen los da ahí, la edad mínima, otros requisitos (cardiopatía estructural, tratamiento de base), si se admitía a pacientes con o sin diabetes y si podían estar hospitalizados, con las palabras del resumen: «SIGLA incluyó adultos con insuficiencia cardiaca en clase funcional …, fracción de eyección … y …». Una oración breve."
         },
@@ -7166,7 +7185,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "El componente de insuficiencia cardiaca del desenlace primario no se define igual en todos.",
           "guia": "El desenlace primario, con la palabra del resumen («primario»), y sus componentes; el componente de insuficiencia cardiaca se describe por los eventos que lo definen en el resumen (hospitalización, o hospitalización o visita urgente, con el requisito que el resumen dé), no por su rótulo; sin resultado: «SIGLA midió como desenlace primario un compuesto de …». Una oración breve."
         },
@@ -7175,7 +7194,7 @@
           "tipo": "diseno",
           "lugar": "juntos",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "",
           "guia": "Pacientes aleatorizados, con el mismo verbo que la cita, y, si el resumen los da, el número de centros y de países, con sus mismas palabras: «SIGLA aleatorizó N pacientes en M centros de P países.» Si el resumen dice que el reclutamiento planeado se amplió durante el ensayo, se dice, con sus cifras y con las condiciones que da el resumen, copiadas con sus palabras. Nunca su consecuencia ni su interpretación. Una oración breve."
         },
@@ -7184,7 +7203,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "A quién se incluyó de verdad, en lo decisivo: la edad media y la fracción de eyección media de la muestra reclutada y qué proporción tenía diabetes, con sus cifras, y lo que el resumen destaque de la clase funcional, del tratamiento de base o de a quién se incluyó de forma deliberada. «SIGLA incluyó pacientes con …». No se enumeran todas las características basales. Sin resultados de subgrupo, con una sola excepción: si el resumen destaca una señal de seguridad (posible daño) en un subgrupo, se nombra al final, con su proporción si el resumen la da, la intervención con la que se observó y la cautela que el resumen le pone, atribuida y sin las cifras de cada grupo. Un subgrupo de eficacia no se nombra, aunque su interacción sea significativa."
         },
@@ -7193,7 +7212,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "rotulo": "Cómo se aplicó la comparación",
           "entrada": "Para interpretarlo.",
           "guia": "Cómo se aplicó la comparación en la práctica, en lo esencial: cuánto duró el seguimiento y cuántos pacientes dejaron de tomar el tratamiento asignado por razones distintas a la muerte, con las cifras del resumen. Una oración con las cifras clave, tal como las da la cita. Si el resumen no da cuántos dejaron el tratamiento asignado, se anota en `no_informa`."
@@ -7203,7 +7222,7 @@
           "tipo": "contexto",
           "lugar": "ficha",
           "obligatorio": true,
-          "max": 260,
+          "max": 400,
           "entrada": "Para interpretarlo.",
           "guia": "La limitación o las dos limitaciones principales que señala la evaluación crítica del resumen (un desenlace primario impulsado por las hospitalizaciones, una secuencia jerárquica de pruebas que se detuvo, la discontinuación del tratamiento, a quién no se generalizan los hallazgos), en una oración y atribuyendo lo que sea valoración («según su resumen», «según sus autores»). Si el resumen acota a quién se aplica el resultado con una lista de condiciones, se nombran todas o ninguna. La cita son las oraciones del resumen que las enuncian."
         },
