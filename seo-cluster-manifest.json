@@ -172,7 +172,7 @@
     "category": "Medicina Crítica",
     "path": "/medicina-critica/renal-acido-base/",
     "url": "https://resumenestrials.com/medicina-critica/renal-acido-base/",
-    "count": 31,
+    "count": 32,
     "trial_ids": [
       "6",
       "9",
@@ -204,7 +204,8 @@
       "253",
       "376",
       "406",
-      "408"
+      "408",
+      "466"
     ]
   },
   "hemodinamica-cardiovascular": {
@@ -292,7 +293,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/cardiovascular/",
     "url": "https://resumenestrials.com/medicina-interna/cardiovascular/",
-    "count": 125,
+    "count": 128,
     "trial_ids": [
       "15",
       "18",
@@ -418,7 +419,10 @@
       "447",
       "451",
       "452",
-      "448"
+      "448",
+      "470",
+      "473",
+      "474"
     ]
   },
   "infecciosas": {
@@ -545,7 +549,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/neurologia/",
     "url": "https://resumenestrials.com/medicina-interna/neurologia/",
-    "count": 42,
+    "count": 43,
     "trial_ids": [
       "16",
       "19",
@@ -588,7 +592,8 @@
       "447",
       "448",
       "459",
-      "464"
+      "464",
+      "474"
     ]
   },
   "neumologia": {

@@ -5003,6 +5003,178 @@
           "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
         }
       }
+    },
+    {
+      "id": 466,
+      "fecha": "2026-12-24",
+      "huella": "93ba72ef7147d791",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si la glutamina enteral suplementaria adelanta el alta hospitalaria con vida, frente a placebo, en adultos con quemaduras graves."
+        }
+      }
+    },
+    {
+      "id": 470,
+      "fecha": "2026-12-24",
+      "huella": "dade2f378ca60626",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si una estrategia de seguimiento con una prueba funcional cardiaca sistemática un año después de una intervención coronaria percutánea reduce la muerte, el infarto de miocardio o la hospitalización por angina inestable a 2 años, frente a la atención habitual, en pacientes de alto riesgo."
+        }
+      }
+    },
+    {
+      "id": 473,
+      "fecha": "2026-12-24",
+      "huella": "82d59445eb500ad8",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si añadir la revascularización por intervención coronaria percutánea al tratamiento médico óptimo reduce la muerte por cualquier causa o la hospitalización por insuficiencia cardiaca en pacientes con disfunción grave del ventrículo izquierdo por enfermedad coronaria extensa y miocardio viable."
+        }
+      }
+    },
+    {
+      "id": 474,
+      "fecha": "2026-12-24",
+      "huella": "220b5a48e65faf53",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
+        }
+      }
     }
   ],
   "preguntas": [

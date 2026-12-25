@@ -1,5 +1,118 @@
 [
  {
+  "id": 474,
+  "tipo": "razon",
+  "desenlace": "Muerte por cualquier causa tras una mediana de 5.6 años, invitar a un cribado cardiovascular frente a no invitar",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con invitación",
+   "Menor riesgo sin invitación"
+  ],
+  "filas": [
+   {
+    "valor": "0.95",
+    "inferior": "0.90",
+    "superior": "1.00",
+    "cita": "hazard ratio 0.95; intervalo de confianza del 95% 0.90 a 1.00",
+    "pdf": {
+     "archivo": "DANCAVAS - Five-Year Outcomes of the Danish Cardiovascular Screening (DANCAVAS) Trial.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.95; 95% confidence interval [CI], 0.90 to 1.00"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "DANCAVAS - Five-Year Outcomes of the Danish Cardiovascular Screening (DANCAVAS) Trial.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was death from any cause"
+  },
+  "nota": "La diferencia no fue significativa; según los autores, el intervalo va desde ninguna reducción hasta una del 10%"
+ },
+ {
+  "id": 473,
+  "tipo": "razon",
+  "desenlace": "Muerte por cualquier causa u hospitalización por insuficiencia cardiaca en una mediana de 41 meses, intervención coronaria percutánea (ICP) más tratamiento médico frente a tratamiento médico solo",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con ICP",
+   "Menor riesgo sin ICP"
+  ],
+  "filas": [
+   {
+    "valor": "0.99",
+    "inferior": "0.78",
+    "superior": "1.27",
+    "cita": "hazard ratio sin ajustar 0.99 (intervalo de confianza del 95% 0.78 a 1.27",
+    "pdf": {
+     "archivo": "REVIVED-BCIS2 - Percutaneous Revascularization for Ischemic Left Ventricular Dysfunction.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.99; 95% confidence interval [CI], 0.78 to 1.27"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "REVIVED-BCIS2 - Percutaneous Revascularization for Ischemic Left Ventricular Dysfunction.pdf",
+   "pagina": 7,
+   "texto": "Primary Outcome of Death from Any Cause or Hospitalization"
+  }
+ },
+ {
+  "id": 470,
+  "tipo": "razon",
+  "desenlace": "Muerte, infarto u hospitalización por angina inestable a 2 años, prueba funcional sistemática frente a atención habitual",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con prueba sistemática",
+   "Menor riesgo con atención habitual"
+  ],
+  "filas": [
+   {
+    "valor": "0.90",
+    "inferior": "0.61",
+    "superior": "1.35",
+    "cita": "hazard ratio 0.90; intervalo de confianza del 95% 0.61 a 1.35",
+    "pdf": {
+     "archivo": "POST-PCI - Routine Functional Testing or Standard Care in High-Risk Patients after PCI.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.90; 95% confidence interval [CI], 0.61 to 1.35"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "POST-PCI - Routine Functional Testing or Standard Care in High-Risk Patients after PCI.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a composite of death from any cause, myocardial infarction, or hospitalization for unstable angina at 2 years"
+  }
+ },
+ {
+  "id": 466,
+  "tipo": "razon",
+  "desenlace": "Alta hospitalaria con vida en 90 días, glutamina enteral frente a placebo",
+  "medida": "Hazard ratio de subdistribución",
+  "sentido": [
+   "Alta más rápida con placebo",
+   "Alta más rápida con glutamina"
+  ],
+  "filas": [
+   {
+    "valor": "0.91",
+    "inferior": "0.80",
+    "superior": "1.04",
+    "cita": "0.91; IC 95%, 0.80 a 1.04",
+    "pdf": {
+     "archivo": "RE-ENERGIZE - A Randomized Trial of Enteral Glutamine for Treatment of Burn Injuries.pdf",
+     "pagina": 1,
+     "texto": "subdistribution hazard ratio for discharge alive, 0.91; 95% confidence interval [CI], 0.80 to 1.04"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "RE-ENERGIZE - A Randomized Trial of Enteral Glutamine for Treatment of Burn Injuries.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the time to discharge alive from the hospital, with data censored at 90 days"
+  }
+ },
+ {
   "id": 465,
   "tipo": "razon",
   "desenlace": "Pancreatitis moderadamente grave o grave durante el ingreso, reanimación agresiva frente a moderada",
