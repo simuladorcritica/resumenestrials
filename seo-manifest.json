@@ -3838,8 +3838,8 @@
     "url": "https://resumenestrials.com/trials/dawn-trombectomia-6-24-horas-tras-ictus-cuidado-estandar/",
     "title": "DAWN: trombectomía de 6 a 24 horas tras un ictus con discordancia entre el déficit y el infarto",
     "relacionados": [
-      91,
       236,
+      91,
       388
     ],
     "seo_title": "DAWN trial: trombectomía de 6 a 24 horas tras un ictus con discordancia entre el déficit y el infarto | Resúmenes Trials",
@@ -14001,6 +14001,7 @@
     "url": "https://resumenestrials.com/trials/tobogm-tratamiento-diabetes-mellitus-gestacional-diagnosticada-principio-embarazo/",
     "title": "TOBOGM: tratamiento de la diabetes mellitus gestacional diagnosticada al principio del embarazo",
     "relacionados": [
+      477,
       484
     ],
     "seo_title": "TOBOGM trial: tratamiento de la diabetes mellitus gestacional diagnosticada al principio del embarazo | Resúmenes Trials",
@@ -15119,6 +15120,7 @@
     "url": "https://resumenestrials.com/trials/chap-tratamiento-hipertension-cronica-leve-embarazo/",
     "title": "CHAP: tratamiento de la hipertensión crónica leve durante el embarazo",
     "relacionados": [
+      477,
       440
     ],
     "seo_title": "CHAP trial: tratamiento de la hipertensión crónica leve durante el embarazo | Resúmenes Trials",
@@ -15351,6 +15353,36 @@
       "question": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca.",
       "answer": "En 9535 pacientes aleatorizados, con enmascaramiento, a ácido tranexámico (1 g intravenoso al inicio y al final de una cirugía no cardiaca) o placebo, de ≥45 años, con riesgo hemorrágico y cardiovascular, ingreso posoperatorio previsto de ≥1 noche y sin trastorno convulsivo, aclaramiento de creatinina <30 ml/min, diálisis ni…",
       "population": "En pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca, ¿el ácido tranexámico reduce a los 30 días el sangrado compuesto frente a placebo, y es no inferior en complicaciones cardiovasculares mayores? Según los autores, este fármaco redujo el sangrado en ensayos grandes de cesárea y cirugía cardiaca; los de la no cardiaca eran pequeños para valorar eventos trombóticos."
+    },
+    "datePublished": "2026-12-25"
+  },
+  "477": {
+    "slug": "gems-criterios-glucemicos-mas-bajos-mas-altos-diagnostico-diabetes-gestacional",
+    "path": "/trials/gems-criterios-glucemicos-mas-bajos-mas-altos-diagnostico-diabetes-gestacional/",
+    "url": "https://resumenestrials.com/trials/gems-criterios-glucemicos-mas-bajos-mas-altos-diagnostico-diabetes-gestacional/",
+    "title": "GEMS: criterios glucémicos más bajos frente a más altos para el diagnóstico de la diabetes gestacional",
+    "relacionados": [
+      440,
+      484
+    ],
+    "seo_title": "GEMS trial: criterios glucémicos más bajos frente a más altos para el diagnóstico de la diabetes gestacional | Resúmenes Trials",
+    "description": "GEMS: En un ensayo neozelandés con seguimiento hasta el alta posparto, que aleatorizó a 4061 mujeres con embarazo único de 24 a 32 semanas, sin diabetes ni…",
+    "clusters": [
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/gems-criterios-glucemicos-mas-bajos-mas-altos-diagnostico-diabetes-gestacional-16x9.jpg",
+      "https://resumenestrials.com/images/trials/gems-criterios-glucemicos-mas-bajos-mas-altos-diagnostico-diabetes-gestacional-4x3.jpg",
+      "https://resumenestrials.com/images/trials/gems-criterios-glucemicos-mas-bajos-mas-altos-diagnostico-diabetes-gestacional-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si diagnosticar y tratar la diabetes gestacional con criterios glucémicos más bajos, en lugar de más altos, reduce los recién nacidos grandes para la edad gestacional en mujeres con embarazo único de 24 a 32 semanas.",
+      "answer": "En un ensayo neozelandés con seguimiento hasta el alta posparto, que aleatorizó a 4061 mujeres con embarazo único de 24 a 32 semanas, sin diabetes ni diabetes gestacional previa, y que ocultó a mujeres, profesionales e investigadores el criterio asignado, pero no el diagnóstico, los criterios glucémicos más bajos (≥92 mg/dl en…",
+      "population": "En embarazadas de 24 a 32 semanas, ¿diagnosticar la diabetes gestacional con umbrales de glucosa más bajos, y tratarla, reduce los recién nacidos grandes para la edad gestacional frente a los más altos, usados en Nueva Zelanda? No hay acuerdo sobre el umbral diagnóstico de esta diabetes, cuyo tratamiento reduce complicaciones. Los criterios bajos, propuestos por consenso por la Asociación Internacional de Grupos de Estudio de…"
     },
     "datePublished": "2026-12-25"
   }
