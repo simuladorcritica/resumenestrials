@@ -415,6 +415,35 @@
   }
  },
  {
+  "id": 460,
+  "tipo": "razon",
+  "desenlace": "Buen estado funcional a 90 días (0 a 3 en la escala de Rankin modificada), trombectomía más tratamiento médico frente a tratamiento médico solo",
+  "medida": "Riesgo relativo ajustado",
+  "sentido": [
+   "Menos pacientes con buen estado con trombectomía",
+   "Más pacientes con buen estado con trombectomía"
+  ],
+  "filas": [
+   {
+    "valor": "1.81",
+    "inferior": "1.26",
+    "superior": "2.60",
+    "cita": "riesgo relativo ajustado 1.81; IC 95% 1.26 a 2.60",
+    "pdf": {
+     "archivo": "BAOCHE - Trial of Thrombectomy 6 to 24 Hours after Stroke Due to Basilar-Artery Occlusion.pdf",
+     "pagina": 1,
+     "texto": "adjusted rate ratio, 1.81; 95% confidence interval [CI], 1.26 to 2.60"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "BAOCHE - Trial of Thrombectomy 6 to 24 Hours after Stroke Due to Basilar-Artery Occlusion.pdf",
+   "pagina": 1,
+   "texto": "A modified Rankin scale score of 0 to 3 (primary outcome)"
+  },
+  "nota": "su desenlace primario se cambió con 215 pacientes ya incluidos; con el original no hubo diferencia estadísticamente significativa"
+ },
+ {
   "id": 459,
   "tipo": "razon",
   "desenlace": "Buen estado funcional a 90 días (0 a 3 en la escala de Rankin modificada)",
