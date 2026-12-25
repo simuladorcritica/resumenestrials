@@ -66,6 +66,35 @@
   }
  },
  {
+  "id": 482,
+  "tipo": "diferencia",
+  "desenlace": "Respuesta clínica y microbiológica combinada del día 19, tebipenem oral menos ertapenem intravenoso, en puntos porcentuales",
+  "medida": "Diferencia ponderada",
+  "sentido": [
+   "Menos respuesta con tebipenem",
+   "Más respuesta con tebipenem"
+  ],
+  "filas": [
+   {
+    "valor": "-3.3",
+    "inferior": "-9.7",
+    "superior": "3.2",
+    "cita": "−3.3 puntos porcentuales; IC 95% −9.7 a 3.2",
+    "pdf": {
+     "archivo": "ADAPT-PO - Oral Tebipenem Pivoxil Hydrobromide in Complicated Urinary Tract Infection.pdf",
+     "pagina": 1,
+     "texto": "−3.3 percentage points; 95% confidence interval [CI], −9.7 to 3.2"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ADAPT-PO - Oral Tebipenem Pivoxil Hydrobromide in Complicated Urinary Tract Infection.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy end point was overall response"
+  },
+  "nota": "se cumplió la no inferioridad porque el límite inferior, −9.7, quedó por encima del margen de −12.5"
+ },
+ {
   "id": 481,
   "tipo": "diferencia",
   "desenlace": "Cambio de peso a los 12 meses, dieta hipocalórica con horario limitado menos la misma dieta sin horario, en kg",
@@ -121,6 +150,76 @@
    "texto": "The main outcomes were time to all-cause mortality"
   },
   "nota": "En los 333 que no estaban intubados y podían recibir cualquier oxigenación, asignada sin enmascarar, la incidencia acumulada de criterios de intubación a 28 días, el otro primario, fue de 41.4% con oxígeno estándar, 43.0% con presión positiva continua en la vía aérea (CPAP) (HR frente a oxígeno estándar, 1.08; IC 95%, 0.71 a 1.63; p = 0.71) y 43.8% con oxígeno nasal de alto flujo (HR, 1.04; IC 95%, 0.69 a 1.55; p = 0.85), también sin diferencias significativas"
+ },
+ {
+  "id": 478,
+  "tipo": "razon",
+  "desenlace": "Muerte por cualquier causa a 28 días, baricitinib más atención habitual frente a atención habitual sola",
+  "medida": "Razón de tasas ajustada por edad",
+  "sentido": [
+   "Menor mortalidad con baricitinib",
+   "Menor mortalidad con atención habitual"
+  ],
+  "filas": [
+   {
+    "valor": "0.87",
+    "inferior": "0.77",
+    "superior": "0.99",
+    "cita": "razón de tasas 0.87; IC 95% 0.77 a 0.99",
+    "pdf": {
+     "archivo": "RECOVERY - Baricitinib in patients admitted to hospital with COVID-19.pdf",
+     "pagina": 1,
+     "texto": "rate ratio 0·87; 95% CI 0·77−0·99"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "RECOVERY - Baricitinib in patients admitted to hospital with COVID-19.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was 28-day mortality"
+  },
+  "nota": "Sin ajustar, la razón fue 0.90 (0.80 a 1.02; P=0.10)"
+ },
+ {
+  "id": 476,
+  "tipo": "razon",
+  "desenlace": "Tasa anualizada ajustada de recaídas confirmadas, ublituximab frente a teriflunomida",
+  "medida": "Razón de tasas",
+  "sentido": [
+   "Menos recaídas con ublituximab",
+   "Menos recaídas con teriflunomida"
+  ],
+  "filas": [
+   {
+    "grupo": "ULTIMATE I",
+    "valor": "0.41",
+    "inferior": "0.27",
+    "superior": "0.62",
+    "cita": "razón de tasas 0.41; IC 95% 0.27 a 0.62",
+    "pdf": {
+     "archivo": "ULTIMATE I and II - Ublituximab versus Teriflunomide in Relapsing Multiple Sclerosis.pdf",
+     "pagina": 1,
+     "texto": "rate ratio, 0.41; 95% confidence interval [CI], 0.27 to 0.62"
+    }
+   },
+   {
+    "grupo": "ULTIMATE II",
+    "valor": "0.51",
+    "inferior": "0.33",
+    "superior": "0.78",
+    "cita": "razón de tasas 0.51; IC 95% 0.33 a 0.78",
+    "pdf": {
+     "archivo": "ULTIMATE I and II - Ublituximab versus Teriflunomide in Relapsing Multiple Sclerosis.pdf",
+     "pagina": 1,
+     "texto": "rate ratio, 0.51; 95% CI, 0.33 to 0.78"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ULTIMATE I and II - Ublituximab versus Teriflunomide in Relapsing Multiple Sclerosis.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was the annualized relapse rate"
+  }
  },
  {
   "id": 475,
