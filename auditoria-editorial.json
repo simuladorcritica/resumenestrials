@@ -3,32 +3,16 @@
   "actualizado": "2026-12-25",
   "estandar": "noviembre de 2026",
   "archivo": {
-    "total": 483,
-    "auditados": 474,
-    "sin_auditar": 9
+    "total": 484,
+    "auditados": 483,
+    "sin_auditar": 1
   },
   "en_revision": [
     128,
-    405,
-    476,
-    478,
-    479,
-    480,
-    481,
-    482,
-    483,
-    485
+    405
   ],
   "sin_auditar": [
-    128,
-    476,
-    478,
-    479,
-    480,
-    481,
-    482,
-    483,
-    485
+    128
   ],
   "con_errores_abiertos": [
     405
@@ -39,6 +23,23 @@
     "MENOR": 19
   },
   "correcciones": [
+    {
+      "id": 484,
+      "fecha": "2026-12-25",
+      "pr": 569,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 9,
+        "MENOR": 7
+      },
+      "texto": "Corregimos 16 errores (9 mayores y 7 menores) que encontró nuestro equipo crítico: omisiones. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
     {
       "id": 457,
       "fecha": "2026-12-24",
