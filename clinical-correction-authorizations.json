@@ -1,15 +1,24 @@
 {
   "schema_version": 1,
-  "base_sha": "4f3faa4b4fc990f4ac36b0769912e606a9839d36",
+  "base_sha": "329c4ff481cd26f3aa70043691af4b0b45bd9004",
   "authorizations": [
     {
-      "id": 138,
+      "id": 456,
       "fields": [
-        "financiacion",
-        "cuerpo",
-        "corto"
+        "corto",
+        "fecha_revision"
       ],
-      "reason": "Corrección con documentos del ensayo (AU-138-20261224-D1, AU-138-20261224-D2, AU-138-20261224-D3, AU-138-20261224-D4, AU-138-20261224-D5, AU-138-20261224-D6, AU-138-20261224-D7, AU-138-20261224-D8, AU-138-20261224-D9, AU-138-20261224-D10, AU-138-20261224-D11, AU-138-20261224-D12, AU-138-20261224-D13, AU-138-20261224-D14, AU-138-20261224-D15); contrainteligencia APROBADA"
+      "reason": "Corrección de un error hallado tras publicar (AU-456-20261224-L1); contrainteligencia APROBADA"
+    },
+    {
+      "id": 457,
+      "fields": [
+        "hallazgo",
+        "cuerpo",
+        "corto",
+        "fecha_revision"
+      ],
+      "reason": "Corrección de un error hallado tras publicar (AU-457-20261224-L1); contrainteligencia APROBADA"
     }
   ]
 }

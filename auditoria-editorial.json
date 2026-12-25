@@ -8,19 +8,16 @@
     "sin_auditar": 1
   },
   "en_revision": [
-    128,
-    457
+    128
   ],
   "sin_auditar": [
     128
   ],
-  "con_errores_abiertos": [
-    457
-  ],
+  "con_errores_abiertos": [],
   "errores_abiertos": {
     "CRÍTICO": 0,
-    "MAYOR": 1,
-    "MENOR": 1
+    "MAYOR": 0,
+    "MENOR": 0
   },
   "correcciones": [
     {
