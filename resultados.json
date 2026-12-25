@@ -1,5 +1,119 @@
 [
  {
+  "id": 465,
+  "tipo": "razon",
+  "desenlace": "Pancreatitis moderadamente grave o grave durante el ingreso, reanimación agresiva frente a moderada",
+  "medida": "Riesgo relativo ajustado",
+  "sentido": [
+   "Menor riesgo con agresiva",
+   "Menor riesgo con moderada"
+  ],
+  "filas": [
+   {
+    "valor": "1.30",
+    "inferior": "0.78",
+    "superior": "2.18",
+    "cita": "riesgo relativo ajustado 1.30; IC 95% 0.78 a 2.18",
+    "pdf": {
+     "archivo": "WATERFALL - Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis.pdf",
+     "pagina": 1,
+     "texto": "adjusted relative risk, 1.30; 95% confidence interval [CI], 0.78 to 2.18"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "WATERFALL - Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the development of moderately severe or severe pancreatitis during the hospitalization"
+  },
+  "nota": "el ensayo carece de potencia para evaluar la eficacia de forma definitiva"
+ },
+ {
+  "id": 464,
+  "tipo": "diferencia",
+  "desenlace": "Ictus hasta las 72 horas o el alta, protección embólica cerebral menos control, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Menos ictus con protección",
+   "Menos ictus sin protección"
+  ],
+  "filas": [
+   {
+    "valor": "-0.6",
+    "inferior": "-1.7",
+    "superior": "0.5",
+    "cita": "−0.6 puntos porcentuales; intervalo de confianza [IC] del 95% −1.7 a 0.5",
+    "pdf": {
+     "archivo": "PROTECTED TAVR - Cerebral Embolic Protection during Transcatheter Aortic-Valve Replacement.pdf",
+     "pagina": 5,
+     "texto": "−0.6 percentage points; 95% confidence interval [CI], −1.7 to 0.5"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "PROTECTED TAVR - Cerebral Embolic Protection during Transcatheter Aortic-Valve Replacement.pdf",
+   "pagina": 3,
+   "texto": "The primary end point was clinical stroke within 72 hours after TAVR or before discharge"
+  },
+  "nota": "El intervalo no descarta un beneficio."
+ },
+ {
+  "id": 462,
+  "tipo": "diferencia",
+  "desenlace": "Hemoglobina glucosilada a las 13 semanas, páncreas biónico menos atención habitual, en puntos porcentuales",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Menor con páncreas biónico",
+   "Menor con atención habitual"
+  ],
+  "filas": [
+   {
+    "valor": "-0.5",
+    "inferior": "-0.6",
+    "superior": "-0.3",
+    "cita": "−0.5 puntos porcentuales (IC 95% −0.6 a −0.3",
+    "pdf": {
+     "archivo": "Multicenter, Randomized Trial of a Bionic Pancreas in Type 1 Diabetes.pdf",
+     "pagina": 1,
+     "texto": "−0.5 percentage points; 95% confidence interval [CI], −0.6 to −0.3"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Multicenter, Randomized Trial of a Bionic Pancreas in Type 1 Diabetes.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the glycated hemoglobin level at 13 weeks"
+  }
+ },
+ {
+  "id": 461,
+  "tipo": "diferencia",
+  "desenlace": "Hemoglobina glucosilada a las 24 semanas, sensor de glucosa menos punción digital, en puntos porcentuales",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Menor con el sensor",
+   "Menor con la punción digital"
+  ],
+  "filas": [
+   {
+    "valor": "-0.5",
+    "inferior": "-0.7",
+    "superior": "-0.3",
+    "cita": "−0.5 puntos porcentuales (IC 95% −0.7 a −0.3",
+    "pdf": {
+     "archivo": "FLASH-UK - Intermittently Scanned Continuous Glucose Monitoring for Type 1 Diabetes.pdf",
+     "pagina": 1,
+     "texto": "−0.5 percentage points; 95% confidence interval [CI], −0.7 to −0.3"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "FLASH-UK - Intermittently Scanned Continuous Glucose Monitoring for Type 1 Diabetes.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the glycated hemoglobin level at 24 weeks"
+  }
+ },
+ {
   "id": 459,
   "tipo": "razon",
   "desenlace": "Buen estado funcional a 90 días (0 a 3 en la escala de Rankin modificada)",
