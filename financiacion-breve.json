@@ -2761,6 +2761,12 @@
    "papel": "Damiano (investigador principal del proyecto según el protocolo) y El-Khatib participaron en el diseño, antes de fundarse Beta Bionics, y en supervisión y redacción, ya empleados y accionistas. Dos comités incluían al NIDDK.",
    "conflictos": "Vínculos con Beta Bionics, entre otros: Russell y Wadwa (consultoría), Beck y Li (fondos a su empleador, promotor y analista). Jafri trabajó con Russell. Se preveía reclutar también con bases de datos y anuncios de la empresa."
   },
+  "463": {
+   "de": "63cdec4c2fcc",
+   "pago": "Financiado por el Instituto Nacional de la Diabetes y las Enfermedades Digestivas y Renales (NIDDK), que patrocinó el ensayo y participó en su diseño; hubo más fondos públicos y de la Asociación Estadounidense de Diabetes.",
+   "papel": "Sanofi aportó glargina y glimepirida; Novo Nordisk, liraglutida; Merck, sitagliptina, y Bristol Myers Squibb, metformina. Becton Dickinson y Roche también donaron material. No intervinieron en diseño, realización ni análisis.",
+   "conflictos": "Buse, Cohen, Kahn, Rasouli y Wexler declaran vínculos con empresas como Novo Nordisk, Sanofi, Merck o Bristol Myers Squibb. Buse recibe además fondos de los NIH y de la Asociación Estadounidense de Diabetes. Burch es del NIDDK."
+  },
   "464": {
    "de": "642c8035801b",
    "pago": "Financiado y patrocinado por Boston Scientific, fabricante del dispositivo Sentinel.",
@@ -2779,11 +2785,41 @@
    "papel": "Emmaus suministró la glutamina y el placebo, y no intervino en el diseño, la ejecución ni el análisis, según el artículo.",
    "conflictos": "Heyland declara el suministro de Emmaus; otros autores declaran vínculos con otras entidades, entre ellos Friedman (Nestlé HealthCare Nutrition) y Stoppe (consultoría anterior para B. Braun, Fresenius y Baxter)."
   },
+  "467": {
+   "de": "dc45b54f8e56",
+   "pago": "Health Research Council de Nueva Zelanda. SOOIL Development, Dexcom y Vodafone New Zealand aportaron equipos, lo único que el artículo les atribuye.",
+   "papel": "Diseñaron el ensayo representantes de la Universidad de Otago, patrocinadora. El protocolo permitía suspenderlo o terminarlo antes al patrocinador, a la autoridad reguladora, al investigador y al fabricante del dispositivo.",
+   "conflictos": "Declaran fondos de Dexcom Williman («financiación del estudio»), De Bock (personal) y Wheeler (metaanálisis); De Bock, también de Medtronic, y equipos de SOOIL. Lewis cocreó OpenAPS; Gunn desarrolla AndroidAPS y Crocket lo usa."
+  },
+  "468": {
+   "de": "f6138a5d03c3",
+   "pago": "Patrocinado por TB Alliance, entidad sin ánimo de lucro que desarrolla fármacos contra la tuberculosis, con fondos de Australia, Alemania, Países Bajos, Reino Unido y la Bill and Melinda Gates Foundation, entre otros.",
+   "papel": "TB Alliance diseñó y realizó el ensayo. Se exigía su consentimiento escrito para difundir la información no publicada que diera y, según el registro, para publicar o usar los datos. No consta quién redactó el manuscrito.",
+   "conflictos": "Firman empleados o antiguos empleados de TB Alliance, como Daniel Everitt, que aprobó el plan estadístico. Crook y Fabiane, autoras de su primera y última versión, Tweed y McHugh declaran financiación de esa entidad."
+  },
+  "469": {
+   "de": "b30363fe0b20",
+   "pago": "Financiado por Boston Scientific, fabricante del equipo de ecografía intravascular previsto en el protocolo (iLab), que según este aportaría los catéteres y dispositivos relacionados.",
+   "papel": "El artículo afirma que la empresa no intervino en el diseño, los datos, el análisis ni la redacción.",
+   "conflictos": "Joo-Yong Hahn y Bon-Kwon Koo declaran financiación de Boston Scientific y de otras empresas; Koo, para investigación y a través de su institución."
+  },
   "470": {
    "de": "9d96127e46bc",
    "pago": "Ensayo financiado por la CardioVascular Research Foundation (Seúl) y Daewoong Pharmaceutical.",
    "papel": "El artículo afirma que los financiadores no intervinieron en el ensayo ni en el manuscrito; el protocolo preveía que la fundación coordinara el manuscrito principal.",
    "conflictos": "Duk-Woo Park declara financiación de investigación de la CardioVascular Research Foundation y de Daewoong Pharmaceutical. Los otros 17 autores declaran no tener intereses."
+  },
+  "471": {
+   "de": "ee5b61230bf9",
+   "pago": "Financiado por Bayer, con una financiación sin restricciones ni acuerdos de confidencialidad entregada al Population Health Research Institute, de Canadá.",
+   "papel": "El Population Health Research Institute diseñó, realizó, analizó y publicó el ensayo. El protocolo nombra como patrocinadores a Hamilton Health Sciences y a ese instituto. El comité directivo decidió enviar el artículo.",
+   "conflictos": "Martin van Eikels es empleado de Bayer (dirige Asuntos Médicos), con acciones y opciones. Declaran vínculos con Bayer Stuart Connolly, Salim Yusuf, Álvaro Avezum y Ma Changsheng: consultoría, honorarios o financiación."
+  },
+  "472": {
+   "de": "32e7ed48a713",
+   "pago": "Financiado por el Belgian Health Care Knowledge Center (KCE), que revisó el protocolo y tenía una representante en el comité directivo. Según el artículo, no influyó en el análisis ni en la publicación.",
+   "papel": "Promotor: Ziekenhuis Oost-Limburg, hospital de siete autores. Según el artículo, no intervino en el análisis; según el protocolo, lo compartía con el comité y tenía la decisión final, salvo publicar los resultados principales.",
+   "conflictos": "El artículo declara que no participó la industria. Declaran vínculos con empresas Wilfried Mullens y otros autores (entre otras, AstraZeneca, Bayer, Boehringer Ingelheim y Novartis); ninguno los declara con el KCE."
   },
   "473": {
    "de": "c53c5ef0806a",
