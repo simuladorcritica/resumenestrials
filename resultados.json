@@ -66,6 +66,35 @@
   }
  },
  {
+  "id": 483,
+  "tipo": "razon",
+  "desenlace": "Sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días, ácido tranexámico frente a placebo",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menos sangrado con ácido tranexámico",
+   "Menos sangrado con placebo"
+  ],
+  "filas": [
+   {
+    "valor": "0.76",
+    "inferior": "0.67",
+    "superior": "0.87",
+    "cita": "hazard ratio (HR) 0.76 (IC 95% 0.67 a 0.87",
+    "pdf": {
+     "archivo": "POISE-3 - Tranexamic Acid in Patients Undergoing Noncardiac Surgery.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.76; 95% confidence interval [CI], 0.67 to 0.87"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "POISE-3 - Tranexamic Acid in Patients Undergoing Noncardiac Surgery.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy outcome was life-threatening bleeding, major bleeding, or bleeding into a critical organ"
+  },
+  "nota": "el ácido tranexámico redujo el sangrado compuesto a los 30 días frente a placebo, pero no se demostró su no inferioridad cardiovascular"
+ },
+ {
   "id": 482,
   "tipo": "diferencia",
   "desenlace": "Respuesta clínica y microbiológica combinada del día 19, tebipenem oral menos ertapenem intravenoso, en puntos porcentuales",
@@ -121,6 +150,48 @@
    "pagina": 1,
    "texto": "The primary outcome was the difference between the two groups in the change from baseline in body weight"
   }
+ },
+ {
+  "id": 480,
+  "tipo": "razon",
+  "desenlace": "Primera exacerbación grave de asma, salbutamol con budesonida frente a salbutamol solo",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con la combinación",
+   "Menor riesgo con salbutamol solo"
+  ],
+  "filas": [
+   {
+    "grupo": "Budesonida 160 µg",
+    "valor": "0.74",
+    "inferior": "0.62",
+    "superior": "0.89",
+    "cita": "hazard ratio 0.74 (IC 95% 0.62 a 0.89",
+    "pdf": {
+     "archivo": "MANDALA - Albuterol–Budesonide Fixed-Dose Combination Rescue Inhaler for Asthma.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.74; 95% confidence interval [CI], 0.62 to 0.89"
+    }
+   },
+   {
+    "grupo": "Budesonida 80 µg",
+    "valor": "0.84",
+    "inferior": "0.71",
+    "superior": "1.00",
+    "cita": "hazard ratio 0.84 (IC 95% 0.71 a 1.00",
+    "pdf": {
+     "archivo": "MANDALA - Albuterol–Budesonide Fixed-Dose Combination Rescue Inhaler for Asthma.pdf",
+     "pagina": 1,
+     "texto": "0.84 (95% CI, 0.71 to 1.00"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "MANDALA - Albuterol–Budesonide Fixed-Dose Combination Rescue Inhaler for Asthma.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy end point was the first event of severe asthma exacerbation in a time-to-event analysis"
+  },
+  "nota": "El análisis principal del plan, en tratamiento, dio un hazard ratio de 0.73 (IC 95% 0.61 a 0.88) con 160 µg y 0.83 (IC 95% 0.70 a 0.99, excluye el 1) con 80 µg"
  },
  {
   "id": 479,

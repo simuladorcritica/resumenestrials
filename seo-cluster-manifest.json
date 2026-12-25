@@ -295,7 +295,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/cardiovascular/",
     "url": "https://resumenestrials.com/medicina-interna/cardiovascular/",
-    "count": 133,
+    "count": 134,
     "trial_ids": [
       "15",
       "18",
@@ -429,7 +429,8 @@
       "471",
       "472",
       "475",
-      "481"
+      "481",
+      "483"
     ]
   },
   "infecciosas": {
@@ -618,7 +619,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/neumologia/",
     "url": "https://resumenestrials.com/medicina-interna/neumologia/",
-    "count": 28,
+    "count": 29,
     "trial_ids": [
       "17",
       "43",
@@ -647,7 +648,8 @@
       "386",
       "398",
       "446",
-      "478"
+      "478",
+      "480"
     ]
   }
 }
