@@ -1,24 +1,17 @@
 {
   "schema_version": 1,
-  "base_sha": "329c4ff481cd26f3aa70043691af4b0b45bd9004",
+  "base_sha": "473ca13302a74e057e7747261d53c315eedd11b4",
   "authorizations": [
     {
-      "id": 456,
+      "id": 484,
       "fields": [
-        "corto",
-        "fecha_revision"
-      ],
-      "reason": "Corrección de un error hallado tras publicar (AU-456-20261224-L1); contrainteligencia APROBADA"
-    },
-    {
-      "id": 457,
-      "fields": [
+        "financiacion",
         "hallazgo",
         "cuerpo",
         "corto",
         "fecha_revision"
       ],
-      "reason": "Corrección de un error hallado tras publicar (AU-457-20261224-L1); contrainteligencia APROBADA"
+      "reason": "Corrección del equipo crítico (AU-484-20261225-D1, AU-484-20261225-D2, AU-484-20261225-D3, AU-484-20261225-D4, AU-484-20261225-D5, AU-484-20261225-D6, AU-484-20261225-D7, AU-484-20261225-D8, AU-484-20261225-D9, AU-484-20261225-D10, AU-484-20261225-D11, AU-484-20261225-D12, AU-484-20261225-D13, AU-484-20261225-D14, AU-484-20261225-D15, AU-484-20261225-D16); contrainteligencia APROBADA"
     }
   ]
 }

@@ -726,7 +726,7 @@
     "relacionados": [
       144,
       130,
-      83
+      131
     ],
     "seo_title": "VITaCCA trial: vitamina C temprana a dosis altas en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "VITaCCA: Sin diferencia significativa en la disfunción orgánica a las 96 horas (p global=0.04, por encima del alfa bilateral de 0.01 fijado en el protocolo)…",
@@ -15122,7 +15122,7 @@
       440
     ],
     "seo_title": "CHAP trial: tratamiento de la hipertensión crónica leve durante el embarazo | Resúmenes Trials",
-    "description": "CHAP: En un ensayo abierto de Estados Unidos, con adjudicación enmascarada, se aleatorizó a 2419 embarazadas de un solo feto, de menos de 23 semanas, con…",
+    "description": "CHAP: En un ensayo abierto estadounidense, con adjudicación enmascarada, se aleatorizó a 2419 embarazadas de un solo feto, <23 semanas, con hipertensión…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/chap-tratamiento-hipertension-cronica-leve-embarazo-16x9.jpg",
@@ -15131,10 +15131,11 @@
     ],
     "intent": {
       "question": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave.",
-      "answer": "En un ensayo abierto de Estados Unidos, con adjudicación enmascarada, se aleatorizó a 2419 embarazadas de un solo feto, de menos de 23 semanas, con hipertensión crónica y presión <160/105 mm Hg (sin medicación, sistólica ≥140 o diastólica ≥90); el 56% tomaba medicación.",
-      "population": "En embarazadas con hipertensión crónica leve, ¿tratar con antihipertensivos para bajar de 140/90 mm Hg reduce las complicaciones del embarazo, sin perjudicar el crecimiento fetal, frente a esperar a que la hipertensión sea grave? Según los autores, el tratamiento reducía la hipertensión grave, pero no se había demostrado que mejorase los resultados de la madre o del hijo, y se asociaba con más recién nacidos pequeños para la…"
+      "answer": "En un ensayo abierto estadounidense, con adjudicación enmascarada, se aleatorizó a 2419 embarazadas de un solo feto, <23 semanas, con hipertensión crónica y presión <160/105 mm Hg (sin medicación, sistólica ≥140 o diastólica ≥90); el 56% tomaba medicación.",
+      "population": "En embarazadas con hipertensión crónica leve, ¿tratar con antihipertensivos para bajar de 140/90 mm Hg reduce las complicaciones sin perjudicar el crecimiento fetal, frente a esperar a que la hipertensión sea grave? Según los autores, en estudios previos el tratamiento reducía la hipertensión grave, sin beneficio demostrado para la madre o el hijo, y se asociaba con más recién nacidos pequeños para la edad gestacional…"
     },
-    "datePublished": "2026-12-25"
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25"
   },
   "481": {
     "slug": "treaty-restriccion-calorica-horario-limitado-comidas-perder-peso",
