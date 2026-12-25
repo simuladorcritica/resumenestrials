@@ -4,8 +4,22 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>COVIDICUS: dexametasona a dosis altas y estrategias de oxigenación en pacientes de cuidados intensivos con insuficiencia respiratoria aguda hipoxémica grave por COVID-19</title>
+    <id>https://resumenestrials.com/trials/covidicus-dexametasona-dosis-altas-estrategias-oxigenacion-pacientes-cuidados-intensivos/</id>
+    <link href="https://resumenestrials.com/trials/covidicus-dexametasona-dosis-altas-estrategias-oxigenacion-pacientes-cuidados-intensivos/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar.</summary>
+  </entry>
+  <entry>
+    <title>CHAP: tratamiento de la hipertensión crónica leve durante el embarazo</title>
+    <id>https://resumenestrials.com/trials/chap-tratamiento-hipertension-cronica-leve-embarazo/</id>
+    <link href="https://resumenestrials.com/trials/chap-tratamiento-hipertension-cronica-leve-embarazo/"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la…</summary>
+  </entry>
   <entry>
     <title>LOGICAL: oxígeno conservador en pacientes sin respuesta tras un paro cardiaco</title>
     <id>https://resumenestrials.com/trials/logical-oxigeno-conservador-oxigeno-liberal-paciente-inconsciente-tras-paro-cardiaco/</id>
@@ -341,19 +355,5 @@
     <link href="https://resumenestrials.com/trials/invictus-rivaroxaban-fibrilacion-auricular-asociada-cardiopatia-reumatica/"/>
     <updated>2026-12-24T00:00:00Z</updated>
     <summary>Evaluar si rivaroxabán es no inferior a un antagonista de la vitamina K para prevenir eventos cardiovasculares en pacientes con fibrilación auricular asociada a cardiopatía reumática.</summary>
-  </entry>
-  <entry>
-    <title>ADVOR: acetazolamida en la insuficiencia cardiaca aguda descompensada con sobrecarga de volumen</title>
-    <id>https://resumenestrials.com/trials/advor-acetazolamida-insuficiencia-cardiaca-aguda-descompensada-sobrecarga-volumen/</id>
-    <link href="https://resumenestrials.com/trials/advor-acetazolamida-insuficiencia-cardiaca-aguda-descompensada-sobrecarga-volumen/"/>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Evaluar si añadir acetazolamida al tratamiento estandarizado con diurético de asa intravenoso aumenta la descongestión con éxito en pacientes con insuficiencia cardiaca aguda descompensada y sobrecarga de volumen.</summary>
-  </entry>
-  <entry>
-    <title>SECURE: estrategia con polipíldora en la prevención cardiovascular secundaria</title>
-    <id>https://resumenestrials.com/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria/</id>
-    <link href="https://resumenestrials.com/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria/"/>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente.</summary>
   </entry>
 </feed>

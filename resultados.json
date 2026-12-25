@@ -1,5 +1,62 @@
 [
  {
+  "id": 484,
+  "tipo": "razon",
+  "desenlace": "Compuesto de preeclampsia con criterios de gravedad, parto prematuro por indicación médica antes de las 35 semanas, desprendimiento de placenta o muerte fetal o neonatal",
+  "medida": "Riesgo relativo ajustado",
+  "sentido": [
+   "Menor riesgo con tratamiento activo",
+   "Menor riesgo con el control"
+  ],
+  "filas": [
+   {
+    "valor": "0.82",
+    "inferior": "0.74",
+    "superior": "0.92",
+    "cita": "riesgo relativo ajustado 0.82 (IC 95% 0.74 a 0.92",
+    "pdf": {
+     "archivo": "CHAP - Treatment for Mild Chronic Hypertension during Pregnancy.pdf",
+     "pagina": 1,
+     "texto": "adjusted risk ratio of 0.82 (95% confidence interval [CI], 0.74 to 0.92"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "CHAP - Treatment for Mild Chronic Hypertension during Pregnancy.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a composite of preeclampsia with severe features"
+  }
+ },
+ {
+  "id": 479,
+  "tipo": "razon",
+  "desenlace": "Muerte a los 60 días, dexametasona a dosis altas frente a dosis estándar o placebo",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor mortalidad con dosis altas",
+   "Menor mortalidad con el control"
+  ],
+  "filas": [
+   {
+    "valor": "0.96",
+    "inferior": "0.69",
+    "superior": "1.33",
+    "cita": "hazard ratio (HR) de 0.96 (IC 95%, 0.69 a 1.33",
+    "pdf": {
+     "archivo": "COVIDICUS - High-Dose Dexamethasone and.pdf",
+     "pagina": 1,
+     "texto": "HR, 0.96 [95% CI, 0.69-1.33]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "COVIDICUS - High-Dose Dexamethasone and.pdf",
+   "pagina": 1,
+   "texto": "The main outcomes were time to all-cause mortality"
+  },
+  "nota": "En los 333 que no estaban intubados y podían recibir cualquier oxigenación, asignada sin enmascarar, la incidencia acumulada de criterios de intubación a 28 días, el otro primario, fue de 41.4% con oxígeno estándar, 43.0% con presión positiva continua en la vía aérea (CPAP) (HR frente a oxígeno estándar, 1.08; IC 95%, 0.71 a 1.63; p = 0.71) y 43.8% con oxígeno nasal de alto flujo (HR, 1.04; IC 95%, 0.69 a 1.55; p = 0.85), también sin diferencias significativas"
+ },
+ {
   "id": 475,
   "tipo": "razon",
   "desenlace": "Muerte cardiovascular, infarto de tipo 1 no mortal, ictus isquémico no mortal o revascularización coronaria urgente en 3.0 años de mediana, polipíldora frente a atención habitual",
