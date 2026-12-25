@@ -987,7 +987,7 @@
     "relacionados": [
       423,
       32,
-      397
+      366
     ],
     "seo_title": "SNAP trial: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina | Resúmenes Trials",
     "description": "SNAP: La cefazolina fue no inferior a la flucloxacilina o la cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada…",
@@ -1213,8 +1213,8 @@
     "url": "https://resumenestrials.com/trials/beat-tuberculosis-estrategia-seis-meses-tratamiento-estandar-tuberculosis-resistente-rifampicina/",
     "title": "BEAT Tuberculosis: ensayo pragmático de una estrategia de 6 meses en la tuberculosis resistente a rifampicina",
     "relacionados": [
-      449,
       361,
+      449,
       446
     ],
     "seo_title": "BEAT Tuberculosis trial: ensayo pragmático de una estrategia de 6 meses en la tuberculosis resistente a rifampicina | Resúmenes Trials",
@@ -4409,7 +4409,7 @@
     "relacionados": [
       234,
       193,
-      211
+      179
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -13961,8 +13961,8 @@
     "title": "ELAN: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular",
     "relacionados": [
       29,
-      37,
-      471
+      471,
+      37
     ],
     "seo_title": "ELAN trial: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular | Resúmenes Trials",
     "description": "ELAN: En adultos con ictus isquémico agudo y fibrilación auricular se comparó empezar el anticoagulante oral directo temprano (primeras 48 horas desde el…",
@@ -15005,6 +15005,41 @@
       "question": "Evaluar si añadir acetazolamida al tratamiento estandarizado con diurético de asa intravenoso aumenta la descongestión con éxito en pacientes con insuficiencia cardiaca aguda descompensada y sobrecarga de volumen.",
       "answer": "En adultos ingresados por insuficiencia cardiaca aguda con sobrecarga de volumen, que ya tomaban diurético de asa y no gliflozinas (519 aleatorizados, 515 en el análisis primario), añadir acetazolamida intravenosa al diurético de asa intravenoso (al doble de la dosis oral previa, en ambos grupos) logró en 3 días la descongestión…",
       "population": "Muchos pacientes con insuficiencia cardiaca aguda se van de alta con sobrecarga, pese a dosis altas de diuréticos de asa intravenosos. En el ensayo DOSE, solo el 15% estaba libre de congestión a las 72 horas. La acetazolamida reduce la reabsorción de sodio en el túbulo proximal y podría potenciar esos diuréticos. Los autores citan un estudio observacional y un ensayo que sugieren que añadirla aumentaba el sodio urinario. En…"
+    },
+    "datePublished": "2026-12-24"
+  },
+  "475": {
+    "slug": "secure-estrategia-polipildora-prevencion-cardiovascular-secundaria",
+    "path": "/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria/",
+    "url": "https://resumenestrials.com/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria/",
+    "title": "SECURE: estrategia con polipíldora en la prevención cardiovascular secundaria",
+    "relacionados": [
+      444,
+      30
+    ],
+    "seo_title": "SECURE trial: estrategia con polipíldora en la prevención cardiovascular secundaria | Resúmenes Trials",
+    "description": "SECURE: En un ensayo abierto, con evaluación enmascarada de los eventos, se aleatorizó a 2499 personas con un infarto de tipo 1 en los 6 meses previos (8…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria-16x9.jpg",
+      "https://resumenestrials.com/images/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria-4x3.jpg",
+      "https://resumenestrials.com/images/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente.",
+      "answer": "En un ensayo abierto, con evaluación enmascarada de los eventos, se aleatorizó a 2499 personas con un infarto de tipo 1 en los 6 meses previos (8 semanas al principio), de 75 años o más, o desde 65 con diabetes, disfunción renal leve o moderada, u otro infarto, revascularización coronaria o ictus previos.",
+      "population": "En personas mayores con infarto reciente, ¿una estrategia con polipíldora es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares? El protocolo describe el ensayo FOCUS, con otra polipíldora (simvastatina de 40 mg en lugar de atorvastatina): a los 9 meses, la adherencia fue del 50.8% con polipíldora y del 41% con fármacos separados, sin diferencias en la presión sistólica, el…"
     },
     "datePublished": "2026-12-24"
   }

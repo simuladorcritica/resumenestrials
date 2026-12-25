@@ -5433,6 +5433,49 @@
           "frase": "Evaluar si invitar a hombres de 65 a 74 años a un cribado cardiovascular amplio, frente a no invitarlos, reduce la muerte por cualquier causa."
         }
       }
+    },
+    {
+      "id": 475,
+      "fecha": "2026-12-24",
+      "huella": "c1c0f0ac8002060f",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
+        }
+      }
     }
   ],
   "preguntas": [
