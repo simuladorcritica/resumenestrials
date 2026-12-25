@@ -57,6 +57,73 @@
   }
  },
  {
+  "id": 472,
+  "tipo": "razon",
+  "desenlace": "Descongestión con éxito en los 3 días tras la aleatorización, acetazolamida frente a placebo, ambos con diurético de asa intravenoso",
+  "medida": "Riesgo relativo",
+  "sentido": [
+   "Menos descongestión con acetazolamida",
+   "Más descongestión con acetazolamida"
+  ],
+  "filas": [
+   {
+    "valor": "1.46",
+    "inferior": "1.17",
+    "superior": "1.82",
+    "cita": "RR ajustado 1.46; IC95% 1.17 a 1.82",
+    "pdf": {
+     "archivo": "ADVOR - Acetazolamide in Acute Decompensated Heart Failure with Volume Overload.pdf",
+     "pagina": 1,
+     "texto": "risk ratio, 1.46; 95% confidence interval [CI], 1.17 to 1.82"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ADVOR - Acetazolamide in Acute Decompensated Heart Failure with Volume Overload.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was successful decongestion"
+  },
+  "nota": "De los otros dos métodos de análisis, el que corrige la varianza dio el mismo RR, con un intervalo que incluyó el 1 (0.94 a 2.26), y el de Cochran-Mantel-Haenszel dio 1.42 (1.12 a 1.81)"
+ },
+ {
+  "id": 471,
+  "tipo": "razon",
+  "desenlace": "Ictus, embolia sistémica, infarto o muerte de causa vascular o desconocida en 3.1 años de seguimiento medio, rivaroxabán frente a antagonista de la vitamina K (AVK)",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con rivaroxabán",
+   "Menor riesgo con AVK"
+  ],
+  "filas": [
+   {
+    "valor": "1.25",
+    "inferior": "1.10",
+    "superior": "1.41",
+    "cita": "hazard ratio [HR] 1.25; intervalo de confianza [IC] del 95% 1.10 a 1.41",
+    "pdf": {
+     "archivo": "INVICTUS - Rivaroxaban in Rheumatic Heart Disease–Associated Atrial Fibrillation.pdf",
+     "pagina": 7,
+     "texto": "proportional-hazards ratio, 1.25; 95% confidence interval [CI], 1.10 to 1.41"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "INVICTUS - Rivaroxaban in Rheumatic Heart Disease–Associated Atrial Fibrillation.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy outcome was a composite of stroke, systemic embolism, myocardial infarction, or death from vascular (cardiac or noncardiac) or unknown causes"
+  },
+  "margen": {
+   "valor": "1.186",
+   "cita": "margen de no inferioridad, 1.186",
+   "pdf": {
+    "archivo": "INVICTUS - Rivaroxaban in Rheumatic Heart Disease–Associated Atrial Fibrillation.pdf",
+    "pagina": 3,
+    "texto": "the noninferiority margin for that outcome was a hazard ratio of 1.186"
+   }
+  },
+  "nota": "Como los riesgos no fueron proporcionales, ese HR es un promedio y se comparó también el tiempo medio sin evento hasta la última visita, de 1599 días con rivaroxabán y 1675 con AVK: 76 días menos con rivaroxabán (IC 95% 31 a 121; P<0.001 para la superioridad del AVK)"
+ },
+ {
   "id": 470,
   "tipo": "razon",
   "desenlace": "Muerte, infarto u hospitalización por angina inestable a 2 años, prueba funcional sistemática frente a atención habitual",
@@ -83,6 +150,35 @@
    "pagina": 1,
    "texto": "The primary outcome was a composite of death from any cause, myocardial infarction, or hospitalization for unstable angina at 2 years"
   }
+ },
+ {
+  "id": 467,
+  "tipo": "diferencia",
+  "desenlace": "Tiempo en rango (glucosa de 70 a 180 mg/dl) en las dos últimas semanas de 24, sistema automatizado menos bomba con sensor, en puntos porcentuales",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Más tiempo en rango con bomba con sensor",
+   "Más tiempo en rango con el sistema"
+  ],
+  "filas": [
+   {
+    "valor": "14.0",
+    "inferior": "9.2",
+    "superior": "18.8",
+    "cita": "14.0 puntos porcentuales (IC 95% 9.2 a 18.8",
+    "pdf": {
+     "archivo": "CREATE - Open-Source Automated Insulin Delivery in Type 1 Diabetes.pdf",
+     "pagina": 4,
+     "texto": "mean adjusted difference, 14.0 percentage points; 95% confidence interval [CI], 9.2 to 18.8"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "CREATE - Open-Source Automated Insulin Delivery in Type 1 Diabetes.pdf",
+   "pagina": 1,
+   "texto": "primary outcome was the percentage of time in the target glucose range of 70 to 180 mg per deciliter"
+  },
+  "nota": "Parte de la diferencia total procede de la caída del control."
  },
  {
   "id": 466,
@@ -169,6 +265,61 @@
    "texto": "The primary end point was clinical stroke within 72 hours after TAVR or before discharge"
   },
   "nota": "El intervalo no descarta un beneficio."
+ },
+ {
+  "id": 463,
+  "tipo": "razon",
+  "desenlace": "Hemoglobina glucosilada confirmada del 7.0% o más en 5.0 años de seguimiento medio, cada fármaco frente a sitagliptina",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con el fármaco de la fila",
+   "Menor riesgo con sitagliptina"
+  ],
+  "filas": [
+   {
+    "grupo": "Glargina",
+    "valor": "0.71",
+    "inferior": "0.64",
+    "superior": "0.78",
+    "cita": "glargina (hazard ratio [HR] 0.71 [0.64 a 0.78]",
+    "pdf": {
+     "archivo": "GRADE - Glycemia Reduction in Type 2 Diabetes - Glycemic Outcomes.pdf",
+     "pagina": 7,
+     "texto": "0.71 (0.64–0.78)"
+    }
+   },
+   {
+    "grupo": "Glimepirida",
+    "valor": "0.79",
+    "inferior": "0.72",
+    "superior": "0.88",
+    "cita": "glimepirida (0.79 [0.72 a 0.88]",
+    "pdf": {
+     "archivo": "GRADE - Glycemia Reduction in Type 2 Diabetes - Glycemic Outcomes.pdf",
+     "pagina": 7,
+     "texto": "0.79 (0.72–0.88)"
+    }
+   },
+   {
+    "grupo": "Liraglutida",
+    "valor": "0.69",
+    "inferior": "0.63",
+    "superior": "0.76",
+    "cita": "liraglutida (0.69 [0.63 a 0.76]",
+    "pdf": {
+     "archivo": "GRADE - Glycemia Reduction in Type 2 Diabetes - Glycemic Outcomes.pdf",
+     "pagina": 7,
+     "texto": "0.69 (0.63–0.76)"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "GRADE - Glycemia Reduction in Type 2 Diabetes - Glycemic Outcomes.pdf",
+   "pagina": 1,
+   "texto": "The primary metabolic outcome was a glycated hemoglobin level, measured quarterly, of 7.0% or higher that was subsequently confirmed"
+  },
+  "nota": "Frente a sitagliptina, el riesgo fue menor con glargina (hazard ratio [HR] 0.71 [0.64 a 0.78]), glimepirida (0.79 [0.72 a 0.88]) y liraglutida (0.69 [0.63 a 0.76]), todos p≤0.001; frente a glimepirida, menor con glargina (0.89 [0.81 a 0.98]; p=0.02), y frente a liraglutida, mayor con glimepirida (1.15 [1.04 a 1.27]; p≤0.01). Entre glargina y liraglutida no hubo diferencia significativa (1.02 [0.93 a 1.12])",
+  "intervalo": "IC 95% corregido"
  },
  {
   "id": 462,
