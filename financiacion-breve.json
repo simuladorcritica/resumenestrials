@@ -2719,6 +2719,12 @@
    "papel": "No se describe el papel del financiador en el análisis ni en la decisión de publicar; el diseño, los datos y el análisis se atribuyen a varios de los autores.",
    "conflictos": "Sí: Cheskes, con Zoll Medical y Stryker Corporation, fabricantes de los desfibriladores usados; Scales, ayudas del Canadian Institute for Health Research, y Vaillancourt, vínculos con el financiador."
   },
+  "454": {
+   "de": "3a761d8194f8",
+   "pago": "Kowa Research Institute, filial de Kowa, que desarrolla y comercializa el pemafibrato, mediante una subvención al Brigham and Women's Hospital.",
+   "papel": "Empleados del patrocinador aportaron al diseño y este confirmó los análisis, hechos en el Brigham. La primera autora y el último autor, con vínculos con Kowa, escribieron el primer borrador y decidieron publicar.",
+   "conflictos": "De los 36 autores, 27 tienen algún vínculo con Kowa: empleo en el grupo, subvenciones, consultoría, asesoría u otros."
+  },
   "455": {
    "de": "14a0d9eb2739",
    "pago": "National Institute for Health Research (NIHR) y Medical Research Council del Reino Unido, sin apoyo de la industria.",
@@ -2904,6 +2910,18 @@
    "pago": "Asociación de Ensayos Clínicos de Países Europeos y en Desarrollo (EDCTP), organismos públicos de varios países y Wellcome Trust. Promotor: London School of Hygiene and Tropical Medicine.",
    "papel": "Gilead Sciences donó la anfotericina B liposomal y Pfizer, parte del fluconazol. Según el artículo, no participaron en el diseño, el análisis, la redacción ni la decisión de publicar.",
    "conflictos": "Harrison, Lortholary, Boulware y Ndhlovu declaran vínculos con Gilead Sciences, que financió a Harrison el ensayo de fase 2 de AMBITION. Harrison y Hope, también con Pfizer y F2G."
+  },
+  "487": {
+   "de": "2e88f217bf07",
+   "pago": "Programa Efficacy and Mechanism Evaluation del National Institute for Health Research (NIHR) del Reino Unido. Promotor: University Hospitals Birmingham NHS Foundation Trust.",
+   "papel": "El NIHR, según el artículo, no intervino en diseño, datos ni redacción, aunque el desenlace primario se eligió tras conversaciones con los financiadores, grupos de pacientes e investigadores.",
+   "conflictos": "Los autores declararon no tener conflictos. Perkins recibe apoyo del NIHR y otros autores trabajan en un centro del NIHR; una coautora, en NHS Blood and Transplant, que suministró los hematíes."
+  },
+  "488": {
+   "de": "377b5f8cdbc7",
+   "pago": "Séptimo Programa Marco de la Unión Europea, con ayudas del Berlin Institute of Health, el Rigshospitalet, la British Heart Foundation y la DFG. Promotor: Charité de Berlín.",
+   "papel": "Ningún documento describe el papel de los financiadores en el diseño, el análisis o la publicación. La Comisión Europea revisó y aprobó ampliar el reclutamiento de 2 a 3.5 años.",
+   "conflictos": "Varios autores declararon vínculos con fabricantes de tomógrafos, contraste o dispositivos cardiacos. Dewey, coordinador, declaró convenios de su institución con fabricantes de tomógrafos, una patente y cursos de TC."
   }
  }
 }

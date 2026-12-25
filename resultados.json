@@ -1,5 +1,61 @@
 [
  {
+  "id": 488,
+  "tipo": "razon",
+  "desenlace": "Muerte cardiovascular, infarto no mortal o ictus no mortal, tomografía computarizada frente a coronariografía",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con tomografía",
+   "Menor riesgo con coronariografía"
+  ],
+  "filas": [
+   {
+    "valor": "0.70",
+    "inferior": "0.46",
+    "superior": "1.07",
+    "cita": "hazard ratio 0.70; IC 95%, 0.46 a 1.07",
+    "pdf": {
+     "archivo": "DISCHARGE - CT or Invasive Coronary Angiography in Stable Chest Pain.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 0.70; 95% confidence interval [CI], 0.46 to 1.07"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "DISCHARGE - CT or Invasive Coronary Angiography in Stable Chest Pain.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was major adverse cardiovascular events (cardiovascular death, nonfatal myocardial infarction, or nonfatal stroke)"
+  }
+ },
+ {
+  "id": 487,
+  "tipo": "diferencia",
+  "desenlace": "Muerte durante el episodio o lactato sin aclarar, hemoderivados menos suero salino, en puntos porcentuales",
+  "medida": "Diferencia ajustada",
+  "sentido": [
+   "Menos eventos con hemoderivados",
+   "Menos eventos con suero salino"
+  ],
+  "filas": [
+   {
+    "valor": "-0.025",
+    "inferior": "-9.0",
+    "superior": "9.0",
+    "cita": "diferencia ajustada de -0.025 puntos porcentuales; IC 95%, -9.0 a 9.0",
+    "pdf": {
+     "archivo": "RePHILL - Resuscitation with blood products in patients with.pdf",
+     "pagina": 1,
+     "texto": "adjusted risk difference –0·025% [95% CI –9·0 to 9·0]"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "RePHILL - Resuscitation with blood products in patients with.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a composite of episode mortality or impaired lactate clearance, or both"
+  }
+ },
+ {
   "id": 485,
   "tipo": "diferencia",
   "desenlace": "Muerte por cualquier causa a las 10 semanas, pauta liposomal menos control, en puntos porcentuales",
@@ -902,6 +958,34 @@
    "archivo": "STOP ACEi - Renin–Angiotensin System Inhibition in Advanced Chronic Kidney Disease.pdf",
    "pagina": 1,
    "texto": "The primary outcome was the eGFR at 3 years"
+  }
+ },
+ {
+  "id": 454,
+  "tipo": "razon",
+  "desenlace": "Infarto no mortal, ictus isquémico no mortal, revascularización coronaria o muerte cardiovascular, pemafibrato frente a placebo",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con pemafibrato",
+   "Menor riesgo con placebo"
+  ],
+  "filas": [
+   {
+    "valor": "1.03",
+    "inferior": "0.91",
+    "superior": "1.15",
+    "cita": "hazard ratio 1.03; IC 95%, 0.91 a 1.15",
+    "pdf": {
+     "archivo": "PROMINENT - Triglyceride Lowering with Pemafibrate to Reduce Cardiovascular Risk.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 1.03; 95% confidence interval, 0.91 to 1.15"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "PROMINENT - Triglyceride Lowering with Pemafibrate to Reduce Cardiovascular Risk.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy end point was a composite of nonfatal myocardial infarction, ischemic stroke, coronary revascularization, or death from cardiovascular causes"
   }
  },
  {

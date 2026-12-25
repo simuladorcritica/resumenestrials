@@ -4618,6 +4618,49 @@
       }
     },
     {
+      "id": 454,
+      "fecha": "2026-12-25",
+      "huella": "4621a1f3ba26cb0a",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si el pemafibrato, frente a placebo, reduce el infarto de miocardio no mortal, el ictus isquémico no mortal, la revascularización coronaria o la muerte cardiovascular en adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol HDL de 40 mg/dl o menos."
+        }
+      }
+    },
+    {
       "id": 455,
       "fecha": "2026-12-24",
       "huella": "aa51ca81d7774917",
@@ -5947,6 +5990,92 @@
         "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
           "rol": "nada",
           "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        }
+      }
+    },
+    {
+      "id": 487,
+      "fecha": "2026-12-25",
+      "huella": "b658a621dd4932f8",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes de 16 años o más con shock hemorrágico por traumatismo, la reanimación prehospitalaria con hasta 2 concentrados de hematíes y 2 unidades de plasma liofilizado es superior a hasta 1 L de suero salino al 0.9% para reducir la muerte durante el episodio o un aclaramiento de lactato menor del 20% por hora en las 2 primeras horas."
+        }
+      }
+    },
+    {
+      "id": 488,
+      "fecha": "2026-12-25",
+      "huella": "e74c262a66f68721",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
         }
       }
     }
