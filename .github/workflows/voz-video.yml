@@ -1,0 +1,80 @@
+name: Voz · guion de video
+
+# Genera la voz de un guion de video del canal EMEICRÍTICA con la misma voz, léxico y reglas que el audio del sitio
+# (`python tools/voz_video.py generar`). El guion es un JSON en la rama suelta `video-guiones` (no en `main`), hecho a
+# partir de un resumen completo publicado y aprobado por el editor. Devuelve un MP3 por segmento y un indice.json como
+# artefacto de la ejecución (30 días). No toca `main`, `resumenes.json` ni los audios del sitio.
+# Comparte la cuenta del cupo gratuito mensual con «Voz · generar» (estado/uso.json en R2): si el guion no cabe, no se
+# genera nada y espera al mes siguiente. «fuera_de_cupo» solo se marca con la aprobación expresa del editor.
+# Necesita los secretos GOOGLE_TTS_API_KEY, R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY y R2_BUCKET.
+on:
+  workflow_dispatch:
+    inputs:
+      guion:
+        description: 'Ruta del guion en la rama video-guiones (por ejemplo guiones/focus.json).'
+        required: true
+      resumen:
+        description: 'Número del resumen del que sale el guion.'
+        required: true
+      fuera_de_cupo:
+        description: 'Generar aunque no quede cupo gratuito (solo con aprobación del editor).'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: voz-generar
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v7.0.1
+
+      - name: Preparar Python
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Traer el guion de la rama video-guiones
+        env:
+          GUION: ${{ inputs.guion }}
+          RESUMEN: ${{ inputs.resumen }}
+        run: |
+          if [[ ! "$GUION" =~ ^[A-Za-z0-9_./-]+\.json$ || "$GUION" == *..* ]]; then echo "::error::Ruta de guion no válida."; exit 1; fi
+          if [[ ! "$RESUMEN" =~ ^[0-9]+$ ]]; then echo "::error::Número de resumen no válido."; exit 1; fi
+          git fetch --depth=1 origin video-guiones
+          git show "FETCH_HEAD:$GUION" > "$RUNNER_TEMP/guion.json"
+
+      - name: Comprobar el guion
+        env:
+          RESUMEN: ${{ inputs.resumen }}
+        run: python tools/voz_video.py comprobar "$RUNNER_TEMP/guion.json" "$RESUMEN"
+
+      - name: Generar la voz
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          RESUMEN: ${{ inputs.resumen }}
+          FUERA_DE_CUPO: ${{ inputs.fuera_de_cupo }}
+        run: |
+          opciones=(--salida "$RUNNER_TEMP/voz")
+          if [ "$FUERA_DE_CUPO" = "true" ]; then opciones+=(--fuera-de-cupo); fi
+          python tools/voz_video.py generar "$RUNNER_TEMP/guion.json" "$RESUMEN" "${opciones[@]}"
+
+      - name: Guardar el audio como artefacto
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voz-video-${{ inputs.resumen }}
+          path: ${{ runner.temp }}/voz
+          retention-days: 30
+          if-no-files-found: ignore
