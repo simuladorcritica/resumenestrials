@@ -4151,11 +4151,11 @@
     "title": "PARAMEDIC2: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario",
     "relacionados": [
       131,
-      453,
-      297
+      297,
+      130
     ],
     "seo_title": "PARAMEDIC2 trial: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario | Resúmenes Trials",
-    "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días frente a placebo ( 3.2% frente a 2.4%; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), pero no hubo…",
+    "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días ( 3.2% frente a 2.4% con placebo; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), un beneficio…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -4190,11 +4190,11 @@
     ],
     "intent": {
       "question": "Determinar si la administración de adrenalina durante la reanimación de un paro cardiaco extrahospitalario aumenta la supervivencia a 30 días en comparación con placebo.",
-      "answer": "La adrenalina aumentó la supervivencia a 30 días frente a placebo ( 3.2% frente a 2.4%; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), pero no hubo diferencia significativa en la supervivencia con buen estado neurológico al alta hospitalaria, porque entre los sobrevivientes hubo más discapacidad neurológica grave en el grupo de…",
-      "population": "La población fueron adultos que sufrieron un paro cardiaco extrahospitalario, recibieron soporte vital avanzado por paramédicos entrenados para el ensayo y no respondieron a los intentos iniciales de reanimación (RCP y desfibrilación). La raza o el grupo étnico no se reportó. El estudio se realizó en el Reino Unido. Se excluyó a quienes tenían embarazo conocido o sospechado, menos de 16 años, paro cardiaco por anafilaxia o…"
+      "answer": "La adrenalina aumentó la supervivencia a 30 días ( 3.2% frente a 2.4% con placebo; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), un beneficio menor, según los autores, que la diferencia mínima clínicamente importante.",
+      "population": "La población fueron adultos que sufrieron un paro cardiaco extrahospitalario, recibieron soporte vital avanzado por paramédicos entrenados para el ensayo y no respondieron a los intentos iniciales de reanimación (RCP y desfibrilación). La raza o el grupo étnico no se reportó. Se excluyó a quienes tenían embarazo conocido o sospechado, menos de 16 años, paro cardiaco por anafilaxia o asma, o habían recibido adrenalina antes de…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-24"
+    "dateModified": "2026-12-25"
   },
   "129": {
     "slug": "athos-3-angiotensina-ii-shock-vasodilatador",

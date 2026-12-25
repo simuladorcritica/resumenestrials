@@ -4,15 +4,31 @@
   "estandar": "noviembre de 2026",
   "archivo": {
     "total": 484,
-    "auditados": 483,
-    "sin_auditar": 1
+    "auditados": 475,
+    "sin_auditar": 9
   },
   "en_revision": [
-    128,
-    405
+    405,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    485
   ],
   "sin_auditar": [
-    128
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    485
   ],
   "con_errores_abiertos": [
     405
