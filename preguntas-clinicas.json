@@ -5650,6 +5650,49 @@
       }
     },
     {
+      "id": 480,
+      "fecha": "2026-12-25",
+      "huella": "4970d7a83fafc595",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si un inhalador de rescate con una combinación en dosis fija de salbutamol (albuterol) y budesonida, usado a demanda, reduce el riesgo de exacerbación grave frente al salbutamol solo en personas con asma moderada o grave no controlada que mantienen su tratamiento con glucocorticoide inhalado."
+        }
+      }
+    },
+    {
       "id": 481,
       "fecha": "2026-12-25",
       "huella": "60dbc4534b485f81",
@@ -5732,6 +5775,49 @@
         "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
           "rol": "nada",
           "frase": "Comprobar si el hidrobromuro de tebipenem pivoxilo oral no es inferior al ertapenem intravenoso en la respuesta clínica y microbiológica de adultos hospitalizados con infección urinaria complicada o pielonefritis aguda, y comparar su seguridad."
+        }
+      }
+    },
+    {
+      "id": 483,
+      "fecha": "2026-12-25",
+      "huella": "ca9fcab01d9be41a",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si el ácido tranexámico reduce el sangrado potencialmente mortal, mayor o en órgano crítico a los 30 días frente a placebo, y si es no inferior en complicaciones cardiovasculares mayores, en pacientes con riesgo hemorrágico y cardiovascular sometidos a cirugía no cardiaca."
         }
       }
     },
