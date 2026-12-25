@@ -4831,6 +4831,135 @@
           "frase": "Determinar si añadir trombectomía endovascular en las primeras 12 horas al mejor tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus moderado o grave por oclusión aguda de la arteria basilar."
         }
       }
+    },
+    {
+      "id": 461,
+      "fecha": "2026-12-24",
+      "huella": "d5d2265cf21f1320",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        }
+      }
+    },
+    {
+      "id": 462,
+      "fecha": "2026-12-24",
+      "huella": "6077f06bca49be7c",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        }
+      }
+    },
+    {
+      "id": 463,
+      "fecha": "2026-12-24",
+      "huella": "6301a7563ed51cb2",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Comparar la efectividad de la insulina glargina, la glimepirida, la liraglutida y la sitagliptina, añadidas a la metformina, para alcanzar y mantener una hemoglobina glucosilada menor del 7.0% en personas con diabetes tipo 2 de menos de 10 años de evolución."
+        }
+      }
     }
   ],
   "preguntas": [
