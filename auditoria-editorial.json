@@ -3,8 +3,8 @@
   "actualizado": "2026-12-24",
   "estandar": "noviembre de 2026",
   "archivo": {
-    "total": 472,
-    "auditados": 471,
+    "total": 473,
+    "auditados": 472,
     "sin_auditar": 1
   },
   "en_revision": [
@@ -20,6 +20,36 @@
     "MENOR": 0
   },
   "correcciones": [
+    {
+      "id": 457,
+      "fecha": "2026-12-24",
+      "pr": 559,
+      "campos": [
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 1,
+        "MENOR": 0
+      },
+      "texto": "Corregimos 1 error (1 mayor) que encontró nuestro equipo crítico: redacción clínica. Cambió: hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 456,
+      "fecha": "2026-12-24",
+      "pr": 559,
+      "campos": [
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 1
+      },
+      "texto": "Corregimos 1 error (1 menor) que encontró nuestro equipo crítico: redacción clínica. Cambió: resumen breve."
+    },
     {
       "id": 414,
       "fecha": "2026-12-24",

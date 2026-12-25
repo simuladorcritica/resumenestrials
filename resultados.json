@@ -1,5 +1,42 @@
 [
  {
+  "id": 475,
+  "tipo": "razon",
+  "desenlace": "Muerte cardiovascular, infarto de tipo 1 no mortal, ictus isquémico no mortal o revascularización coronaria urgente en 3.0 años de mediana, polipíldora frente a atención habitual",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con polipíldora",
+   "Menor riesgo con atención habitual"
+  ],
+  "filas": [
+   {
+    "valor": "0.76",
+    "inferior": "0.60",
+    "superior": "0.96",
+    "cita": "HR 0.76 (IC 95% 0.60 a 0.96)",
+    "pdf": {
+     "archivo": "SECURE - Polypill Strategy in Secondary Cardiovascular Prevention.pdf",
+     "pagina": 1,
+     "texto": "ratio, 0.76; 95% confidence interval [CI], 0.60 to 0.96"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "SECURE - Polypill Strategy in Secondary Cardiovascular Prevention.pdf",
+   "pagina": 3,
+   "texto": "The primary outcome was a composite of"
+  },
+  "margen": {
+   "valor": "1.373",
+   "cita": "margen, 1.373",
+   "pdf": {
+    "archivo": "SECURE - Polypill Strategy in Secondary Cardiovascular Prevention.pdf",
+    "pagina": 3,
+    "texto": "less than 1.373 for the hazard ratio"
+   }
+  }
+ },
+ {
   "id": 474,
   "tipo": "razon",
   "desenlace": "Muerte por cualquier causa tras una mediana de 5.6 años, invitar a un cribado cardiovascular frente a no invitar",
