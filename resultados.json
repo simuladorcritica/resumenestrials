@@ -1,5 +1,43 @@
 [
  {
+  "id": 485,
+  "tipo": "diferencia",
+  "desenlace": "Muerte por cualquier causa a las 10 semanas, pauta liposomal menos control, en puntos porcentuales",
+  "medida": "Diferencia sin ajustar",
+  "sentido": [
+   "Menor mortalidad con la pauta liposomal",
+   "Menor mortalidad con el control"
+  ],
+  "filas": [
+   {
+    "valor": "-3.9",
+    "inferior": "-10.0",
+    "superior": "2.2",
+    "cita": "−3.9 puntos porcentuales, con un límite superior del intervalo de confianza unilateral del 95% de 1.2, por debajo del margen de 10 puntos (P<0.001). Se analizó por intención de tratar a 814 de los 844 aleatorizados; los otros 30 se excluyeron después, sobre todo por criterios de laboratorio previstos. No se demostró superioridad: el intervalo de confianza bilateral del 95% incluyó el cero sin ajustar (−10.0 a 2.2",
+    "pdf": {
+     "archivo": "Ambition - Single-Dose Liposomal Amphotericin B Treatment for Cryptococcal Meningitis.pdf",
+     "pagina": 6,
+     "texto": "−3.9 percentage points with the 95% confidence interval crossing zero (95% CI, −10.0 to 2.2)"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Ambition - Single-Dose Liposomal Amphotericin B Treatment for Cryptococcal Meningitis.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was death from any cause at 10 weeks"
+  },
+  "margen": {
+   "valor": "10",
+   "cita": "margen de 10 puntos",
+   "pdf": {
+    "archivo": "Ambition - Single-Dose Liposomal Amphotericin B Treatment for Cryptococcal Meningitis.pdf",
+    "pagina": 1,
+    "texto": "10-percentage-point margin"
+   }
+  },
+  "nota": "No se demostró superioridad: el intervalo de confianza bilateral del 95% incluyó el cero sin ajustar (−10.0 a 2.2), lo excluyó por muy poco en el análisis ajustado (−11.4 a −0.04) y lo incluyó en el ajustado por protocolo (−10.8 a 0.8), sin corrección por comparaciones múltiples"
+ },
+ {
   "id": 484,
   "tipo": "razon",
   "desenlace": "Compuesto de preeclampsia con criterios de gravedad, parto prematuro por indicación médica antes de las 35 semanas, desprendimiento de placenta o muerte fetal o neonatal",
@@ -25,6 +63,34 @@
    "archivo": "CHAP - Treatment for Mild Chronic Hypertension during Pregnancy.pdf",
    "pagina": 1,
    "texto": "The primary outcome was a composite of preeclampsia with severe features"
+  }
+ },
+ {
+  "id": 481,
+  "tipo": "diferencia",
+  "desenlace": "Cambio de peso a los 12 meses, dieta hipocalórica con horario limitado menos la misma dieta sin horario, en kg",
+  "medida": "Diferencia",
+  "sentido": [
+   "Mayor descenso con horario limitado",
+   "Mayor descenso sin horario"
+  ],
+  "filas": [
+   {
+    "valor": "-1.8",
+    "inferior": "-4.0",
+    "superior": "0.4",
+    "cita": "−1.8 kg (IC 95% −4.0 a 0.4",
+    "pdf": {
+     "archivo": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss.pdf",
+     "pagina": 1,
+     "texto": "−1.8 kg; 95% CI, −4.0 to 0.4"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was the difference between the two groups in the change from baseline in body weight"
   }
  },
  {

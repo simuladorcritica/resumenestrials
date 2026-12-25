@@ -5564,6 +5564,49 @@
       }
     },
     {
+      "id": 481,
+      "fecha": "2026-12-25",
+      "huella": "60dbc4534b485f81",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario."
+        }
+      }
+    },
+    {
       "id": 484,
       "fecha": "2026-12-25",
       "huella": "6815c6c0fb69658e",
@@ -5603,6 +5646,49 @@
         "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
           "rol": "nada",
           "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        }
+      }
+    },
+    {
+      "id": 485,
+      "fecha": "2026-12-25",
+      "huella": "f89808f27ff6a209",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica."
         }
       }
     }

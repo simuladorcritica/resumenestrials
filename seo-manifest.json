@@ -6682,8 +6682,8 @@
     "title": "PROTECTION: ensayo aleatorizado de aminoácidos intravenosos para la protección renal",
     "relacionados": [
       243,
-      179,
-      146
+      146,
+      179
     ],
     "seo_title": "PROTECTION trial: ensayo aleatorizado de aminoácidos intravenosos para la protección renal | Resúmenes Trials",
     "description": "PROTECTION: La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002)…",
@@ -7037,8 +7037,8 @@
     "url": "https://resumenestrials.com/trials/convint-efecto-terapia-reemplazo-renal-continua-intermitente-desenlace-pacientes-estado/",
     "title": "CONVINT: efecto de la terapia de reemplazo renal continua frente a la intermitente sobre el desenlace de pacientes en estado crítico con insuficiencia renal aguda",
     "relacionados": [
-      193,
       226,
+      193,
       228
     ],
     "seo_title": "CONVINT trial: efecto de la terapia de reemplazo renal continua frente a la intermitente sobre el desenlace de pacientes en estado crítico con insuficiencia renal aguda | Resúmenes Trials",
@@ -8009,8 +8009,8 @@
     "title": "ANNEXA-I: andexanet en la hemorragia intracerebral aguda asociada a inhibidores del factor Xa",
     "relacionados": [
       239,
-      218,
-      362
+      362,
+      218
     ],
     "seo_title": "ANNEXA-I trial: andexanet en la hemorragia intracerebral aguda asociada a inhibidores del factor Xa | Resúmenes Trials",
     "description": "ANNEXA-I: La eficacia hemostática a las 12 horas se logró en el 67.0% con andexanet frente al 53.1% con atención habitual (diferencia ajustada 13.4 puntos…",
@@ -8557,8 +8557,8 @@
     "title": "HARVEST: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa",
     "relacionados": [
       419,
-      361,
-      38
+      485,
+      361
     ],
     "seo_title": "HARVEST trial: ensayo de rifampicina oral en dosis alta en adultos con meningitis tuberculosa | Resúmenes Trials",
     "description": "HARVEST: Sin diferencia significativa en la mortalidad a 6 meses: murieron 109 de 249 participantes con dosis alta (estimación de Kaplan-Meier, 44.6% ) y 100…",
@@ -12262,7 +12262,7 @@
     "relacionados": [
       291,
       353,
-      35
+      395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
     "description": "FLOW: La semaglutida semanal redujo el compuesto de insuficiencia renal, descenso del filtrado glomerular de 50% o más o muerte renal o cardiovascular: 18.7%…",
@@ -13339,7 +13339,7 @@
     "relacionados": [
       327,
       254,
-      426
+      425
     ],
     "seo_title": "ORBITA-2 trial: ensayo controlado con placebo de la intervención coronaria percutánea en la angina estable | Resúmenes Trials",
     "description": "ORBITA-2: La puntuación media de síntomas de angina a las 12 semanas (0 a 79; menos es mejor; combina episodios de angina, antianginosos prescritos y eventos…",
@@ -13368,7 +13368,8 @@
     "url": "https://resumenestrials.com/trials/act-hiv-dexametasona-adyuvante-meningitis-tuberculosa-adultos-vih/",
     "title": "ACT HIV: dexametasona adyuvante para la meningitis tuberculosa en adultos con VIH",
     "relacionados": [
-      266
+      266,
+      485
     ],
     "seo_title": "ACT HIV trial: dexametasona adyuvante para la meningitis tuberculosa en adultos con VIH | Resúmenes Trials",
     "description": "ACT HIV: A los 12 meses murió el 44.1% con dexametasona frente al 49.0% con placebo (hazard ratio [HR] 0.85; IC 95% 0.66 a 1.10; P=0.22), sin diferencia…",
@@ -13737,7 +13738,9 @@
     "path": "/trials/mind-ensayo-dieta-mind-prevencion-deterioro-cognitivo-personas-mayores/",
     "url": "https://resumenestrials.com/trials/mind-ensayo-dieta-mind-prevencion-deterioro-cognitivo-personas-mayores/",
     "title": "MIND: ensayo de la dieta MIND para la prevención del deterioro cognitivo en personas mayores",
-    "relacionados": [],
+    "relacionados": [
+      481
+    ],
     "seo_title": "MIND trial: ensayo de la dieta MIND para la prevención del deterioro cognitivo en personas mayores | Resúmenes Trials",
     "description": "MIND: A los 3 años la cognición global subió 0.205 unidades estandarizadas con la dieta MIND y 0.170 con una dieta de control con la misma restricción…",
     "clusters": [
@@ -15130,6 +15133,66 @@
       "question": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave.",
       "answer": "En un ensayo abierto de Estados Unidos, con adjudicación enmascarada, se aleatorizó a 2419 embarazadas de un solo feto, de menos de 23 semanas, con hipertensión crónica y presión <160/105 mm Hg (sin medicación, sistólica ≥140 o diastólica ≥90); el 56% tomaba medicación.",
       "population": "En embarazadas con hipertensión crónica leve, ¿tratar con antihipertensivos para bajar de 140/90 mm Hg reduce las complicaciones del embarazo, sin perjudicar el crecimiento fetal, frente a esperar a que la hipertensión sea grave? Según los autores, el tratamiento reducía la hipertensión grave, pero no se había demostrado que mejorase los resultados de la madre o del hijo, y se asociaba con más recién nacidos pequeños para la…"
+    },
+    "datePublished": "2026-12-25"
+  },
+  "481": {
+    "slug": "treaty-restriccion-calorica-horario-limitado-comidas-perder-peso",
+    "path": "/trials/treaty-restriccion-calorica-horario-limitado-comidas-perder-peso/",
+    "url": "https://resumenestrials.com/trials/treaty-restriccion-calorica-horario-limitado-comidas-perder-peso/",
+    "title": "TREATY: restricción calórica con o sin horario limitado de comidas para perder peso",
+    "relacionados": [
+      431,
+      341,
+      106
+    ],
+    "seo_title": "TREATY trial: restricción calórica con o sin horario limitado de comidas para perder peso | Resúmenes Trials",
+    "description": "TREATY: En un ensayo unicéntrico de Guangzhou (China), abierto, con evaluadores enmascarados, se aleatorizó a 139 adultos de 18 a 75 años (media, 31.9) con…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/treaty-restriccion-calorica-horario-limitado-comidas-perder-peso-16x9.jpg",
+      "https://resumenestrials.com/images/trials/treaty-restriccion-calorica-horario-limitado-comidas-perder-peso-4x3.jpg",
+      "https://resumenestrials.com/images/trials/treaty-restriccion-calorica-horario-limitado-comidas-perder-peso-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si, en adultos con obesidad, la restricción calórica con las comidas limitadas al horario de 8:00 a 16:00 produce más pérdida de peso a 12 meses que la misma restricción calórica sin horario.",
+      "answer": "En un ensayo unicéntrico de Guangzhou (China), abierto, con evaluadores enmascarados, se aleatorizó a 139 adultos de 18 a 75 años (media, 31.9) con obesidad (índice de masa corporal de 28 a 45 kg/m²; 48 tenían menos de 30), sin diabetes, tumores malignos, disfunción hepática grave, enfermedad renal crónica, fármacos que alteren…",
+      "population": "En adultos con obesidad que siguen una restricción calórica, ¿comer solo de 8:00 a 16:00 hace perder más peso a los 12 meses que la misma restricción sin horario? Según los autores, varios estudios piloto del horario limitado observaron pérdida de peso, pero faltaba aclarar su eficacia y seguridad a largo plazo. La hipótesis era que sería superior."
+    },
+    "datePublished": "2026-12-25"
+  },
+  "485": {
+    "slug": "ambition-tratamiento-dosis-unica-anfotericina-b-liposomal-meningitis-criptococica",
+    "path": "/trials/ambition-tratamiento-dosis-unica-anfotericina-b-liposomal-meningitis-criptococica/",
+    "url": "https://resumenestrials.com/trials/ambition-tratamiento-dosis-unica-anfotericina-b-liposomal-meningitis-criptococica/",
+    "title": "Ambition: tratamiento con dosis única de anfotericina B liposomal para la meningitis criptocócica",
+    "relacionados": [
+      419,
+      266
+    ],
+    "seo_title": "Ambition trial: tratamiento con dosis única de anfotericina B liposomal para la meningitis criptocócica | Resúmenes Trials",
+    "description": "Ambition: En un ensayo abierto con adultos africanos con el virus de la inmunodeficiencia humana y un primer episodio de meningitis criptocócica, una dosis…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/ambition-tratamiento-dosis-unica-anfotericina-b-liposomal-meningitis-criptococica-16x9.jpg",
+      "https://resumenestrials.com/images/trials/ambition-tratamiento-dosis-unica-anfotericina-b-liposomal-meningitis-criptococica-4x3.jpg",
+      "https://resumenestrials.com/images/trials/ambition-tratamiento-dosis-unica-anfotericina-b-liposomal-meningitis-criptococica-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si una dosis única de anfotericina B liposomal, con flucitosina y fluconazol durante 14 días, es no inferior en mortalidad a las 10 semanas a la pauta con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol, en adultos con VIH y meningitis criptocócica.",
+      "answer": "En un ensayo abierto con adultos africanos con el virus de la inmunodeficiencia humana y un primer episodio de meningitis criptocócica, una dosis única de 10 mg/kg de anfotericina B liposomal, con 14 días de flucitosina y fluconazol, fue no inferior en mortalidad a la pauta con 7 días de anfotericina B desoxicolato y…",
+      "population": "En adultos con virus de la inmunodeficiencia humana (VIH) y un primer episodio de meningitis criptocócica, ¿es una dosis única alta de anfotericina B liposomal, con flucitosina y fluconazol orales, no inferior en mortalidad a las 10 semanas a la pauta que recomendaba la Organización Mundial de la Salud, con 7 días de anfotericina B desoxicolato y flucitosina, seguidos de 7 de fluconazol? Según los autores, incluso una semana…"
     },
     "datePublished": "2026-12-25"
   }
