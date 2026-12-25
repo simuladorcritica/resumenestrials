@@ -5519,6 +5519,92 @@
           "frase": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente."
         }
       }
+    },
+    {
+      "id": 479,
+      "fecha": "2026-12-25",
+      "huella": "9a7ff24e954b8bb5",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la dexametasona a dosis altas reduce la mortalidad a 60 días frente a la dosis estándar y, en los pacientes no intubados, si la CPAP o el oxígeno nasal de alto flujo reducen la necesidad de ventilación mecánica invasiva a 28 días frente al oxígeno estándar."
+        }
+      }
+    },
+    {
+      "id": 484,
+      "fecha": "2026-12-25",
+      "huella": "6815c6c0fb69658e",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si, en embarazadas con hipertensión crónica leve, una estrategia de tratamiento con antihipertensivos y un objetivo de presión arterial menor de 140/90 mm Hg reduce los desenlaces adversos del embarazo, sin comprometer el crecimiento fetal, frente a reservar el tratamiento para la hipertensión grave."
+        }
+      }
     }
   ],
   "preguntas": [
