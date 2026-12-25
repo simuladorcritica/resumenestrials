@@ -3838,8 +3838,8 @@
     "url": "https://resumenestrials.com/trials/dawn-trombectomia-6-24-horas-tras-ictus-cuidado-estandar/",
     "title": "DAWN: trombectomía de 6 a 24 horas tras un ictus con discordancia entre el déficit y el infarto",
     "relacionados": [
-      236,
       91,
+      236,
       388
     ],
     "seo_title": "DAWN trial: trombectomía de 6 a 24 horas tras un ictus con discordancia entre el déficit y el infarto | Resúmenes Trials",
@@ -4935,8 +4935,8 @@
     "title": "TenCRAOS: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina",
     "relacionados": [
       293,
-      459,
-      383
+      383,
+      399
     ],
     "seo_title": "TenCRAOS trial: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina | Resúmenes Trials",
     "description": "TenCRAOS: A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y ácido acetilsalicílico, respectivamente…",
@@ -12356,7 +12356,7 @@
     "relacionados": [
       448,
       447,
-      459
+      460
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
     "description": "LASTE: A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios…",
@@ -12777,7 +12777,7 @@
     "relacionados": [
       325,
       274,
-      237
+      345
     ],
     "seo_title": "INSPIRES trial: tratamiento antiagregante doble hasta 72 horas después del ictus isquémico | Resúmenes Trials",
     "description": "INSPIRES: El ictus nuevo a 90 días ocurrió en el 7.3% con clopidogrel más ácido acetilsalicílico frente al 9.2% con ácido acetilsalicílico (HR 0.79; IC 95%…",
@@ -14391,8 +14391,8 @@
     "url": "https://resumenestrials.com/trials/dose-vf-estrategias-desfibrilacion-fibrilacion-ventricular-refractaria/",
     "title": "DOSE VF: estrategias de desfibrilación en la fibrilación ventricular refractaria",
     "relacionados": [
-      297,
       128,
+      297,
       131
     ],
     "seo_title": "DOSE VF trial: estrategias de desfibrilación en la fibrilación ventricular refractaria | Resúmenes Trials",
@@ -14553,9 +14553,9 @@
     "url": "https://resumenestrials.com/trials/attention-ensayo-tratamiento-endovascular-oclusion-aguda-arteria-basilar/",
     "title": "ATTENTION: ensayo del tratamiento endovascular de la oclusión aguda de la arteria basilar",
     "relacionados": [
+      460,
       448,
-      388,
-      359
+      388
     ],
     "seo_title": "ATTENTION trial: ensayo del tratamiento endovascular de la oclusión aguda de la arteria basilar | Resúmenes Trials",
     "description": "ATTENTION: En un ensayo abierto con 340 adultos chinos analizados por intención de tratar, de 342 aleatorizados, con un ictus moderado o grave (10 puntos o…",
@@ -15040,6 +15040,37 @@
       "question": "Determinar si una estrategia basada en una polipíldora con ácido acetilsalicílico, ramipril y atorvastatina es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares en personas mayores con un infarto de miocardio reciente.",
       "answer": "En un ensayo abierto, con evaluación enmascarada de los eventos, se aleatorizó a 2499 personas con un infarto de tipo 1 en los 6 meses previos (8 semanas al principio), de 75 años o más, o desde 65 con diabetes, disfunción renal leve o moderada, u otro infarto, revascularización coronaria o ictus previos.",
       "population": "En personas mayores con infarto reciente, ¿una estrategia con polipíldora es no inferior, y después superior, a la atención habitual para prevenir eventos cardiovasculares? El protocolo describe el ensayo FOCUS, con otra polipíldora (simvastatina de 40 mg en lugar de atorvastatina): a los 9 meses, la adherencia fue del 50.8% con polipíldora y del 41% con fármacos separados, sin diferencias en la presión sistólica, el…"
+    },
+    "datePublished": "2026-12-24"
+  },
+  "460": {
+    "slug": "baoche-ensayo-trombectomia-6-24-horas-despues-ictus-oclusion-arteria",
+    "path": "/trials/baoche-ensayo-trombectomia-6-24-horas-despues-ictus-oclusion-arteria/",
+    "url": "https://resumenestrials.com/trials/baoche-ensayo-trombectomia-6-24-horas-despues-ictus-oclusion-arteria/",
+    "title": "BAOCHE: ensayo de la trombectomía de 6 a 24 horas después de un ictus por oclusión de la arteria basilar",
+    "relacionados": [
+      459,
+      448,
+      388
+    ],
+    "seo_title": "BAOCHE trial: ensayo de la trombectomía de 6 a 24 horas después de un ictus por oclusión de la arteria basilar | Resúmenes Trials",
+    "description": "BAOCHE: En un ensayo abierto con 217 pacientes chinos de 18 a 80 años analizados por intención de tratar, con un ictus por oclusión de la arteria basilar, o…",
+    "clusters": [
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/baoche-ensayo-trombectomia-6-24-horas-despues-ictus-oclusion-arteria-16x9.jpg",
+      "https://resumenestrials.com/images/trials/baoche-ensayo-trombectomia-6-24-horas-despues-ictus-oclusion-arteria-4x3.jpg",
+      "https://resumenestrials.com/images/trials/baoche-ensayo-trombectomia-6-24-horas-despues-ictus-oclusion-arteria-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si añadir trombectomía endovascular entre 6 y 24 horas después del inicio al tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus por oclusión de la arteria basilar y sin infarto extenso.",
+      "answer": "En un ensayo abierto con 217 pacientes chinos de 18 a 80 años analizados por intención de tratar, con un ictus por oclusión de la arteria basilar, o de ambas vertebrales intracraneales, de 6 a 24 horas de evolución, sin infarto extenso ni discapacidad previa importante y con 6 puntos o más en la escala de ictus de los Institutos…",
+      "population": "¿Añadir trombectomía al tratamiento médico de 6 a 24 horas tras un ictus por oclusión basilar, sin infarto extenso, mejora el resultado funcional a 90 días? Dos ensayos previos, BEST y BASICS, no mostraron beneficio claro; los autores les atribuyen limitaciones metodológicas. Por intención de tratar, tuvieron un Rankin de 0 a 3, con trombectomía y con tratamiento médico, el 42.5% y 32.3% en BEST, detenido antes por cruces y…"
     },
     "datePublished": "2026-12-24"
   }
