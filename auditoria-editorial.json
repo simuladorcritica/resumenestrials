@@ -3,8 +3,8 @@
   "actualizado": "2026-12-24",
   "estandar": "noviembre de 2026",
   "archivo": {
-    "total": 454,
-    "auditados": 453,
+    "total": 458,
+    "auditados": 457,
     "sin_auditar": 1
   },
   "en_revision": [
@@ -20,6 +20,50 @@
     "MENOR": 0
   },
   "correcciones": [
+    {
+      "id": 414,
+      "fecha": "2026-12-24",
+      "pr": 554,
+      "campos": [
+        "cuerpo"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 1
+      },
+      "texto": "Corregimos 1 error (1 menor) que encontró nuestro equipo crítico: omisiones. Cambió: resumen completo."
+    },
+    {
+      "id": 410,
+      "fecha": "2026-12-24",
+      "pr": 554,
+      "campos": [
+        "cuerpo"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 0,
+        "MENOR": 3
+      },
+      "texto": "Corregimos 3 errores (3 menores) que encontró nuestro equipo crítico: omisiones. Cambió: resumen completo."
+    },
+    {
+      "id": 406,
+      "fecha": "2026-12-24",
+      "pr": 554,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 3,
+        "MENOR": 21
+      },
+      "texto": "Corregimos 24 errores (3 mayores y 21 menores) que encontró nuestro equipo crítico: omisiones. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
+    },
     {
       "id": 404,
       "fecha": "2026-12-24",
@@ -209,6 +253,22 @@
         "MENOR": 13
       },
       "texto": "Corregimos 13 errores (13 menores) que encontró nuestro equipo crítico: cifras, interpretación de resultados, metodología, omisiones, población, redacción y seguridad. Cambió: resumen completo y resumen breve."
+    },
+    {
+      "id": 138,
+      "fecha": "2026-12-24",
+      "pr": 555,
+      "campos": [
+        "financiacion",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 4,
+        "MENOR": 11
+      },
+      "texto": "Corregimos 15 errores (4 mayores y 11 menores) que encontró nuestro equipo crítico: omisiones. Cambió: financiación y conflictos de interés, resumen completo y resumen breve."
     },
     {
       "id": 138,

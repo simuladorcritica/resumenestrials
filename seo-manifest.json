@@ -39,7 +39,7 @@
     "relacionados": [
       230,
       149,
-      9
+      458
     ],
     "seo_title": "ARISE FLUIDS trial: vasopresores o líquidos en el shock séptico temprano | Resúmenes Trials",
     "description": "ARISE FLUIDS: La mediana de días vivo y fuera del hospital no mostró diferencia significativa: 76 frente a 76 (diferencia 0.0 días; IC 95%, −2.7 a 2.7…",
@@ -238,6 +238,7 @@
     "url": "https://resumenestrials.com/trials/expres-puntaje-predictivo-extubacion-reducir-reintubacion-cuidados-intensivos/",
     "title": "ExPreS: efecto de la puntuación predictiva de extubación sobre la reintubación en la UCI",
     "relacionados": [
+      457,
       290
     ],
     "seo_title": "ExPreS trial: efecto de la puntuación predictiva de extubación sobre la reintubación en la UCI | Resúmenes Trials",
@@ -725,7 +726,7 @@
     "relacionados": [
       144,
       130,
-      83
+      128
     ],
     "seo_title": "VITaCCA trial: vitamina C temprana a dosis altas en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "VITaCCA: Sin diferencia significativa en la disfunción orgánica a las 96 horas (p global=0.04, por encima del alfa bilateral de 0.01 fijado en el protocolo)…",
@@ -1295,6 +1296,7 @@
     "url": "https://resumenestrials.com/trials/posicion-en-sillon-fuera-de-la-cama-frente-a-posicion-semiincorporada-en-la-cama-para/",
     "title": "Efectos de la sedestación en sillón fuera de la cama sobre la oxigenación en pacientes de UCI con respiración espontánea que reciben soporte respiratorio",
     "relacionados": [
+      457,
       231
     ],
     "seo_title": "Efectos de la sedestación en sillón fuera de la cama sobre la oxigenación en pacientes de UCI con respiración espontánea que reciben soporte respiratorio | Resúmenes Trials",
@@ -1490,7 +1492,9 @@
     "path": "/trials/eficacia-de-un-dispositivo-ensayo-autocontrolado/",
     "url": "https://resumenestrials.com/trials/eficacia-de-un-dispositivo-ensayo-autocontrolado/",
     "title": "Eficacia de un dispositivo de rehabilitación de miembros inferiores basado en suspensión para mejorar la función de los miembros inferiores en pacientes con debilidad adquirida en la UCI: ensayo clínico aleatorizado autocontrolado",
-    "relacionados": [],
+    "relacionados": [
+      458
+    ],
     "seo_title": "Eficacia de un dispositivo de rehabilitación de miembros inferiores basado en suspensión para mejorar la función de los miembros inferiores en pacientes con debilidad adquirida en la UCI trial: ensayo clínico aleatorizado autocontrolado | Resúmenes Trials",
     "description": "Eficacia de un dispositivo de rehabilitación de miembros inferiores basado en suspensión para mejorar la función de los miembros inferiores en pacientes con…",
     "clusters": [],
@@ -2619,8 +2623,7 @@
     "title": "REDECAP: oxígeno de alto flujo con oclusión de la cánula o con aspiración para la decanulación de la traqueostomía",
     "relacionados": [
       40,
-      79,
-      409
+      79
     ],
     "seo_title": "REDECAP trial: oxígeno de alto flujo con oclusión de la cánula o con aspiración para la decanulación de la traqueostomía | Resúmenes Trials",
     "description": "REDECAP: Decidir la decanulación por la frecuencia de aspiración, con oxígeno de alto flujo continuo, acortó el tiempo hasta la decanulación frente a la…",
@@ -3454,9 +3457,9 @@
     "url": "https://resumenestrials.com/trials/step-1-semaglutida-semanal-adultos-sobrepeso-u-obesidad/",
     "title": "STEP 1: semaglutida semanal en adultos con sobrepeso u obesidad",
     "relacionados": [
+      456,
       270,
-      121,
-      288
+      121
     ],
     "seo_title": "STEP 1 trial: semaglutida semanal en adultos con sobrepeso u obesidad | Resúmenes Trials",
     "description": "STEP 1: El peso corporal se redujo mucho más con semaglutida: -14.9% con semaglutida frente a -2.4% con placebo a la semana 68 (diferencia de tratamiento…",
@@ -4494,8 +4497,8 @@
     "title": "LIBREXIA ACS: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo",
     "relacionados": [
       107,
-      276,
-      325
+      274,
+      276
     ],
     "seo_title": "LIBREXIA ACS trial: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo | Resúmenes Trials",
     "description": "LIBREXIA ACS: Milvexian no mostró diferencia significativa frente a placebo en el desenlace primario compuesto, 5.4% con milvexian frente a 5.1% con placebo…",
@@ -4825,8 +4828,8 @@
     "title": "ProMISe: ensayo de reanimación temprana dirigida por objetivos en el shock séptico",
     "relacionados": [
       2,
-      414,
-      129
+      129,
+      414
     ],
     "seo_title": "ProMISe trial: ensayo de reanimación temprana dirigida por objetivos en el shock séptico | Resúmenes Trials",
     "description": "ProMISe: La mortalidad a 90 días fue similar, sin diferencia significativa entre los grupos, 29.5% con EGDT frente a 29.2% con tratamiento habitual (riesgo…",
@@ -4931,8 +4934,8 @@
     "title": "TenCRAOS: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina",
     "relacionados": [
       293,
-      383,
-      399
+      459,
+      383
     ],
     "seo_title": "TenCRAOS trial: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina | Resúmenes Trials",
     "description": "TenCRAOS: A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y ácido acetilsalicílico, respectivamente…",
@@ -8036,6 +8039,7 @@
     "url": "https://resumenestrials.com/trials/stand-movilizacion-estructurada-pacientes-estado-critico-ensayo-pragmatico-aleatorizado/",
     "title": "STAND: movilización estructurada para pacientes en estado crítico: ensayo pragmático aleatorizado por conglomerados",
     "relacionados": [
+      458,
       223
     ],
     "seo_title": "STAND trial: movilización estructurada para pacientes en estado crítico: ensayo pragmático aleatorizado por conglomerados | Resúmenes Trials",
@@ -8264,7 +8268,8 @@
     "title": "VICTAS: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis",
     "relacionados": [
       87,
-      406
+      406,
+      195
     ],
     "seo_title": "VICTAS trial: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis | Resúmenes Trials",
     "description": "VICTAS: La mediana de días libres de ventilador y vasopresores a 30 días fue de 25 con la combinación frente a 26 con placebo (diferencia de medianas −1 día…",
@@ -8425,8 +8430,8 @@
     "title": "STEP 9: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla",
     "relacionados": [
       296,
-      395,
-      106
+      456,
+      311
     ],
     "seo_title": "STEP 9 trial: semaglutida una vez a la semana en personas con obesidad y osteoartritis de rodilla | Resúmenes Trials",
     "description": "STEP 9: A las 68 semanas, el peso cambió −13.7% con semaglutida frente a −3.2% con placebo (diferencia −10.5 puntos porcentuales; IC 95% −12.3 a −8.6…",
@@ -9309,9 +9314,9 @@
     "url": "https://resumenestrials.com/trials/promizing-ventilacion-asistida-proporcional-minimizar-duracion-ventilacion-mecanica/",
     "title": "PROMIZING: ventilación asistida proporcional para minimizar la duración de la ventilación mecánica",
     "relacionados": [
+      457,
       8,
-      171,
-      205
+      171
     ],
     "seo_title": "PROMIZING trial: ventilación asistida proporcional para minimizar la duración de la ventilación mecánica | Resúmenes Trials",
     "description": "PROMIZING: La mediana del tiempo hasta la liberación exitosa de la ventilación fue de 7.3 días con PAV+ y 6.8 días con PSV (IC 95%, 6.2 a 9.7 y 5.4 a 8.8…",
@@ -10771,7 +10776,7 @@
     "relacionados": [
       384,
       398,
-      270
+      456
     ],
     "seo_title": "ESSENCE trial: ensayo de fase 3 de semaglutida en la esteatohepatitis asociada a disfunción metabólica | Resúmenes Trials",
     "description": "ESSENCE: A la semana 72, en los primeros 800 aleatorizados del análisis principal por intención de tratar, la resolución de la esteatohepatitis sin…",
@@ -10894,8 +10899,8 @@
     "title": "GEMINI-1: ribupatida una vez por semana para perder peso en adultos de China con sobrepeso u obesidad",
     "relacionados": [
       319,
-      292,
-      270
+      270,
+      292
     ],
     "seo_title": "GEMINI-1 trial: ribupatida una vez por semana para perder peso en adultos de China con sobrepeso u obesidad | Resúmenes Trials",
     "description": "GEMINI-1: A la semana 48, el cambio medio estimado del peso fue de -10.7%, -16.4% y -17.7% con ribupatida 2, 4 y 6 mg, frente a -1.4% con placebo (diferencias…",
@@ -12255,7 +12260,7 @@
     "relacionados": [
       291,
       353,
-      395
+      35
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
     "description": "FLOW: La semaglutida semanal redujo el compuesto de insuficiencia renal, descenso del filtrado glomerular de 50% o más o muerte renal o cardiovascular: 18.7%…",
@@ -12349,7 +12354,7 @@
     "relacionados": [
       448,
       447,
-      237
+      459
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
     "description": "LASTE: A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios…",
@@ -12417,8 +12422,7 @@
     "title": "ENRICH: extracción temprana y mínimamente invasiva de la hemorragia intracerebral",
     "relacionados": [
       265,
-      239,
-      388
+      239
     ],
     "seo_title": "ENRICH trial: extracción temprana y mínimamente invasiva de la hemorragia intracerebral | Resúmenes Trials",
     "description": "ENRICH: La escala de Rankin modificada ponderada por utilidad a 180 días tuvo una media de 0.458 con cirugía frente a 0.374 con manejo médico solo (diferencia…",
@@ -12609,7 +12613,7 @@
     "relacionados": [
       429,
       369,
-      385
+      456
     ],
     "seo_title": "STEP-HFpEF DM trial: semaglutida en pacientes con insuficiencia cardiaca relacionada con la obesidad y diabetes tipo 2 | Resúmenes Trials",
     "description": "STEP-HFpEF DM: A la semana 52, el KCCQ-CSS mejoró en promedio 13.7 puntos con semaglutida frente a 6.4 con placebo (diferencia 7.3; IC 95% 4.1 a 10.4…",
@@ -12894,7 +12898,7 @@
     "relacionados": [
       405,
       293,
-      236
+      388
     ],
     "seo_title": "FOCUS trial: enfriamiento intraarterial selectivo con trombectomía endovascular para el ictus isquémico agudo | Resúmenes Trials",
     "description": "FOCUS: La distribución del Rankin modificado a 90 días quedó sin diferencia significativa entre el enfriamiento intraarterial y la trombectomía sola, con…",
@@ -13296,8 +13300,8 @@
     "title": "SELECT: semaglutida y desenlaces cardiovasculares en la obesidad sin diabetes",
     "relacionados": [
       353,
-      106,
-      270
+      456,
+      106
     ],
     "seo_title": "SELECT trial: semaglutida y desenlaces cardiovasculares en la obesidad sin diabetes | Resúmenes Trials",
     "description": "SELECT: Un evento cardiovascular mayor (muerte cardiovascular, infarto no mortal o ictus no mortal) ocurrió en el 6.5% con semaglutida frente al 8.0% con…",
@@ -13662,7 +13666,7 @@
     "relacionados": [
       395,
       369,
-      106
+      456
     ],
     "seo_title": "STEP-HFpEF trial: semaglutida en pacientes con insuficiencia cardiaca con fracción de eyección preservada y obesidad | Resúmenes Trials",
     "description": "STEP-HFpEF: A las 52 semanas la puntuación de síntomas y función física (KCCQ-CSS) subió 16.6 puntos con semaglutida y 8.7 con placebo ( diferencia 7.8; IC…",
@@ -14328,7 +14332,7 @@
     "relacionados": [
       447,
       388,
-      237
+      459
     ],
     "seo_title": "SELECT2 trial: ensayo de la trombectomía endovascular en los ictus isquémicos extensos | Resúmenes Trials",
     "description": "SELECT2: En 352 pacientes aleatorizados, de 18 a 85 años, con ictus isquémico de menos de 24 horas, sin discapacidad previa, con infarto extenso en la imagen…",
@@ -14361,7 +14365,9 @@
     "path": "/trials/dupilumab-en-adultos-y-adolescentes-con-esofagitis-eosinofilica/",
     "url": "https://resumenestrials.com/trials/dupilumab-en-adultos-y-adolescentes-con-esofagitis-eosinofilica/",
     "title": "Dupilumab en adultos y adolescentes con esofagitis eosinofílica",
-    "relacionados": [],
+    "relacionados": [
+      456
+    ],
     "seo_title": "Dupilumab en adultos y adolescentes con esofagitis eosinofílica | Resúmenes Trials",
     "description": "Dupilumab en adultos y adolescentes con esofagitis eosinofílica: En personas de 12 años o más con esofagitis eosinofílica activa pese a un inhibidor de la…",
     "clusters": [],
@@ -14441,6 +14447,130 @@
       "question": "Evaluar si suspender los inhibidores del sistema renina-angiotensina, frente a continuarlos, estabiliza o aumenta el filtrado glomerular estimado a los 3 años en la enfermedad renal crónica avanzada y progresiva.",
       "answer": "A los 3 años, la media ajustada del filtrado glomerular estimado fue de 12.6 ml/min/1.73 m2 al suspender y de 13.3 al continuar, sin diferencia significativa: −0.7 (IC 95%, −2.5 a 1.0; p=0.42) .",
       "population": "El ensayo preguntó si dejar los inhibidores del sistema renina-angiotensina estabiliza o aumenta el filtrado glomerular en la enfermedad renal crónica avanzada. Estos fármacos, los inhibidores de la enzima convertidora de angiotensina (IECA) y los antagonistas de los receptores de la angiotensina II (ARA-II), frenan la progresión en fases leves o moderadas, pero según los autores hay pocas pruebas de que ayuden en las…"
+    },
+    "datePublished": "2026-12-24"
+  },
+  "456": {
+    "slug": "step-teens-semaglutida-vez-semana-adolescentes-obesidad",
+    "path": "/trials/step-teens-semaglutida-vez-semana-adolescentes-obesidad/",
+    "url": "https://resumenestrials.com/trials/step-teens-semaglutida-vez-semana-adolescentes-obesidad/",
+    "title": "STEP TEENS: semaglutida una vez por semana en adolescentes con obesidad",
+    "relacionados": [
+      106,
+      417,
+      288
+    ],
+    "seo_title": "STEP TEENS trial: semaglutida una vez por semana en adolescentes con obesidad | Resúmenes Trials",
+    "description": "STEP TEENS: A la semana 68, el índice de masa corporal cambió −16.1% con semaglutida 2.4 mg semanal y 0.6% con placebo , ambos con intervención de estilo de…",
+    "clusters": [
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/step-teens-semaglutida-vez-semana-adolescentes-obesidad-16x9.jpg",
+      "https://resumenestrials.com/images/trials/step-teens-semaglutida-vez-semana-adolescentes-obesidad-4x3.jpg",
+      "https://resumenestrials.com/images/trials/step-teens-semaglutida-vez-semana-adolescentes-obesidad-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la semaglutida subcutánea semanal de 2.4 mg, junto con una intervención de estilo de vida, reduce el índice de masa corporal más que el placebo con la misma intervención a las 68 semanas en adolescentes con obesidad, o con sobrepeso y una enfermedad asociada al peso.",
+      "answer": "A la semana 68, el índice de masa corporal cambió −16.1% con semaglutida 2.4 mg semanal y 0.6% con placebo , ambos con intervención de estilo de vida (semaglutida menos placebo, −16.7 puntos porcentuales; IC 95%, −20.3 a −13.2; p<0.001 ), en 201 adolescentes aleatorizados y analizados por intención de tratar, todos menos uno con…",
+      "population": "El ensayo preguntó si la semaglutida subcutánea semanal, agonista del receptor del péptido similar al glucagón tipo 1 (GLP-1), reduce el índice de masa corporal (IMC) en adolescentes más que un placebo de aspecto idéntico, ambos con la misma intervención de estilo de vida y participación de padres o tutores."
+    },
+    "datePublished": "2026-12-24"
+  },
+  "457": {
+    "slug": "tip-ex-pruebas-respiracion-espontanea-ventilacion-presion-soporte-pieza-t",
+    "path": "/trials/tip-ex-pruebas-respiracion-espontanea-ventilacion-presion-soporte-pieza-t/",
+    "url": "https://resumenestrials.com/trials/tip-ex-pruebas-respiracion-espontanea-ventilacion-presion-soporte-pieza-t/",
+    "title": "TIP-EX: pruebas de respiración espontánea con ventilación con presión de soporte o con pieza en T",
+    "relacionados": [
+      290,
+      8,
+      41
+    ],
+    "seo_title": "TIP-EX trial: pruebas de respiración espontánea con ventilación con presión de soporte o con pieza en T | Resúmenes Trials",
+    "description": "TIP-EX: En pacientes con alto riesgo de fracaso de la extubación (más de 65 años, o cardiopatía o neumopatía crónica), las pruebas de respiración espontánea…",
+    "clusters": [
+      {
+        "name": "Ventilación e insuficiencia respiratoria",
+        "path": "/medicina-critica/ventilacion-respiratoria/",
+        "url": "https://resumenestrials.com/medicina-critica/ventilacion-respiratoria/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/tip-ex-pruebas-respiracion-espontanea-ventilacion-presion-soporte-pieza-t-16x9.jpg",
+      "https://resumenestrials.com/images/trials/tip-ex-pruebas-respiracion-espontanea-ventilacion-presion-soporte-pieza-t-4x3.jpg",
+      "https://resumenestrials.com/images/trials/tip-ex-pruebas-respiracion-espontanea-ventilacion-presion-soporte-pieza-t-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Comparar, en pacientes con alto riesgo de fracaso de la extubación, las pruebas de respiración espontánea hechas con ventilación con presión de soporte o con pieza en T, según los días vivos y sin ventilación mecánica invasiva desde la primera prueba hasta el día 28.",
+      "answer": "En pacientes con alto riesgo de fracaso de la extubación (más de 65 años, o cardiopatía o neumopatía crónica), las pruebas de respiración espontánea con presión de soporte (484 analizados) o con pieza en T (485; 983 aleatorizados en total) no mostraron diferencia significativa: la mediana de días vivos y sin ventilación invasiva…",
+      "population": "Antes de extubar se hace una prueba de respiración espontánea: con presión de soporte baja, sin desconectar al paciente, o con pieza en T, desconectándolo. Según estudios que citan los autores, con presión de soporte se respira con menos esfuerzo que con pieza en T y que tras la extubación. Por eso podría adelantar la extubación, pero también aumentar las reintubaciones, sobre todo en alto riesgo, donde pueden superar el 20%…"
+    },
+    "datePublished": "2026-12-24"
+  },
+  "458": {
+    "slug": "team-movilizacion-activa-temprana-ventilacion-mecanica-uci",
+    "path": "/trials/team-movilizacion-activa-temprana-ventilacion-mecanica-uci/",
+    "url": "https://resumenestrials.com/trials/team-movilizacion-activa-temprana-ventilacion-mecanica-uci/",
+    "title": "TEAM: movilización activa temprana durante la ventilación mecánica en la UCI",
+    "relacionados": [
+      249,
+      47,
+      2
+    ],
+    "seo_title": "TEAM trial: movilización activa temprana durante la ventilación mecánica en la UCI | Resúmenes Trials",
+    "description": "TEAM: En 750 adultos aleatorizados con ventilación mecánica invasiva, estables para movilizarse, independientes antes del ingreso y sin lesión cerebral aguda…",
+    "clusters": [
+      {
+        "name": "Ventilación e insuficiencia respiratoria",
+        "path": "/medicina-critica/ventilacion-respiratoria/",
+        "url": "https://resumenestrials.com/medicina-critica/ventilacion-respiratoria/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/team-movilizacion-activa-temprana-ventilacion-mecanica-uci-16x9.jpg",
+      "https://resumenestrials.com/images/trials/team-movilizacion-activa-temprana-ventilacion-mecanica-uci-4x3.jpg",
+      "https://resumenestrials.com/images/trials/team-movilizacion-activa-temprana-ventilacion-mecanica-uci-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si la movilización activa temprana aumenta los días vivo y fuera del hospital a los 180 días frente a la movilización habitual de cada UCI en adultos con ventilación mecánica invasiva.",
+      "answer": "En 750 adultos aleatorizados con ventilación mecánica invasiva, estables para movilizarse, independientes antes del ingreso y sin lesión cerebral aguda, la mediana de días vivo y fuera del hospital a los 180 días, el desenlace primario (cero días si el paciente moría; rehabilitación y residencia de cuidados contaban como…",
+      "population": "En adultos con ventilación mecánica invasiva en la unidad de cuidados intensivos (UCI), ¿la movilización activa temprana aumenta los días vivo y fuera del hospital hasta el día 180 frente a la habitual? Un metaanálisis previo halló más días vivo y fuera del hospital con la movilización activa, sobre todo si era temprana, aunque con controles muy variables."
+    },
+    "datePublished": "2026-12-24"
+  },
+  "459": {
+    "slug": "attention-ensayo-tratamiento-endovascular-oclusion-aguda-arteria-basilar",
+    "path": "/trials/attention-ensayo-tratamiento-endovascular-oclusion-aguda-arteria-basilar/",
+    "url": "https://resumenestrials.com/trials/attention-ensayo-tratamiento-endovascular-oclusion-aguda-arteria-basilar/",
+    "title": "ATTENTION: ensayo del tratamiento endovascular de la oclusión aguda de la arteria basilar",
+    "relacionados": [
+      448,
+      388,
+      359
+    ],
+    "seo_title": "ATTENTION trial: ensayo del tratamiento endovascular de la oclusión aguda de la arteria basilar | Resúmenes Trials",
+    "description": "ATTENTION: En un ensayo abierto con 340 adultos chinos analizados por intención de tratar, de 342 aleatorizados, con un ictus moderado o grave (10 puntos o…",
+    "clusters": [
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/attention-ensayo-tratamiento-endovascular-oclusion-aguda-arteria-basilar-16x9.jpg",
+      "https://resumenestrials.com/images/trials/attention-ensayo-tratamiento-endovascular-oclusion-aguda-arteria-basilar-4x3.jpg",
+      "https://resumenestrials.com/images/trials/attention-ensayo-tratamiento-endovascular-oclusion-aguda-arteria-basilar-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Determinar si añadir trombectomía endovascular en las primeras 12 horas al mejor tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus moderado o grave por oclusión aguda de la arteria basilar.",
+      "answer": "En un ensayo abierto con 340 adultos chinos analizados por intención de tratar, de 342 aleatorizados, con un ictus moderado o grave (10 puntos o más en la escala de ictus de los Institutos Nacionales de Salud) por oclusión de la arteria basilar de no más de 12 horas, añadir trombectomía endovascular al mejor tratamiento médico…",
+      "population": "En adultos con ictus moderado o grave por oclusión basilar aguda, ¿añadir trombectomía al mejor tratamiento médico en las primeras 12 horas mejora el resultado funcional a 90 días? Dos ensayos previos, BEST y BASICS, favorecían numéricamente la trombectomía, sin mostrar superioridad. En BEST, detenido con 131 pacientes por muchos cruces y escaso reclutamiento, lograron un Rankin de 0 a 3 el 42% con trombectomía y el 32% con…"
     },
     "datePublished": "2026-12-24"
   }
