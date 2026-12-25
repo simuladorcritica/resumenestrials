@@ -4831,6 +4831,178 @@
           "frase": "Determinar si añadir trombectomía endovascular en las primeras 12 horas al mejor tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus moderado o grave por oclusión aguda de la arteria basilar."
         }
       }
+    },
+    {
+      "id": 461,
+      "fecha": "2026-12-24",
+      "huella": "1366b0469fce395b",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada de 7.5 a 11.0%."
+        }
+      }
+    },
+    {
+      "id": 462,
+      "fecha": "2026-12-24",
+      "huella": "4d3037b7424ad85e",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Determinar si un páncreas biónico que administra solo insulina y decide todas las dosis reduce la hemoglobina glucosilada a las 13 semanas más que la atención habitual con monitor continuo de glucosa en personas de 6 años o más con diabetes tipo 1."
+        }
+      }
+    },
+    {
+      "id": 464,
+      "fecha": "2026-12-24",
+      "huella": "5c70d9ccd0f747e2",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si la protección embólica cerebral con el dispositivo Sentinel reduce el ictus en las 72 horas siguientes al reemplazo valvular aórtico transcatéter transfemoral, o antes del alta, en pacientes con estenosis aórtica."
+        }
+      }
+    },
+    {
+      "id": 465,
+      "fecha": "2026-12-24",
+      "huella": "a117e8e05bd84abe",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Comparar la reanimación precoz con Ringer lactato, agresiva o moderada y guiada por objetivos, para reducir la aparición de pancreatitis moderadamente grave o grave durante el ingreso en adultos con pancreatitis aguda, y conocer su riesgo de sobrecarga de líquidos."
+        }
+      }
     }
   ],
   "preguntas": [

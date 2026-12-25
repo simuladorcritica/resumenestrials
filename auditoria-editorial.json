@@ -3,21 +3,24 @@
   "actualizado": "2026-12-24",
   "estandar": "noviembre de 2026",
   "archivo": {
-    "total": 458,
-    "auditados": 457,
+    "total": 462,
+    "auditados": 461,
     "sin_auditar": 1
   },
   "en_revision": [
-    128
+    128,
+    457
   ],
   "sin_auditar": [
     128
   ],
-  "con_errores_abiertos": [],
+  "con_errores_abiertos": [
+    457
+  ],
   "errores_abiertos": {
     "CRÍTICO": 0,
-    "MAYOR": 0,
-    "MENOR": 0
+    "MAYOR": 1,
+    "MENOR": 1
   },
   "correcciones": [
     {

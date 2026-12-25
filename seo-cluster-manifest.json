@@ -466,7 +466,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/renal-metabolica/",
     "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/",
-    "count": 68,
+    "count": 70,
     "trial_ids": [
       "35",
       "46",
@@ -535,7 +535,9 @@
       "434",
       "440",
       "455",
-      "456"
+      "456",
+      "461",
+      "462"
     ]
   },
   "neurologia": {
@@ -543,7 +545,7 @@
     "category": "Medicina Interna",
     "path": "/medicina-interna/neurologia/",
     "url": "https://resumenestrials.com/medicina-interna/neurologia/",
-    "count": 41,
+    "count": 42,
     "trial_ids": [
       "16",
       "19",
@@ -585,7 +587,8 @@
       "439",
       "447",
       "448",
-      "459"
+      "459",
+      "464"
     ]
   },
   "neumologia": {
