@@ -7,17 +7,13 @@
     "auditados": 487,
     "sin_auditar": 0
   },
-  "en_revision": [
-    405
-  ],
+  "en_revision": [],
   "sin_auditar": [],
-  "con_errores_abiertos": [
-    405
-  ],
+  "con_errores_abiertos": [],
   "errores_abiertos": {
     "CRÍTICO": 0,
-    "MAYOR": 1,
-    "MENOR": 19
+    "MAYOR": 0,
+    "MENOR": 0
   },
   "correcciones": [
     {
@@ -36,6 +32,23 @@
         "MENOR": 7
       },
       "texto": "Corregimos 16 errores (9 mayores y 7 menores) que encontró nuestro equipo crítico: omisiones. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
+    },
+    {
+      "id": 405,
+      "fecha": "2026-12-25",
+      "pr": 573,
+      "campos": [
+        "financiacion",
+        "hallazgo",
+        "cuerpo",
+        "corto"
+      ],
+      "errores": {
+        "CRÍTICO": 0,
+        "MAYOR": 1,
+        "MENOR": 19
+      },
+      "texto": "Corregimos 20 errores (1 mayor y 19 menores) que encontró nuestro equipo crítico: conflictos de interés, estadística, omisiones y redacción clínica. Cambió: financiación y conflictos de interés, hallazgo principal, resumen completo y resumen breve."
     },
     {
       "id": 128,
