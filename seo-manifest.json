@@ -4407,8 +4407,8 @@
     "url": "https://resumenestrials.com/trials/akiki-momento-inicio-terapia-reemplazo-renal-cuidados-intensivos/",
     "title": "AKIKI: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos",
     "relacionados": [
-      234,
       193,
+      234,
       211
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
@@ -9410,8 +9410,8 @@
     "url": "https://resumenestrials.com/trials/bridge-tnk-tenecteplasa-intravenosa-antes-trombectomia-ictus/",
     "title": "BRIDGE-TNK: tenecteplasa intravenosa antes de la trombectomía en el ictus",
     "relacionados": [
-      405,
       404,
+      405,
       383
     ],
     "seo_title": "BRIDGE-TNK trial: tenecteplasa intravenosa antes de la trombectomía en el ictus | Resúmenes Trials",
@@ -12934,10 +12934,10 @@
     "relacionados": [
       404,
       293,
-      19
+      345
     ],
     "seo_title": "CHILL-ART trial: solución salina enfriada intraarterial durante la trombectomía endovascular para el ictus isquémico agudo | Resúmenes Trials",
-    "description": "CHILL-ART: La independencia funcional a 90 días fue del 54.7% con salina fría frente al 39.8% con salina a temperatura ambiente (diferencia de 14.8 puntos; IC…",
+    "description": "CHILL-ART: En un ensayo abierto hecho solo en China, con 262 adultos aleatorizados por ictus isquémico agudo con oclusión de la carótida interna o del…",
     "clusters": [
       {
         "name": "Neurología",
@@ -12952,10 +12952,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir una infusión intraarterial de solución salina a 4 °C durante la trombectomía endovascular, frente a salina a temperatura ambiente, aumenta la independencia funcional a 90 días en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior.",
-      "answer": "La independencia funcional a 90 días fue del 54.7% con salina fría frente al 39.8% con salina a temperatura ambiente (diferencia de 14.8 puntos; IC 95% 2.7 a 26.4; RR ajustado 1.36; IC 95% 1.05 a 1.76 ; el artículo no informa el valor p).",
+      "answer": "En un ensayo abierto hecho solo en China, con 262 adultos aleatorizados por ictus isquémico agudo con oclusión de la carótida interna o del segmento M1 de la arteria cerebral media, la independencia funcional (Rankin modificado de 0 a 2) a 90 días fue del 54.7% con salina fría frente al 39.8% con salina a temperatura ambiente…",
       "population": "La población fueron adultos de 18 a 85 años con ictus isquémico agudo por oclusión de la arteria carótida interna o del segmento M1 de la arteria cerebral media, aleatorizables en las 24 horas desde la última vez que se les vio bien, con una puntuación de 6 o más en la NIHSS (escala de ictus de los Institutos Nacionales de Salud de Estados Unidos, de 0 a 42, donde más puntos indican un déficit más grave) y un Rankin previo de…"
     },
-    "datePublished": "2026-12-15"
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-25"
   },
   "406": {
     "slug": "dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica",
