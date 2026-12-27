@@ -39,10 +39,10 @@
     "relacionados": [
       230,
       149,
-      458
+      9
     ],
     "seo_title": "ARISE FLUIDS trial: vasopresores o líquidos en el shock séptico temprano | Resúmenes Trials",
-    "description": "ARISE FLUIDS: La mediana de días vivo y fuera del hospital no mostró diferencia significativa: 76 frente a 76 (diferencia 0.0 días; IC 95%, −2.7 a 2.7…",
+    "description": "ARISE FLUIDS: En adultos con shock séptico temprano en urgencias, la mediana de días vivo y fuera del hospital a 90 días fue 76 con vasopresor precoz y menos…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -62,11 +62,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de líquidos restringidos y vasopresores tempranos aumenta los días vivo y fuera del hospital a 90 días frente a mayores volúmenes de líquido y vasopresores más tardíos, en adultos con shock séptico temprano en urgencias.",
-      "answer": "La mediana de días vivo y fuera del hospital no mostró diferencia significativa: 76 frente a 76 (diferencia 0.0 días; IC 95%, −2.7 a 2.7; p=1.00), y tampoco la mortalidad a 90 días (16.4% frente a 14.4%; riesgo relativo 1.14; IC 95%, 0.85 a 1.54), con un intervalo que no descarta un aumento con la estrategia restrictiva.",
+      "answer": "En adultos con shock séptico temprano en urgencias, la mediana de días vivo y fuera del hospital a 90 días fue 76 con vasopresor precoz y menos líquidos y 76 con más líquidos (diferencia 0.0; IC 95% −2.7 a 2.7; p=1.00).",
       "population": "La población fueron adultos que llegaron al servicio de urgencias con shock séptico, definido por infección clínicamente sospechada, presión sistólica menor de 90 mmHg o presión arterial media menor de 65 mmHg pese a haber recibido al menos 1000 ml de líquido en bolos, lactato mayor de 2.0 mmol/l y al menos una dosis de antimicrobiano intravenoso, todo dentro de las primeras 6 horas de llegada. El estudio se hizo casi por…"
     },
     "datePublished": "2026-08-15",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-27"
   },
   "3": {
     "slug": "rsi-ketamina-etomidato-intubacion-traqueal-adulto-estado-critico",
@@ -106,8 +106,8 @@
     "url": "https://resumenestrials.com/trials/logical-oxigeno-conservador-oxigeno-liberal-paciente-inconsciente-tras-paro-cardiaco/",
     "title": "LOGICAL: oxígeno conservador en pacientes sin respuesta tras un paro cardiaco",
     "relacionados": [
-      60,
       170,
+      60,
       251
     ],
     "seo_title": "LOGICAL trial: oxígeno conservador en pacientes sin respuesta tras un paro cardiaco | Resúmenes Trials",
@@ -271,7 +271,7 @@
     "relacionados": [
       20,
       181,
-      2
+      333
     ],
     "seo_title": "CLEANSE trial: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina | Resúmenes Trials",
     "description": "CLEANSE: La mortalidad a 28 días fue del 44% con hemoadsorción frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR]…",
@@ -1656,7 +1656,7 @@
       113
     ],
     "seo_title": "ADRENAL trial: tratamiento coadyuvante con glucocorticoides en pacientes con shock séptico | Resúmenes Trials",
-    "description": "ADRENAL: La hidrocortisona no mostró diferencia significativa en la mortalidad a 90 días frente a placebo ( 27.9% con hidrocortisona frente a 28.8% con…",
+    "description": "ADRENAL: En el shock séptico con ventilación mecánica, la mortalidad a 90 días no difirió significativamente ( 27.9% con hidrocortisona frente a 28.8% con…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -1676,11 +1676,11 @@
     ],
     "intent": {
       "question": "Determinar si la hidrocortisona intravenosa en infusión continua reduce la mortalidad por cualquier causa a 90 días, en comparación con placebo, en pacientes con shock séptico bajo ventilación mecánica.",
-      "answer": "La hidrocortisona no mostró diferencia significativa en la mortalidad a 90 días frente a placebo ( 27.9% con hidrocortisona frente a 28.8% con placebo ; odds ratio [OR] 0.95; IC 95%, 0.82-1.10; P=0.50), aunque aceleró la resolución del shock, un desenlace secundario (mediana de 3 frente a 4 días , respectivamente; hazard ratio…",
+      "answer": "En el shock séptico con ventilación mecánica, la mortalidad a 90 días no difirió significativamente ( 27.9% con hidrocortisona frente a 28.8% con placebo ; odds ratio [OR] 0.95; IC 95%, 0.82-1.10; P=0.50).",
       "population": "ADRENAL, acrónimo de \"Adjunctive Corticosteroid Treatment in Critically Ill Patients with Septic Shock\", buscó responder si la hidrocortisona reduce la mortalidad en pacientes con shock séptico, una pregunta que llevaba décadas sin resolverse de forma concluyente pese a ensayos previos con resultados contradictorios. Incluyó adultos de 18 años o más, ingresados en unidades de cuidados intensivos, bajo ventilación mecánica, con…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "53": {
     "slug": "smart-cristaloides-balanceados-solucion-salina-adultos-criticamente-enfermos",
@@ -1905,7 +1905,7 @@
       92
     ],
     "seo_title": "EMPEROR-Reduced trial: desenlaces cardiovasculares y renales con empagliflozina en la insuficiencia cardiaca | Resúmenes Trials",
-    "description": "EMPEROR-Reduced: La empagliflozina redujo el desenlace compuesto de muerte cardiovascular u hospitalización por insuficiencia cardíaca frente a placebo (…",
+    "description": "EMPEROR-Reduced: En insuficiencia cardíaca crónica con fracción de eyección ≤40% y NT-proBNP elevado, empagliflozina redujo el compuesto de muerte…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1925,11 +1925,11 @@
     ],
     "intent": {
       "question": "Determinar si la empagliflozina, añadida al tratamiento estándar, reduce el riesgo combinado de muerte cardiovascular u hospitalización por insuficiencia cardíaca, frente a placebo, en pacientes con insuficiencia cardíaca crónica y fracción de eyección del 40% o menos, con o sin diabetes.",
-      "answer": "La empagliflozina redujo el desenlace compuesto de muerte cardiovascular u hospitalización por insuficiencia cardíaca frente a placebo ( 19.4% con empagliflozina frente a 24.7% con placebo ; HR 0.75; IC 95%, 0.65-0.86; P<0.001), una diferencia que, según los autores, se relacionó sobre todo con menos hospitalizaciones, sin…",
+      "answer": "En insuficiencia cardíaca crónica con fracción de eyección ≤40% y NT-proBNP elevado, empagliflozina redujo el compuesto de muerte cardiovascular u hospitalización por insuficiencia cardíaca ( 19.4% con empagliflozina, 24.7% con placebo ; HR 0.75; IC 95%, 0.65-0.86; P<0.001; mediana, 16 meses), según los autores sobre todo por…",
       "population": "La población reclutada fueron adultos con insuficiencia cardíaca crónica en clase funcional II, III o IV de la New York Heart Association y fracción de eyección del ventrículo izquierdo del 40% o menos, con o sin diabetes, procedentes de centros de Norteamérica, Latinoamérica, Europa, Asia y otra región (Australia e India); en cuanto a la raza, siete de cada diez pacientes se identificaron como blancos, cerca de uno de cada…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "60": {
     "slug": "icu-rox-oxigenoterapia-conservadora-no-mejora-dias-libres-ventilador",
@@ -2004,12 +2004,12 @@
     "url": "https://resumenestrials.com/trials/deliver-dapagliflozina-reduce-empeoramiento-insuficiencia-cardiaca-fraccion-eyeccion-mayor-40/",
     "title": "DELIVER: dapagliflozina en la insuficiencia cardiaca con fracción de eyección levemente reducida o preservada",
     "relacionados": [
+      61,
       372,
-      369,
-      61
+      369
     ],
     "seo_title": "DELIVER trial: dapagliflozina en la insuficiencia cardiaca con fracción de eyección levemente reducida o preservada | Resúmenes Trials",
-    "description": "DELIVER: Dapagliflozina redujo el desenlace combinado de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular frente a placebo ( 16.4% frente a…",
+    "description": "DELIVER: En insuficiencia cardiaca estabilizada con fracción de eyección >40%, dapagliflozina redujo el compuesto de empeoramiento de la insuficiencia…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2024,11 +2024,11 @@
     ],
     "intent": {
       "question": "Determinar si la dapagliflozina, añadida al tratamiento habitual, reduce el riesgo combinado de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular en pacientes con insuficiencia cardiaca y fracción de eyección mayor del 40%, en comparación con placebo.",
-      "answer": "Dapagliflozina redujo el desenlace combinado de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular frente a placebo ( 16.4% frente a 19.5% ; HR 0.82; IC 95%, 0.73-0.92; P<0.001); las hospitalizaciones por insuficiencia cardiaca, componente sin contraste formal, fueron del 10.5% con dapagliflozina frente al 13.3%…",
+      "answer": "En insuficiencia cardiaca estabilizada con fracción de eyección >40%, dapagliflozina redujo el compuesto de empeoramiento de la insuficiencia cardiaca o muerte cardiovascular ( 16.4% con dapagliflozina frente a 19.5% con placebo ; HR 0.82; IC 95%, 0.73-0.92; P<0.001).",
       "population": "La población fueron adultos de 40 años o más con insuficiencia cardiaca crónica sintomática, en clase funcional II a IV de la New York Heart Association, con una fracción de eyección del ventrículo izquierdo mayor del 40%, evidencia de cardiopatía estructural y péptido natriurético elevado, con o sin diabetes tipo 2 asociada. La mayoría de los participantes eran de raza blanca, cerca de 7 de cada 10 según lo informado por los…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "63": {
     "slug": "everdac-diferir-cateter-arterial-shock-es-tan-seguro-como-colocarlo",
@@ -2248,7 +2248,7 @@
       149
     ],
     "seo_title": "CLOVERS trial: manejo restrictivo o liberal temprano de líquidos en la hipotensión inducida por sepsis | Resúmenes Trials",
-    "description": "CLOVERS: La estrategia restrictiva de fluidos con vasopresores tempranos no mostró una diferencia significativa en la muerte antes del alta a domicilio hasta…",
+    "description": "CLOVERS: En adultos con hipotensión séptica tras 1-3 L de líquido, 24 horas de fluidos restringidos y vasopresores tempranos no mostraron diferencia…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -2268,11 +2268,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia restrictiva de fluidos con vasopresores tempranos reduce la mortalidad por cualquier causa antes del alta a domicilio hasta el día 90, en comparación con una estrategia liberal de fluidos, en pacientes con hipotensión inducida por sepsis.",
-      "answer": "La estrategia restrictiva de fluidos con vasopresores tempranos no mostró una diferencia significativa en la muerte antes del alta a domicilio hasta el día 90 frente a la estrategia liberal (restrictiva frente a liberal, 14.0% frente a 14.9% ; diferencia -0.9 puntos porcentuales; IC 95%, -4.4 a 2.6; P=0.61), pese a que los…",
+      "answer": "En adultos con hipotensión séptica tras 1-3 L de líquido, 24 horas de fluidos restringidos y vasopresores tempranos no mostraron diferencia significativa en muerte antes del alta a domicilio hasta el día 90 frente a liberales ( 14.0% restrictivo, 14.9% liberal ; diferencia -0.9 puntos; IC 95%, -4.4 a 2.6; P=0.61).",
       "population": "La población fueron adultos de 18 años o más, con infección sospechada o confirmada e hipotensión inducida por sepsis, definida como presión arterial sistólica menor de 100 mmHg, presión arterial media menor de 65 mmHg o infusión de vasopresor en curso tras recibir al menos 1 litro de fluido intravenoso, siempre que la hipotensión persistiera pese a haber recibido entre 1 y 3 litros de fluido y hubiera transcurrido menos de 4…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "70": {
     "slug": "epanic-retrasar-nutricion-parenteral-octavo-dia-reduce-infecciones-acorta-estancia",
@@ -2348,8 +2348,8 @@
     "url": "https://resumenestrials.com/trials/empact-mi-empagliflozina-tras-infarto-agudo-no-reduce-insuficiencia-cardiaca-ni/",
     "title": "EMPACT-MI: empagliflozina tras un infarto agudo de miocardio",
     "relacionados": [
-      59,
       73,
+      59,
       76
     ],
     "seo_title": "EMPACT-MI trial: empagliflozina tras un infarto agudo de miocardio | Resúmenes Trials",
@@ -4376,8 +4376,8 @@
     "title": "Eurotherm3235: hipotermia para la hipertensión intracraneal tras un traumatismo craneoencefálico",
     "relacionados": [
       148,
-      441,
-      144
+      144,
+      441
     ],
     "seo_title": "Eurotherm3235 trial: hipotermia para la hipertensión intracraneal tras un traumatismo craneoencefálico | Resúmenes Trials",
     "description": "Eurotherm3235: La hipotermia se asoció a peores desenlaces funcionales que la atención estándar: razón de momios común ajustada de 1.53 (IC 95%, 1.02 a 2.30…",
@@ -4676,7 +4676,7 @@
     "relacionados": [
       83,
       90,
-      131
+      134
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
     "description": "HYPERION: La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos…",
@@ -5485,7 +5485,7 @@
       171
     ],
     "seo_title": "LOCO2 trial: oxigenoterapia liberal o conservadora en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
-    "description": "LOCO2: Sin diferencia significativa en la mortalidad a 28 días: el 34.3% con oxígeno conservador frente al 26.5% con oxígeno liberal, una diferencia de 7.8…",
+    "description": "LOCO2: En el síndrome de dificultad respiratoria aguda temprano, una presión arterial de oxígeno de 55 a 70 mmHg (conservador) o 90 a 105 (liberal) no mostró…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -5505,11 +5505,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de oxígeno conservador, con una PaO2 de 55 a 70 mmHg, reduce la mortalidad a los 28 días frente a una estrategia liberal en adultos con síndrome de dificultad respiratoria aguda temprano.",
-      "answer": "Sin diferencia significativa en la mortalidad a 28 días: el 34.3% con oxígeno conservador frente al 26.5% con oxígeno liberal, una diferencia de 7.8 puntos porcentuales (IC 95%, −4.8 a 20.6; valor p: No reportado) , y a los 90 días, un desenlace secundario, fue mayor con la estrategia conservadora (44.4% frente al 30.4% con la…",
+      "answer": "En el síndrome de dificultad respiratoria aguda temprano, una presión arterial de oxígeno de 55 a 70 mmHg (conservador) o 90 a 105 (liberal) no mostró diferencia significativa en muertes a 28 días: 34.3% conservador, 26.5% liberal ( 7.8 puntos; IC 95%, −4.8 a 20.6 ).",
       "population": "La población fueron adultos con síndrome de dificultad respiratoria aguda según la definición de Berlín, intubados y ventilados desde hacía menos de 12 horas, con un cociente entre presión arterial de oxígeno y fracción inspirada de oxígeno (PaO2/FiO2) de 300 mmHg o menos con una presión positiva al final de la espiración (PEEP) de al menos 5 cmH2O, menos de 7 días entre la agresión pulmonar y los síntomas, opacidades…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "171": {
     "slug": "oscillate-ventilacion-oscilatoria-alta-frecuencia-temprana-ventilacion-convencional-pulmon",
@@ -6069,7 +6069,7 @@
       203
     ],
     "seo_title": "CORTICUS trial: tratamiento con hidrocortisona en pacientes con shock séptico | Resúmenes Trials",
-    "description": "CORTICUS: Sin diferencia significativa en la mortalidad a 28 días de los pacientes sin respuesta a la corticotropina ( 39.2% con hidrocortisona frente a 36.1%…",
+    "description": "CORTICUS: Shock séptico sin respuesta a la corticotropina: mortalidad a 28 días (primario), 39.2% con hidrocortisona y 36.1% con placebo (riesgo relativo…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -6089,11 +6089,11 @@
     ],
     "intent": {
       "question": "Determinar si la hidrocortisona en dosis baja, frente a placebo, reduce la mortalidad a 28 días en una población amplia con shock séptico; el desenlace principal se midió en los pacientes sin respuesta a la corticotropina, y el estudio quería evaluar en particular a los que sí respondían, en los que el beneficio no estaba probado.",
-      "answer": "Sin diferencia significativa en la mortalidad a 28 días de los pacientes sin respuesta a la corticotropina ( 39.2% con hidrocortisona frente a 36.1% con placebo ; riesgo relativo 1.09; IC 95%, 0.77 a 1.52; p = 0.69 ).",
+      "answer": "Shock séptico sin respuesta a la corticotropina: mortalidad a 28 días (primario), 39.2% con hidrocortisona y 36.1% con placebo (riesgo relativo 1.09; IC 95%, 0.77 a 1.52), sin diferencia significativa y con poco poder.",
       "population": "Población. Adultos de 18 años o más ingresados en 52 unidades de cuidados intensivos de nueve países: Austria, Bélgica, Francia, Alemania, Israel, Italia, Países Bajos, Portugal y Reino Unido. Tenían shock séptico de inicio en las 72 horas previas y debían seguir hipotensos o con vasopresores en el momento de entrar. La raza la registraron los investigadores: era blanca en el 94% del grupo hidrocortisona y en el 92% del grupo…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-27"
   },
   "190": {
     "slug": "metilprednisolona-en-el-sindrome-de-dificultad-respiratoria-aguda-persistente",
@@ -6458,7 +6458,7 @@
       193
     ],
     "seo_title": "ELAIN trial: efecto del inicio temprano frente a diferido de la terapia de reemplazo renal sobre la mortalidad en pacientes en estado crítico con lesión renal aguda | Resúmenes Trials",
-    "description": "ELAIN: El inicio temprano de la terapia de reemplazo renal redujo la mortalidad a 90 días frente al inicio diferido, 39.3% frente a 54.7% (HR 0.66; IC 95%…",
+    "description": "ELAIN: En 231 pacientes críticos de un hospital, casi todos quirúrgicos, con lesión renal aguda KDIGO 2, NGAL elevada y otro dato de gravedad, iniciar pronto…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -6473,11 +6473,11 @@
     ],
     "intent": {
       "question": "Determinar si el inicio temprano de la terapia de reemplazo renal reduce la mortalidad a 90 días en pacientes críticos con lesión renal aguda.",
-      "answer": "El inicio temprano de la terapia de reemplazo renal redujo la mortalidad a 90 días frente al inicio diferido, 39.3% frente a 54.7% (HR 0.66; IC 95%, 0.45 a 0.97; p = 0.03 ), con una diferencia absoluta de −15.4% (IC 95%, −28.1% a −2.6%).",
+      "answer": "En 231 pacientes críticos de un hospital, casi todos quirúrgicos, con lesión renal aguda KDIGO 2, NGAL elevada y otro dato de gravedad, iniciar pronto la terapia de reemplazo renal redujo la mortalidad a 90 días: 39.3% con inicio temprano frente a 54.7% con diferido (HR 0.66; IC 95%, 0.45 a 0.97; p = 0.03; diferencia, −15.4%; IC…",
       "population": "La población fueron pacientes críticos de 18 a 90 años con lesión renal aguda en estadio 2 de la clasificación KDIGO (Kidney Disease: Improving Global Outcomes), es decir, con la creatinina duplicada respecto a la basal o una diuresis menor de 0.5 mL/kg/h durante al menos 12 horas, pese a una reanimación optimizada, atendidos en un hospital universitario de Alemania. Además debían tener una lipocalina asociada a la gelatinasa…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-27"
   },
   "205": {
     "slug": "ventilacion-de-pulmon-abierto-con-reclutamiento-y-peep-alta-frente-a-volumen-corriente",
@@ -7583,10 +7583,10 @@
     "relacionados": [
       236,
       383,
-      19
+      388
     ],
     "seo_title": "LATE-MT trial: trombectomía mecánica de 24 a 72 horas después de un ictus isquémico por oclusión de gran vaso | Resúmenes Trials",
-    "description": "LATE-MT: La trombectomía desplazó la escala de Rankin a 90 días hacia una mejor función, con una razón de momios común de 1.74 (IC 95%, 1.19 a 2.55; p =…",
+    "description": "LATE-MT: En pacientes de China con oclusión de un gran vaso anterior y tejido salvable, atendidos entre 24 y 72 horas tras el ictus, añadir trombectomía al…",
     "clusters": [
       {
         "name": "Neurología",
@@ -7601,11 +7601,11 @@
     ],
     "intent": {
       "question": "Determinar si la trombectomía endovascular sumada al tratamiento médico mejora la función a 90 días frente al tratamiento médico solo en pacientes con ictus por oclusión de un gran vaso anterior y tejido salvable que llegan entre 24 y 72 horas después del inicio.",
-      "answer": "La trombectomía desplazó la escala de Rankin a 90 días hacia una mejor función, con una razón de momios común de 1.74 (IC 95%, 1.19 a 2.55; p = 0.005), pero la hemorragia sintomática fue del 4.8% frente a ninguna en el control.",
+      "answer": "En pacientes de China con oclusión de un gran vaso anterior y tejido salvable, atendidos entre 24 y 72 horas tras el ictus, añadir trombectomía al tratamiento médico mejoró la función a 90 días ( razón de momios común de 1.74 ; IC 95%, 1.19 a 2.55; p = 0.005).",
       "population": "La población fueron adultos con un ictus isquémico agudo por oclusión de una arteria grande de la circulación anterior, desde la carótida interna extracraneal hasta el segmento M2 de la arteria cerebral media, que llegaban entre 24 y 72 horas después del inicio de los síntomas o de la última vez que se les vio bien. Debían tener un déficit neurológico con 6 puntos o más en la escala de ictus de los Institutos Nacionales de…"
     },
     "datePublished": "2026-10-24",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-27"
   },
   "238": {
     "slug": "triumph-1-osa-y-triumph-2-retatrutida-vez-semana-tratamiento-apnea-obstructiva-sueno",
@@ -8170,8 +8170,13 @@
       82
     ],
     "seo_title": "BaSICS trial: efecto del tratamiento con líquidos intravenosos con una solución balanceada frente a solución salina al 0.9% sobre la mortalidad en pacientes en estado crítico | Resúmenes Trials",
-    "description": "BaSICS: La mortalidad a 90 días fue del 26.4% con la solución balanceada frente al 27.2% con la salina al 0.9% (HR ajustado 0.97; IC 95%, 0.90 a 1.05; p =…",
+    "description": "BaSICS: En adultos críticos de Brasil con factores de riesgo renal que requerían cargas de volumen, la mortalidad a 90 días fue del 26.4% con Plasma-Lyte 148…",
     "clusters": [
+      {
+        "name": "Neurocríticos",
+        "path": "/medicina-critica/neurocriticos/",
+        "url": "https://resumenestrials.com/medicina-critica/neurocriticos/"
+      },
       {
         "name": "Renal y ácido-base",
         "path": "/medicina-critica/renal-acido-base/",
@@ -8185,11 +8190,11 @@
     ],
     "intent": {
       "question": "Determinar si una solución balanceada, Plasma-Lyte 148, mejora la supervivencia a 90 días frente a la solución salina al 0.9% en pacientes críticos que requieren cargas de volumen.",
-      "answer": "La mortalidad a 90 días fue del 26.4% con la solución balanceada frente al 27.2% con la salina al 0.9% (HR ajustado 0.97; IC 95%, 0.90 a 1.05; p = 0.47) , sin diferencia significativa.",
+      "answer": "En adultos críticos de Brasil con factores de riesgo renal que requerían cargas de volumen, la mortalidad a 90 días fue del 26.4% con Plasma-Lyte 148 frente al 27.2% con salina al 0.9% (hazard ratio ajustado 0.97; IC 95%, 0.90 a 1.05; p = 0.47) , sin diferencia significativa; no se descarta la reducción del 10% buscada.",
       "population": "La población fueron adultos ingresados en unidades de cuidados intensivos (UCI) de Brasil que necesitaban al menos una expansión de volumen, sin alta prevista al día siguiente y con al menos un factor de riesgo de lesión renal aguda. Raza o etnia: No reportado."
     },
     "datePublished": "2026-11-01",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "255": {
     "slug": "bling-iii-infusiones-continuas-intermitentes-antibioticos-betalactamicos-pacientes-estado",
@@ -8269,7 +8274,8 @@
     "title": "VICTAS: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis",
     "relacionados": [
       87,
-      406
+      406,
+      52
     ],
     "seo_title": "VICTAS trial: efecto de la vitamina C, la tiamina y la hidrocortisona sobre los días libres de ventilador y vasopresores en pacientes con sepsis | Resúmenes Trials",
     "description": "VICTAS: La mediana de días libres de ventilador y vasopresores a 30 días fue de 25 con la combinación frente a 26 con placebo (diferencia de medianas −1 día…",
@@ -11171,7 +11177,7 @@
     "relacionados": [
       305,
       301,
-      379
+      394
     ],
     "seo_title": "ALPACA trial: lepodisiran, un ARN pequeño de interferencia de larga duración dirigido contra la lipoproteína(a) | Resúmenes Trials",
     "description": "ALPACA: Entre los días 60 y 180, el cambio porcentual de la lipoproteína(a) promediado en el tiempo frente a placebo fue de −93.9 puntos porcentuales con 400…",
@@ -12746,7 +12752,7 @@
     "relacionados": [
       383,
       119,
-      237
+      359
     ],
     "seo_title": "TIMELESS trial: tenecteplasa para el ictus entre 4.5 y 24 horas con selección mediante imagen de perfusión | Resúmenes Trials",
     "description": "TIMELESS: Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45)…",
@@ -14528,8 +14534,7 @@
     "title": "TEAM: movilización activa temprana durante la ventilación mecánica en la UCI",
     "relacionados": [
       249,
-      47,
-      2
+      47
     ],
     "seo_title": "TEAM trial: movilización activa temprana durante la ventilación mecánica en la UCI | Resúmenes Trials",
     "description": "TEAM: En 750 adultos aleatorizados con ventilación mecánica invasiva, estables para movilizarse, independientes antes del ingreso y sin lesión cerebral aguda…",

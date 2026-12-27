@@ -308,9 +308,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "52": {
-   "de": "4b159a3186b7",
+   "de": "2e3f71fbfc6e",
    "pago": "Fondos públicos: National Health and Medical Research Council de Australia, Health Research Council de Nueva Zelanda y, de forma indirecta, el National Institute for Health Research del Reino Unido.",
-   "papel": "Pfizer suministró la hidrocortisona y Radpharm Scientific el placebo; ninguna participó en el diseño, la conducción, el análisis o la redacción.",
+   "papel": "Pfizer suministró la hidrocortisona y Radpharm Scientific el placebo; ninguna participó en el diseño, la conducción, la recolección de datos, el análisis ni la redacción.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "53": {
@@ -350,10 +350,10 @@
    "conflictos": "Sí: cuatro de los once autores son empleados de Bayer y los demás, incluido el primer autor, Pitt B, declararon vínculos con Bayer."
   },
   "59": {
-   "de": "26acfde814be",
+   "de": "436426dba5bf",
    "pago": "Boehringer Ingelheim y Eli Lilly, patrocinadores del ensayo.",
-   "papel": "Empleados del patrocinador hicieron los análisis estadísticos, con supervisión de la dirección académica; un estadístico independiente los replicó y verificó.",
-   "conflictos": "Sí: el primer autor y otros 12 autores académicos declararon pagos de Boehringer Ingelheim durante el estudio; seis coautores declararon empleo en Boehringer Ingelheim."
+   "papel": "Empleados del patrocinador hicieron los análisis, con supervisión académica y réplica independiente; 3 de los 10 miembros del comité que elaboró el protocolo eran de Boehringer; el patrocinador decidía si parar por eficacia.",
+   "conflictos": "Sí, con Boehringer: el primer autor y otros 12, pagos durante el estudio; seis coautores, empleo; fuera del trabajo, 22 autores, incluido quien presidió la adjudicación de eventos. Con Lilly: el primer autor y otros 4."
   },
   "60": {
    "de": "d4f73c74907d",
@@ -368,10 +368,10 @@
    "conflictos": "Sí: Wiviott, Sabatine y otros 11 coautores declararon vínculos con AstraZeneca; cuatro coautores son empleados de AstraZeneca."
   },
   "62": {
-   "de": "e8da6e551bc6",
+   "de": "7c9b44bfe6e4",
    "pago": "AstraZeneca, la empresa que fabrica y comercializa la dapagliflozina.",
-   "papel": "El comité directivo diseñó y supervisó la conducción del ensayo y el análisis de los datos en colaboración con el patrocinador.",
-   "conflictos": "Sí: seis coautores son empleados de AstraZeneca y otros 27 declararon vínculos con la empresa, incluido el primer autor, Solomon."
+   "papel": "El comité directivo diseñó y supervisó el ensayo en colaboración con el patrocinador; analizaron los datos el patrocinador y, de forma independiente, un grupo académico.",
+   "conflictos": "Sí: seis coautores son empleados de AstraZeneca; declararon vínculos con la empresa el primer autor, Solomon, el coautor McMurray y otros 27 coautores."
   },
   "63": {
    "de": "a798d2156a62",
@@ -410,9 +410,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "69": {
-   "de": "1756f89d3f90",
+   "de": "d4712259fda1",
    "pago": "National Heart, Lung, and Blood Institute (NHLBI), con trece subvenciones U01 dentro de la red PETAL.",
-   "papel": "Ninguna empresa figura entre los financiadores; el NHLBI nombró el comité de monitoreo y recogió su recomendación de detener el reclutamiento y la intervención activa.",
+   "papel": "Ninguna empresa figura entre los financiadores. El NHLBI nombró el comité de monitoreo, recogió su recomendación de detener el reclutamiento y tenía un representante en el comité directivo de la red.",
    "conflictos": "Sí: Douglas, Self y Semler declararon vínculos con Baxter Healthcare; el primer autor, consultoría y opciones sobre acciones de Diagnostic Robotics y Prenosis; otros, varias compañías."
   },
   "70": {
@@ -1016,10 +1016,10 @@
    "conflictos": "Sí: el primer autor, el autor de correspondencia y el último declaran becas, honorarios o cofinanciación de Edwards; la mayoría de los coautores declara vínculos con Edwards o con Abbott."
   },
   "170": {
-   "de": "513afbbeaf49",
+   "de": "7ecd00ec9bbe",
    "pago": "Ministerio de Salud de Francia (programa hospitalario de investigación clínica interregional).",
    "papel": "No hubo apoyo comercial; el financiador no influyó en el diseño, la recogida ni el análisis de los datos, ni en la redacción.",
-   "conflictos": "Sí, ajenos al trabajo: el autor principal declara honorarios de ASTEN y de Baxter y apoyo no económico de Getinge, y otro autor, honorarios de Pfizer Francia."
+   "conflictos": "Sí, ajenos al trabajo: el autor de correspondencia declara honorarios de ASTEN y de Baxter y apoyo no económico de Getinge, y otro autor, honorarios de Pfizer Francia."
   },
   "171": {
    "de": "068b673c09a5",
@@ -1130,9 +1130,9 @@
    "conflictos": "Sí: Russell, Walley y Gordon eran directivos y accionistas de Sirius Genomics e inventores en una patente sobre el uso de la vasopresina en el shock séptico; Russell y Walley recibieron honorarios de Ferring, que la fabrica."
   },
   "189": {
-   "de": "cc7effbb7232",
+   "de": "c1a889805cdb",
    "pago": "Comisión Europea, European Society of Intensive Care Medicine, European Critical Care Research Network, International Sepsis Forum y Gorham Foundation.",
-   "papel": "Roche Diagnostics aportó el ensayo de cortisol; el fabricante de la hidrocortisona (Rotexmedica) no figura entre los financiadores.",
+   "papel": "Roche Diagnostics aportó el inmunoanálisis para medir el cortisol; el fabricante de la hidrocortisona (Rotexmedica) no figura entre los financiadores.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "190": {
@@ -1220,9 +1220,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "204": {
-   "de": "e581d44d8e3c",
+   "de": "cfa2ddadddd1",
    "pago": "Fundación Else Kröner-Fresenius-Stiftung.",
-   "papel": "Los financiadores no intervinieron en el diseño, el análisis ni la publicación.",
+   "papel": "Los financiadores no intervinieron en el diseño, la conducción, la recogida, el análisis o la interpretación de los datos, ni en el manuscrito o la decisión de publicarlo.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "205": {
