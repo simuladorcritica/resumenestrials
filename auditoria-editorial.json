@@ -1,14 +1,40 @@
 {
   "schema_version": 1,
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-27",
   "estandar": "noviembre de 2026",
   "archivo": {
     "total": 488,
-    "auditados": 488,
-    "sin_auditar": 0
+    "auditados": 476,
+    "sin_auditar": 12
   },
-  "en_revision": [],
-  "sin_auditar": [],
+  "en_revision": [
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    485,
+    486,
+    487,
+    488
+  ],
+  "sin_auditar": [
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    485,
+    486,
+    487,
+    488
+  ],
   "con_errores_abiertos": [],
   "errores_abiertos": {
     "CRÍTICO": 0,
