@@ -39,7 +39,7 @@
     "relacionados": [
       230,
       149,
-      9
+      458
     ],
     "seo_title": "ARISE FLUIDS trial: vasopresores o líquidos en el shock séptico temprano | Resúmenes Trials",
     "description": "ARISE FLUIDS: En adultos con shock séptico temprano en urgencias, la mediana de días vivo y fuera del hospital a 90 días fue 76 con vasopresor precoz y menos…",
@@ -407,7 +407,7 @@
       142
     ],
     "seo_title": "SWiFT trial: sangre total prehospitalaria en la hemorragia traumática | Resúmenes Trials",
-    "description": "SWiFT: El desenlace combinado de muerte o transfusión masiva a 24 horas no mostró diferencia significativa: 48.7% con sangre total frente a 47.7% con…",
+    "description": "SWiFT: En la hemorragia traumática grave sin paro cardiaco, el compuesto de muerte o transfusión masiva a 24 horas no mostró diferencia significativa: 48.7%…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/swift-sangre-total-prehospitalaria-hemocomponentes-hemorragia-traumatica-grave-16x9.jpg",
@@ -416,11 +416,11 @@
     ],
     "intent": {
       "question": "Determinar si la transfusión prehospitalaria de hasta 2 unidades de sangre total es superior al tratamiento estándar con hemocomponentes para reducir la muerte o la transfusión masiva a 24 horas en pacientes con hemorragia traumática potencialmente mortal.",
-      "answer": "El desenlace combinado de muerte o transfusión masiva a 24 horas no mostró diferencia significativa: 48.7% con sangre total frente a 47.7% con tratamiento estándar (riesgo relativo 1.02; intervalo de confianza del 95% 0.80-1.31; P=0.84).",
+      "answer": "En la hemorragia traumática grave sin paro cardiaco, el compuesto de muerte o transfusión masiva a 24 horas no mostró diferencia significativa: 48.7% con sangre total frente a 47.7% con tratamiento estándar (riesgo relativo 1.02; intervalo de confianza [IC] del 95% 0.80-1.31; P=0.84).",
       "population": "La población fueron pacientes de cualquier edad con una lesión traumática que motivó una transfusión prehospitalaria por hemorragia mayor, atendidos por servicios de ambulancia aérea en Inglaterra. El origen étnico no se recogió en el estudio. Se excluyó a quienes no permitían un acceso intravenoso o intraóseo, a quienes tenían una objeción conocida a la transfusión y a quienes ya habían recibido hemocomponentes antes de la…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-27"
   },
   "14": {
     "slug": "towar-sangre-total-tipo-prehospitalaria-hemocomponentes-trauma-hemorragia",
@@ -726,16 +726,11 @@
     "relacionados": [
       144,
       130,
-      131
+      83
     ],
     "seo_title": "VITaCCA trial: vitamina C temprana a dosis altas en el paro cardiaco extrahospitalario | Resúmenes Trials",
-    "description": "VITaCCA: Sin diferencia significativa en la disfunción orgánica a las 96 horas (p global=0.04, por encima del alfa bilateral de 0.01 fijado en el protocolo)…",
+    "description": "VITaCCA: En adultos en coma tras paro cardiaco extrahospitalario desfibrilable, el fallo orgánico a 96 h (R-SOFA) cambió sin diferencia significativa: -3.2…",
     "clusters": [
-      {
-        "name": "Neurocríticos",
-        "path": "/medicina-critica/neurocriticos/",
-        "url": "https://resumenestrials.com/medicina-critica/neurocriticos/"
-      },
       {
         "name": "Paro cardiaco y resucitación",
         "path": "/medicina-critica/paro-resucitacion/",
@@ -749,11 +744,11 @@
     ],
     "intent": {
       "question": "Evaluar si la administración intravenosa temprana de vitamina C, a dosis suplementaria (3 g) o suprafisiológica (10 g) diaria durante 96 horas, atenúa la disfunción orgánica tras el paro cardiaco extrahospitalario con ritmo desfibrilable.",
-      "answer": "Sin diferencia significativa en la disfunción orgánica a las 96 horas (p global=0.04, por encima del alfa bilateral de 0.01 fijado en el protocolo): el cambio medio en la puntuación R-SOFA (evaluación secuencial de fallo orgánico en la reanimación) fue de -3.2 con placebo frente a -0.8 con 10 g (2.5 puntos menos de mejoría; IC…",
+      "answer": "En adultos en coma tras paro cardiaco extrahospitalario desfibrilable, el fallo orgánico a 96 h (R-SOFA) cambió sin diferencia significativa: -3.2 con placebo, -2.3 con 3 g y -0.8 con 10 g/día de vitamina C (p=0.04; alfa 0.01).",
       "population": "La población fueron adultos en coma tras un paro cardiaco extrahospitalario con ritmo inicial desfibrilable y una puntuación en la escala de coma de Glasgow igual o menor de 8, reclutados en dos centros académicos y cuatro hospitales generales de los Países Bajos; no se reportó la raza ni la etnia. Se excluyó a quienes tenían insuficiencia renal terminal, déficit conocido de glucosa-6-fosfato deshidrogenasa, urolitiasis…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "24": {
     "slug": "reboarrest-oclusion-aortica-balon-reboa-prehospitalaria-paro-cardiaco-extrahospitalario-no",
@@ -1323,7 +1318,7 @@
     "title": "HORIZON-IC: realidad virtual específica de la UCI para la salud mental tras una enfermedad crítica: ensayo clínico aleatorizado internacional de tres brazos",
     "relacionados": [],
     "seo_title": "HORIZON-IC trial: realidad virtual específica de la UCI para la salud mental tras una enfermedad crítica: ensayo clínico aleatorizado internacional de tres brazos | Resúmenes Trials",
-    "description": "HORIZON-IC: La realidad virtual específica para la unidad de cuidados intensivos (UCI), aplicada de forma temprana o tardía, no mostró diferencias…",
+    "description": "HORIZON-IC: En supervivientes de cuidados intensivos, la realidad virtual específica de la unidad no mostró diferencia significativa a los 6 meses frente a la…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/horizon-ic-realidad-virtual-especifica-uci-salud-mental-tras-enfermedad-critica-16x9.jpg",
@@ -1332,11 +1327,11 @@
     ],
     "intent": {
       "question": "Evaluar si una intervención de realidad virtual diseñada específicamente para pacientes críticos, administrada entre 7 y 15 días tras el alta de la unidad de cuidados intensivos (UCI), todavía en la planta (brazo temprano), o hacia los 3 meses, en la consulta de seguimiento (brazo tardío), reduce los síntomas de estrés postraumático a los 6 meses en comparación con la atención habitual, y explorar su efecto sobre la ansiedad, la depresión y la calidad de vida relacionada con la salud.",
-      "answer": "La realidad virtual específica para la unidad de cuidados intensivos (UCI), aplicada de forma temprana o tardía, no mostró diferencias significativas en los síntomas de estrés postraumático (IC 95%, -3.38 a 4.02 con la temprana y -4.62 a 2.97 con la tardía) ni en la ansiedad, la depresión o la calidad de vida a los 6 meses…",
+      "answer": "En supervivientes de cuidados intensivos, la realidad virtual específica de la unidad no mostró diferencia significativa a los 6 meses frente a la atención habitual en estrés postraumático (escala de 0 a 88; más es peor): 0.32 puntos con la temprana (IC 95%, -3.38 a 4.02) y -0.82 con la tardía (IC 95%, -4.62 a 2.97) , que solo…",
       "population": "La población fueron adultos de 18 años o más, ingresados en la unidad de cuidados intensivos durante 72 horas o más, con ventilación mecánica de 24 horas o más, con dominio del neerlandés o del francés. Se excluyó a quienes tenían enfermedad psiquiátrica activa, aunque un antecedente de enfermedad mental no era motivo de exclusión, a quienes tenían antecedente de daño neurológico o un daño neurológico primario que motivó el…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-27"
   },
   "43": {
     "slug": "penetracion-intrapulmonar-de-ceftolozano-tazobactam-y-ceftazidima-avibactam-en-infusion",
@@ -1619,7 +1614,7 @@
       304
     ],
     "seo_title": "SPRINT trial: ensayo aleatorizado de control intensivo frente a estándar de la presión arterial | Resúmenes Trials",
-    "description": "SPRINT: El control intensivo de la presión sistólica redujo el desenlace cardiovascular combinado (primario) en un 25% (hazard ratio [HR] 0,75; IC95% 0,64 a…",
+    "description": "SPRINT: En adultos ≥50 años con alto riesgo cardiovascular, sin diabetes ni ictus, un objetivo sistólico <120 mmHg, frente a <140, redujo el compuesto…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1639,11 +1634,11 @@
     ],
     "intent": {
       "question": "Determinar si, en adultos sin diabetes con riesgo cardiovascular aumentado, tratar hasta una presión arterial sistólica menor a 120 mmHg reduce los eventos cardiovasculares mayores y la muerte, en comparación con el objetivo estándar de menos de 140 mmHg.",
-      "answer": "El control intensivo de la presión sistólica redujo el desenlace cardiovascular combinado (primario) en un 25% (hazard ratio [HR] 0,75; IC95% 0,64 a 0,89; p<0,001), y la muerte por cualquier causa fue un 27% menor (HR 0,73; IC95% 0,60 a 0,90; p=0,003; secundario con IC no ajustado por multiplicidad).",
+      "answer": "En adultos ≥50 años con alto riesgo cardiovascular, sin diabetes ni ictus, un objetivo sistólico <120 mmHg, frente a <140, redujo el compuesto cardiovascular (5,2% frente a 6,8%; hazard ratio [HR] 0,75; IC95% 0,64 a 0,89); ensayo detenido antes de tiempo.",
       "population": "SPRINT buscó responder si, en adultos de 50 años o más con presión sistólica elevada y riesgo cardiovascular aumentado pero sin diabetes, tratar hasta un objetivo de presión sistólica menor a 120 mmHg reduciría la aparición de eventos cardiovasculares mayores y la muerte, frente al objetivo convencional de menos de 140 mmHg. Para entrar al ensayo, los participantes debían tener una presión sistólica basal de entre 130 y 180…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "52": {
     "slug": "adrenal-hidrocortisona-shock-septico-no-reduce-mortalidad-90-dias",
@@ -1972,7 +1967,7 @@
       353
     ],
     "seo_title": "DECLARE-TIMI 58 trial: dapagliflozina y desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
-    "description": "DECLARE-TIMI 58: Dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores (P<0.001 para no inferioridad), sin diferencia significativa en…",
+    "description": "DECLARE-TIMI 58: En diabetes tipo 2, alto riesgo y aclaramiento de creatinina ≥60 ml/min, dapagliflozina fue no inferior a placebo en eventos cardiovasculares…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1992,11 +1987,11 @@
     ],
     "intent": {
       "question": "Evaluar la seguridad cardiovascular y la eficacia de la dapagliflozina, frente a placebo, sobre los eventos cardiovasculares mayores y sobre la combinación de muerte cardiovascular u hospitalización por insuficiencia cardiaca, en pacientes con diabetes tipo 2 que tenían o estaban en riesgo de enfermedad cardiovascular aterosclerótica.",
-      "answer": "Dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores (P<0.001 para no inferioridad), sin diferencia significativa en superioridad ( 8.8% frente a 9.4% ; hazard ratio [HR] 0.93; IC 95%, 0.84-1.03; P=0.17), pero redujo la combinación de muerte cardiovascular u hospitalización por insuficiencia cardiaca (…",
-      "population": "La población fueron adultos de 40 años o más con diabetes tipo 2, con hemoglobina glucosilada de entre 6.5% y 12.0% y función renal preservada, con aclaramiento de creatinina de 60 ml por minuto o más, que tenían enfermedad cardiovascular aterosclerótica establecida o bien múltiples factores de riesgo para desarrollarla. La mayoría de los participantes eran de raza blanca, cerca de 8 de cada 10, autoinformada por el propio…"
+      "answer": "En diabetes tipo 2, alto riesgo y aclaramiento de creatinina ≥60 ml/min, dapagliflozina fue no inferior a placebo en eventos cardiovasculares mayores, sin superioridad (8.8%; con placebo, 9.4%; P=0.17) y redujo muerte cardiovascular u hospitalización por insuficiencia cardiaca (4.9%; con placebo, 5.8%; P=0.005), por menos…",
+      "population": "La población fueron adultos de 40 años o más con diabetes tipo 2, con hemoglobina glucosilada de entre 6.5% y 12.0% y función renal preservada, con aclaramiento de creatinina de 60 ml por minuto o más, que tenían enfermedad cardiovascular aterosclerótica establecida o bien múltiples factores de riesgo para desarrollarla (hombres de 55 años o más o mujeres de 60 años o más, con al menos uno de estos: hipertensión, dislipidemia…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "62": {
     "slug": "deliver-dapagliflozina-reduce-empeoramiento-insuficiencia-cardiaca-fraccion-eyeccion-mayor-40",
@@ -2092,12 +2087,12 @@
     "url": "https://resumenestrials.com/trials/mends2-dexmedetomidina-no-supera-propofol-sedacion-pacientes-sepsis/",
     "title": "MENDS2: dexmedetomidina o propofol para la sedación de adultos con sepsis en ventilación mecánica",
     "relacionados": [
+      132,
       22,
-      259,
-      194
+      259
     ],
     "seo_title": "MENDS2 trial: dexmedetomidina o propofol para la sedación de adultos con sepsis en ventilación mecánica | Resúmenes Trials",
-    "description": "MENDS2: Sin diferencia significativa entre dexmedetomidina y propofol en los días vivos sin delirio ni coma (mediana ajustada de 10.7 frente a 10.8 días…",
+    "description": "MENDS2: En adultos con sepsis ventilados y sedación ligera, sin diferencia significativa en días vivos sin delirio ni coma (mediana ajustada: dexmedetomidina…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -2117,11 +2112,11 @@
     ],
     "intent": {
       "question": "Determinar si la sedación con dexmedetomidina, en comparación con propofol, aumenta el número de días vivos sin delirio ni coma durante el periodo de intervención de 14 días en adultos con sepsis tratados con estrategias de sedación ligera.",
-      "answer": "Sin diferencia significativa entre dexmedetomidina y propofol en los días vivos sin delirio ni coma (mediana ajustada de 10.7 frente a 10.8 días ; razón de momios 0.96; IC 95%, 0.74-1.26; P=0.79), ni en la mortalidad a 90 días ( 38% frente a 39% ; hazard ratio 1.06; IC 95%, 0.74-1.52).",
+      "answer": "En adultos con sepsis ventilados y sedación ligera, sin diferencia significativa en días vivos sin delirio ni coma (mediana ajustada: dexmedetomidina 10.7, propofol 10.8; razón de momios 0.96; IC 95% 0.74-1.26) ni en muerte a 90 días (38% y 39%; hazard ratio 1.06; IC 95% 0.74-1.52).",
       "population": "Se incluyeron adultos ingresados de forma consecutiva en una unidad de cuidados intensivos médica o quirúrgica de Estados Unidos, con infección sospechada o confirmada, que requerían ventilación mecánica invasiva con sedación continua; la raza o grupo étnico fue documentado por el paciente o el médico tratante, con predominio de pacientes de raza blanca."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "66": {
     "slug": "digit-hf-digitoxin-reduce-riesgo-combinado-muerte-u-hospitalizacion-insuficiencia-cardiaca",
@@ -2162,11 +2157,11 @@
     "title": "BOX: duración de la prevención de la fiebre con dispositivo tras un paro cardiaco",
     "relacionados": [
       56,
-      90,
-      251
+      251,
+      90
     ],
     "seo_title": "BOX trial: duración de la prevención de la fiebre con dispositivo tras un paro cardiaco | Resúmenes Trials",
-    "description": "BOX: Prolongar la prevención de la fiebre con dispositivo hasta 72 horas, frente a 36 horas, no produjo una diferencia significativa en la muerte o la…",
+    "description": "BOX: En comatosos tras un paro cardiaco extrahospitalario de presunta causa cardiaca, prevenir la fiebre con dispositivo hasta 72 horas (o despertar), frente…",
     "clusters": [
       {
         "name": "SDRA y ECMO",
@@ -2190,12 +2185,12 @@
       "https://resumenestrials.com/images/trials/box-fiebre-prolongar-prevencion-fiebre-tras-paro-cardiaco-no-cambia-pronostico-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si prolongar el control activo de la fiebre mediante dispositivo hasta 72 horas, en comparación con 36 horas, reduce la muerte o la discapacidad cerebral grave a los 90 días en pacientes comatosos reanimados tras un paro cardiaco extrahospitalario de causa presuntamente cardiaca.",
-      "answer": "Prolongar la prevención de la fiebre con dispositivo hasta 72 horas, frente a 36 horas, no produjo una diferencia significativa en la muerte o la discapacidad cerebral grave a los 90 días ( 33.6% frente a 32.3% ; hazard ratio 0.99; intervalo de confianza del 95%, 0.77-1.26; P=0.70), y la fiebre por encima de 37.7 grados fue…",
-      "population": "Los participantes fueron adultos que permanecían en coma al ingreso hospitalario tras la reanimación de un paro cardiaco extrahospitalario de causa presuntamente cardiaca, reclutados en dos centros daneses; el artículo no reporta datos de raza o etnia; según el suplemento, la etnia no formaba parte de la base de datos del ensayo ni del registro danés de paro cardiaco (No reportado)."
+      "question": "Determinar si prolongar el control activo de la fiebre mediante dispositivo hasta 72 horas, en comparación con 36 horas, reduce la muerte o el alta con discapacidad cerebral grave dentro de los 90 días en pacientes comatosos reanimados tras un paro cardiaco extrahospitalario de causa presuntamente cardiaca.",
+      "answer": "En comatosos tras un paro cardiaco extrahospitalario de presunta causa cardiaca, prevenir la fiebre con dispositivo hasta 72 horas (o despertar), frente a 36, no produjo una diferencia significativa en muerte o alta con discapacidad cerebral grave en 90 días ( 33.6% con 72 horas y 32.3% con 36 ; hazard ratio de 36 frente a 72…",
+      "population": "Según el artículo, las guías recomiendan prevenir activamente la fiebre durante al menos 72 horas en quienes siguen comatosos tras el paro cardiaco, sin datos de ensayos aleatorizados sobre esa duración. Los participantes fueron adultos que permanecían en coma al ingreso hospitalario tras la reanimación de un paro cardiaco extrahospitalario de causa presuntamente cardiaca, reclutados en dos centros daneses; el artículo no…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "68": {
     "slug": "rose-bloqueo-neuromuscular-temprano-sdra-no-reduce-mortalidad",
@@ -2316,7 +2311,7 @@
       353
     ],
     "seo_title": "EXSCEL trial: efectos de la exenatida semanal sobre los desenlaces cardiovasculares en la diabetes tipo 2 | Resúmenes Trials",
-    "description": "EXSCEL: La exenatida semanal fue no inferior a placebo en seguridad cardiovascular (eventos del desenlace primario en el 11.4% con exenatida frente al 12.2%…",
+    "description": "EXSCEL: En adultos con diabetes tipo 2, con o sin enfermedad cardiovascular previa, la exenatida semanal fue no inferior a placebo en el compuesto de muerte…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2336,11 +2331,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir exenatida de liberación prolongada semanal al tratamiento habitual, frente a placebo, es seguro y superior para reducir los eventos cardiovasculares mayores en pacientes con diabetes tipo 2 con o sin enfermedad cardiovascular previa.",
-      "answer": "La exenatida semanal fue no inferior a placebo en seguridad cardiovascular (eventos del desenlace primario en el 11.4% con exenatida frente al 12.2% con placebo ; HR 0.91; IC 95%, 0.83-1.00; P<0.001 para no inferioridad), pero no demostró ser superior en eficacia (P=0.06 para superioridad).",
+      "answer": "En adultos con diabetes tipo 2, con o sin enfermedad cardiovascular previa, la exenatida semanal fue no inferior a placebo en el compuesto de muerte cardiovascular, infarto o ictus no fatales ( 11.4% con exenatida frente al 12.2% con placebo ; hazard ratio 0.91; IC 95%, 0.83-1.00), pero no superior (P=0.06).",
       "population": "EXSCEL, acrónimo de Exenatide Study of Cardiovascular Event Lowering, buscó determinar si la exenatida de liberación prolongada, administrada una vez por semana, es segura y superior a placebo para reducir los eventos cardiovasculares mayores en personas con diabetes tipo 2. Incluyó adultos con hemoglobina glucosilada entre 6.5% y 10%, con o sin enfermedad cardiovascular previa, procedentes de 35 países; el diseño buscó que…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-27"
   },
   "72": {
     "slug": "empact-mi-empagliflozina-tras-infarto-agudo-no-reduce-insuficiencia-cardiaca-ni",
@@ -2353,7 +2348,7 @@
       76
     ],
     "seo_title": "EMPACT-MI trial: empagliflozina tras un infarto agudo de miocardio | Resúmenes Trials",
-    "description": "EMPACT-MI: La empagliflozina no redujo de forma significativa el compuesto de hospitalización por insuficiencia cardiaca o muerte por cualquier causa frente a…",
+    "description": "EMPACT-MI: Iniciada tras un infarto agudo en pacientes con riesgo de insuficiencia cardiaca, la empagliflozina no redujo de forma significativa el compuesto…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2373,11 +2368,11 @@
     ],
     "intent": {
       "question": "Determinar si la empagliflozina, iniciada dentro de los 14 días posteriores al ingreso por un infarto agudo de miocardio en pacientes con riesgo de insuficiencia cardiaca, reduce la hospitalización por insuficiencia cardiaca o la muerte por cualquier causa frente a placebo.",
-      "answer": "La empagliflozina no redujo de forma significativa el compuesto de hospitalización por insuficiencia cardiaca o muerte por cualquier causa frente a placebo ( 8.2% frente a 9.1% ; HR 0.90; IC 95%, 0.76-1.06; P=0.21), aunque la primera hospitalización por insuficiencia cardiaca, analizada por separado y de forma exploratoria, fue…",
+      "answer": "Iniciada tras un infarto agudo en pacientes con riesgo de insuficiencia cardiaca, la empagliflozina no redujo de forma significativa el compuesto de hospitalización por insuficiencia cardiaca o muerte ( 8.2% frente a 9.1% con placebo ; HR 0.90; IC 95%, 0.76-1.06).",
       "population": "EMPACT-MI buscó responder si la empagliflozina, un inhibidor del cotransportador sodio-glucosa tipo 2 (SGLT-2) con beneficio ya demostrado en insuficiencia cardiaca y enfermedad renal crónica, también protege a los pacientes en el periodo posterior a un infarto agudo de miocardio, un momento de alto riesgo de desarrollar insuficiencia cardiaca. Incluyó hombres y mujeres de 18 años o más, hospitalizados por infarto agudo de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-27"
   },
   "73": {
     "slug": "emperor-preserved-empagliflozina-insuficiencia-cardiaca-fraccion-eyeccion-preservada",
@@ -4319,6 +4314,7 @@
     "title": "MIND-USA: haloperidol y ziprasidona para el tratamiento del delirium en la enfermedad crítica",
     "relacionados": [
       250,
+      65,
       259
     ],
     "seo_title": "MIND-USA trial: haloperidol y ziprasidona para el tratamiento del delirium en la enfermedad crítica | Resúmenes Trials",
@@ -4407,8 +4403,8 @@
     "url": "https://resumenestrials.com/trials/akiki-momento-inicio-terapia-reemplazo-renal-cuidados-intensivos/",
     "title": "AKIKI: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos",
     "relacionados": [
-      193,
       234,
+      193,
       211
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
@@ -4647,7 +4643,7 @@
       7
     ],
     "seo_title": "REVISE trial: profilaxis de la úlcera de estrés durante la ventilación mecánica invasiva | Resúmenes Trials",
-    "description": "REVISE: El sangrado digestivo alto clínicamente importante ocurrió en 1.0% con pantoprazol frente a 3.5% con placebo (hazard ratio [HR], 0.30; IC 95%, 0.19 a…",
+    "description": "REVISE: En adultos con ventilación mecánica invasiva, el sangrado digestivo alto clínicamente importante ocurrió en 1.0% con pantoprazol frente a 3.5% con…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -4662,11 +4658,11 @@
     ],
     "intent": {
       "question": "Determinar si el pantoprazol intravenoso, frente a placebo, reduce el sangrado digestivo alto clínicamente importante en pacientes críticos con ventilación mecánica invasiva, sin aumentar la mortalidad a 90 días.",
-      "answer": "El sangrado digestivo alto clínicamente importante ocurrió en 1.0% con pantoprazol frente a 3.5% con placebo (hazard ratio [HR], 0.30; IC 95%, 0.19 a 0.47; p<0.001) , sin diferencia significativa en la mortalidad a 90 días (29.1% con pantoprazol frente a 30.9% con placebo; HR, 0.94; IC 95%, 0.85 a 1.04; p=0.25).",
+      "answer": "En adultos con ventilación mecánica invasiva, el sangrado digestivo alto clínicamente importante ocurrió en 1.0% con pantoprazol frente a 3.5% con placebo (hazard ratio [HR], 0.30; IC 95%, 0.19 a 0.47; p<0.001) , sin diferencia significativa en la mortalidad a 90 días (29.1% con pantoprazol frente a 30.9% con placebo; HR, 0.94…",
       "population": "La población fueron adultos de 18 años o más en estado crítico que recibían ventilación mecánica invasiva y en quienes se esperaba que continuara más allá del día siguiente a la aleatorización, reclutados en unidades de cuidados intensivos de Australia, Brasil, Canadá, Inglaterra, Kuwait, Pakistán, Arabia Saudita y Estados Unidos. La raza o el grupo étnico no se reportó."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "144": {
     "slug": "hyperion-manejo-especifico-temperatura-paro-cardiaco-ritmo-no-desfibrilable",
@@ -4676,7 +4672,7 @@
     "relacionados": [
       83,
       90,
-      134
+      131
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
     "description": "HYPERION: La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos…",
@@ -4892,9 +4888,9 @@
     "url": "https://resumenestrials.com/trials/surpass-cvot-tirzepatida-dulaglutida-desenlaces-cardiovasculares-diabetes-tipo-2/",
     "title": "SURPASS-CVOT: desenlaces cardiovasculares con tirzepatida frente a dulaglutida en la diabetes tipo 2",
     "relacionados": [
+      71,
       125,
-      61,
-      76
+      61
     ],
     "seo_title": "SURPASS-CVOT trial: desenlaces cardiovasculares con tirzepatida frente a dulaglutida en la diabetes tipo 2 | Resúmenes Trials",
     "description": "SURPASS-CVOT: El desenlace primario, el compuesto de muerte cardiovascular, infarto de miocardio o accidente cerebrovascular, ocurrió en el 12.2% de los…",
@@ -8041,7 +8037,8 @@
     "title": "STAND: movilización estructurada para pacientes en estado crítico: ensayo pragmático aleatorizado por conglomerados",
     "relacionados": [
       458,
-      223
+      223,
+      65
     ],
     "seo_title": "STAND trial: movilización estructurada para pacientes en estado crítico: ensayo pragmático aleatorizado por conglomerados | Resúmenes Trials",
     "description": "STAND: La puntuación máxima ajustada en la escala de movilidad IMS antes del alta de la UCI no difirió de forma significativa (diferencia de 0.16 puntos; IC…",
@@ -8349,7 +8346,7 @@
     "relacionados": [
       22,
       194,
-      132
+      65
     ],
     "seo_title": "NONSEDA trial: ausencia de sedación o sedación ligera en pacientes críticos con ventilación mecánica | Resúmenes Trials",
     "description": "NONSEDA: La mortalidad a 90 días no difirió de forma significativa entre no sedar y la sedación ligera con interrupción diaria: 42.4% frente a 37.0%…",
@@ -11530,7 +11527,7 @@
     "relacionados": [
       449,
       38,
-      446
+      468
     ],
     "seo_title": "endTB trial: pautas orales para la tuberculosis resistente a rifampicina y sensible a fluoroquinolonas | Resúmenes Trials",
     "description": "endTB: En la población por intención de tratar modificada, con un 80.7% de desenlaces favorables en la semana 73 con el tratamiento estándar, fueron no…",
@@ -14534,7 +14531,8 @@
     "title": "TEAM: movilización activa temprana durante la ventilación mecánica en la UCI",
     "relacionados": [
       249,
-      47
+      47,
+      2
     ],
     "seo_title": "TEAM trial: movilización activa temprana durante la ventilación mecánica en la UCI | Resúmenes Trials",
     "description": "TEAM: En 750 adultos aleatorizados con ventilación mecánica invasiva, estables para movilizarse, independientes antes del ingreso y sin lesión cerebral aguda…",
@@ -15024,8 +15022,8 @@
     "url": "https://resumenestrials.com/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria/",
     "title": "SECURE: estrategia con polipíldora en la prevención cardiovascular secundaria",
     "relacionados": [
-      30,
       444,
+      30,
       454
     ],
     "seo_title": "SECURE trial: estrategia con polipíldora en la prevención cardiovascular secundaria | Resúmenes Trials",

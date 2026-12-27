@@ -74,10 +74,10 @@
    "conflictos": "Sí: el primer autor declara becas, financiación u honorarios de Vantive Healthcare, Novartis, Baxter y otras empresas; Kianoush Kashani y Paul Palevsky declaran vínculos con la industria. Los demás, ninguno."
   },
   "13": {
-   "de": "b2ebf997630e",
+   "de": "0cd842427b2f",
    "pago": "NHS Blood and Transplant (promotor del ensayo), el Ministerio de Defensa del Reino Unido y diez organizaciones benéficas de ambulancias aéreas.",
-   "papel": "No hubo apoyo comercial. El NHSBT suministró todos los hemocomponentes, incluido el producto evaluado.",
-   "conflictos": "Sí: cuatro coautores son empleados del NHSBT y 14 de los 25 autores tienen afiliación al NHSBT; el primer autor y la autora principal no declararon conflictos."
+   "papel": "No hubo apoyo comercial. Según el artículo, el NHSBT suministró todos los hemocomponentes, incluido el producto evaluado; el plasma liofilizado procedía de la Cruz Roja Alemana.",
+   "conflictos": "Sí: cuatro coautores son empleados del NHSBT y 14 de los 25 autores, incluida la autora principal, están afiliados; Goodwin, subvenciones del NHSBT y de Defensa a su universidad; Charlewood y Perkins, vínculos con otras entidades."
   },
   "14": {
    "de": "4617de056854",
@@ -302,9 +302,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "51": {
-   "de": "af2cc2760106",
-   "pago": "Institutos Nacionales de Salud de Estados Unidos (NIH), con el NHLBI como patrocinador; financiamiento público, no de la industria farmacéutica.",
-   "papel": "Takeda Pharmaceuticals International y Arbor Pharmaceuticals donaron azilsartán, sin otra participación en el diseño, el análisis o la publicación.",
+   "de": "8ebed6c032a5",
+   "pago": "Institutos Nacionales de Salud de Estados Unidos (NIH), con el NHLBI como patrocinador, y apoyo parcial del Departamento de Asuntos de los Veteranos; financiamiento público, no de la industria farmacéutica.",
+   "papel": "Takeda Pharmaceuticals International y Arbor Pharmaceuticals donaron azilsartán (solo o con clortalidona), el 5% de la medicación antihipertensiva, sin otra participación en el diseño, el análisis o la publicación.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "52": {
@@ -362,10 +362,10 @@
    "conflictos": "Sí: Beasley recibió una subvención de Fisher and Paykel Healthcare y Freebairn, apoyo para viajes de Hamilton Medical e IMT Bellavista, fuera del trabajo."
   },
   "61": {
-   "de": "08ca19c0b270",
+   "de": "c706acf4e1aa",
    "pago": "AstraZeneca y, al inicio, Bristol-Myers Squibb; Zelniker contó con una beca de la Deutsche Forschungsgemeinschaft.",
-   "papel": "AstraZeneca codiseñó el ensayo; el TIMI Study Group hizo todos los análisis de forma independiente y el comité ejecutivo decidió enviar el manuscrito.",
-   "conflictos": "Sí: Wiviott, Sabatine y otros 11 coautores declararon vínculos con AstraZeneca; cuatro coautores son empleados de AstraZeneca."
+   "papel": "AstraZeneca codiseñó el ensayo, integró el grupo que lo dirigía a diario, excluyó a los pacientes de un centro y un estadístico suyo firmó el plan estadístico; el TIMI Study Group hizo todos los análisis de forma independiente.",
+   "conflictos": "Sí: Wiviott, Sabatine y otros 11 coautores declararon subvenciones u honorarios de AstraZeneca durante el estudio (varios, también de Bristol-Myers Squibb); otros cuatro coautores son empleados de AstraZeneca."
   },
   "62": {
    "de": "7c9b44bfe6e4",
@@ -422,15 +422,15 @@
    "conflictos": "Sí: 16 de los 18 autores anotan la subvención de Baxter; el coautor Wilmer declaró consultoría y honorarios como conferencista de Baxter Corporation fuera del trabajo presentado."
   },
   "71": {
-   "de": "6b4f3e0f9907",
-   "pago": "Amylin Pharmaceuticals, subsidiaria en su totalidad de AstraZeneca.",
-   "papel": "La empresa tuvo dos empleados en el comité directivo; según el protocolo podía comentar las publicaciones, pero el control editorial final era del Comité Ejecutivo, que incluía representantes del patrocinador.",
-   "conflictos": "Sí: varios autores declaran vínculos con AstraZeneca o Amylin durante el estudio, y otros con AstraZeneca, Bristol-Myers Squibb o Eli Lilly fuera del trabajo presentado."
+   "de": "77d2d8cbad5c",
+   "pago": "Amylin Pharmaceuticals, subsidiaria en su totalidad de AstraZeneca. Según el protocolo, Eli Lilly fue patrocinador en los centros de fuera de Estados Unidos y Puerto Rico hasta septiembre de 2012.",
+   "papel": "Dos empleados en el comité directivo. El control editorial final era del Comité Ejecutivo, con representantes del patrocinador. Dos empleados de AstraZeneca firmaron el plan estadístico; los análisis los hizo el instituto de Duke.",
+   "conflictos": "Sí: cuatro autores eran empleados de AstraZeneca; otros declaran vínculos con AstraZeneca o Amylin durante el estudio, o con AstraZeneca, Bristol-Myers Squibb o Eli Lilly fuera del trabajo presentado."
   },
   "72": {
-   "de": "9784aac0f9ce",
+   "de": "af32a76bea89",
    "pago": "Boehringer Ingelheim y Eli Lilly, fabricantes de la empagliflozina.",
-   "papel": "Empleados de Boehringer Ingelheim formaron parte de los comités ejecutivo y directivo y realizaron los análisis estadísticos; Boehringer Ingelheim fue responsable de la recolección, el almacenamiento y el análisis de los datos.",
+   "papel": "Boehringer Ingelheim supervisó la organización, recogió, guardó y analizó los datos, y tuvo empleados en los comités ejecutivo y directivo; Duke, contratada, validó los análisis de los desenlaces primario y secundarios clave.",
    "conflictos": "Sí: 32 de los 41 autores declararon vínculos con Boehringer Ingelheim o Eli Lilly, y seis son empleados de Boehringer Ingelheim."
   },
   "73": {
