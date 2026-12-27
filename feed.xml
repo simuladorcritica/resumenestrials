@@ -4,8 +4,15 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>ESTIMABL2: tiroidectomía sin yodo radiactivo en pacientes con cáncer de tiroides de bajo riesgo</title>
+    <id>https://resumenestrials.com/trials/estimabl2-tiroidectomia-yodo-radiactivo-pacientes-cancer-tiroides-riesgo/</id>
+    <link href="https://resumenestrials.com/trials/estimabl2-tiroidectomia-yodo-radiactivo-pacientes-cancer-tiroides-riesgo/"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Determinar si, en adultos operados de tiroidectomía total por un cáncer diferenciado de tiroides de bajo riesgo, el seguimiento sin yodo radiactivo no es inferior a la ablación con 1.1 GBq de yodo-131 tras tirotropina alfa recombinante en la proporción de pacientes sin eventos funcionales…</summary>
+  </entry>
   <entry>
     <title>PARAMEDIC2: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario</title>
     <id>https://resumenestrials.com/trials/paramedic2-adrenalina-paro-cardiaco-extrahospitalario/</id>
@@ -348,12 +355,5 @@
     <link href="https://resumenestrials.com/trials/attention-ensayo-tratamiento-endovascular-oclusion-aguda-arteria-basilar/"/>
     <updated>2026-12-24T00:00:00Z</updated>
     <summary>Determinar si añadir trombectomía endovascular en las primeras 12 horas al mejor tratamiento médico mejora el resultado funcional a 90 días, frente al tratamiento médico solo, en pacientes con ictus moderado o grave por oclusión aguda de la arteria basilar.</summary>
-  </entry>
-  <entry>
-    <title>FLASH-UK: monitorización continua de glucosa de escaneo intermitente en la diabetes tipo 1</title>
-    <id>https://resumenestrials.com/trials/flash-uk-monitorizacion-continua-glucosa-escaneo-intermitente-diabetes-tipo-1/</id>
-    <link href="https://resumenestrials.com/trials/flash-uk-monitorizacion-continua-glucosa-escaneo-intermitente-diabetes-tipo-1/"/>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Determinar si la monitorización continua de glucosa de escaneo intermitente con alarmas opcionales reduce la hemoglobina glucosilada a las 24 semanas y aumenta la satisfacción con el tratamiento, frente a la punción digital, en personas de 16 años o más con diabetes tipo 1 y hemoglobina glucosilada…</summary>
   </entry>
 </feed>

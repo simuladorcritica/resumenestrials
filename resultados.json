@@ -56,6 +56,36 @@
   }
  },
  {
+  "id": 486,
+  "tipo": "diferencia",
+  "desenlace": "Pacientes sin eventos a los 3 años, sin yodo radiactivo menos con yodo, en puntos porcentuales",
+  "medida": "Diferencia",
+  "sentido": [
+   "Menos pacientes sin eventos al omitir el yodo",
+   "Más pacientes sin eventos al omitir el yodo"
+  ],
+  "filas": [
+   {
+    "valor": "-0.3",
+    "inferior": "-2.7",
+    "superior": "2.2",
+    "cita": "diferencia de -0.3 puntos porcentuales; IC 90%, -2.7 a 2.2",
+    "pdf": {
+     "archivo": "ESTIMABL2 - Thyroidectomy without Radioiodine in Patients with Low-Risk Thyroid Cancer.pdf",
+     "pagina": 1,
+     "texto": "−0.3 percentage points (two-sided 90% CI, −2.7 to 2.2)"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ESTIMABL2 - Thyroidectomy without Radioiodine in Patients with Low-Risk Thyroid Cancer.pdf",
+   "pagina": 3,
+   "texto": "The primary objective was to assess noninferiority in the no-radioiodine group as compared with the radioiodine group with respect to the percentage of patients without a functional, structural"
+  },
+  "intervalo": "IC 90%",
+  "nota": "La diferencia, de -0.3 puntos porcentuales sin yodo respecto a darlo (IC 90%, -2.7 a 2.2), quedó dentro del margen de 5 puntos"
+ },
+ {
   "id": 485,
   "tipo": "diferencia",
   "desenlace": "Muerte por cualquier causa a las 10 semanas, pauta liposomal menos control, en puntos porcentuales",
