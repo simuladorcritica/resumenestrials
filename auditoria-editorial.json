@@ -3,8 +3,8 @@
   "actualizado": "2026-12-28",
   "estandar": "noviembre de 2026",
   "archivo": {
-    "total": 488,
-    "auditados": 488,
+    "total": 489,
+    "auditados": 489,
     "sin_auditar": 0
   },
   "en_revision": [],
@@ -13,7 +13,7 @@
   "errores_abiertos": {
     "CRÍTICO": 0,
     "MAYOR": 0,
-    "MENOR": 0
+    "MENOR": 20
   },
   "correcciones": [
     {

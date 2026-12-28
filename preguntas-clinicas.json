@@ -6121,6 +6121,49 @@
           "frase": "Determinar si, en pacientes con dolor torácico estable y probabilidad pretest intermedia de enfermedad coronaria obstructiva derivados a coronariografía, empezar por una tomografía computarizada coronaria reduce la muerte cardiovascular, el infarto no mortal o el ictus no mortal frente a la coronariografía invasiva directa."
         }
       }
+    },
+    {
+      "id": 490,
+      "fecha": "2026-12-28",
+      "huella": "43684cd993d636b8",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "El primer paso era un anticonvulsivo y un sedante; el segundo, otro anticonvulsivo y otro sedante; y el tercero, un barbitúrico a dosis altas"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "La intervención fue un tratamiento intensivo por vía intravenosa y por pasos, adaptado del que se usa en el estado epiléptico, para suprimir toda esa actividad"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "La población fueron adultos en coma (8 puntos o menos en la escala de coma de Glasgow, de 3 a 15, peor cuanto más baja) reanimados de una parada cardiaca"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "El primer paso era un anticonvulsivo y un sedante; el segundo, otro anticonvulsivo y otro sedante; y el tercero, un barbitúrico a dosis altas"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "El primer paso era un anticonvulsivo y un sedante; el segundo, otro anticonvulsivo y otro sedante; y el tercero, un barbitúrico a dosis altas"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "La intervención fue un tratamiento intensivo por vía intravenosa y por pasos, adaptado del que se usa en el estado epiléptico, para suprimir toda esa actividad"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "La población fueron adultos en coma (8 puntos o menos en la escala de coma de Glasgow, de 3 a 15, peor cuanto más baja) reanimados de una parada cardiaca"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "La población fueron adultos en coma (8 puntos o menos en la escala de coma de Glasgow, de 3 a 15, peor cuanto más baja) reanimados de una parada cardiaca"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "La población fueron adultos en coma (8 puntos o menos en la escala de coma de Glasgow, de 3 a 15, peor cuanto más baja) reanimados de una parada cardiaca"
+        }
+      }
     }
   ],
   "preguntas": [
