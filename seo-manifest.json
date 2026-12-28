@@ -719,8 +719,8 @@
     "url": "https://resumenestrials.com/trials/vitacca-vitamina-c-intravenosa-temprana-dosis-altas-tras-paro-cardiaco/",
     "title": "VITaCCA: vitamina C temprana a dosis altas en el paro cardiaco extrahospitalario",
     "relacionados": [
-      144,
       130,
+      144,
       83
     ],
     "seo_title": "VITaCCA trial: vitamina C temprana a dosis altas en el paro cardiaco extrahospitalario | Resúmenes Trials",
@@ -916,7 +916,7 @@
       167
     ],
     "seo_title": "CHAMPION-AF trial: cierre de la orejuela auricular izquierda o anticoagulación en la fibrilación auricular | Resúmenes Trials",
-    "description": "CHAMPION-AF: El dispositivo fue no inferior en eficacia ( 5.7% con el dispositivo frente a 4.8% con anticoagulación; diferencia 0.9 puntos; IC 95%, -0.8 a…",
+    "description": "CHAMPION-AF: En fibrilación auricular anticoagulable con riesgo aumentado de ictus, cerrar la orejuela (Watchman FLX) fue no inferior al anticoagulante…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -931,11 +931,11 @@
     ],
     "intent": {
       "question": "Determinar si el cierre percutáneo de la orejuela izquierda con Watchman FLX es no inferior a los anticoagulantes orales directos para un compuesto de muerte cardiovascular, ictus o embolia sistémica, y superior en hemorragia no ligada al procedimiento, en la fibrilación auricular apta para anticoagular.",
-      "answer": "El dispositivo fue no inferior en eficacia ( 5.7% con el dispositivo frente a 4.8% con anticoagulación; diferencia 0.9 puntos; IC 95%, -0.8 a 2.6; p<0.001 para no inferioridad ) y superior en seguridad, con menos hemorragia no ligada al procedimiento ( 10.9% con el dispositivo frente a 19.0% con anticoagulación; hazard ratio…",
+      "answer": "En fibrilación auricular anticoagulable con riesgo aumentado de ictus, cerrar la orejuela (Watchman FLX) fue no inferior al anticoagulante directo en el compuesto de muerte cardiovascular, ictus o embolia a 3 años.",
       "population": "La población fueron pacientes con fibrilación auricular y riesgo aumentado de ictus, definido por una puntuación CHA2DS2-VASc de 2 o más en varones y de 3 o más en mujeres, en una escala de 0 a 9 en la que un valor mayor indica más riesgo embólico, que además eran candidatos adecuados a la anticoagulación. Se excluyeron, entre otros, el infarto, el ictus o el accidente isquémico transitorio en los 30 días previos, la…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "30": {
     "slug": "ez-pave-objetivo-intensivo-colesterol-ldl-menor-55-mg-dl-menor",
@@ -1778,7 +1778,7 @@
     "relacionados": [
       67,
       251,
-      90
+      130
     ],
     "seo_title": "BOX trial: objetivos de presión arterial en supervivientes comatosos de un paro cardiaco | Resúmenes Trials",
     "description": "BOX: En 789 adultos comatosos tras un paro extrahospitalario de presunta causa cardiaca (Dinamarca), buscar una presión arterial media de 77 mmHg no mostró…",
@@ -1856,8 +1856,8 @@
     "title": "FIGARO-DKD: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2",
     "relacionados": [
       35,
-      291,
-      157
+      157,
+      291
     ],
     "seo_title": "FIGARO-DKD trial: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2 | Resúmenes Trials",
     "description": "FIGARO-DKD: En diabetes tipo 2 y enfermedad renal crónica con albuminuria, la finerenona redujo el compuesto cardiovascular ( 12.4% frente a 14.2% con placebo…",
@@ -2516,8 +2516,7 @@
     "title": "ECLS-SHOCK: soporte vital extracorpóreo en el shock cardiogénico relacionado con infarto",
     "relacionados": [
       202,
-      141,
-      178
+      141
     ],
     "seo_title": "ECLS-SHOCK trial: soporte vital extracorpóreo en el shock cardiogénico relacionado con infarto | Resúmenes Trials",
     "description": "ECLS-SHOCK: La mortalidad a 30 días no mostró una diferencia significativa entre el ECLS y el tratamiento médico habitual ( 47.8% vs 49.0%; riesgo relativo…",
@@ -3483,8 +3482,8 @@
     "title": "SWITCH-SWEDEHEART: prasugrel frente a ticagrelor en los síndromes coronarios agudos",
     "relacionados": [
       276,
-      274,
-      94
+      94,
+      274
     ],
     "seo_title": "SWITCH-SWEDEHEART trial: prasugrel frente a ticagrelor en los síndromes coronarios agudos | Resúmenes Trials",
     "description": "SWITCH-SWEDEHEART: El compuesto de muerte, infarto o ictus a 1 año no difirió significativamente entre políticas: 11.8% con ticagrelor frente a 11.1% con…",
@@ -4142,7 +4141,7 @@
     "relacionados": [
       131,
       297,
-      130
+      24
     ],
     "seo_title": "PARAMEDIC2 trial: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días ( 3.2% frente a 2.4% con placebo; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), un beneficio…",
@@ -4230,11 +4229,11 @@
     "title": "COACT: angiografía coronaria tras un paro cardiaco sin elevación del segmento ST",
     "relacionados": [
       252,
-      128,
-      23
+      23,
+      128
     ],
     "seo_title": "COACT trial: angiografía coronaria tras un paro cardiaco sin elevación del segmento ST | Resúmenes Trials",
-    "description": "COACT: La estrategia de angiografía coronaria inmediata no mostró diferencia significativa frente a la diferida en la supervivencia a 90 días ( 64.5% frente a…",
+    "description": "COACT: Ensayo abierto holandés, 552 comatosos aleatorizados tras paro cardiaco extrahospitalario con ritmo desfibrilable, sin elevación del ST ni choque…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -4254,11 +4253,11 @@
     ],
     "intent": {
       "question": "Comparar una estrategia de angiografía coronaria inmediata frente a una diferida hasta la recuperación neurológica en la supervivencia a 90 días de pacientes reanimados de un paro cardiaco extrahospitalario sin signos de elevación del segmento ST.",
-      "answer": "La estrategia de angiografía coronaria inmediata no mostró diferencia significativa frente a la diferida en la supervivencia a 90 días ( 64.5% frente a 67.2%; odds ratio 0.89; IC95% 0.62 a 1.27; p=0.51 ).",
-      "population": "La población fueron pacientes que habían sufrido un paro cardiaco extrahospitalario con ritmo inicial desfibrilable, que permanecían inconscientes tras el retorno de la circulación espontánea y que no mostraban signos de infarto con elevación del segmento ST en el electrocardiograma; se excluyó a quienes tenían choque hemodinámico persistente, una causa no coronaria evidente o sospechada del paro, disfunción renal grave o…"
+      "answer": "Ensayo abierto holandés, 552 comatosos aleatorizados tras paro cardiaco extrahospitalario con ritmo desfibrilable, sin elevación del ST ni choque: supervivencia a 90 días sin diferencia significativa, 64.5% con angiografía coronaria inmediata frente a 67.2% con diferida hasta recuperación neurológica; odds ratio 0.89; intervalo…",
+      "population": "La población fueron pacientes que habían sufrido un paro cardiaco extrahospitalario con ritmo inicial desfibrilable, que permanecían inconscientes tras el retorno de la circulación espontánea y que no mostraban signos de infarto con elevación del segmento ST en el electrocardiograma; se incluyó a mayores de 18 años con una puntuación de coma de Glasgow menor de 8 y se excluyó a quienes tenían choque, definido como presión…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-28"
   },
   "131": {
     "slug": "inception-reanimacion-cardiopulmonar-extracorporea-temprana-paro-cardiaco-extrahospitalario",
@@ -4271,7 +4270,7 @@
       297
     ],
     "seo_title": "INCEPTION trial: reanimación cardiopulmonar extracorpórea temprana en el paro cardiaco extrahospitalario refractario | Resúmenes Trials",
-    "description": "INCEPTION: La supervivencia con resultado neurológico favorable a los 30 días fue similar entre grupos, 20% con reanimación extracorpórea frente a 16% con…",
+    "description": "INCEPTION: En adultos de 18 a 70 años con paro extrahospitalario presenciado, desfibrilable y refractario a 15 min de soporte avanzado, sobrevivió a 30 días…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -4296,11 +4295,11 @@
     ],
     "intent": {
       "question": "Evaluar si la reanimación cardiopulmonar extracorpórea, comparada con la reanimación convencional, mejora la supervivencia con resultado neurológico favorable a los 30 días en pacientes con paro cardiaco extrahospitalario refractario.",
-      "answer": "La supervivencia con resultado neurológico favorable a los 30 días fue similar entre grupos, 20% con reanimación extracorpórea frente a 16% con reanimación convencional (razón de momios 1.4; IC 95%, 0.5 a 3.5; p=0.52) , sin diferencia estadísticamente significativa.",
+      "answer": "En adultos de 18 a 70 años con paro extrahospitalario presenciado, desfibrilable y refractario a 15 min de soporte avanzado, sobrevivió a 30 días con buen estado neurológico el 20% con reanimación extracorpórea frente a 16% con reanimación convencional (razón de momios 1.4; IC 95%, 0.5 a 3.5; p=0.52) , sin diferencia…",
       "population": "La población fueron adultos de 18 a 70 años con paro cardiaco extrahospitalario presenciado, que habían recibido soporte vital básico (salvo paro presenciado por el equipo de emergencias), con un ritmo inicial de fibrilación o taquicardia ventricular, y sin retorno de circulación espontánea tras 15 minutos de soporte vital avanzado, lo que definía el paro como refractario. El estudio se hizo en los Países Bajos; la raza o…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-05"
+    "dateModified": "2026-12-28"
   },
   "132": {
     "slug": "mind-usa-haloperidol-ziprasidona-tratamiento-delirium-pacientes-criticos",
@@ -4371,7 +4370,7 @@
       441
     ],
     "seo_title": "Eurotherm3235 trial: hipotermia para la hipertensión intracraneal tras un traumatismo craneoencefálico | Resúmenes Trials",
-    "description": "Eurotherm3235: La hipotermia se asoció a peores desenlaces funcionales que la atención estándar: razón de momios común ajustada de 1.53 (IC 95%, 1.02 a 2.30…",
+    "description": "Eurotherm3235: En adultos con traumatismo craneoencefálico cerrado y presión intracraneal mayor de 20 mmHg pese al tratamiento inicial, añadir hipotermia (32…",
     "clusters": [
       {
         "name": "Neurocríticos",
@@ -4386,11 +4385,11 @@
     ],
     "intent": {
       "question": "Determinar si la hipotermia terapéutica (32 a 35°C) añadida al tratamiento estándar mejora el desenlace funcional a los 6 meses, medido con la Escala de Resultados de Glasgow Extendida, en pacientes con traumatismo craneoencefálico e hipertensión intracraneal mayor de 20 mmHg.",
-      "answer": "La hipotermia se asoció a peores desenlaces funcionales que la atención estándar: razón de momios común ajustada de 1.53 (IC 95%, 1.02 a 2.30; p=0.04) a favor de peor pronóstico con hipotermia, en un ensayo cuyo reclutamiento se detuvo antes de tiempo porque el comité directivo concluyó que había signos de daño.",
+      "answer": "En adultos con traumatismo craneoencefálico cerrado y presión intracraneal mayor de 20 mmHg pese al tratamiento inicial, añadir hipotermia (32 a 35°C) se asoció a peor función a los 6 meses: razón de momios común ajustada de 1.53 (IC 95%, 1.02 a 2.30; p=0.04) .",
       "population": "La población fueron adultos con un traumatismo craneoencefálico primario y cerrado, ingresados en cuidados intensivos, con una presión intracraneal mayor de 20 mmHg durante al menos 5 minutos pese a los tratamientos de primera línea (ventilación mecánica, sedación, elevación de la cabecera y manejo de la presión arterial), sin causa reversible evidente, con una lesión ocurrida en los 10 días previos, una tomografía craneal…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-28"
   },
   "135": {
     "slug": "akiki-momento-inicio-terapia-reemplazo-renal-cuidados-intensivos",
@@ -4400,7 +4399,7 @@
     "relacionados": [
       193,
       234,
-      179
+      211
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -4666,8 +4665,8 @@
     "title": "HYPERION: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable",
     "relacionados": [
       83,
-      90,
-      134
+      134,
+      90
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
     "description": "HYPERION: En adultos en coma tras un paro cardiaco con ritmo no desfibrilable, la supervivencia con buen resultado neurológico a 90 días fue 10.2% con…",
@@ -5078,7 +5077,7 @@
       291
     ],
     "seo_title": "FINE-ONE trial: finerenona en la diabetes tipo 1 y la enfermedad renal crónica | Resúmenes Trials",
-    "description": "FINE-ONE: El cociente albúmina-creatinina urinario se redujo 34% con finerenona frente a 12% con placebo en promedio durante los 6 meses (razón de medias…",
+    "description": "FINE-ONE: En diabetes tipo 1 con enfermedad renal, bloqueo del sistema renina-angiotensina, potasio ≤4.8 mmol/L al cribado y albuminuria, esta bajó 34% con…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -5093,11 +5092,11 @@
     ],
     "intent": {
       "question": "Determinar si finerenona, añadida a un inhibidor de la ECA o un antagonista del receptor de angiotensina II, reduce más que el placebo el cociente albúmina-creatinina urinario en adultos con diabetes tipo 1 y enfermedad renal crónica.",
-      "answer": "El cociente albúmina-creatinina urinario se redujo 34% con finerenona frente a 12% con placebo en promedio durante los 6 meses (razón de medias geométricas 0.75; IC 95% 0.65-0.87; P<0.001), una reducción 25% mayor con el fármaco activo.",
+      "answer": "En diabetes tipo 1 con enfermedad renal, bloqueo del sistema renina-angiotensina, potasio ≤4.8 mmol/L al cribado y albuminuria, esta bajó 34% con finerenona frente a 12% con placebo de media en 6 meses (25% más que placebo; razón 0.75; IC 95% 0.65-0.87; P<0.001); subió en parte al suspenderla.",
       "population": "La población fueron adultos de 18 años o más con diabetes tipo 1 y enfermedad renal crónica, definida por un filtrado glomerular estimado de 25 a menos de 90 ml por minuto por 1.73 m2 y albuminuria de 200 a menos de 5000 mg de albúmina por gramo de creatinina, documentada durante al menos 3 meses, y que ya recibían un inhibidor de la enzima convertidora de angiotensina o un antagonista del receptor de angiotensina II. Los…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-28"
   },
   "158": {
     "slug": "pisces-aceite-pescado-eventos-cardiovasculares-pacientes-hemodialisis",
@@ -5454,7 +5453,7 @@
       352
     ],
     "seo_title": "TRIC-I-HF-DZHK24 trial: intervención sobre la válvula tricúspide en la insuficiencia cardiaca | Resúmenes Trials",
-    "description": "TRIC-I-HF-DZHK24: La reparación fue superior en el compuesto jerárquico, con una razón de victorias de 2.42 (IC 95%, 1.76 a 3.33; p<0.001) , y redujo la…",
+    "description": "TRIC-I-HF-DZHK24: En insuficiencia tricuspídea grave de alto riesgo (Alemania), añadir reparación por catéter mejoró al año un compuesto de muerte, ingreso…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5469,11 +5468,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir la reparación transcatéter de la válvula tricúspide al tratamiento médico mejora un compuesto jerárquico de muerte, hospitalización por insuficiencia cardiaca y calidad de vida, frente al tratamiento médico solo, en pacientes con insuficiencia tricuspídea grave y alto riesgo de descompensación.",
-      "answer": "La reparación fue superior en el compuesto jerárquico, con una razón de victorias de 2.42 (IC 95%, 1.76 a 3.33; p<0.001) , y redujo la muerte u hospitalización por insuficiencia cardiaca a 3 años ( hazard ratio 0.40; IC 95%, 0.29 a 0.55; p<0.001 ).",
+      "answer": "En insuficiencia tricuspídea grave de alto riesgo (Alemania), añadir reparación por catéter mejoró al año un compuesto de muerte, ingreso por insuficiencia cardiaca y calidad de vida ( razón de victorias 2.42; IC 95%, 1.76 a 3.33 ) y redujo muerte o ingreso a 3 años (hazard ratio 0.40; IC 95%, 0.29 a 0.55).",
       "population": "La población fueron adultos con insuficiencia tricuspídea al menos grave y síntomas pese a un tratamiento médico estable de 30 días o más, con el diurético ajustado a la dosis óptima, y con riesgo avanzado de nuevos eventos de insuficiencia cardiaca. Ese riesgo se definió por una descompensación en los 12 meses previos, un síndrome cardiorrenal, es decir, una filtración glomerular estimada menor de 60 ml/min/1.73 m², o un…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "170": {
     "slug": "loco2-oxigeno-conservador-oxigeno-liberal-sindrome-dificultad-respiratoria-aguda-temprano",
@@ -5627,7 +5626,7 @@
       354
     ],
     "seo_title": "CONNECT trial: monitorización continua de glucosa en la diabetes tipo 2 no tratada con insulina | Resúmenes Trials",
-    "description": "CONNECT: El monitoreo continuo de glucosa redujo la hemoglobina glucosilada a las 26 semanas frente al cuidado habitual, con una diferencia ajustada de −0.9…",
+    "description": "CONNECT: En adultos de atención primaria de EE. UU. con diabetes tipo 2 sin insulina y hemoglobina glucosilada ≥7.5%, el monitoreo continuo de glucosa la…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -5642,11 +5641,11 @@
     ],
     "intent": {
       "question": "Evaluar si el monitoreo continuo de glucosa en tiempo real reduce la hemoglobina glucosilada a las 26 semanas, frente al cuidado habitual con glucómetro, en adultos con diabetes tipo 2 no tratada con insulina atendidos en atención primaria.",
-      "answer": "El monitoreo continuo de glucosa redujo la hemoglobina glucosilada a las 26 semanas frente al cuidado habitual, con una diferencia ajustada de −0.9 puntos porcentuales (IC 95%, −1.1 a −0.6; p < 0.001) .",
+      "answer": "En adultos de atención primaria de EE.",
       "population": "La población fueron adultos con diabetes tipo 2 de al menos 6 meses de evolución, atendidos en atención primaria por un médico de atención primaria, una enfermera de práctica avanzada o un asistente médico, con una hemoglobina glucosilada de cribado de 7.5% o más, sin insulina en los 12 meses previos, sin sensor continuo personal en los 6 meses previos y con fármacos hipoglucemiantes o para bajar de peso estables durante el…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-28"
   },
   "177": {
     "slug": "patch-trauma-acido-tranexamico-prehospitalario-placebo-traumatismo-grave-riesgo-coagulopatia",
@@ -5685,7 +5684,7 @@
       202
     ],
     "seo_title": "DOREMI trial: milrinona en comparación con dobutamina en el tratamiento del shock cardiogénico | Resúmenes Trials",
-    "description": "DOREMI: El compuesto de muerte y complicaciones mayores durante el ingreso ocurrió en el 49% con milrinona frente al 54% con dobutamina , con un riesgo…",
+    "description": "DOREMI: En 192 adultos con choque cardiogénico de un solo centro, el compuesto de muerte y complicaciones mayores en el ingreso ocurrió en el 49% con…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -5705,11 +5704,11 @@
     ],
     "intent": {
       "question": "Determinar si la milrinona reduce el compuesto hospitalario de muerte y complicaciones mayores frente a la dobutamina en pacientes con choque cardiogénico.",
-      "answer": "El compuesto de muerte y complicaciones mayores durante el ingreso ocurrió en el 49% con milrinona frente al 54% con dobutamina , con un riesgo relativo de 0.90 (IC 95%, 0.69 a 1.19; p = 0.47), sin diferencia significativa.",
+      "answer": "En 192 adultos con choque cardiogénico de un solo centro, el compuesto de muerte y complicaciones mayores en el ingreso ocurrió en el 49% con milrinona frente al 54% con dobutamina (riesgo relativo 0.90; IC 95%, 0.69 a 1.19; p = 0.47), sin diferencia significativa.",
       "population": "La población fueron adultos de 18 años o más ingresados en la unidad de cuidados intensivos cardiacos de un solo centro canadiense con choque cardiogénico en los estadios B, C, D o E de la clasificación de la Society for Cardiovascular Angiography and Interventions, conocida como SCAI. Esta escala va de la A a la E: A es el paciente en riesgo sin signos de choque, B el choque incipiente con hipotensión relativa sin…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "179": {
     "slug": "dobutamina-intraoperatoria-prevencion-lesion-renal-aguda-tras-cirugia-control-foco",
@@ -5719,10 +5718,10 @@
     "relacionados": [
       203,
       211,
-      135
+      181
     ],
     "seo_title": "Dobutamina intraoperatoria más noradrenalina para prevenir la lesión renal aguda postoperatoria en el shock séptico | Resúmenes Trials",
-    "description": "Dobutamina intraoperatoria más noradrenalina para prevenir la lesión renal aguda postoperatoria en el shock séptico: La lesión renal aguda en los 7 días…",
+    "description": "Dobutamina intraoperatoria más noradrenalina para prevenir la lesión renal aguda postoperatoria en el shock séptico: Ensayo aleatorizado abierto chino, 584…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -5747,11 +5746,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir dobutamina a la norepinefrina durante la cirugía de control del foco reduce la lesión renal aguda en los 7 días posteriores en adultos con shock séptico.",
-      "answer": "La lesión renal aguda en los 7 días posteriores a la cirugía afectó al 22.8% con dobutamina más norepinefrina frente al 34.7% con norepinefrina sola , con un riesgo relativo ajustado de 0.64 (IC 95%, 0.49 a 0.83; p = 0.001).",
+      "answer": "Ensayo aleatorizado abierto chino, 584 adultos con shock séptico operados del foco, sin betabloqueo crónico ni hipertiroidismo: lesión renal aguda a 7 días, 22.8% con dobutamina intraoperatoria más norepinefrina frente a 34.7% con norepinefrina sola (riesgo relativo ajustado 0.64; intervalo de confianza 95%, 0.49 a 0.83; p =…",
       "population": "La población fueron adultos de 18 años o más con shock séptico que necesitaban una cirugía para controlar el foco infeccioso, con una duración prevista de más de 1 hora. El shock séptico se definió con los criterios Sepsis-3: sepsis con hipotensión persistente que exige vasopresor para mantener una presión arterial media de 65 mm Hg o más y un lactato mayor de 2 mmol/L pese a una reanimación adecuada con volumen. Podían entrar…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-28"
   },
   "180": {
     "slug": "prevent-ventilacion-bolsa-mascarilla-intubacion-traqueal-adulto-estado-critico",
@@ -5827,9 +5826,12 @@
     "path": "/trials/bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes/",
     "url": "https://resumenestrials.com/trials/bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes/",
     "title": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital",
-    "relacionados": [],
+    "relacionados": [
+      423,
+      31
+    ],
     "seo_title": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital | Resúmenes Trials",
-    "description": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital: Menor adquisición de gérmenes multirresistentes ( 5.10 frente a 6.60…",
+    "description": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital: En 7727 pacientes de nueve unidades de EE. UU. (intensivos y trasplante…",
     "clusters": [
       {
         "name": "Infecciones y antibióticos",
@@ -5844,11 +5846,11 @@
     ],
     "intent": {
       "question": "Determinar si el baño diario con toallitas de clorhexidina reduce la adquisición de gérmenes multirresistentes y las bacteriemias intrahospitalarias en unidades de alto riesgo.",
-      "answer": "Menor adquisición de gérmenes multirresistentes ( 5.10 frente a 6.60 casos por 1000 pacientes-día; p = 0.03 ) y de bacteriemia intrahospitalaria ( 4.78 frente a 6.60 casos por 1000 pacientes-día; p = 0.007 ) con clorhexidina frente al periodo control.",
+      "answer": "En 7727 pacientes de nueve unidades de EE.",
       "population": "Población. Pacientes ingresados en nueve unidades de alto riesgo de infección intrahospitalaria, ocho unidades de cuidados intensivos y una de trasplante de médula ósea, de seis hospitales de Estados Unidos. La raza, la etnia y las características individuales de los pacientes no se reportaron. Intervención. Baño diario con toallitas desechables impregnadas con gluconato de clorhexidina al 2%, sin enjuague, aplicado por…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "183": {
     "slug": "oscar-ventilacion-oscilatoria-alta-frecuencia-ventilacion-convencional-sindrome-dificultad",
@@ -6276,8 +6278,8 @@
     "title": "VASSPR: efecto del umbral de inicio de la vasopresina sobre la mortalidad en el shock séptico",
     "relacionados": [
       203,
-      168,
-      188
+      188,
+      168
     ],
     "seo_title": "VASSPR trial: efecto del umbral de inicio de la vasopresina sobre la mortalidad en el shock séptico | Resúmenes Trials",
     "description": "VASSPR: La mortalidad a 28 días fue del 31.8% con el umbral bajo frente al 33.0% con el umbral alto , con una razón de momios ajustada de 0.98 (IC 95%, 0.87 a…",
@@ -6590,8 +6592,8 @@
     "url": "https://resumenestrials.com/trials/hidrocortisona-y-fludrocortisona-en-dosis-bajas-en-el-shock-septico-con-insuficiencia/",
     "title": "Efecto del tratamiento con dosis bajas de hidrocortisona y fludrocortisona sobre la mortalidad en pacientes con shock séptico",
     "relacionados": [
-      133,
       203,
+      133,
       333
     ],
     "seo_title": "Efecto del tratamiento con dosis bajas de hidrocortisona y fludrocortisona sobre la mortalidad en pacientes con shock séptico | Resúmenes Trials",
@@ -6682,8 +6684,8 @@
     "title": "PROTECTION: ensayo aleatorizado de aminoácidos intravenosos para la protección renal",
     "relacionados": [
       243,
-      179,
-      146
+      146,
+      179
     ],
     "seo_title": "PROTECTION trial: ensayo aleatorizado de aminoácidos intravenosos para la protección renal | Resúmenes Trials",
     "description": "PROTECTION: La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002)…",
@@ -7745,7 +7747,7 @@
       486
     ],
     "seo_title": "CROSS trial: quimiorradioterapia preoperatoria en el cáncer de esófago o de la unión esofagogástrica | Resúmenes Trials",
-    "description": "CROSS: La mediana de supervivencia fue de 49.4 meses con quimiorradioterapia y cirugía frente a 24.0 meses con cirugía sola, con HR 0.657 (IC 95%, 0.495 a…",
+    "description": "CROSS: En adultos de hasta 75 años con cáncer de esófago o de la unión esofagogástrica resecable (T1N1 o T2-3N0-1), la mediana de supervivencia fue de 49.4…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/cross-quimiorradioterapia-preoperatoria-cancer-esofago-union-esofagogastrica-16x9.jpg",
@@ -7754,11 +7756,11 @@
     ],
     "intent": {
       "question": "Determinar si la quimiorradioterapia preoperatoria con carboplatino y paclitaxel semanales y 41.4 Gy de radioterapia, seguida de cirugía, mejora la supervivencia global frente a la cirugía sola en el cáncer de esófago o de la unión esofagogástrica resecable.",
-      "answer": "La mediana de supervivencia fue de 49.4 meses con quimiorradioterapia y cirugía frente a 24.0 meses con cirugía sola, con HR 0.657 (IC 95%, 0.495 a 0.871; p=0.003) , y la resección completa R0, del 92% con quimiorradioterapia frente al 69% con cirugía sola, sin diferencias significativas en la mortalidad hospitalaria.",
+      "answer": "En adultos de hasta 75 años con cáncer de esófago o de la unión esofagogástrica resecable (T1N1 o T2-3N0-1), la mediana de supervivencia fue de 49.4 meses con quimiorradioterapia y cirugía frente a 24.0 meses con cirugía sola: HR 0.657 (IC 95%, 0.495 a 0.871; p=0.003) (HR, hazard ratio).",
       "population": "La población fueron adultos de 18 a 75 años con un carcinoma de esófago o de la unión esofagogástrica potencialmente curable y confirmado por histología: carcinoma escamoso, adenocarcinoma o carcinoma indiferenciado de células grandes, atendidos en hospitales de los Países Bajos. Raza o etnia: No reportado."
     },
     "datePublished": "2026-10-27",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-28"
   },
   "176": {
     "slug": "nhs-galleri-efecto-cribado-prueba-deteccion-temprana-multicancer-diagnostico-cancer-estadio",
@@ -7770,7 +7772,7 @@
       313
     ],
     "seo_title": "NHS-Galleri trial: efecto del cribado con una prueba de detección temprana multicáncer sobre el diagnóstico de cáncer en estadio avanzado | Resúmenes Trials",
-    "description": "NHS-Galleri: El cáncer en estadio III o IV en 12 tipos preespecificados no se redujo de forma significativa tras tres rondas: 706 casos en el grupo…",
+    "description": "NHS-Galleri: En personas de Inglaterra de 50 a 77 años, sin cáncer reciente ni sospecha, tres pruebas Galleri anuales en sangre no redujeron de forma…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/nhs-galleri-efecto-cribado-prueba-deteccion-temprana-multicancer-diagnostico-cancer-estadio-16x9.jpg",
@@ -7779,11 +7781,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir una prueba multicáncer de detección temprana en sangre, en tres rondas anuales, a la atención habitual reduce la incidencia de cáncer en estadio III o IV en 12 tipos preespecificados.",
-      "answer": "El cáncer en estadio III o IV en 12 tipos preespecificados no se redujo de forma significativa tras tres rondas: 706 casos en el grupo intervención frente a 688 en el control , con una razón de tasas de 1.03 (IC 95%, 0.92 a 1.14; p = 0.63) .",
+      "answer": "En personas de Inglaterra de 50 a 77 años, sin cáncer reciente ni sospecha, tres pruebas Galleri anuales en sangre no redujeron de forma significativa el estadio III o IV en 12 cánceres: 706 casos frente a 688 en el control; razón de tasas 1.03 (IC 95%, 0.92 a 1.14; p = 0.63) .",
       "population": "La población fueron personas de 50 a 77 años, sin síntomas que motivaran estudio, residentes en ocho de las 21 regiones de las Cancer Alliances de Inglaterra, elegidas por su mayor mortalidad por cáncer, su peor diagnóstico en estadio temprano y su mayor diversidad étnica. La raza o etnia la declaró cada participante: el 93.6% eran blancos, el 3.3% asiáticos y el 1.4% negros."
     },
     "datePublished": "2026-10-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "231": {
     "slug": "iconic-objetivos-oxigenacion-conservadores-liberales-pacientes-unidad-cuidados-intensivos",
@@ -7823,8 +7825,8 @@
     "url": "https://resumenestrials.com/trials/anh-ensayo-aleatorizado-hemodilucion-normovolemica-aguda-cirugia-cardiaca/",
     "title": "ANH: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca",
     "relacionados": [
-      211,
       159,
+      211,
       224
     ],
     "seo_title": "ANH trial: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca | Resúmenes Trials",
@@ -8500,7 +8502,7 @@
     "relacionados": [
       432,
       354,
-      462
+      310
     ],
     "seo_title": "QWINT-2 trial: insulina efsitora frente a degludec en la diabetes tipo 2 sin tratamiento previo con insulina | Resúmenes Trials",
     "description": "QWINT-2: La efsitora semanal fue no inferior a la degludec diaria: la HbA1c media bajó 1.26 frente a 1.17 puntos, con una diferencia de -0.09 puntos…",
@@ -9352,8 +9354,8 @@
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
       35,
-      58,
-      385
+      157,
+      58
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: En diabetes tipo 2, filtrado renal 30-90, albuminuria 100-5000 mg/g, potasio ≤4.8 y bloqueo renina-angiotensina, iniciar finerenona y…",
@@ -9542,8 +9544,8 @@
     "url": "https://resumenestrials.com/trials/race-cars-intervenciones-comunitarias-servicios-emergencias-medicas-mejorar-supervivencia-paro/",
     "title": "RACE-CARS: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco",
     "relacionados": [
-      131,
       128,
+      131,
       453
     ],
     "seo_title": "RACE-CARS trial: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco | Resúmenes Trials",
@@ -11074,7 +11076,7 @@
       268
     ],
     "seo_title": "ZENITH trial: sotatercept en pacientes con hipertensión arterial pulmonar con alto riesgo de muerte | Resúmenes Trials",
-    "description": "ZENITH: Añadir sotatercept al tratamiento de fondo redujo el compuesto de muerte, trasplante pulmonar u hospitalización por empeoramiento: 17.4% con…",
+    "description": "ZENITH: En hipertensión arterial pulmonar de clase III-IV, alto riesgo de morir y doble o triple terapia, sumar sotatercept redujo el compuesto de muerte…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -11094,11 +11096,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir sotatercept al tratamiento de fondo máximo tolerado reduce la muerte, el trasplante pulmonar o la hospitalización por empeoramiento en adultos con hipertensión arterial pulmonar en clase funcional III o IV y alto riesgo de muerte.",
-      "answer": "Añadir sotatercept al tratamiento de fondo redujo el compuesto de muerte, trasplante pulmonar u hospitalización por empeoramiento: 17.4% con sotatercept frente a 54.7% con placebo ( HR 0.24; IC 95% 0.13 a 0.43; P<0.001 ).",
+      "answer": "En hipertensión arterial pulmonar de clase III-IV, alto riesgo de morir y doble o triple terapia, sumar sotatercept redujo el compuesto de muerte, trasplante u hospitalización por empeoramiento: 17.4% frente a 54.7% con placebo (hazard ratio [HR] 0.24; IC 95% 0.13 a 0.43), sobre todo hospitalizaciones.",
       "population": "Se incluyó a adultos de 18 a 75 años con hipertensión arterial pulmonar (HAP) sintomática del grupo 1 de la Organización Mundial de la Salud (OMS), idiopática, heredable, por fármacos o tóxicos, asociada a enfermedad del tejido conectivo o a cortocircuitos congénitos simples sistémico-pulmonares corregidos hacía al menos 1 año. Debían estar en clase funcional III o IV de la OMS (de I a IV; más alta, más limitación) y tener 9 o…"
     },
     "datePublished": "2026-11-18",
-    "dateModified": "2026-11-22"
+    "dateModified": "2026-12-28"
   },
   "348": {
     "slug": "single-shot-champion-ablacion-campo-pulsado-crioballon-fibrilacion-auricular-paroxistica",
@@ -11111,7 +11113,7 @@
       299
     ],
     "seo_title": "SINGLE SHOT CHAMPION trial: ablación con campo pulsado o con crioballón para la fibrilación auricular paroxística | Resúmenes Trials",
-    "description": "SINGLE SHOT CHAMPION: La ablación con campo pulsado fue no inferior a la crioablación con balón: la recurrencia de taquiarritmia auricular entre los días 91 y…",
+    "description": "SINGLE SHOT CHAMPION: En primera ablación de fibrilación auricular paroxística sintomática, el campo pulsado no fue inferior al crioballón: recurrencia de…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -11126,11 +11128,11 @@
     ],
     "intent": {
       "question": "Determinar si la ablación con campo pulsado no es inferior a la crioablación con balón en la recurrencia de taquiarritmia auricular entre los días 91 y 365, detectada con monitor cardiaco implantable, en adultos con fibrilación auricular paroxística sintomática.",
-      "answer": "La ablación con campo pulsado fue no inferior a la crioablación con balón: la recurrencia de taquiarritmia auricular entre los días 91 y 365 fue del 37.1% con campo pulsado frente al 50.7% con crioablación (diferencia -13.6 puntos porcentuales; IC 95% -26.9 a -0.3; P<0.001 para no inferioridad; P=0.046 para superioridad) , con…",
+      "answer": "En primera ablación de fibrilación auricular paroxística sintomática, el campo pulsado no fue inferior al crioballón: recurrencia de taquiarritmia auricular, días 91-365: 37.1% frente a 50.7% con crioballón (diferencia -13.6 puntos; IC 95% -26.9 a -0.3; margen 20; P<0.001 para no inferioridad; P=0.046 para superioridad…",
       "population": "Adultos con fibrilación auricular paroxística sintomática, la que revierte en 7 días o menos, documentada durante al menos 30 segundos en los 24 meses previos y candidatos a su primer aislamiento de venas pulmonares, en dos hospitales terciarios de Suiza. Raza o etnia: No reportado."
     },
     "datePublished": "2026-11-19",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-28"
   },
   "349": {
     "slug": "bhf-protect-tavi-proteccion-embolica-cerebral-rutinaria-implante-transcateter-valvula-aortica",
@@ -11375,7 +11377,7 @@
       336
     ],
     "seo_title": "WAYPOINT trial: tezepelumab en adultos con rinosinusitis crónica grave con pólipos nasales | Resúmenes Trials",
-    "description": "WAYPOINT: A la semana 52, el cambio medio ajustado de la puntuación total de pólipos fue de −2.46 con tezepelumab y −0.38 con placebo (diferencia de medias…",
+    "description": "WAYPOINT: En adultos con pólipos nasales graves y cirugía o corticoides sistémicos previos, tezepelumab redujo a 52 semanas frente a placebo pólipos (0-8…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/waypoint-tezepelumab-adultos-rinosinusitis-cronica-grave-polipos-nasales-16x9.jpg",
@@ -11384,11 +11386,11 @@
     ],
     "intent": {
       "question": "Evaluar si el tezepelumab a 210 mg subcutáneos cada 4 semanas, frente a placebo, reduce el tamaño de los pólipos y la congestión nasal a las 52 semanas en adultos con rinosinusitis crónica grave con pólipos nasales.",
-      "answer": "A la semana 52, el cambio medio ajustado de la puntuación total de pólipos fue de −2.46 con tezepelumab y −0.38 con placebo (diferencia de medias ajustadas −2.08 ; IC 95% −2.40 a −1.76; P<0.001), y el de la congestión nasal, de −1.74 y −0.70 (diferencia −1.04 ; IC 95% −1.21 a −0.87; P<0.001).",
+      "answer": "En adultos con pólipos nasales graves y cirugía o corticoides sistémicos previos, tezepelumab redujo a 52 semanas frente a placebo pólipos (0-8; diferencia −2.08 ; IC 95% −2.40 a −1.76) y congestión nasal (0-3; −1.04 ; IC 95% −1.21 a −0.87).",
       "population": "La población fueron adultos con rinosinusitis crónica con pólipos nasales diagnosticada al menos 12 meses antes y de gravedad compatible con la necesidad de cirugía: puntuación endoscópica total de pólipos de al menos 5 sobre 8, con al menos 2 por fosa. Se exigían síntomas durante más de 8 semanas, congestión nasal de al menos 2, un cuestionario de resultados sinonasales de 22 ítems (Sinonasal Outcome Test, SNOT-22) de al…"
     },
     "datePublished": "2026-11-23",
-    "dateModified": "2026-11-24"
+    "dateModified": "2026-12-28"
   },
   "357": {
     "slug": "clear-colchicina-infarto-agudo-miocardio",
@@ -11401,7 +11403,7 @@
       389
     ],
     "seo_title": "CLEAR trial: colchicina en el infarto agudo de miocardio | Resúmenes Trials",
-    "description": "CLEAR: El desenlace primario ocurrió en el 9.1% con colchicina frente al 9.3% con placebo ( HR 0.99; IC 95% 0.85 a 1.16; P=0.93 ), sin diferencia…",
+    "description": "CLEAR: Tras un infarto tratado con angioplastia (95.1% con elevación del ST), la muerte cardiovascular, el infarto recurrente, el ictus o la revascularización…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -11416,11 +11418,11 @@
     ],
     "intent": {
       "question": "Determinar si la colchicina, iniciada poco después de un infarto agudo de miocardio tratado con intervención coronaria percutánea, reduce frente al placebo el compuesto de muerte cardiovascular, infarto recurrente, ictus o revascularización coronaria no planificada motivada por isquemia.",
-      "answer": "El desenlace primario ocurrió en el 9.1% con colchicina frente al 9.3% con placebo ( HR 0.99; IC 95% 0.85 a 1.16; P=0.93 ), sin diferencia significativa; la diarrea fue más frecuente con colchicina (10.2% frente a 6.6% con placebo; P<0.001).",
+      "answer": "Tras un infarto tratado con angioplastia (95.1% con elevación del ST), la muerte cardiovascular, el infarto recurrente, el ictus o la revascularización no planificada por isquemia ocurrieron en el 9.1% con colchicina frente al 9.3% con placebo en una mediana de 3 años ( hazard ratio 0.99; IC 95% 0.85 a 1.16; P=0.93 ), sin…",
       "population": "La población fueron adultos con infarto agudo de miocardio tratados con intervención coronaria percutánea (ICP), casi todos con elevación del segmento ST (IAMCEST); desde abril de 2020 entraron también infartos extensos sin elevación del ST (IAMSEST) con algún factor de riesgo. Se declararon blancos el 91.6% del grupo de colchicina y el 91.9% del de placebo. Procedían de 104 centros de 14 países, con el 66.8% de cada brazo en…"
     },
     "datePublished": "2026-11-24",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-28"
   },
   "358": {
     "slug": "regency-eficacia-seguridad-obinutuzumab-nefritis-lupica-activa",
@@ -11528,7 +11530,7 @@
       446
     ],
     "seo_title": "endTB trial: pautas orales para la tuberculosis resistente a rifampicina y sensible a fluoroquinolonas | Resúmenes Trials",
-    "description": "endTB: En la población por intención de tratar modificada, con un 80.7% de desenlaces favorables en la semana 73 con el tratamiento estándar, fueron no…",
+    "description": "endTB: En tuberculosis pulmonar resistente a rifampicina, sensible a fluoroquinolonas, 3 pautas de 9 meses con bedaquilina-linezolid-pirazinamida fueron no…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -11543,11 +11545,11 @@
     ],
     "intent": {
       "question": "Evaluar si cinco pautas orales de 9 meses con combinaciones de bedaquilina, delamanid, linezolid, levofloxacino o moxifloxacino, clofazimina y pirazinamida no son inferiores al tratamiento estándar en la tuberculosis pulmonar resistente a rifampicina y sensible a fluoroquinolonas.",
-      "answer": "En la población por intención de tratar modificada, con un 80.7% de desenlaces favorables en la semana 73 con el tratamiento estándar, fueron no inferiores (margen de −12 puntos) BCLLfxZ, con una diferencia de 9.8 puntos (IC 95% 0.9 a 18.7); BLMZ, 8.3 (IC 95% −0.8 a 17.4); BDLLfxZ, 4.6 (IC 95% −4.9 a 14.1), y DCMZ, 2.5 (IC 95%…",
+      "answer": "En tuberculosis pulmonar resistente a rifampicina, sensible a fluoroquinolonas, 3 pautas de 9 meses con bedaquilina-linezolid-pirazinamida fueron no inferiores al estándar (80.7% favorable, semana 73; margen −12 puntos): con clofazimina-levofloxacino +9.8 (IC 95% 0.9 a 18.7); moxifloxacino +8.3 (−0.8 a 17.4)…",
       "population": "La población fueron personas de 15 años o más con tuberculosis pulmonar resistente a rifampicina y sensible a fluoroquinolonas, confirmada con pruebas moleculares rápidas avaladas por la Organización Mundial de la Salud (OMS), en 12 centros de Georgia, India, Kazajistán, Lesoto, Pakistán, Perú y Sudáfrica, con o sin infección por el virus de la inmunodeficiencia humana (VIH). Raza y etnia: No reportado."
     },
     "datePublished": "2026-11-24",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-28"
   },
   "362": {
     "slug": "azalea-timi-71-abelacimab-rivaroxaban-pacientes-fibrilacion-auricular",
@@ -12015,7 +12017,7 @@
       392
     ],
     "seo_title": "POPular PAUSE TAVI trial: continuación frente a interrupción de la anticoagulación oral durante el implante transcatéter de válvula aórtica | Resúmenes Trials",
-    "description": "POPular PAUSE TAVI: El compuesto primario a 30 días ocurrió en el 16.5% con continuación frente al 14.8% con interrupción (diferencia de riesgo 1.7 puntos…",
+    "description": "POPular PAUSE TAVI: Durante el implante transcatéter de válvula aórtica, en pacientes sin prótesis mecánica ni ictus o trombosis recientes, mantener el…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -12030,11 +12032,11 @@
     ],
     "intent": {
       "question": "Determinar si mantener la anticoagulación oral durante el implante transcatéter de válvula aórtica es no inferior a interrumpirla en el compuesto de muerte cardiovascular, ictus, infarto, complicaciones vasculares mayores o sangrado mayor a 30 días.",
-      "answer": "El compuesto primario a 30 días ocurrió en el 16.5% con continuación frente al 14.8% con interrupción (diferencia de riesgo 1.7 puntos porcentuales; IC 95% −3.1 a 6.6; P=0.18 para no inferioridad): el límite superior rebasó el margen de 4.0 puntos , de modo que no se demostró la no inferioridad, y tampoco hubo diferencia…",
+      "answer": "Durante el implante transcatéter de válvula aórtica, en pacientes sin prótesis mecánica ni ictus o trombosis recientes, mantener el anticoagulante no demostró ser no inferior a interrumpirlo en el compuesto de eventos cardiovasculares o sangrado mayor a 30 días: 16.5% frente a 14.8% al interrumpir (diferencia 1.7 puntos; IC 95%…",
       "population": "La población fueron pacientes con anticoagulación oral crónica y un implante transcatéter de válvula aórtica (TAVI) programado por vía transfemoral o transsubclavia, en 22 centros de los Países Bajos, Bélgica, Dinamarca, Irlanda, Italia y Luxemburgo. La raza y la etnia no se recogieron de rutina; según los autores, era una población del noroeste de Europa."
     },
     "datePublished": "2026-11-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "378": {
     "slug": "abyss-interrupcion-continuacion-betabloqueadores-tras-infarto-miocardio",
@@ -12074,8 +12076,8 @@
     "url": "https://resumenestrials.com/trials/helios-b-vutrisiran-pacientes-amiloidosis-transtiretina-miocardiopatia/",
     "title": "HELIOS-B: vutrisirán en pacientes con amiloidosis por transtiretina con miocardiopatía",
     "relacionados": [
-      305,
-      350
+      350,
+      305
     ],
     "seo_title": "HELIOS-B trial: vutrisirán en pacientes con amiloidosis por transtiretina con miocardiopatía | Resúmenes Trials",
     "description": "HELIOS-B: En la población general, el vutrisirán redujo frente a placebo el compuesto de muerte por cualquier causa y eventos cardiovasculares recurrentes (…",
@@ -12109,7 +12111,7 @@
       427
     ],
     "seo_title": "SALT-HF trial: eficacia y seguridad del tratamiento con suero salino hipertónico en pacientes ambulatorios con insuficiencia cardiaca | Resúmenes Trials",
-    "description": "SALT-HF: La media ajustada de diuresis a las 3 horas fue de 1099 ml con suero hipertónico y furosemida frente a 1103 ml con furosemida sola (diferencia −4.6…",
+    "description": "SALT-HF: En insuficiencia cardiaca ambulatoria que empeora, con sobrecarga de volumen, la diuresis media ajustada a las 3 horas fue de 1099 ml con suero…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -12124,11 +12126,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir suero salino hipertónico a una infusión de furosemida intravenosa aumenta la diuresis a las 3 horas en pacientes ambulatorios con empeoramiento de la insuficiencia cardiaca.",
-      "answer": "La media ajustada de diuresis a las 3 horas fue de 1099 ml con suero hipertónico y furosemida frente a 1103 ml con furosemida sola (diferencia −4.6 ml; p=0.963 ; IC 95%: No reportado), sin diferencia significativa en los 167 pacientes del análisis por intención de tratar modificada (168 aleatorizados).",
+      "answer": "En insuficiencia cardiaca ambulatoria que empeora, con sobrecarga de volumen, la diuresis media ajustada a las 3 horas fue de 1099 ml con suero hipertónico y furosemida frente a 1103 ml con furosemida sola (diferencia −4.6 ml; p=0.963; IC 95%: No reportado), sin diferencia significativa (167 de 168 aleatorizados, por intención…",
       "population": "La población fueron adultos con insuficiencia cardiaca crónica atendidos en consultas de insuficiencia cardiaca de 13 hospitales de España por un empeoramiento que, a juicio del médico, requería diurético intravenoso sin cumplir criterios formales de ingreso. Debían tener al menos dos signos de sobrecarga de volumen (edema periférico, ingurgitación yugular, ascitis o derrame pleural), una fracción aminoterminal del propéptido…"
     },
     "datePublished": "2026-11-27",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-28"
   },
   "381": {
     "slug": "surmount-osa-tirzepatida-tratamiento-apnea-obstructiva-sueno-obesidad",
@@ -12335,7 +12337,7 @@
       278
     ],
     "seo_title": "SEQUOIA-HCM trial: aficamten en la miocardiopatía hipertrófica obstructiva sintomática | Resúmenes Trials",
-    "description": "SEQUOIA-HCM: A las 24 semanas, el consumo pico de oxígeno cambió en media 1.8 ml/kg/min con aficamten y 0.0 con placebo (diferencia de medias de mínimos…",
+    "description": "SEQUOIA-HCM: En adultos con miocardiopatía hipertrófica obstructiva sintomática, clase II o III y fracción de eyección ≥60%, el consumo pico de oxígeno cambió…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -12350,11 +12352,11 @@
     ],
     "intent": {
       "question": "Evaluar si el aficamten, frente a placebo, mejora el consumo pico de oxígeno a las 24 semanas en adultos con miocardiopatía hipertrófica obstructiva sintomática.",
-      "answer": "A las 24 semanas, el consumo pico de oxígeno cambió en media 1.8 ml/kg/min con aficamten y 0.0 con placebo (diferencia de medias de mínimos cuadrados 1.7 ml/kg/min ; IC 95% 1.0 a 2.4; P<0.001).",
+      "answer": "En adultos con miocardiopatía hipertrófica obstructiva sintomática, clase II o III y fracción de eyección ≥60%, el consumo pico de oxígeno cambió en media a las 24 semanas 1.8 ml/kg/min con aficamten y 0.0 con placebo (diferencia 1.7; IC 95% 1.0 a 2.4).",
       "population": "La población fueron adultos de 18 a 85 años con miocardiopatía hipertrófica obstructiva sintomática: grosor de la pared del ventrículo izquierdo de al menos 15 mm (o de al menos 13 mm con mutación causal conocida o antecedentes familiares de la enfermedad) sin otra causa, fracción de eyección del ventrículo izquierdo (FEVI) de al menos el 60%, gradiente del tracto de salida del ventrículo izquierdo de al menos 30 mm Hg en…"
     },
     "datePublished": "2026-11-30",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "388": {
     "slug": "laste-trombectomia-ictus-infarto-extenso-tamano-no-restringido",
@@ -12554,7 +12556,7 @@
     "relacionados": [
       363,
       487,
-      85
+      333
     ],
     "seo_title": "PITSTOP-Fluids trial: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis (ensayo factorial) | Resúmenes Trials",
     "description": "PITSTOP-Fluids: La mortalidad hospitalaria fue del 18.0% con la estrategia liberal frente al 18.3% con la habitual (149/830 frente a 149/816; riesgo relativo…",
@@ -12941,10 +12943,10 @@
     "relacionados": [
       404,
       293,
-      91
+      19
     ],
     "seo_title": "CHILL-ART trial: solución salina enfriada intraarterial durante la trombectomía endovascular para el ictus isquémico agudo | Resúmenes Trials",
-    "description": "CHILL-ART: En un ensayo abierto hecho solo en China, con 262 adultos aleatorizados por ictus isquémico agudo con oclusión de la carótida interna o del…",
+    "description": "CHILL-ART: Ensayo abierto chino, 262 adultos aleatorizados con ictus por oclusión carotídea interna o M1, NIHSS (gravedad) ≥6, sin insuficiencia cardiaca ≥II…",
     "clusters": [
       {
         "name": "Neurología",
@@ -12959,11 +12961,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir una infusión intraarterial de solución salina a 4 °C durante la trombectomía endovascular, frente a salina a temperatura ambiente, aumenta la independencia funcional a 90 días en adultos con ictus isquémico agudo por oclusión de gran vaso de la circulación anterior.",
-      "answer": "En un ensayo abierto hecho solo en China, con 262 adultos aleatorizados por ictus isquémico agudo con oclusión de la carótida interna o del segmento M1 de la arteria cerebral media, la independencia funcional (Rankin modificado de 0 a 2) a 90 días fue del 54.7% con salina fría frente al 39.8% con salina a temperatura ambiente…",
+      "answer": "Ensayo abierto chino, 262 adultos aleatorizados con ictus por oclusión carotídea interna o M1, NIHSS (gravedad) ≥6, sin insuficiencia cardiaca ≥II: independencia a 90 días, 54.7% con salina fría intraarterial en la trombectomía frente a 39.8% con temperatura ambiente (riesgo relativo ajustado 1.36; intervalo de confianza 95%…",
       "population": "La población fueron adultos de 18 a 85 años con ictus isquémico agudo por oclusión de la arteria carótida interna o del segmento M1 de la arteria cerebral media, aleatorizables en las 24 horas desde la última vez que se les vio bien, con una puntuación de 6 o más en la NIHSS (escala de ictus de los Institutos Nacionales de Salud de Estados Unidos, de 0 a 42, donde más puntos indican un déficit más grave) y un Rankin previo de…"
     },
     "datePublished": "2026-12-15",
-    "dateModified": "2026-12-25"
+    "dateModified": "2026-12-28"
   },
   "406": {
     "slug": "dkat-tiamina-como-tratamiento-coadyuvante-cetoacidosis-diabetica",
@@ -13519,7 +13521,7 @@
     "relacionados": [
       31,
       397,
-      240
+      182
     ],
     "seo_title": "ERADICATE trial: ceftobiprol para el tratamiento de la bacteriemia complicada por Staphylococcus aureus | Resúmenes Trials",
     "description": "ERADICATE: Hubo éxito global a los 70 días en el 69.8% con ceftobiprol y el 68.7% con daptomicina (diferencia ajustada de 2.0 puntos; IC 95% menos 7.1 a 11.1…",
@@ -13612,7 +13614,7 @@
     "relacionados": [
       92,
       73,
-      169
+      66
     ],
     "seo_title": "HEART-FID trial: carboximaltosa férrica en la insuficiencia cardiaca con deficiencia de hierro | Resúmenes Trials",
     "description": "HEART-FID: Sin diferencia significativa en el compuesto jerárquico de muerte y hospitalizaciones por insuficiencia cardiaca a los 12 meses y marcha de 6…",
@@ -14183,7 +14185,7 @@
     "relacionados": [
       449,
       38,
-      468
+      361
     ],
     "seo_title": "TRUNCATE-TB trial: estrategia de tratamiento para la tuberculosis sensible a rifampicina | Resúmenes Trials",
     "description": "TRUNCATE-TB: En personas con tuberculosis pulmonar sensible a rifampicina, ninguna con VIH, se evaluó una estrategia que empezaba con 8 semanas de cinco…",
@@ -14285,8 +14287,7 @@
     "title": "DCP: clortalidona frente a hidroclorotiazida para la hipertensión (eventos cardiovasculares)",
     "relacionados": [
       444,
-      51,
-      303
+      51
     ],
     "seo_title": "DCP trial: clortalidona frente a hidroclorotiazida para la hipertensión (eventos cardiovasculares) | Resúmenes Trials",
     "description": "DCP: En un ensayo abierto se aleatorizó a 13,523 pacientes del sistema sanitario de veteranos de Estados Unidos, de 65 años o más (el 97% hombres), con…",
@@ -14689,8 +14690,8 @@
     "url": "https://resumenestrials.com/trials/waterfall-reanimacion-liquidos-agresiva-moderada-pancreatitis-aguda/",
     "title": "WATERFALL: reanimación con líquidos agresiva o moderada en la pancreatitis aguda",
     "relacionados": [
-      210,
-      305
+      305,
+      210
     ],
     "seo_title": "WATERFALL trial: reanimación con líquidos agresiva o moderada en la pancreatitis aguda | Resúmenes Trials",
     "description": "WATERFALL: En un ensayo abierto con 249 pacientes aleatorizados y analizados por intención de tratar, adultos con pancreatitis aguda, hasta 24 horas de dolor…",
@@ -14900,7 +14901,7 @@
     "relacionados": [
       449,
       446,
-      38
+      361
     ],
     "seo_title": "ZeNix trial: regímenes de bedaquilina, pretomanid y linezolid para la tuberculosis farmacorresistente | Resúmenes Trials",
     "description": "ZeNix: En 181 personas aleatorizadas con tuberculosis pulmonar muy resistente, tratadas 26 semanas con bedaquilina y pretomanid, más una de cuatro pautas de…",
@@ -14962,7 +14963,7 @@
     "relacionados": [
       114,
       362,
-      37
+      439
     ],
     "seo_title": "INVICTUS trial: rivaroxabán en la fibrilación auricular asociada a cardiopatía reumática | Resúmenes Trials",
     "description": "INVICTUS: En pacientes con fibrilación auricular asociada a cardiopatía reumática y riesgo tromboembólico añadido (estenosis mitral moderada o grave, trombo o…",
@@ -14996,8 +14997,8 @@
     "url": "https://resumenestrials.com/trials/advor-acetazolamida-insuficiencia-cardiaca-aguda-descompensada-sobrecarga-volumen/",
     "title": "ADVOR: acetazolamida en la insuficiencia cardiaca aguda descompensada con sobrecarga de volumen",
     "relacionados": [
-      207,
-      380
+      380,
+      207
     ],
     "seo_title": "ADVOR trial: acetazolamida en la insuficiencia cardiaca aguda descompensada con sobrecarga de volumen | Resúmenes Trials",
     "description": "ADVOR: En adultos ingresados por insuficiencia cardiaca aguda con sobrecarga de volumen, que ya tomaban diurético de asa y no gliflozinas (519 aleatorizados…",
