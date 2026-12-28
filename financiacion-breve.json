@@ -32,9 +32,9 @@
    "conflictos": "Sí: McAuley, último autor, es director científico de programas del NIHR, financiador del ensayo, y declara consultorías con farmacéuticas. Ninguno declara vínculos con fabricantes de los fármacos evaluados."
   },
   "6": {
-   "de": "1f7608671f7c",
+   "de": "98bd5b1c91a4",
    "pago": "National Health and Medical Research Council de Australia, organismo público; patrocinado por el Australian and New Zealand Intensive Care Research Centre.",
-   "papel": "Los financiadores no intervinieron en el diseño ni en la conducción del ensayo ni en el plan de análisis estadístico.",
+   "papel": "Según el plan estadístico, los financiadores no intervinieron en el diseño ni en la conducción del ensayo ni en el plan de análisis estadístico.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "7": {
@@ -86,16 +86,16 @@
    "conflictos": "Sí: varios coautores declaran consultorías, subvenciones o acciones con empresas de transfusión y hemostasia; el primer autor, Guyette y el último autor no declararon conflictos."
   },
   "15": {
-   "de": "a54e97f8a2cc",
+   "de": "f63f8f740af6",
    "pago": "Patient-Centered Clinical Research Coordinating Center del Ministerio de Salud y Bienestar de Corea del Sur, mediante una beca pública.",
-   "papel": "El financiador es un organismo público, no un fabricante; según el artículo, los autores diseñaron el ensayo, analizaron los datos y decidieron enviarlo para publicación.",
-   "conflictos": "Sí: el primer autor, el autor principal y otros coautores declaran becas de empresas de dispositivos o farmacéuticas, como Abbott, Boston Scientific y Medtronic."
+   "papel": "El financiador es público. Los dos primeros autores y el último diseñaron el ensayo y analizaron los datos. El protocolo prevé notificar eventos graves a Daiichi Sankyo si el comité directivo lo ve necesario; no explica su papel.",
+   "conflictos": "Sí: el primer autor, Choi, declara becas de Abbott Vascular y Amgen; el principal, Hahn, de Abbott Korea, Boston Scientific, Medtronic y Daiichi Sankyo, entre otras. Otros coautores también declaran becas de empresas."
   },
   "16": {
-   "de": "f0250a32947f",
+   "de": "c85036665f23",
    "pago": "National Health and Medical Research Council de Australia y Ministerio de Salud de Brasil, mediante becas públicas.",
-   "papel": "George Medicines aportó la píldora triple (GMRx2) y el placebo. El George Institute, vinculado a esa empresa y dueño de patentes sobre combinaciones antihipertensivas, coordinó el ensayo y realizó los análisis.",
-   "conflictos": "Sí: el autor sénior Rodgers es director médico a tiempo parcial de George Medicines; Chow declara una patente, y Anderson, consultorías para AstraZeneca y Auzone Pharma."
+   "papel": "George Medicines aportó la píldora triple (GMRx2) y el placebo. El George Institute, patrocinador, vinculado a esa empresa y dueño de patentes de combinaciones antihipertensivas, coordinó el ensayo y realizó los análisis.",
+   "conflictos": "Sí: el autor sénior Rodgers es director médico a tiempo parcial de George Medicines; Chow declara una patente; Anderson, consultorías para AstraZeneca y Auzone Pharma, y otros autores, vínculos con la industria."
   },
   "17": {
    "de": "9ddc3f198b6b",
@@ -110,9 +110,9 @@
    "conflictos": "Sí: seis coautores son empleados y accionistas de Amgen, y todos los demás salvo Kiss tienen algún vínculo declarado con la empresa, incluidos la primera autora, Bohula, y el autor sénior, Sabatine."
   },
   "19": {
-   "de": "279ebdad0cb3",
+   "de": "917648d475c4",
    "pago": "Fundación Nacional de Ciencias Naturales de China y Proyecto Nacional Mayor de Ciencia y Tecnología de Enfermedades Crónicas No Transmisibles.",
-   "papel": "Ensayo iniciado por investigadores. Ninguna empresa figura entre los financiadores.",
+   "papel": "El artículo no describe el papel de los financiadores; según el protocolo, los patrocinadores verían el manuscrito un mes antes, sin influir en él. Cuatro de los seis del comité directivo declaran vínculos con la industria.",
    "conflictos": "Sí: el autor sénior, Nogueira, y también Saver, Qureshi y Nguyen declaran consultorías, acciones o becas de empresas (Medtronic, Stryker, Cerenovus, entre otras); el primer autor y otros 45 coautores, ninguno."
   },
   "20": {
@@ -158,16 +158,16 @@
    "conflictos": "Sí: varios coautores declararon vínculos con Philips o Biotronik; el primer autor, Nijveldt, y el autor principal, van Royen, no refirieron relaciones con esas empresas."
   },
   "27": {
-   "de": "5fc819011042",
-   "pago": "Institutos Canadienses de Investigación en Salud, Medical Research Future Fund de Australia, Royal College of Surgeons de Irlanda (en especie) y una red internacional de investigación en tromboembolismo venoso.",
-   "papel": "Ningún financiador fabrica los anticoagulantes; según el artículo, no tuvieron papel en el diseño, la conducción, el análisis ni el manuscrito.",
-   "conflictos": "Sí: Castellucci declaró honorarios de Bayer y de Bristol-Myers Squibb/Pfizer; Côté, Ni Ainle y Schulman, vínculos con Pfizer o Bayer. De los 30 autores con formulario, 20 no declararon ningún interés."
+   "de": "9ae81fdfd7bc",
+   "pago": "Institutos Canadienses de Investigación en Salud, Medical Research Future Fund de Australia, Royal College of Surgeons de Irlanda (en especie) y Red Internacional de Redes de Investigación Clínica en Tromboembolismo Venoso.",
+   "papel": "Ningún financiador fabrica los anticoagulantes ni, según el artículo, tuvo papel en el ensayo; pero el último autor y codiseñador, Rodger, declaró dirigir, sin remuneración, una de las entidades financiadoras.",
+   "conflictos": "Sí: Castellucci, honorarios de Bayer (rivaroxabán) y Bristol-Myers Squibb/Pfizer (apixabán); Côté, Ni Ainle (que adjudicó desenlaces) y Schulman, vínculos con Pfizer o Bayer. De 30 autores con formulario, 20 no declararon nada."
   },
   "28": {
-   "de": "9d62ddb649a0",
+   "de": "4f08a42da6ba",
    "pago": "Una beca pública del Centro Alemán de Investigación Cardiovascular (DZHK); el artículo lo nombra patrocinador y el protocolo designa promotor a la Charité-Universitätsmedizin Berlin.",
    "papel": "Ninguna empresa figura entre los financiadores; según el suplemento, el promotor decidió detener el reclutamiento.",
-   "conflictos": "Sí: varios autores declararon vínculos con Abbott y Boston Scientific, fabricantes de los dispositivos."
+   "conflictos": "Sí: varios autores declararon vínculos con Abbott y con Boston Scientific, fabricante de los dispositivos Watchman, y con farmacéuticas como Bayer, Boehringer Ingelheim y Daiichi Sankyo."
   },
   "29": {
    "de": "31d410f14c94",
@@ -194,16 +194,16 @@
    "conflictos": "Sí: tres coautores (Nguyen-Van-Tam, Khoo y Standing) declararon vínculos con Pfizer. Berry Consultants, que cobró por el diseño estadístico de PANORAMIC, emplea a cuatro coautores."
   },
   "33": {
-   "de": "6941b0fb71f0",
+   "de": "e0775f1aea23",
    "pago": "Subvenciones no restringidas de Pie Medical Imaging, fabricante del programa de vFFR evaluado, y de Siemens Healthineers al European Cardiovascular Research Institute, patrocinador del ensayo.",
-   "papel": "Pie Medical Imaging aportó además licencias de software y formación de forma gratuita; los financiadores no participaron en el diseño, el análisis ni la redacción del manuscrito.",
-   "conflictos": "Sí: el primer autor refirió honorarios y financiación institucional de Pie Medical Imaging y otras empresas; el último autor es directivo del instituto patrocinador."
+   "papel": "Pie Medical Imaging dio licencias y formación gratuitas y certificó a los investigadores. Los financiadores no participaron en el diseño, el análisis ni la redacción; según el protocolo, el patrocinador aprueba toda publicación.",
+   "conflictos": "Sí: el primer autor y Biscaglia refirieron honorarios de Pie Medical Imaging. El último dirige Cardialysis, que hizo el análisis estadístico, y preside el instituto patrocinador; ambos reciben subvenciones de esa empresa."
   },
   "34": {
-   "de": "7e00bd150f79",
+   "de": "d73d206d1cf8",
    "pago": "Beca del programa de Evaluación de Tecnologías Sanitarias del National Institute for Health and Care Research del Reino Unido, un organismo público.",
-   "papel": "Johnson & Johnson MedTech, fabricante de la Impella CP, no financió el estudio.",
-   "conflictos": "Sí: cuatro coautores refirieron vínculos con el fabricante del dispositivo (Abiomed/Johnson & Johnson) y otros ocho, con otras empresas; el primer autor no declaró conflictos."
+   "papel": "El artículo no menciona financiación de la industria ni aclara quién aportó las bombas Impella CP, que fabrica Johnson & Johnson MedTech.",
+   "conflictos": "Sí: cuatro coautores refirieron vínculos con el fabricante del dispositivo (Abiomed/Johnson & Johnson) y otros ocho, con otras empresas; el primer autor y el coautor que contribuyó por igual no declararon conflictos."
   },
   "35": {
    "de": "99ee5a376259",
@@ -212,16 +212,16 @@
    "conflictos": "Sí: siete coautores son empleados de Bayer, tres con acciones, y dos declararon solicitudes de patente pendientes; otros autores declararon vínculos con Bayer."
   },
   "36": {
-   "de": "0eeca5661837",
+   "de": "76e4a83273f9",
    "pago": "Beca del Cardiovascular Research Center de Corea del Sur bajo contrato con Samjin Pharmaceutical.",
    "papel": "Los financiadores no participaron en el diseño, la recogida ni el análisis de los datos, en la interpretación ni en la redacción del manuscrito.",
    "conflictos": "Sí: uno de los autores correspondientes (Kim) y un coautor (Hong) declararon becas de Samjin Pharmaceutical, el financiador; la mayoría de los autores no refirió conflictos."
   },
   "37": {
-   "de": "85c83e004685",
+   "de": "17dcaa3febb5",
    "pago": "Bayer, fabricante del rivaroxabán evaluado, junto con Abbott, Biotronik y varios organismos públicos y fundaciones canadienses, entre ellos el Canadian Institutes of Health Research.",
    "papel": "Los financiadores no participaron en el análisis de los datos ni en la preparación del manuscrito, aunque, según el protocolo, la dosis de 15 mg de rivaroxabán se eligió en estrecha consulta con Bayer.",
-   "conflictos": "Sí: varios autores declararon vínculos con Bayer, Abbott o Biotronik, entre ellos el autor correspondiente (becas de Abbott)."
+   "conflictos": "Sí: el autor correspondiente, Verma, refirió una beca o contrato de Abbott para el propio ensayo. Healey y Sharma, consultores de Bayer, son del comité directivo; otros autores declararon vínculos con Bayer, Abbott o Biotronik."
   },
   "38": {
    "de": "979bbc4a9626",
@@ -290,9 +290,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "49": {
-   "de": "8d2ad7976f79",
+   "de": "0c718fb2deeb",
    "pago": "Wellcome Trust, la Oficina de Relaciones Exteriores, Commonwealth y Desarrollo del Reino Unido, la Fundación Bill y Melinda Gates, el programa DELTAS Africa y el National Institute for Health and Care Research.",
-   "papel": "Ninguna empresa figura entre los financiadores; no participaron en el diseño, la recolección, el análisis o la interpretación de los datos, ni en la redacción del manuscrito.",
+   "papel": "Los financiadores no participaron en el diseño, los datos ni el manuscrito. Según el protocolo, los datos no podían publicarse sin la aprobación de la Universidad de Oxford, patrocinadora y filiación de dos autores.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "50": {
@@ -860,9 +860,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "144": {
-   "de": "7f8722a1b694",
+   "de": "a19887329deb",
    "pago": "Ministerio de Salud de Francia, centro hospitalario departamental de Vendée y Fundación Laerdal.",
-   "papel": "Ninguna empresa figura entre los financiadores; ninguno participó en el diseño, la recolección o el análisis de los datos ni en la redacción del manuscrito.",
+   "papel": "Según el artículo, ningún financiador participó en el diseño, los datos ni la redacción. El protocolo designa a uno, el centro hospitalario de Vendée, responsable de la investigación y del control de calidad de los datos.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "145": {
@@ -1622,9 +1622,9 @@
    "conflictos": "Sí: tres coautores declaran empleo en Novo Nordisk y acciones de la empresa; los otros seis, incluido el primer autor, declaran consultoría, asesoría, honorarios o becas de la compañía."
   },
   "271": {
-   "de": "dd8865ef819c",
+   "de": "3e15b9d12fca",
    "pago": "Fondos públicos: National Institute of Neurological Disorders and Stroke y Trial Innovation Network, financiada por los National Institutes of Health.",
-   "papel": "La válvula es de Integra LifeSciences; su costo lo cubrió el seguro de los pacientes y, según el artículo, el fabricante no participó en el diseño ni en la conducción del ensayo.",
+   "papel": "Según el protocolo, los National Institutes of Health nombran el comité que detuvo el reclutamiento. Según el artículo, el fabricante de la válvula, Integra LifeSciences, no participó en el diseño ni en la conducción.",
    "conflictos": "Sí: Hamilton declara ser consultor de Integra LifeSciences; Williams, Eklund y Malm, patentes o relaciones con empresas del campo de las derivaciones. El primer autor no declara intereses."
   },
   "272": {

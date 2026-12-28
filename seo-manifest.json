@@ -174,7 +174,7 @@
     "title": "SODa-BIC: bicarbonato de sodio en adultos en estado crítico con acidosis metabólica y shock",
     "relacionados": [],
     "seo_title": "SODa-BIC trial: bicarbonato de sodio en adultos en estado crítico con acidosis metabólica y shock | Resúmenes Trials",
-    "description": "SODa-BIC: Sin diferencia significativa: el evento renal adverso mayor ocurrió en 40.2% frente a 39.4% con bicarbonato frente a placebo a los 30 días…",
+    "description": "SODa-BIC: Sin diferencia significativa en adultos críticos con acidosis metabólica y vasopresores: evento renal adverso mayor en 40.2% con bicarbonato y 39.4%…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -189,11 +189,11 @@
     ],
     "intent": {
       "question": "Determinar si una infusión de bicarbonato de sodio, frente a placebo, reduce los eventos renales adversos mayores a 30 días en adultos críticos con acidosis metabólica que reciben vasopresores.",
-      "answer": "Sin diferencia significativa: el evento renal adverso mayor ocurrió en 40.2% frente a 39.4% con bicarbonato frente a placebo a los 30 días (diferencia ajustada 1.2 puntos; IC 95%, −7.1 a 9.4; p = 0.78), sin descartar diferencias menores clínicamente relevantes.",
+      "answer": "Sin diferencia significativa en adultos críticos con acidosis metabólica y vasopresores: evento renal adverso mayor en 40.2% con bicarbonato y 39.4% con placebo a 30 días (diferencia ajustada 1.2 puntos; IC 95%, −7.1 a 9.4), sin descartar diferencias menores clínicamente relevantes.",
       "population": "La población fueron adultos de dieciocho años o más ingresados en cuidados intensivos que recibían una infusión continua de vasopresores para corregir la hipotensión y que además cursaban con acidosis metabólica, definida por tres criterios simultáneos: un pH por debajo de 7.30, un exceso de base no mayor de −4 mmol por litro y una presión parcial de dióxido de carbono arterial (PaCO2) no mayor de 45 mm Hg sin intubación, o no…"
     },
     "datePublished": "2026-08-15",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "7": {
     "slug": "suddicu-descontaminacion-selectiva-tubo-digestivo-ventilacion-mecanica-cuidados-intensivos",
@@ -456,10 +456,10 @@
     "relacionados": [
       378,
       155,
-      279
+      280
     ],
     "seo_title": "SMART-DECISION trial: suspensión del tratamiento con betabloqueadores tras un infarto de miocardio | Resúmenes Trials",
-    "description": "SMART-DECISION: El desenlace primario compuesto ocurrió en 58 pacientes del grupo de suspensión y 74 del de continuación ( 7.2% frente al 9.0% , estimación de…",
+    "description": "SMART-DECISION: En pacientes estables tras un infarto, sin insuficiencia cardiaca ni fibrilación auricular y con fracción de eyección ≥40%, suspender el…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -474,11 +474,11 @@
     ],
     "intent": {
       "question": "Determinar si la suspensión del betabloqueador es no inferior a su continuación en pacientes estables, sin insuficiencia cardiaca ni disfunción sistólica, que lo recibían desde hacía al menos un año tras un infarto de miocardio.",
-      "answer": "El desenlace primario compuesto ocurrió en 58 pacientes del grupo de suspensión y 74 del de continuación ( 7.2% frente al 9.0% , estimación de Kaplan-Meier a 4 años; hazard ratio 0.80; intervalo de confianza del 95%, 0.57-1.13; P=0.001 para no inferioridad), cumpliendo el margen preespecificado de 1.4.",
+      "answer": "En pacientes estables tras un infarto, sin insuficiencia cardiaca ni fibrilación auricular y con fracción de eyección ≥40%, suspender el betabloqueador tras ≥1 año fue no inferior a continuarlo: muerte, infarto u hospitalización por insuficiencia cardiaca, 7.2% frente al 9.0% , respectivamente, a 4 años (hazard ratio 0.80; IC…",
       "population": "La población fueron pacientes en condición estable tras un infarto de miocardio, con una fracción de eyección del ventrículo izquierdo de al menos 40%, sin insuficiencia cardiaca, que llevaban al menos un año recibiendo un betabloqueador y que habían permanecido libres de eventos desde el infarto índice hasta el tamizaje. Todos fueron atendidos en Corea del Sur, y la raza y el origen étnico no se reportaron de forma explícita."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "16": {
     "slug": "trident-tres-antihipertensivos-dosis-bajas-sola-pildora-tras-hemorragia-intracerebral",
@@ -491,7 +491,7 @@
       239
     ],
     "seo_title": "TRIDENT trial: tres antihipertensivos a dosis bajas en una sola píldora tras una hemorragia intracerebral | Resúmenes Trials",
-    "description": "TRIDENT: El ictus recurrente ocurrió en el 4.6% con la píldora triple frente al 7.4% con placebo (hazard ratio 0.61; intervalo de confianza del 95% 0.41-0.92…",
+    "description": "TRIDENT: En 1670 pacientes con hemorragia intracerebral previa que superaron dos semanas de rodaje, hubo ictus recurrente en el 4.6% con una píldora de tres…",
     "clusters": [
       {
         "name": "Neurología",
@@ -506,11 +506,11 @@
     ],
     "intent": {
       "question": "Evaluar si una píldora única con tres antihipertensivos a dosis bajas, añadida al tratamiento estándar, reduce el ictus recurrente y controla mejor la presión arterial en pacientes con antecedente de hemorragia intracerebral.",
-      "answer": "El ictus recurrente ocurrió en el 4.6% con la píldora triple frente al 7.4% con placebo (hazard ratio 0.61; intervalo de confianza del 95% 0.41-0.92; P=0.02), con un número necesario a tratar, según los autores, de 35 (intervalo de confianza del 95% 24-53) en una mediana de 2.5 años.",
-      "population": "La población fueron adultos con antecedente de hemorragia intracerebral espontánea, es decir, no traumática, en condición clínicamente estable y con una presión arterial sistólica de 130 a 160 mm Hg sentados y en reposo. Se reclutaron en hospitales académicos, tanto en salas de hospitalización como en consulta externa. La raza la reportó el propio paciente: el 72.6% eran asiáticos y dos tercios residían en Sri Lanka."
+      "answer": "En 1670 pacientes con hemorragia intracerebral previa que superaron dos semanas de rodaje, hubo ictus recurrente en el 4.6% con una píldora de tres antihipertensivos frente al 7.4% con placebo (hazard ratio 0.61; IC 95% 0.41-0.92; P=0.02; mediana de 2.5 años).",
+      "population": "La población fueron adultos con antecedente de hemorragia intracerebral espontánea, es decir, no traumática, en condición clínicamente estable y con una presión arterial sistólica de 130 a 160 mm Hg sentados y en reposo; el protocolo permitía incluir a pacientes con una sistólica mayor si el médico tratante lo consideraba acorde con la práctica local. Se excluyó a quienes tenían un filtrado glomerular menor de 30 ml/min/1.73…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-27"
   },
   "17": {
     "slug": "hi-peitho-fibrinolisis-dirigida-cateter-facilitada-ultrasonido-embolia-pulmonar-aguda-riesgo",
@@ -592,7 +592,7 @@
       237
     ],
     "seo_title": "ORIENTAL-MeVO trial: tratamiento endovascular del ictus por oclusión de vaso mediano | Resúmenes Trials",
-    "description": "ORIENTAL-MeVO: La independencia funcional a 90 días fue del 58.6% con trombectomía frente al 46.6% con tratamiento médico solo (RR ajustado 1.24; IC 95%…",
+    "description": "ORIENTAL-MeVO: En ictus por oclusión de vaso mediano y déficit moderado a grave, la independencia funcional a 90 días fue del 58.6% con trombectomía frente al…",
     "clusters": [
       {
         "name": "Neurocríticos",
@@ -612,11 +612,11 @@
     ],
     "intent": {
       "question": "Determinar si la trombectomía endovascular sumada al tratamiento médico es superior al tratamiento médico solo para mejorar la independencia funcional a los 90 días en adultos con ictus isquémico por oclusión de vaso mediano y déficit moderado a grave, dentro de 24 horas.",
-      "answer": "La independencia funcional a 90 días fue del 58.6% con trombectomía frente al 46.6% con tratamiento médico solo (RR ajustado 1.24; IC 95% 1.07-1.44; P=0.004); el número necesario a tratar, calculado con los eventos de cada grupo, fue de 9 (el artículo da 8.2) para lograr una independencia funcional adicional.",
+      "answer": "En ictus por oclusión de vaso mediano y déficit moderado a grave, la independencia funcional a 90 días fue del 58.6% con trombectomía frente al 46.6% con tratamiento médico solo (riesgo relativo [RR] ajustado 1.24; IC 95% 1.07-1.44; P=0.004).",
       "population": "La población fueron adultos de 18 años o más, con independencia funcional previa al ictus, que presentaban un déficit neurológico moderado a grave dentro de las 24 horas desde la última vez que se les vio sanos. El déficit se definió por la escala de ictus de los Institutos Nacionales de Salud, la NIHSS, con un puntaje de 6 o más; esta escala va de 0 a 42 y un valor más alto indica mayor daño neurológico. Debían tener una…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "20": {
     "slug": "tigris-hemoadsorcion-polimixina-b-shock-septico-endotoxico",
@@ -852,7 +852,7 @@
       17
     ],
     "seo_title": "COBRRA trial: riesgo de hemorragia con apixabán frente a rivaroxabán en la tromboembolia venosa aguda | Resúmenes Trials",
-    "description": "COBRRA: Apixabán fue superior: la hemorragia clínicamente relevante ocurrió en 3.3% con apixabán frente a 7.1% con rivaroxabán (riesgo relativo 0.46; IC 95%…",
+    "description": "COBRRA: En la enfermedad tromboembólica venosa aguda, apixabán fue superior durante 3 meses de tratamiento: la hemorragia clínicamente relevante (compuesto de…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -867,11 +867,11 @@
     ],
     "intent": {
       "question": "Determinar si apixabán es superior a rivaroxabán en seguridad, medida como hemorragia clínicamente relevante, durante 3 meses de tratamiento de la enfermedad tromboembólica venosa aguda.",
-      "answer": "Apixabán fue superior: la hemorragia clínicamente relevante ocurrió en 3.3% con apixabán frente a 7.1% con rivaroxabán (riesgo relativo 0.46; IC 95%, 0.33 a 0.65; p<0.001) , con una recurrencia trombótica que pareció similar (1.1% con apixabán frente a 1.0% con rivaroxabán), aunque el ensayo no tenía potencia para ella.",
+      "answer": "En la enfermedad tromboembólica venosa aguda, apixabán fue superior durante 3 meses de tratamiento: la hemorragia clínicamente relevante (compuesto de mayor o no mayor) ocurrió en 3.3% con apixabán frente a 7.1% con rivaroxabán (riesgo relativo 0.46; IC 95%, 0.33 a 0.65; p<0.001) , con una recurrencia trombótica que pareció…",
       "population": "La población fueron adultos de 18 años o más con enfermedad tromboembólica venosa aguda sintomática, definida como trombosis venosa profunda proximal de la extremidad inferior o embolia pulmonar segmentaria o más proximal. Se excluyeron quienes habían recibido anticoagulación terapéutica durante más de 72 horas antes de la inclusión, la insuficiencia renal con aclaramiento de creatinina menor de 30 ml por minuto, cualquier…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "28": {
     "slug": "closure-af-cierre-percutaneo-orejuela-izquierda-mejor-tratamiento-medico-fibrilacion-auricular",
@@ -884,7 +884,7 @@
       37
     ],
     "seo_title": "CLOSURE-AF trial: cierre de la orejuela auricular izquierda o tratamiento médico en la fibrilación auricular | Resúmenes Trials",
-    "description": "CLOSURE-AF: El cierre de la orejuela no demostró no inferioridad: 16.8 eventos por 100 pacientes-año con el cierre de la orejuela frente a 13.3 con el…",
+    "description": "CLOSURE-AF: En fibrilación auricular con alto riesgo de ictus y sangrado, cerrar la orejuela no demostró no inferioridad para ictus, embolia, hemorragia mayor…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -899,11 +899,11 @@
     ],
     "intent": {
       "question": "Determinar si el cierre percutáneo de la orejuela izquierda es no inferior al mejor tratamiento médico para un compuesto de ictus, embolia sistémica, hemorragia mayor o muerte cardiovascular o inexplicada en la fibrilación auricular con alto riesgo de ictus y de sangrado.",
-      "answer": "El cierre de la orejuela no demostró no inferioridad: 16.8 eventos por 100 pacientes-año con el cierre de la orejuela frente a 13.3 con el tratamiento médico (diferencia en supervivencia media restringida -0.36 años; IC 95%, -0.70 a -0.01; p=0.44) , con más eventos y sin una reducción aparente de la hemorragia mayor (componente…",
+      "answer": "En fibrilación auricular con alto riesgo de ictus y sangrado, cerrar la orejuela no demostró no inferioridad para ictus, embolia, hemorragia mayor o muerte cardiovascular o inexplicada: 16.8 por 100 pacientes-año con cierre frente a 13.3 con tratamiento médico (p=0.44 para no inferioridad; diferencia en supervivencia media…",
       "population": "La población fueron adultos con fibrilación auricular y alto riesgo simultáneo de ictus y de sangrado, o con contraindicaciones para la anticoagulación a largo plazo. El alto riesgo de ictus se definió por una puntuación CHA2DS2-VASc de 2 o más, una escala de 0 a 9 en la que un valor mayor indica más riesgo embólico; el alto riesgo de sangrado, por una HAS-BLED de 3 o más, escala de 0 a 9 en la que un valor mayor indica más…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-29"
+    "dateModified": "2026-12-27"
   },
   "29": {
     "slug": "champion-af-cierre-percutaneo-orejuela-izquierda-anticoagulantes-orales-directos-fibrilacion",
@@ -1045,10 +1045,10 @@
     "relacionados": [
       328,
       254,
-      164
+      391
     ],
     "seo_title": "FAST III trial: fisiología basada en angiografía para guiar la revascularización coronaria | Resúmenes Trials",
-    "description": "FAST III: El vFFR fue no inferior: el desenlace primario ocurrió en el 7.5% con vFFR frente al 7.5% con FFR (diferencia de riesgo -0.02 puntos porcentuales…",
+    "description": "FAST III: En lesiones coronarias intermedias, el vFFR fue no inferior al FFR: el compuesto de muerte, infarto o revascularización no planificada a un año…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1062,12 +1062,12 @@
       "https://resumenestrials.com/images/trials/fast-iii-vffr-obtenido-angiografia-ffr-guia-presion-guiar-revascularizacion-coronaria-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si guiar la revascularización de lesiones coronarias intermedias con el vFFR, derivado solo de la angiografía, no es inferior a hacerlo con el FFR medido con guía de presión, en cuanto a muerte, infarto o revascularización a un año.",
-      "answer": "El vFFR fue no inferior: el desenlace primario ocurrió en el 7.5% con vFFR frente al 7.5% con FFR (diferencia de riesgo -0.02 puntos porcentuales; IC 95%, -2.25 a 2.21; p=0.004 para no inferioridad) , y, en quienes recibieron intervención coronaria percutánea, el tiempo de procedimiento pareció algo menor (IC no ajustado por…",
+      "question": "Determinar si guiar la revascularización de lesiones coronarias intermedias con el vFFR, calculado con la angiografía y la presión aórtica, sin guía de presión, no es inferior a hacerlo con el FFR medido con guía de presión, en el compuesto de muerte, infarto o revascularización a un año.",
+      "answer": "En lesiones coronarias intermedias, el vFFR fue no inferior al FFR: el compuesto de muerte, infarto o revascularización no planificada a un año ocurrió en el 7.5% con vFFR frente al 7.5% con FFR (diferencia -0.02 puntos porcentuales; IC 95%, -2.25 a 2.21; margen 3.0; p=0.004 para no inferioridad) .",
       "population": "La población fueron adultos con lesiones coronarias intermedias, definidas por una estenosis del 30 al 80%, en un vaso nativo de al menos 2.5 mm, que acudían con síndrome coronario crónico, angina inestable o síndrome coronario agudo sin elevación del segmento ST; una enmienda del protocolo (diciembre de 2023, con el reclutamiento en curso) admitió también a pacientes con infarto con elevación del ST estabilizado (más de 72…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-27"
   },
   "34": {
     "slug": "chip-bcis3-descarga-ventriculo-izquierdo-bomba-flujo-microaxial-cuidado-estandar-intervencion",
@@ -1080,7 +1080,7 @@
       473
     ],
     "seo_title": "CHIP-BCIS3 trial: descarga del ventrículo izquierdo en la intervención coronaria percutánea de alto riesgo | Resúmenes Trials",
-    "description": "CHIP-BCIS3: Sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) , donde un valor menor de…",
+    "description": "CHIP-BCIS3: En intervención coronaria compleja con disfunción ventricular grave, sin diferencia significativa en el compuesto jerárquico primario: razón de…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1095,11 +1095,11 @@
     ],
     "intent": {
       "question": "Determinar si la descarga electiva del ventrículo izquierdo con una bomba de flujo microaxial reduce la muerte y las complicaciones mayores, frente al cuidado estándar, en pacientes con disfunción ventricular grave sometidos a intervención coronaria percutánea compleja.",
-      "answer": "Sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) , donde un valor menor de 1 favorece al cuidado estándar, y una muerte cardiovascular que pareció mayor con la bomba (hazard ratio [HR] 1.91; IC 95%, 1.11 a 3.30; no ajustado por multiplicidad); en la muerte…",
-      "population": "La población fueron pacientes con disfunción sistólica grave del ventrículo izquierdo, definida por una fracción de eyección del 35% o menos, o del 45% o menos si había insuficiencia mitral grave, y enfermedad coronaria extensa, que iban a someterse a una intervención coronaria percutánea compleja. Entre los criterios de exclusión estaban el shock cardiogénico o el infarto agudo con elevación del ST en el momento de la…"
+      "answer": "En intervención coronaria compleja con disfunción ventricular grave, sin diferencia significativa en el compuesto jerárquico primario: razón de victorias 0.85 (IC 95%, 0.63 a 1.15; p=0.30) ; menor de 1 favorece al cuidado estándar.",
+      "population": "La población fueron pacientes con disfunción sistólica grave del ventrículo izquierdo, definida por una fracción de eyección del 35% o menos, o del 45% o menos si había insuficiencia mitral grave, y enfermedad coronaria extensa (8 puntos o más, de 12 posibles, en la escala de riesgo miocárdico de la British Cardiovascular Intervention Society, BCIS-JS), que iban a someterse a una intervención coronaria percutánea compleja…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "35": {
     "slug": "find-ckd-finerenona-placebo-enfermedad-renal-cronica-diabetes",
@@ -1144,7 +1144,7 @@
       373
     ],
     "seo_title": "ADAPT AF-DES trial: tratamiento de la fibrilación auricular en pacientes con stents liberadores de fármaco | Resúmenes Trials",
-    "description": "ADAPT AF-DES: La monoterapia fue no inferior y superior: los eventos adversos netos ocurrieron en el 9.6% frente al 17.2% con la combinación (hazard ratio…",
+    "description": "ADAPT AF-DES: En la fibrilación auricular con stent liberador de fármaco de al menos un año, la monoterapia con anticoagulante oral directo fue no inferior a…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1159,11 +1159,11 @@
     ],
     "intent": {
       "question": "Determinar si, más de un año después de implantar un stent liberador de fármaco, la monoterapia con un anticoagulante oral directo no es inferior a la combinación de ese anticoagulante con clopidogrel para los eventos adversos clínicos netos a un año, en pacientes con fibrilación auricular.",
-      "answer": "La monoterapia fue no inferior y superior: los eventos adversos netos ocurrieron en el 9.6% frente al 17.2% con la combinación (hazard ratio [HR] 0.54; IC 95.2%, 0.37 a 0.77; p<0.001 para superioridad) ; en los secundarios, con IC no ajustados por multiplicidad, hubo menos hemorragias con monoterapia.",
+      "answer": "En la fibrilación auricular con stent liberador de fármaco de al menos un año, la monoterapia con anticoagulante oral directo fue no inferior a añadirle clopidogrel en eventos adversos netos a un año: 9.6% con monoterapia frente al 17.2% con la combinación (hazard ratio 0.54; IC 95.2%, 0.37 a 0.77) .",
       "population": "La población fueron pacientes con fibrilación auricular a quienes se había implantado un stent liberador de fármaco de segunda o tercera generación al menos un año antes, con enfermedad coronaria estable y alto riesgo tromboembólico, definido por una puntuación CHA2DS2-VASc de 2 o más. La CHA2DS2-VASc estima el riesgo de ictus en la fibrilación auricular en una escala de 0 a 9, donde las puntuaciones altas indican mayor…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "37": {
     "slug": "ocean-rivaroxaban-aspirina-tras-ablacion-exitosa-fibrilacion-auricular",
@@ -1176,7 +1176,7 @@
       114
     ],
     "seo_title": "OCEAN trial: tratamiento antitrombótico tras una ablación con catéter exitosa de la fibrilación auricular | Resúmenes Trials",
-    "description": "OCEAN: No hubo diferencia significativa: el desenlace primario ocurrió en el 0.8% con rivaroxabán frente al 1.4% con aspirina (riesgo relativo 0.56; IC 95%…",
+    "description": "OCEAN: Tras ablación exitosa de fibrilación auricular y con factores de riesgo de ictus, el compuesto de ictus, embolia sistémica o ictus embólico encubierto…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1190,12 +1190,12 @@
       "https://resumenestrials.com/images/trials/ocean-rivaroxaban-aspirina-tras-ablacion-exitosa-fibrilacion-auricular-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si, tras una ablación exitosa de fibrilación auricular en pacientes con factores de riesgo de ictus, mantener el rivaroxabán es superior a la aspirina para prevenir el ictus, la embolia sistémica y el ictus embólico encubierto a tres años.",
-      "answer": "No hubo diferencia significativa: el desenlace primario ocurrió en el 0.8% con rivaroxabán frente al 1.4% con aspirina (riesgo relativo 0.56; IC 95%, 0.19 a 1.65; p=0.28) , con más hemorragia clínicamente relevante no mayor bajo rivaroxabán.",
-      "population": "La población fueron pacientes que habían recibido una ablación con catéter exitosa de fibrilación auricular no valvular al menos un año antes, sin arritmia auricular documentada, con factores de riesgo de ictus definidos por una puntuación CHA2DS2-VASc de 1 o más, o de 2 o más en mujeres y en quienes la enfermedad vascular era el factor de riesgo. La CHA2DS2-VASc estima el riesgo de ictus en la fibrilación auricular en una…"
+      "question": "Determinar si, tras una ablación exitosa de fibrilación auricular en pacientes con factores de riesgo de ictus, continuar la anticoagulación, con rivaroxabán, es superior al ácido acetilsalicílico para prevenir el ictus, la embolia sistémica y el ictus embólico encubierto a tres años.",
+      "answer": "Tras ablación exitosa de fibrilación auricular y con factores de riesgo de ictus, el compuesto de ictus, embolia sistémica o ictus embólico encubierto a tres años ocurrió en el 0.8% con rivaroxabán 15 mg al día frente al 1.4% con ácido acetilsalicílico (riesgo relativo 0.56; IC 95%, 0.19 a 1.65; p=0.28) , no significativo, con…",
+      "population": "La población fueron pacientes que habían recibido una ablación con catéter exitosa de fibrilación auricular no valvular al menos un año antes, sin arritmia auricular documentada (ningún episodio de más de 30 segundos en un Holter de 24 horas entre los 2 y los 6 meses, en otro después de los 6 meses y en un control en los 2 meses previos a la inclusión, de 48 horas según el artículo y de al menos 24 según el protocolo desde…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "38": {
     "slug": "beat-tuberculosis-estrategia-seis-meses-tratamiento-estandar-tuberculosis-resistente-rifampicina",
@@ -1260,7 +1260,7 @@
       80
     ],
     "seo_title": "Aceleración de la decanulación de la traqueostomía con alimentación oroesofágica intermitente en la disfagia neurogénica | Resúmenes Trials",
-    "description": "Aceleración de la decanulación de la traqueostomía con alimentación oroesofágica intermitente en la disfagia neurogénica: El tiempo hasta la decanulación fue…",
+    "description": "Aceleración de la decanulación de la traqueostomía con alimentación oroesofágica intermitente en la disfagia neurogénica: En traqueostomizados con disfagia…",
     "clusters": [
       {
         "name": "Neurocríticos",
@@ -1275,11 +1275,11 @@
     ],
     "intent": {
       "question": "Determinar si la alimentación intermitente por sonda oroesofágica, frente a la sonda nasogástrica, acorta el tiempo hasta la decanulación en pacientes traqueostomizados con disfagia neurogénica manejados bajo un protocolo estandarizado de decanulación.",
-      "answer": "El tiempo hasta la decanulación fue significativamente más corto con la sonda oroesofágica intermitente que con la nasogástrica (media de 22.16 frente a 26.33 días ; diferencia 4.17 días; IC 95%, 1.90 a 6.44; p menor de 0.001; media según el artículo, aunque sus métodos describen medianas con censura al día 30), y la…",
+      "answer": "En traqueostomizados con disfagia neurogénica, la decanulación llegó antes con sonda oroesofágica intermitente que con nasogástrica: media de 22.16 frente a 26.33 días desde entrar al protocolo de decanulación (diferencia 4.17; IC 95% 1.90-6.44; p menor de 0.001).",
       "population": "La población fueron adultos traqueostomizados con disfagia neurogénica confirmada por videoendoscopia de la deglución con una puntuación en la escala de penetración-aspiración mayor de 3; además debían estar clínicamente estables (resolución del daño neurológico agudo, destete de la ventilación mecánica invasiva desde hacía más de 48 horas y traqueostomía colocada desde hacía más de 1 semana), con capacidad cognitiva…"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "41": {
     "slug": "posicion-en-sillon-fuera-de-la-cama-frente-a-posicion-semiincorporada-en-la-cama-para",
@@ -1534,7 +1534,7 @@
       133
     ],
     "seo_title": "SONIA trial: ensayo pragmático de glucocorticoides en la neumonía adquirida en la comunidad | Resúmenes Trials",
-    "description": "SONIA: La mortalidad a 30 días fue menor con glucocorticoides adyuvantes que con la atención estándar sola: 22.6% frente a 26.0% (hazard ratio, 0.84; IC 95%…",
+    "description": "SONIA: En adultos con neumonía adquirida en la comunidad ingresados en hospitales públicos de Kenia con acceso muy limitado o inexistente a cuidados…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -1554,11 +1554,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir glucocorticoides orales en dosis bajas a la atención estándar reduce la mortalidad a 30 días en adultos hospitalizados con neumonía adquirida en la comunidad en hospitales de bajos recursos con acceso muy limitado o inexistente a cuidados intensivos.",
-      "answer": "La mortalidad a 30 días fue menor con glucocorticoides adyuvantes que con la atención estándar sola: 22.6% frente a 26.0% (hazard ratio, 0.84; IC 95%, 0.73 a 0.97; p=0.02).",
+      "answer": "En adultos con neumonía adquirida en la comunidad ingresados en hospitales públicos de Kenia con acceso muy limitado o inexistente a cuidados intensivos, la mortalidad a 30 días fue menor al añadir glucocorticoides orales que con la atención estándar sola, en un ensayo aleatorizado abierto: 22.6% frente a 26.0% , respectivamente…",
       "population": "El estudio buscó responder si, en adultos hospitalizados con neumonía adquirida en la comunidad en un entorno de bajos recursos, añadir glucocorticoides orales en dosis bajas a la atención estándar reducía la mortalidad, en comparación con la atención estándar sola. La población fueron pacientes adultos, de 18 años o más, ingresados en salas de medicina general de hospitales públicos de Kenia con diagnóstico clínico de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "50": {
     "slug": "plasmar-plasma-convalesciente-no-mejora-estado-clinico-ni-reduce-mortalidad",
@@ -4140,7 +4140,7 @@
     "relacionados": [
       131,
       297,
-      130
+      453
     ],
     "seo_title": "PARAMEDIC2 trial: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días ( 3.2% frente a 2.4% con placebo; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), un beneficio…",
@@ -4454,8 +4454,8 @@
     "url": "https://resumenestrials.com/trials/danger-shock-bomba-flujo-microaxial-atencion-estandar-shock-cardiogenico-infarto/",
     "title": "DanGer-Shock: bomba de flujo microaxial o atención estándar en el shock cardiogénico relacionado con infarto",
     "relacionados": [
-      34,
       202,
+      34,
       141
     ],
     "seo_title": "DanGer-Shock trial: bomba de flujo microaxial o atención estándar en el shock cardiogénico relacionado con infarto | Resúmenes Trials",
@@ -4665,10 +4665,10 @@
     "relacionados": [
       83,
       90,
-      131
+      134
     ],
     "seo_title": "HYPERION trial: manejo específico de la temperatura en el paro cardiaco con ritmo no desfibrilable | Resúmenes Trials",
-    "description": "HYPERION: La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos…",
+    "description": "HYPERION: En adultos en coma tras un paro cardiaco con ritmo no desfibrilable, la supervivencia con buen resultado neurológico a 90 días fue 10.2% con…",
     "clusters": [
       {
         "name": "Paro cardiaco y resucitación",
@@ -4683,11 +4683,11 @@
     ],
     "intent": {
       "question": "Determinar si la hipotermia terapéutica moderada a 33°C, frente a la normotermia dirigida a 37°C, mejora la supervivencia con resultado neurológico favorable a los 90 días en pacientes en coma tras un paro cardiaco con ritmo no desfibrilable.",
-      "answer": "La supervivencia con resultado neurológico favorable a 90 días fue 10.2% con hipotermia frente a 5.7% con normotermia (diferencia, 4.5 puntos porcentuales; IC 95%, 0.1 a 8.9; p=0.04) , con un número necesario a tratar de 23 (calculado desde 29 de 284 con hipotermia y 17 de 297 con normotermia; el artículo lo redondea a 22) y sin…",
+      "answer": "En adultos en coma tras un paro cardiaco con ritmo no desfibrilable, la supervivencia con buen resultado neurológico a 90 días fue 10.2% con hipotermia a 33°C frente a 5.7% con normotermia (diferencia, 4.5 puntos porcentuales; IC 95%, 0.1 a 8.9; p=0.04) ; número necesario a tratar, 23.",
       "population": "La población fueron adultos de 18 años o más en coma, con puntaje de 8 o menos en la escala de coma de Glasgow, que habían sido reanimados de un paro cardiaco extrahospitalario o intrahospitalario con ritmo no desfibrilable, asistolia o actividad eléctrica sin pulso, de cualquier causa, ingresados en 25 unidades de cuidados intensivos de Francia. La raza o el grupo étnico no se reportó."
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-27"
   },
   "145": {
     "slug": "attacc-activ-4a-y-remap-cap-anticoagulacion-terapeutica-heparina-pacientes-criticos-covid-19",
@@ -5180,7 +5180,7 @@
     "relacionados": [
       164,
       327,
-      254
+      34
     ],
     "seo_title": "OPTIMAL trial: intervención coronaria percutánea guiada por ultrasonido intravascular frente a guiada por angiografía en la enfermedad del tronco coronario izquierdo no protegido | Resúmenes Trials",
     "description": "OPTIMAL: Sin diferencia significativa en el compuesto primario ( 33.7% con ultrasonido vs 30.9% con angiografía ; hazard ratio [HR] 1.11; IC 95% 0.87 a 1.42…",
@@ -5270,7 +5270,7 @@
     "relacionados": [
       391,
       426,
-      26
+      161
     ],
     "seo_title": "AIR-STEMI trial: revascularización completa guiada por angiografía coronaria funcional en el infarto con elevación del ST | Resúmenes Trials",
     "description": "AIR-STEMI: Menor incidencia del compuesto primario ( 8.9% con guía funcional frente a 13.7% con guía angiográfica ; hazard ratio [HR] 0.62; p<0.001; NNT 21) y…",
@@ -7057,7 +7057,7 @@
     "relacionados": [
       221,
       229,
-      225
+      193
     ],
     "seo_title": "Citrato de sodio frente a solución salina para el sellado de catéteres venosos centrales de hemodiálisis no tunelizados en adultos en estado crítico | Resúmenes Trials",
     "description": "Citrato de sodio frente a solución salina para el sellado de catéteres venosos centrales de hemodiálisis no tunelizados en adultos en estado crítico: La vida…",
@@ -7253,7 +7253,7 @@
     "relacionados": [
       184,
       137,
-      34
+      200
     ],
     "seo_title": "IMPRESS in Severe Shock trial: soporte circulatorio mecánico percutáneo frente a balón de contrapulsación intraaórtico en el shock cardiogénico tras un infarto agudo de miocardio | Resúmenes Trials",
     "description": "IMPRESS in Severe Shock: La mortalidad a 30 días no difirió significativamente entre el Impella CP y el balón de contrapulsación, 46% frente a 50% (hazard…",
@@ -8671,7 +8671,7 @@
     "title": "PENS: ensayo aleatorizado de derivación en la hidrocefalia normotensiva idiopática",
     "relacionados": [],
     "seo_title": "PENS trial: ensayo aleatorizado de derivación en la hidrocefalia normotensiva idiopática | Resúmenes Trials",
-    "description": "PENS: De media, la velocidad de marcha aumentó 0.23 m/s con la derivación abierta y no cambió con placebo (0.03 m/s), una diferencia de 0.21 m/s (IC 95% 0.12…",
+    "description": "PENS: En la hidrocefalia normotensiva idiopática que mejora al drenar líquido cefalorraquídeo, la velocidad de marcha a los 3 meses aumentó 0.23 m/s con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/pens-ensayo-aleatorizado-derivacion-hidrocefalia-normotensiva-idiopatica-16x9.jpg",
@@ -8680,11 +8680,11 @@
     ],
     "intent": {
       "question": "Evaluar si la derivación ventriculoperitoneal con la válvula abierta, frente a la misma válvula cerrada como placebo, mejora la velocidad de marcha a los 3 meses en pacientes con hidrocefalia normotensiva idiopática seleccionados por su respuesta al drenaje temporal de líquido cefalorraquídeo.",
-      "answer": "De media, la velocidad de marcha aumentó 0.23 m/s con la derivación abierta y no cambió con placebo (0.03 m/s), una diferencia de 0.21 m/s (IC 95% 0.12 a 0.31; P<0.001) a favor de la derivación abierta.",
+      "answer": "En la hidrocefalia normotensiva idiopática que mejora al drenar líquido cefalorraquídeo, la velocidad de marcha a los 3 meses aumentó 0.23 m/s con derivación abierta y 0.03 m/s con placebo (válvula cerrada): diferencia ajustada 0.21 m/s (IC 95% 0.12 a 0.31; P<0.001).",
       "population": "La población fueron adultos de 60 años o más con hidrocefalia normotensiva idiopática, el trastorno del adulto mayor que combina alteración de la marcha y el equilibrio, deterioro cognitivo, incontinencia urinaria y ventriculomegalia. Todos tenían indicación de derivación ventriculoperitoneal según las guías internacionales porque su velocidad de marcha había mejorado tras un drenaje temporal de líquido cefalorraquídeo, por…"
     },
     "datePublished": "2026-11-04",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-27"
   },
   "272": {
     "slug": "attain-1-orforglipron-agonista-oral-molecula-pequena-receptor-glp-1-tratamiento",
@@ -9012,7 +9012,7 @@
     "relacionados": [
       279,
       155,
-      378
+      393
     ],
     "seo_title": "BETAMI–DANBLOCK trial: betabloqueadores tras un infarto de miocardio en pacientes sin insuficiencia cardiaca | Resúmenes Trials",
     "description": "BETAMI–DANBLOCK: Tras una mediana de 3.5 años, el compuesto de muerte o eventos cardiovasculares mayores ocurrió en el 14.2% con betabloqueador frente al…",
@@ -11550,7 +11550,7 @@
     "relacionados": [
       114,
       375,
-      37
+      167
     ],
     "seo_title": "AZALEA–TIMI 71 trial: abelacimab frente a rivaroxabán en pacientes con fibrilación auricular | Resúmenes Trials",
     "description": "AZALEA–TIMI 71: Frente a rivaroxabán, el abelacimab mensual redujo el sangrado mayor o clínicamente relevante no mayor: 3.22 eventos por 100 personas-año con…",
@@ -12450,8 +12450,8 @@
     "title": "FULL REVASC: intervención coronaria percutánea completa guiada por reserva fraccional de flujo o solo de la lesión culpable en pacientes con infarto de miocardio",
     "relacionados": [
       426,
-      328,
-      164
+      164,
+      328
     ],
     "seo_title": "FULL REVASC trial: intervención coronaria percutánea completa guiada por reserva fraccional de flujo o solo de la lesión culpable en pacientes con infarto de miocardio | Resúmenes Trials",
     "description": "FULL REVASC: Con una mediana de seguimiento de 4.8 años, el compuesto de muerte por cualquier causa, infarto o revascularización no planificada ocurrió en el…",
@@ -13264,7 +13264,7 @@
     "relacionados": [
       375,
       428,
-      93
+      37
     ],
     "seo_title": "ARTESIA trial: apixabán para la prevención del ictus en la fibrilación auricular subclínica | Resúmenes Trials",
     "description": "ARTESIA: El ictus o la embolia sistémica ocurrió en 55 de 2015 pacientes con apixabán (0.78% por paciente-año) y en 86 de 1997 con ácido acetilsalicílico…",
@@ -13336,7 +13336,7 @@
     "relacionados": [
       327,
       254,
-      425
+      426
     ],
     "seo_title": "ORBITA-2 trial: ensayo controlado con placebo de la intervención coronaria percutánea en la angina estable | Resúmenes Trials",
     "description": "ORBITA-2: La puntuación media de síntomas de angina a las 12 semanas (0 a 79; menos es mejor; combina episodios de angina, antianginosos prescritos y eventos…",
@@ -13535,8 +13535,8 @@
     "url": "https://resumenestrials.com/trials/multistars-ami-momento-revascularizacion-completa-intervencion-coronaria-percutanea-multivaso/",
     "title": "MULTISTARS AMI: momento de la revascularización completa con intervención coronaria percutánea multivaso en el infarto de miocardio",
     "relacionados": [
-      391,
       426,
+      391,
       141
     ],
     "seo_title": "MULTISTARS AMI trial: momento de la revascularización completa con intervención coronaria percutánea multivaso en el infarto de miocardio | Resúmenes Trials",
@@ -13961,7 +13961,7 @@
     "title": "ELAN: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular",
     "relacionados": [
       29,
-      37,
+      36,
       471
     ],
     "seo_title": "ELAN trial: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular | Resúmenes Trials",
@@ -14273,7 +14273,7 @@
     "relacionados": [
       444,
       51,
-      166
+      303
     ],
     "seo_title": "DCP trial: clortalidona frente a hidroclorotiazida para la hipertensión (eventos cardiovasculares) | Resúmenes Trials",
     "description": "DCP: En un ensayo abierto se aleatorizó a 13,523 pacientes del sistema sanitario de veteranos de Estados Unidos, de 65 años o más (el 97% hombres), con…",
@@ -14948,8 +14948,8 @@
     "title": "INVICTUS: rivaroxabán en la fibrilación auricular asociada a cardiopatía reumática",
     "relacionados": [
       114,
-      37,
-      362
+      362,
+      37
     ],
     "seo_title": "INVICTUS trial: rivaroxabán en la fibrilación auricular asociada a cardiopatía reumática | Resúmenes Trials",
     "description": "INVICTUS: En pacientes con fibrilación auricular asociada a cardiopatía reumática y riesgo tromboembólico añadido (estenosis mitral moderada o grave, trombo o…",
@@ -15014,8 +15014,8 @@
     "title": "SECURE: estrategia con polipíldora en la prevención cardiovascular secundaria",
     "relacionados": [
       444,
-      30,
-      454
+      454,
+      30
     ],
     "seo_title": "SECURE trial: estrategia con polipíldora en la prevención cardiovascular secundaria | Resúmenes Trials",
     "description": "SECURE: En un ensayo abierto, con evaluación enmascarada de los eventos, se aleatorizó a 2499 personas con un infarto de tipo 1 en los 6 meses previos (8…",
