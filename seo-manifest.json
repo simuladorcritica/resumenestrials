@@ -10,7 +10,7 @@
       479
     ],
     "seo_title": "SOHO trial: oxígeno de alto flujo u oxígeno estándar en la insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
-    "description": "SOHO: La mortalidad a los 28 días fue del 14.6% con alto flujo frente al 14.6% con oxígeno estándar . Según los autores, el alto flujo pareció reducir las…",
+    "description": "SOHO: En insuficiencia respiratoria hipoxémica, a 28 días murió el 14.6% con alto flujo y 14.6% con oxígeno estándar , sin diferencia significativa (−0.05…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -25,11 +25,11 @@
     ],
     "intent": {
       "question": "Determinar si el oxígeno de alto flujo por cánula nasal reduce la mortalidad a 28 días frente al oxígeno estándar en adultos con insuficiencia respiratoria hipoxémica aguda ingresados en cuidados intensivos.",
-      "answer": "La mortalidad a los 28 días fue del 14.6% con alto flujo frente al 14.6% con oxígeno estándar .",
+      "answer": "En insuficiencia respiratoria hipoxémica, a 28 días murió el 14.6% con alto flujo y 14.6% con oxígeno estándar , sin diferencia significativa (−0.05 puntos; IC 95% −4.21 a 4.10).",
       "population": "La población fueron adultos ingresados en cuidados intensivos por insuficiencia respiratoria hipoxémica aguda, definida por tres criterios simultáneos: frecuencia respiratoria mayor de 25 por minuto, infiltrados pulmonares en la imagen de tórax y una relación PaO2:FiO2 de 200 o menos mientras recibían oxígeno a 10 litros por minuto o más con mascarilla con reservorio. El estudio se hizo en 42 unidades de cuidados intensivos de…"
     },
     "datePublished": "2026-08-14",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "2": {
     "slug": "arise-fluids-vasopresores-liquidos-shock-septico-temprano",
@@ -241,7 +241,7 @@
       290
     ],
     "seo_title": "ExPreS trial: efecto de la puntuación predictiva de extubación sobre la reintubación en la UCI | Resúmenes Trials",
-    "description": "ExPreS: El fracaso de la extubación a 48 horas fue del 13.0% con el protocolo habitual frente al 8.0% con el ExPreS , sin diferencia significativa en el…",
+    "description": "ExPreS: En adultos ventilados, el fracaso de la extubación a 48 horas (compuesto; todos, reintubaciones) fue del 13.0% con el protocolo habitual frente al…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -256,11 +256,11 @@
     ],
     "intent": {
       "question": "Determinar si guiar la decisión de extubar con el Extubation Predictive Score (ExPreS) reduce la reintubación dentro de las 48 horas frente al protocolo habitual en adultos ventilados que cumplen los criterios para una prueba de respiración espontánea.",
-      "answer": "El fracaso de la extubación a 48 horas fue del 13.0% con el protocolo habitual frente al 8.0% con el ExPreS , sin diferencia significativa en el análisis principal (p=0.070; en la regresión logística, razón de momios 0.585, IC 95% 0.326 a 1.050).",
+      "answer": "En adultos ventilados, el fracaso de la extubación a 48 horas (compuesto; todos, reintubaciones) fue del 13.0% con el protocolo habitual frente al 8.0% con ExPreS , sin diferencia significativa (p=0.070; razón de momios 0.585, IC 95% 0.326 a 1.050), entre 503 extubados de 540 aleatorizados (no se extubaron 24 con ExPreS y 13 del…",
       "population": "La población fueron adultos, de 18 años o más, sin COVID-19, que llevaban al menos 24 horas con ventilación mecánica invasiva y que cumplían los criterios para iniciar una prueba de respiración espontánea; según los métodos, se aleatorizaban en ese momento, antes de la prueba, aunque el resumen del artículo habla de pacientes que ya la habían superado. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "9": {
     "slug": "cleanse-hemoadsorcion-ha-330-shock-septico-requiere-dosis-altas-noradrenalina",
@@ -311,7 +311,7 @@
     "title": "DigiSep: efectos de una intervención de metagenómica clínica sobre los desenlaces clínicos, los costos sanitarios y la calidad de vida relacionada con la salud en pacientes con sepsis o shock séptico: resultados del ensayo aleatorizado y controlado",
     "relacionados": [],
     "seo_title": "DigiSep trial: efectos de una intervención de metagenómica clínica sobre los desenlaces clínicos, los costos sanitarios y la calidad de vida relacionada con la salud en pacientes con sepsis o shock séptico: resultados del ensayo aleatorizado y controlado | Resúmenes Trials",
-    "description": "DigiSep: El puntaje DOOR/RADAR medio a 28 días no mostró diferencia significativa: 3.21 con metagenómica frente a 3.49 con microbiología estándar (diferencia…",
+    "description": "DigiSep: En adultos con sepsis en UCI, el puntaje DOOR/RADAR a 28 días (compuesto: muerte, estancia, daño renal y antibióticos; menor es mejor) no difirió…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -326,11 +326,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir la secuenciación metagenómica de nueva generación (mNGS) del ADN microbiano libre en plasma a la microbiología estándar mejora el desenlace clínico, medido con el puntaje DOOR/RADAR a 28 días, en adultos con sepsis o shock séptico.",
-      "answer": "El puntaje DOOR/RADAR medio a 28 días no mostró diferencia significativa: 3.21 con metagenómica frente a 3.49 con microbiología estándar (diferencia −0.28; IC 95%, −0.58 a 0.03; p=0.149).",
+      "answer": "En adultos con sepsis en UCI, el puntaje DOOR/RADAR a 28 días (compuesto: muerte, estancia, daño renal y antibióticos; menor es mejor) no difirió significativamente: 3.21 con metagenómica frente a 3.49 con microbiología estándar (diferencia −0.28; IC 95%, −0.58 a 0.03).",
       "population": "La población fueron adultos, de 18 años o más, con sepsis o shock séptico según los criterios Sepsis-3 y con el diagnóstico establecido en las 24 horas previas. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "11": {
     "slug": "promine-propofol-ketamina-intubacion-secuencia-rapida-paciente-critico",
@@ -339,10 +339,11 @@
     "title": "PROMINE: propofol frente a ketamina en la intubación de secuencia rápida de pacientes en estado crítico",
     "relacionados": [
       3,
-      180
+      180,
+      150
     ],
     "seo_title": "PROMINE trial: propofol frente a ketamina en la intubación de secuencia rápida de pacientes en estado crítico | Resúmenes Trials",
-    "description": "PROMINE: La mediana de la presión arterial media más baja en los primeros diez minutos fue 66 mmHg con ketamina frente a 60 mmHg con propofol (diferencia de…",
+    "description": "PROMINE: Al intubar a pacientes críticos (ensayo abierto), la mediana de presión arterial media más baja en 10 minutos fue 66 mmHg con ketamina frente a 60…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -357,11 +358,11 @@
     ],
     "intent": {
       "question": "Evaluar si la ketamina, frente al propofol, produce una menor caída de la presión arterial media en los primeros diez minutos tras la inducción para la intubación de secuencia rápida en pacientes críticos.",
-      "answer": "La mediana de la presión arterial media más baja en los primeros diez minutos fue 66 mmHg con ketamina frente a 60 mmHg con propofol (diferencia de medias ajustada 6.0; IC 95%, −0.0 a 11.9; p=0.05): cumple justo el umbral preespecificado de p ≤ 0.05, con un límite inferior del IC de −0.0 (frágil) y una estimación puntual por…",
+      "answer": "Al intubar a pacientes críticos (ensayo abierto), la mediana de presión arterial media más baja en 10 minutos fue 66 mmHg con ketamina frente a 60 mmHg con propofol (diferencia ajustada 6.0; IC 95%, −0.0 a 11.9): efecto en el límite, menor de los 10 mmHg importantes, que el IC no descarta, y pasajero según los autores.",
       "population": "La población fueron adultos, de 18 años o más, ingresados en cuidados intensivos que requerían intubación orotraqueal mediante secuencia rápida. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-27"
   },
   "12": {
     "slug": "relieve-aki-ultrafiltracion-neta-restrictiva-liberal-lesion-renal-aguda",
@@ -559,7 +560,7 @@
       30
     ],
     "seo_title": "VESALIUS-CV trial: evolocumab en pacientes sin infarto de miocardio ni ictus previos | Resúmenes Trials",
-    "description": "VESALIUS-CV: El MACE de 3 puntos ocurrió en el 6.2% con evolocumab frente al 8.0% con placebo a cinco años (HR 0.75; IC 95% 0.65-0.86; P<0.001), con un número…",
+    "description": "VESALIUS-CV: En aterosclerosis o diabetes de alto riesgo sin infarto ni ictus previos, el compuesto de muerte coronaria, infarto o ictus isquémico ocurrió en…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -574,11 +575,11 @@
     ],
     "intent": {
       "question": "Determinar si el evolocumab, un inhibidor de PCSK9, sumado al tratamiento hipolipemiante de base, es superior al placebo para prevenir el primer gran evento cardiovascular en adultos con aterosclerosis o diabetes de alto riesgo pero sin infarto de miocardio ni ictus previos.",
-      "answer": "El MACE de 3 puntos ocurrió en el 6.2% con evolocumab frente al 8.0% con placebo a cinco años (HR 0.75; IC 95% 0.65-0.86; P<0.001), con un número necesario a tratar calculado de 58 en una mediana de 4.6 años.",
-      "population": "La población fueron adultos de alto riesgo cardiovascular, varones de 50 a 79 años y mujeres de 55 a 79, con aterosclerosis o diabetes de alto riesgo (de 10 años o más de evolución, tratada con insulina diaria o con enfermedad microvascular) y al menos un criterio adicional de alto riesgo, como edad de 65 años o más, tabaquismo activo, lípidos muy elevados o aterosclerosis y diabetes a la vez, pero sin antecedente de infarto…"
+      "answer": "En aterosclerosis o diabetes de alto riesgo sin infarto ni ictus previos, el compuesto de muerte coronaria, infarto o ictus isquémico ocurrió en el 6.2% con evolocumab frente al 8.0% con placebo a cinco años (HR 0.75; IC 95% 0.65-0.86); al añadir la revascularización, en el 13.4% con evolocumab frente al 16.2% con placebo.",
+      "population": "La población fueron adultos de alto riesgo cardiovascular, varones de 50 a 79 años y mujeres de 55 a 79, con aterosclerosis o diabetes de alto riesgo (de 10 años o más de evolución, tratada con insulina diaria o con enfermedad microvascular) y al menos un criterio adicional de alto riesgo, como edad de 65 años o más, tabaquismo activo, lípidos elevados (un LDL de 130 mg/dl o más, un no-HDL de 160 mg/dl o más o una…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-27"
   },
   "19": {
     "slug": "oriental-mevo-trombectomia-endovascular-ictus-oclusion-vaso-mediano",
@@ -624,11 +625,11 @@
     "title": "Tigris: hemoadsorción con polimixina B en el shock séptico endotóxico",
     "relacionados": [
       9,
-      147,
+      168,
       2
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
-    "description": "Tigris: La mortalidad a 28 días fue del 39% con polimixina B frente al 45% con el tratamiento estándar , con una probabilidad posterior de beneficio del…",
+    "description": "Tigris: En shock séptico endotóxico murió a 28 días el 39% con polimixina B frente al 45% con control . Con datos del ensayo previo EUPHRATES, razón de momios…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -643,11 +644,11 @@
     ],
     "intent": {
       "question": "Determinar si dos sesiones de hemoadsorción con polimixina B, añadidas al tratamiento estándar, reducen la mortalidad a 28 días en adultos con shock séptico endotóxico definido por actividad de endotoxina elevada y fallo multiorgánico.",
-      "answer": "La mortalidad a 28 días fue del 39% con polimixina B frente al 45% con el tratamiento estándar , con una probabilidad posterior de beneficio del 95.3%, justo en el umbral de éxito (razón de momios [OR] ajustada 0.67; intervalo creíble [ICr] del 95%, 0.39-1.08).",
+      "answer": "En shock séptico endotóxico murió a 28 días el 39% con polimixina B frente al 45% con control .",
       "population": "La población fueron adultos, de 18 años o más, con shock séptico endotóxico, un subtipo de shock séptico caracterizado por endotoxina circulante alta y fallo de varios órganos. Para entrar debían tener hipotensión que requiriera más de 0.05 mcg/kg/min de noradrenalina o un vasopresor equivalente durante al menos dos horas y hasta 30 horas antes de la aleatorización, reanimación previa con más de 30 mL/kg de líquidos, infección…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "21": {
     "slug": "e-crrt-integracion-separacion-circuito-depuracion-renal-continua-paciente-ecmo",
@@ -750,12 +751,12 @@
     "url": "https://resumenestrials.com/trials/reboarrest-oclusion-aortica-balon-reboa-prehospitalaria-paro-cardiaco-extrahospitalario-no/",
     "title": "REBOARREST: oclusión endovascular aórtica con balón para reanimación prehospitalaria en el paro cardiaco extrahospitalario no traumático",
     "relacionados": [
-      131,
       213,
+      131,
       128
     ],
     "seo_title": "REBOARREST trial: oclusión endovascular aórtica con balón para reanimación prehospitalaria en el paro cardiaco extrahospitalario no traumático | Resúmenes Trials",
-    "description": "REBOARREST: La oclusión aórtica endovascular con balón (REBOA) no logró una diferencia significativa en el retorno de la circulación sostenido: 28% con REBOA…",
+    "description": "REBOARREST: En el paro cardiaco extrahospitalario no traumático, la oclusión aórtica con balón (REBOA) no logró una diferencia significativa en el retorno de…",
     "clusters": [
       {
         "name": "Paro cardiaco y resucitación",
@@ -770,11 +771,11 @@
     ],
     "intent": {
       "question": "Evaluar si el despliegue prehospitalario de la oclusión aórtica con balón (REBOA) como complemento del soporte vital avanzado aumenta la tasa de retorno de la circulación espontánea sostenido en el paro cardiaco extrahospitalario no traumático.",
-      "answer": "La oclusión aórtica endovascular con balón (REBOA) no logró una diferencia significativa en el retorno de la circulación sostenido: 28% con REBOA frente al 26% con soporte vital avanzado solo (diferencia de riesgo ajustada 1.8%; IC 95%, -11 a 15; p=0.78).",
+      "answer": "En el paro cardiaco extrahospitalario no traumático, la oclusión aórtica con balón (REBOA) no logró una diferencia significativa en el retorno de la circulación sostenido: 28% con REBOA frente al 26% con soporte vital avanzado solo (diferencia ajustada 1.8%; IC 95%, -11 a 15; p=0.78).",
       "population": "La población fueron adultos de 18 a 80 años con un paro cardiaco extrahospitalario de origen no traumático, en los que habían pasado menos de 10 minutos desde el inicio del paro hasta el comienzo del soporte vital y en los que este podía continuarse tras la aleatorización; no se recogieron datos de raza ni etnia. Se excluyeron el paro traumático, la hipotermia accidental, la sospecha de hemorragia cerebral o de otra causa…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "25": {
     "slug": "ventsetfib-ajustes-ventilador-optimizados-broncoscopia-flexible-ventilacion-mecanica",
@@ -819,7 +820,7 @@
       164
     ],
     "seo_title": "iMODERN trial: intervención coronaria percutánea inmediata o diferida de las lesiones no culpables en el infarto de miocardio | Resúmenes Trials",
-    "description": "iMODERN: Sin diferencia significativa en el desenlace primario: ocurrió en 10.6% con la estrategia inmediata guiada por iFR frente a 10.2% con la diferida…",
+    "description": "iMODERN: En infarto con elevación del ST y enfermedad multivaso, el compuesto de muerte, reinfarto u hospitalización por insuficiencia cardiaca a 3 años fue…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -834,11 +835,11 @@
     ],
     "intent": {
       "question": "Determinar si la revascularización inmediata de las lesiones no culpables guiada por iFR es superior a la diferida guiada por resonancia magnética de estrés para reducir la muerte, el reinfarto o la hospitalización por insuficiencia cardiaca a 3 años en el infarto con elevación del ST y enfermedad multivaso.",
-      "answer": "Sin diferencia significativa en el desenlace primario: ocurrió en 10.6% con la estrategia inmediata guiada por iFR frente a 10.2% con la diferida guiada por resonancia (hazard ratio 1.05; intervalo de confianza del 95%, 0.73 a 1.52; p=0.78) .",
+      "answer": "En infarto con elevación del ST y enfermedad multivaso, el compuesto de muerte, reinfarto u hospitalización por insuficiencia cardiaca a 3 años fue del 10.6% con angioplastia inmediata según iFR (presión coronaria) y 10.2% con la diferida según resonancia, sin diferencia significativa (HR 1.05; IC 95% 0.73 a 1.52) ; no se…",
       "population": "La población fueron adultos de 18 años o más con infarto agudo de miocardio con elevación del ST a quienes se había practicado una angioplastia primaria exitosa dentro de las 12 horas del inicio de los síntomas, con flujo TIMI (trombólisis en el infarto de miocardio) de grado 3 y estenosis residual mínima de la lesión culpable, y que además tenían al menos una lesión no culpable con estenosis mayor del 50% en una arteria…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-27"
   },
   "27": {
     "slug": "cobrra-apixaban-rivaroxaban-riesgo-hemorragia-enfermedad-tromboembolica-venosa-aguda",
@@ -975,8 +976,8 @@
     "title": "SNAP: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina",
     "relacionados": [
       423,
-      32,
-      366
+      366,
+      240
     ],
     "seo_title": "SNAP trial: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina | Resúmenes Trials",
     "description": "SNAP: La cefazolina fue no inferior a la flucloxacilina o la cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada…",
@@ -1011,11 +1012,11 @@
     "url": "https://resumenestrials.com/trials/panoramic-y-cantreatcovid-nirmatrelvir-ritonavir-oral-pacientes-ambulatorios-vacunados-mayor/",
     "title": "PANORAMIC y CanTreatCOVID: nirmatrelvir-ritonavir oral para la Covid-19 en pacientes ambulatorios de mayor riesgo",
     "relacionados": [
-      31,
-      84
+      84,
+      31
     ],
     "seo_title": "PANORAMIC y CanTreatCOVID trial: nirmatrelvir-ritonavir oral para la Covid-19 en pacientes ambulatorios de mayor riesgo | Resúmenes Trials",
-    "description": "PANORAMIC y CanTreatCOVID: Sin diferencia significativa en la hospitalización o la muerte, con intervalos amplios que no descartan un efecto: 0.8% con el…",
+    "description": "PANORAMIC y CanTreatCOVID: En adultos vacunados de mayor riesgo con Covid-19, sin diferencia significativa en hospitalización o muerte a 28 días con…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -1030,11 +1031,11 @@
     ],
     "intent": {
       "question": "Determinar si el nirmatrelvir-ritonavir precoz reduce la hospitalización o la muerte por cualquier causa a 28 días en adultos comunitarios, mayoritariamente vacunados, con mayor riesgo de Covid-19 grave.",
-      "answer": "Sin diferencia significativa en la hospitalización o la muerte, con intervalos amplios que no descartan un efecto: 0.8% con el antiviral frente a 0.7% con el cuidado habitual en PANORAMIC (razón de probabilidades ajustada 1.18; intervalo de credibilidad del 95%, 0.55 a 2.62; probabilidad de superioridad 0.334) y 0.6% con el…",
+      "answer": "En adultos vacunados de mayor riesgo con Covid-19, sin diferencia significativa en hospitalización o muerte a 28 días con nirmatrelvir-ritonavir abierto: 0.8% con antiviral frente a 0.7% con cuidado habitual en PANORAMIC (razón de probabilidades ajustada 1.18; intervalo de credibilidad del 95%, 0.55 a 2.62) y 0.6% frente a 1.2%…",
       "population": "La población fueron adultos de la comunidad con mayor riesgo, definidos por tener 50 años o más, o 18 o más con enfermedades concomitantes relevantes, con prueba positiva para SARS-CoV-2 y síntomas de 5 días o menos. La gran mayoría estaba vacunada, más del 98%. Se excluyeron el embarazo, la lactancia, la falta de anticoncepción eficaz no hormonal en personas en edad fértil, el tratamiento en curso con el antiviral y las…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "33": {
     "slug": "fast-iii-vffr-obtenido-angiografia-ffr-guia-presion-guiar-revascularizacion-coronaria",
@@ -1856,7 +1857,7 @@
       291
     ],
     "seo_title": "FIGARO-DKD trial: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2 | Resúmenes Trials",
-    "description": "FIGARO-DKD: La finerenona redujo el desenlace cardiovascular compuesto frente a placebo ( 12.4% frente a 14.2% ; HR 0.87; IC 95%, 0.76-0.98; P=0.03), un…",
+    "description": "FIGARO-DKD: En diabetes tipo 2 y enfermedad renal crónica con albuminuria, la finerenona redujo el compuesto cardiovascular ( 12.4% frente a 14.2% con placebo…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -1875,12 +1876,12 @@
       "https://resumenestrials.com/images/trials/figaro-dkd-finerenona-reduce-eventos-cardiovasculares-diabetes-tipo-2-enfermedad-renal-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si la finerenona, en comparación con placebo, reduce el riesgo de eventos cardiovasculares mayores en pacientes con diabetes tipo 2 y enfermedad renal crónica en estadios 1 a 4 con albuminuria.",
-      "answer": "La finerenona redujo el desenlace cardiovascular compuesto frente a placebo ( 12.4% frente a 14.2% ; HR 0.87; IC 95%, 0.76-0.98; P=0.03), un beneficio impulsado sobre todo por menos hospitalizaciones por insuficiencia cardiaca (HR 0.71; IC 95%, 0.56-0.90), a costa de más hiperpotasemia (10.8% frente a 5.3%).",
+      "question": "Determinar si la finerenona, en comparación con placebo, reduce el riesgo de eventos cardiovasculares mayores en pacientes con diabetes tipo 2 y enfermedad renal crónica en estadio 2 a 4 con albuminuria moderadamente elevada, o estadio 1 o 2 con albuminuria muy elevada.",
+      "answer": "En diabetes tipo 2 y enfermedad renal crónica con albuminuria, la finerenona redujo el compuesto cardiovascular ( 12.4% frente a 14.2% con placebo ; HR 0.87; IC 95%, 0.76-0.98; P=0.03), sobre todo por menos hospitalización por insuficiencia cardiaca, sin diferencia clara en muerte cardiovascular, infarto ni ictus.",
       "population": "La población fueron adultos con diabetes tipo 2 y enfermedad renal crónica reclutados en 48 países, de raza mayoritariamente blanca (71.8%), con un 19.8% de raza asiática, un 4.7% de otras razas y un 3.5% de raza negra, esta última con una representación reducida que limita la posibilidad de generalizar los hallazgos a esa población. Podían participar quienes tuvieran un cociente albúmina-creatinina en orina de entre 30 y…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "59": {
     "slug": "emperor-reduced-empagliflozina-reduce-hospitalizaciones-insuficiencia-cardiaca",
@@ -3363,8 +3364,8 @@
     "title": "IMPROVE-IT: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos",
     "relacionados": [
       30,
-      18,
-      276
+      276,
+      107
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% con la combinación frente a 34.7% con simvastatina sola a los 7 años (hazard…",
@@ -3604,8 +3605,7 @@
     "url": "https://resumenestrials.com/trials/padn-hf-ph-denervacion-arteria-pulmonar-hipertension-pulmonar-asociada-insuficiencia-cardiaca/",
     "title": "PADN-HF-PH: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca",
     "relacionados": [
-      66,
-      424
+      66
     ],
     "seo_title": "PADN-HF-PH trial: denervación pulmonar en la hipertensión pulmonar relacionada con insuficiencia cardiaca | Resúmenes Trials",
     "description": "PADN-HF-PH: El empeoramiento clínico fue menos frecuente con la denervación de la arteria pulmonar: 25 de 134 pacientes (18.7%; 25.7% estimado por…",
@@ -3764,7 +3764,7 @@
     "relacionados": [
       153,
       102,
-      444
+      30
     ],
     "seo_title": "BROADWAY trial: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular | Resúmenes Trials",
     "description": "BROADWAY: El obicetrapib redujo el colesterol LDL un 29.9% frente a un aumento de 2.7% con placebo (diferencia -32.6 puntos; IC95% -35.8 a -29.5; p<0.001)…",
@@ -5270,7 +5270,7 @@
     "relacionados": [
       391,
       426,
-      161
+      26
     ],
     "seo_title": "AIR-STEMI trial: revascularización completa guiada por angiografía coronaria funcional en el infarto con elevación del ST | Resúmenes Trials",
     "description": "AIR-STEMI: Menor incidencia del compuesto primario ( 8.9% con guía funcional frente a 13.7% con guía angiográfica ; hazard ratio [HR] 0.62; p<0.001; NNT 21) y…",
@@ -6668,8 +6668,8 @@
     "title": "PROTECTION: ensayo aleatorizado de aminoácidos intravenosos para la protección renal",
     "relacionados": [
       243,
-      179,
-      146
+      146,
+      179
     ],
     "seo_title": "PROTECTION trial: ensayo aleatorizado de aminoácidos intravenosos para la protección renal | Resúmenes Trials",
     "description": "PROTECTION: La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002)…",
@@ -7996,8 +7996,8 @@
     "title": "ANNEXA-I: andexanet en la hemorragia intracerebral aguda asociada a inhibidores del factor Xa",
     "relacionados": [
       239,
-      218,
-      362
+      362,
+      218
     ],
     "seo_title": "ANNEXA-I trial: andexanet en la hemorragia intracerebral aguda asociada a inhibidores del factor Xa | Resúmenes Trials",
     "description": "ANNEXA-I: La eficacia hemostática a las 12 horas se logró en el 67.0% con andexanet frente al 53.1% con atención habitual (diferencia ajustada 13.4 puntos…",
@@ -9340,9 +9340,9 @@
     "url": "https://resumenestrials.com/trials/confidence-finerenona-empagliflozina-enfermedad-renal-cronica-diabetes-tipo-2/",
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
+      58,
       385,
-      35,
-      58
+      35
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -12256,8 +12256,8 @@
     "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
     "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
     "relacionados": [
-      291,
       353,
+      291,
       395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
@@ -14273,7 +14273,7 @@
     "relacionados": [
       444,
       51,
-      303
+      166
     ],
     "seo_title": "DCP trial: clortalidona frente a hidroclorotiazida para la hipertensión (eventos cardiovasculares) | Resúmenes Trials",
     "description": "DCP: En un ensayo abierto se aleatorizó a 13,523 pacientes del sistema sanitario de veteranos de Estados Unidos, de 65 años o más (el 97% hombres), con…",
