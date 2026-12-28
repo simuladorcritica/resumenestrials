@@ -272,9 +272,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "46": {
-   "de": "0a8c8fb36e43",
+   "de": "0421ee07a0fd",
    "pago": "Medical Science Research Project of Hebei (proyecto 20230158).",
-   "papel": "No consta en el apartado de financiación.",
+   "papel": "El artículo no describe el papel del financiador.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "47": {
@@ -998,15 +998,15 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "167": {
-   "de": "821924efdcf0",
+   "de": "8dbc2ee5c971",
    "pago": "Korea Health Technology Research and Development Project del Ministerio de Salud y Bienestar de Corea del Sur, con financiamiento adicional de Samjin Pharmaceutical y Hanmi Pharmaceutical.",
-   "papel": "No consta en el apartado de financiación.",
-   "conflictos": "Sí: un coautor declara subvenciones de fabricantes de anticoagulantes orales directos (Bayer, Pfizer, Daiichi-Sankyo) y dos coautores, de Samjin o de Hanmi, cofinanciadores del ensayo."
+   "papel": "Según el artículo, los financiadores no tuvieron ningún papel en el diseño, la conducción, los datos ni el manuscrito; Boyoung Joung, investigador principal y principal diseñador, declara subvenciones de Samjin y Hanmi.",
+   "conflictos": "Sí: Boyoung Joung, investigador principal, declara subvenciones de Samjin y Hanmi, cofinanciadoras; un coautor, de Samjin, Bayer, Pfizer y Daiichi-Sankyo; el primer autor, subvenciones institucionales de Abbott Korea, entre otras."
   },
   "168": {
-   "de": "bf0c4b6cd44f",
-   "pago": "Subvención interna de investigación del University Medical Centre Maribor.",
-   "papel": "El centro recibió una donación de angiotensina II (Giapreza); el artículo no indica el donante.",
+   "de": "5eb7ba501c97",
+   "pago": "Subvención interna de investigación del University Medical Centre Maribor, que recibió además una donación de angiotensina II (Giapreza); el artículo no indica el donante.",
+   "papel": "Según el artículo, los financiadores no tuvieron ningún papel en el diseño del estudio, la recolección o el análisis de los datos, la decisión de publicar ni la preparación del manuscrito.",
    "conflictos": "Sí: dos coautores declaran honorarios de conferencista o consultoría de Medis, Paion y Viatris, no relacionados con el trabajo según los autores."
   },
   "169": {
@@ -1298,9 +1298,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "217": {
-   "de": "2bc2d9cb183d",
-   "pago": "Programa de Evaluación de Tecnologías Sanitarias del Instituto Nacional de Investigación en Salud y Atención del Reino Unido y Barts Charity.",
-   "papel": "Ninguna empresa figura entre los financiadores, que según el artículo no intervinieron en el estudio; la gestión del ensayo y el análisis estadístico fueron de NHS Blood and Transplant, que fabrica el crioprecipitado.",
+   "de": "b9aaf512cb8f",
+   "pago": "Programa de Evaluación de Tecnologías Sanitarias del Instituto Nacional de Investigación en Salud y Atención del Reino Unido y Barts Charity; patrocinador: Queen Mary University of London.",
+   "papel": "Según el artículo, los financiadores no intervinieron; NHS Blood and Transplant, que fabrica crioprecipitado, gestionó el ensayo; son de ella las dos autoras del análisis y Thomas, Sharma y Deary, que participaron en el diseño.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "218": {
@@ -1388,9 +1388,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "232": {
-   "de": "fa0fda96b702",
-   "pago": "National Institute for Health Research del Reino Unido, con fondos del Health Research Board de Irlanda.",
-   "papel": "El fabricante, ALung Technologies, donó los dispositivos y consumibles sin papel en el estudio.",
+   "de": "3212897baf28",
+   "pago": "National Institute for Health Research del Reino Unido, con fondos del Health Research Board de Irlanda, entre otros apoyos; el fabricante, ALung Technologies, donó los dispositivos y consumibles.",
+   "papel": "Según el artículo, el fabricante no tuvo papel en el diseño, la conducción ni el análisis; del patrocinador y el financiador dice que aprobaron el diseño y supervisaron la conducción, pero también que no tuvieron papel en ellos.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "233": {
@@ -1448,10 +1448,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "242": {
-   "de": "1497f03c84ee",
+   "de": "bd78a112d6e9",
    "pago": "Amgen, fabricante del tarlatamab, y AstraZeneca, fabricante del durvalumab: ambos fármacos de la comparación pertenecen a los financiadores.",
-   "papel": "Amgen inició y supervisó el ensayo y su personal prestó la redacción médica y la asistencia bioestadística; el equipo de AstraZeneca aportó el concepto del diseño y colaboró durante todo el ensayo.",
-   "conflictos": "Sí: cuatro coautores figuran como personal de Amgen; el primer autor y el autor de correspondencia declaran vínculos con ambas empresas; seis firmantes no declaran intereses."
+   "papel": "Amgen inició y supervisó el ensayo y su personal prestó asistencia de redacción médica y bioestadística; el equipo de AstraZeneca aportó el concepto del diseño y colaboró durante todo el ensayo.",
+   "conflictos": "Sí: cuatro coautores figuran como personal de Amgen, entre ellos el monitor médico; Pérol (primer autor), Sands (correspondencia), Dingemans (comité directivo), Gay y otros ocho declaran vínculos con ambas empresas; seis, ninguno."
   },
   "243": {
    "de": "c3662c6b2aec",
@@ -1520,10 +1520,10 @@
    "conflictos": "Sí: cinco autores declaran conflictos; Azevedo y Kellum, honorarios o becas de Baxter International, y Zampieri, Veiga y Serpa-Neto, de otras empresas."
   },
   "254": {
-   "de": "caa881aea5d4",
-   "pago": "Subvenciones de investigación no restringidas de GE HealthCare y HeartFlow a CoreAalst, patrocinador regulador del ensayo.",
-   "papel": "Ambas empresas están ligadas a la estrategia evaluada y HeartFlow calculó la FFR-TC en la que se basaba la elegibilidad; según el artículo, los financiadores no intervinieron en el diseño, los datos ni el manuscrito.",
-   "conflictos": "Sí: el primer autor declaró una consultoría como ponente con HeartFlow y subvenciones de GE Healthcare a OLV Aalst, y el presidente del comité directivo, acciones de HeartFlow; el último autor y otros 15 no declararon conflictos."
+   "de": "2097a20bed5d",
+   "pago": "Subvenciones de investigación no restringidas de GE HealthCare y HeartFlow a CoreAalst, patrocinador regulador. HeartFlow produce la FFR-TC y el planificador de la rama de angio-TC, y de GE HealthCare es el programa CardIQ.",
+   "papel": "Según el artículo, los financiadores no intervinieron en el diseño, los datos ni el manuscrito; según el protocolo, HeartFlow calculaba la FFR-TC en la que se basaba la elegibilidad. Analizaron los datos estadísticos de CoreAalst.",
+   "conflictos": "Sí: el primer autor, consultoría como ponente con HeartFlow y subvenciones de GE Healthcare a OLV Aalst; el presidente del comité directivo, acciones de HeartFlow; Leipsic, consultoría y opciones sobre sus acciones; entre otros."
   },
   "255": {
    "de": "6b9ad2a65d3a",
@@ -1616,10 +1616,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "270": {
-   "de": "b0bb3b7987b9",
+   "de": "8abcfc8663cd",
    "pago": "Novo Nordisk, fabricante de la semaglutida oral evaluada.",
-   "papel": "El patrocinador diseñó el ensayo, preparó el protocolo y el plan de análisis estadístico, realizó los análisis y pagó la redacción médica del primer borrador.",
-   "conflictos": "Sí: tres coautores declaran empleo en Novo Nordisk y acciones de la empresa; los otros seis, incluido el primer autor, declaran consultoría, asesoría, honorarios o becas de la compañía."
+   "papel": "Novo Nordisk diseñó el ensayo, preparó el protocolo y el plan estadístico, hizo los análisis y pagó la redacción del primer borrador; vigilaba la seguridad con un comité interno, sin comité de monitorización de datos previsto.",
+   "conflictos": "Sí: tres coautores declaran empleo en Novo Nordisk y acciones; los otros seis, incluido el primer autor, consultoría, asesoría, honorarios o becas de la compañía, y vínculos con otras farmacéuticas, como Eli Lilly and Company."
   },
   "271": {
    "de": "3e15b9d12fca",
@@ -1658,9 +1658,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "277": {
-   "de": "99c75bc00523",
+   "de": "8ca0bbf573fa",
    "pago": "MicroPort (Francia); el stent Firehawk Liberty que recibieron todos los pacientes tiene como fabricante legal a Shanghai MicroPort Medical.",
-   "papel": "El patrocinador tenía representantes en el comité directivo, que diseñó el protocolo; supervisó la conducción y la monitorización del ensayo y participó en el análisis estadístico junto con un proveedor externo.",
+   "papel": "El patrocinador, representado en el comité que diseñó el ensayo, lo supervisó; según el protocolo, decidía cambios y era dueño de los datos. Los analizó con un proveedor externo, según el apéndice; el plan lo asignaba solo a él.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "278": {
@@ -1820,10 +1820,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "304": {
-   "de": "bdb72094d61b",
+   "de": "a8ae74f13dbf",
    "pago": "Hospital Israelita Albert Einstein, con la aprobación y el apoyo del Ministerio de Salud de Brasil.",
-   "papel": "Servier donó las combinaciones antihipertensivas a dosis fija para ambos grupos y, según el artículo, no tuvo ningún otro papel.",
-   "conflictos": "Sí: seis autores declararon vínculos con Servier y dos, empleo en el hospital financiador."
+   "papel": "Según el artículo, un comité ejecutivo académico supervisó el ensayo y Servier, que donó los fármacos, no tuvo otro papel. Una organización del hospital condujo las operaciones; tres de sus estadísticos analizaron los datos.",
+   "conflictos": "Sí: seis autores declararon vínculos con Servier. Diez de los 40 figuran adscritos al hospital financiador, entre ellos los tres estadísticos y la presidenta del comité que adjudicó los eventos; dos lo declararon como empleo."
   },
   "305": {
    "de": "15d208fe9bb5",
@@ -2240,9 +2240,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "374": {
-   "de": "84d908292bae",
+   "de": "138fd6e39f7a",
    "pago": "British Heart Foundation; patrocinador: Newcastle upon Tyne Hospitals NHS Foundation Trust.",
-   "papel": "Ninguna empresa figura entre los financiadores.",
+   "papel": "El artículo no describe el papel de la British Heart Foundation en el diseño, el análisis o la redacción. Los documentos no mencionan financiación ni suministro de material por parte de ninguna empresa.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "375": {
@@ -2372,10 +2372,10 @@
    "conflictos": "Sí: 29 de los 32 autores declaran vínculos con Novo Nordisk; seis son empleados y accionistas, y el primer autor declara consultoría."
   },
   "396": {
-   "de": "ba5cabbe0885",
-   "pago": "Ministerio de Salud de Francia y Cure Parkinson's, en colaboración con el Van Andel Institute; promotor, el Hospital Universitario de Toulouse.",
-   "papel": "Sanofi aportó el fármaco y el placebo y asesoró sobre su seguridad; según el protocolo, también preparó y distribuyó los tratamientos y debía acordar toda comunicación de los resultados.",
-   "conflictos": "Sí: Corvol, Foubert-Samier y Mariani declaran vínculos con Sanofi; Stott declara empleo en Cure Parkinson's ligado a este trabajo."
+   "de": "05a67a7e4b88",
+   "pago": "Ministerio de Salud de Francia y Cure Parkinson's (preveía 600,000 libras), con el Van Andel Institute. Sanofi, que comercializa la lixisenatida, aportó fármaco y placebo: unos 500,000 euros de cofinanciación, según el protocolo.",
+   "papel": "El artículo no describe el papel de los financiadores y limita el de Sanofi a aportar y asesorar; según el protocolo, Cure Parkinson's priorizó la lixisenatida y Sanofi debía acordar antes toda comunicación de los resultados.",
+   "conflictos": "Sí: Corvol, Foubert-Samier y Mariani declaran vínculos con Sanofi, sin precisar si guardan relación con el ensayo; Stott, empleo en Cure Parkinson's; Wyse, afiliado a Cure Parkinson's, no declara intereses en su formulario."
   },
   "397": {
    "de": "2cb1f4e55882",

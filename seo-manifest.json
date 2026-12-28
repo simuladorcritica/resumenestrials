@@ -39,7 +39,7 @@
     "relacionados": [
       230,
       149,
-      458
+      9
     ],
     "seo_title": "ARISE FLUIDS trial: vasopresores o líquidos en el shock séptico temprano | Resúmenes Trials",
     "description": "ARISE FLUIDS: En adultos con shock séptico temprano en urgencias, la mediana de días vivo y fuera del hospital a 90 días fue 76 con vasopresor precoz y menos…",
@@ -625,8 +625,8 @@
     "title": "Tigris: hemoadsorción con polimixina B en el shock séptico endotóxico",
     "relacionados": [
       9,
-      2,
-      168
+      168,
+      2
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
     "description": "Tigris: En shock séptico endotóxico murió a 28 días el 39% con polimixina B frente al 45% con control . Con datos del ensayo previo EUPHRATES, razón de momios…",
@@ -1170,8 +1170,8 @@
     "url": "https://resumenestrials.com/trials/ocean-rivaroxaban-aspirina-tras-ablacion-exitosa-fibrilacion-auricular/",
     "title": "OCEAN: tratamiento antitrombótico tras una ablación con catéter exitosa de la fibrilación auricular",
     "relacionados": [
-      36,
       167,
+      36,
       114
     ],
     "seo_title": "OCEAN trial: tratamiento antitrombótico tras una ablación con catéter exitosa de la fibrilación auricular | Resúmenes Trials",
@@ -1411,11 +1411,12 @@
     "url": "https://resumenestrials.com/trials/neuro-conda-sedacion-temprana-isoflurano-inhalado-pacientes-neurocriticos-monitorizacion-presion/",
     "title": "NEURO-CONDA: sedación temprana con isoflurano inhalado en pacientes neurocríticos con monitorización invasiva de la presión intracraneal: ensayo piloto aleatorizado",
     "relacionados": [
+      134,
       194,
-      134
+      148
     ],
     "seo_title": "NEURO-CONDA trial: sedación temprana con isoflurano inhalado en pacientes neurocríticos con monitorización invasiva de la presión intracraneal: ensayo piloto aleatorizado | Resúmenes Trials",
-    "description": "NEURO-CONDA: La sedación con isoflurano fue eficaz en el 100% de los pacientes, igual que con propofol , y no comprometió la presión intracraneal ni la…",
+    "description": "NEURO-CONDA: En 30 pacientes neurocríticos sin hipertensión intracraneal, shock ni hipoxemia grave de un hospital español, aleatorizados a isoflurano o…",
     "clusters": [
       {
         "name": "Neurocríticos",
@@ -1430,11 +1431,11 @@
     ],
     "intent": {
       "question": "Evaluar la eficacia y la seguridad de la sedación temprana con isoflurano inhalado, frente a propofol intravenoso, en pacientes neurocríticos con monitorización invasiva de la presión intracraneal y sin hipertensión intracraneal.",
-      "answer": "La sedación con isoflurano fue eficaz en el 100% de los pacientes, igual que con propofol , y no comprometió la presión intracraneal ni la presión de perfusión cerebral, con presión intracraneal más baja con isoflurano a las 48 y 72 horas y presión de perfusión cerebral más alta a las 72 horas en comparaciones descriptivas sin…",
+      "answer": "En 30 pacientes neurocríticos sin hipertensión intracraneal, shock ni hipoxemia grave de un hospital español, aleatorizados a isoflurano o propofol, la sedación fue eficaz en el 100% de ambos grupos , sin reacciones adversas graves en 72 horas.",
       "population": "En pacientes neurocríticos adultos con monitorización invasiva de la presión intracraneal (PIC) y sin hipertensión intracraneal, ¿es factible y segura la sedación temprana con isoflurano inhalado, en comparación con propofol intravenoso, sin comprometer la presión intracraneal ni la presión de perfusión cerebral?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "46": {
     "slug": "titulacion-de-la-presion-ensayo-piloto-aleatorizado",
@@ -1445,7 +1446,7 @@
       414
     ],
     "seo_title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis trial: ensayo piloto controlado aleatorizado | Resúmenes Trials",
-    "description": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: El protocolo de titulación de la presión…",
+    "description": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: En 127 adultos con sepsis de una UCI china…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -1470,11 +1471,11 @@
     ],
     "intent": {
       "question": "Evaluar la factibilidad y la seguridad de un protocolo de titulación de la presión venosa central guiado por Doppler de la vena renal (RVD-CVP) en pacientes con sepsis, y explorar señales preliminares sobre desenlaces renales y hemodinámicos frente a la atención habitual.",
-      "answer": "El protocolo de titulación de la presión venosa central guiada por Doppler de la vena renal (RVD-CVP) se administró de forma completa en el 100% de los pacientes del grupo de intervención (63 de 63) , y se asoció de forma exploratoria a un menor uso de terapia de reemplazo renal (9,52% con el protocolo frente a 23,44% con la…",
+      "answer": "En 127 adultos con sepsis de una UCI china, con ecografía renal y presión venosa central medibles, ajustar esta con Doppler renal se completó en 72 h en 63 de 63 ; bajarla se aplazó por seguridad en 5,4% de evaluaciones (control sin dato).",
       "population": "En pacientes adultos con sepsis y monitorización de la presión venosa central (PVC), ¿es factible y segura la titulación de la PVC guiada por Doppler de la vena renal (protocolo RVD-CVP), y qué señales preliminares aporta sobre desenlaces renales y hemodinámicos frente a la atención habitual?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "47": {
     "slug": "eficacia-de-un-dispositivo-ensayo-autocontrolado",
@@ -3137,7 +3138,7 @@
     "relacionados": [
       95,
       75,
-      101
+      35
     ],
     "seo_title": "CREDENCE trial: canagliflozina y desenlaces renales en la diabetes tipo 2 con nefropatía | Resúmenes Trials",
     "description": "CREDENCE: La canagliflozina redujo el compuesto de enfermedad renal terminal, duplicación de la creatinina o muerte renal o cardiovascular frente a placebo (…",
@@ -4190,8 +4191,8 @@
     "title": "ATHOS-3: angiotensina II para el tratamiento del shock vasodilatador",
     "relacionados": [
       149,
-      9,
-      168
+      168,
+      9
     ],
     "seo_title": "ATHOS-3 trial: angiotensina II para el tratamiento del shock vasodilatador | Resúmenes Trials",
     "description": "ATHOS-3: La angiotensina II logró la respuesta objetivo de presión arterial media a las 3 horas en más pacientes que el placebo ( 69.9% frente a 23.4%; odds…",
@@ -5179,7 +5180,7 @@
     "relacionados": [
       164,
       327,
-      34
+      254
     ],
     "seo_title": "OPTIMAL trial: intervención coronaria percutánea guiada por ultrasonido intravascular frente a guiada por angiografía en la enfermedad del tronco coronario izquierdo no protegido | Resúmenes Trials",
     "description": "OPTIMAL: Sin diferencia significativa en el compuesto primario ( 33.7% con ultrasonido vs 30.9% con angiografía ; hazard ratio [HR] 1.11; IC 95% 0.87 a 1.42…",
@@ -5236,7 +5237,6 @@
     "title": "EPCAT III: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla",
     "relacionados": [
       308,
-      274,
       219
     ],
     "seo_title": "EPCAT III trial: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla | Resúmenes Trials",
@@ -5363,11 +5363,11 @@
     "title": "SINGLE-AF: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus",
     "relacionados": [
       37,
-      36,
-      375
+      375,
+      36
     ],
     "seo_title": "SINGLE-AF trial: anticoagulación en la fibrilación auricular con riesgo intermedio de ictus | Resúmenes Trials",
-    "description": "SINGLE-AF: El desenlace primario ocurrió en 0.5% de los pacientes con anticoagulación frente a 1.5% sin anticoagulación (hazard ratio de subdistribución, HR…",
+    "description": "SINGLE-AF: En 1803 surcoreanos con fibrilación auricular y CHA2DS2-VASc de 1 (hombres) o 2 (mujeres), el compuesto de ictus, embolia sistémica, sangrado mayor…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5387,11 +5387,11 @@
     ],
     "intent": {
       "question": "Determinar si la anticoagulación oral directa reduce, frente a no anticoagular, el riesgo de accidente cerebrovascular, embolia sistémica, sangrado mayor o muerte cardiovascular en pacientes con fibrilación auricular de riesgo intermedio.",
-      "answer": "El desenlace primario ocurrió en 0.5% de los pacientes con anticoagulación frente a 1.5% sin anticoagulación (hazard ratio de subdistribución, HR 0.31; p=0.03), con un sangrado mayor que pareció similar entre grupos.",
-      "population": "Población. Pacientes de 19 a 80 años con fibrilación auricular y riesgo intermedio de accidente cerebrovascular, definido como una puntuación de 1 en la escala CHA2DS2-VASc en hombres o de 2 en mujeres (escala de 0 a 9, donde puntuaciones más altas indican mayor riesgo). Reclutados en 18 centros de Corea del Sur. Intervención. Tratamiento con un anticoagulante oral directo, apixabán (5 mg dos veces al día) o rivaroxabán (20 mg…"
+      "answer": "En 1803 surcoreanos con fibrilación auricular y CHA2DS2-VASc de 1 (hombres) o 2 (mujeres), el compuesto de ictus, embolia sistémica, sangrado mayor o muerte cardiovascular a 24 meses ocurrió en 4 (0.5%) con anticoagulación oral directa frente a 13 (1.5%) sin ella (HR 0.31; IC 95%, 0.10 a 0.94; p=0.03); ningún componente fue…",
+      "population": "Población. Pacientes de 19 a 80 años con fibrilación auricular y riesgo intermedio de accidente cerebrovascular, definido como una puntuación de 1 en la escala CHA2DS2-VASc en hombres o de 2 en mujeres (escala de 0 a 9, donde puntuaciones más altas indican mayor riesgo). Aunque se admitían hasta los 80 años, los pacientes de 75 años o más no están representados por diseño, porque esa edad suma por sí sola 2 puntos. Reclutados…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-27"
   },
   "168": {
     "slug": "tricycle-estrategia-multimodal-temprana-vasopresores-shock-septico",
@@ -5404,7 +5404,7 @@
       203
     ],
     "seo_title": "TRICYCLE trial: estrategia multimodal temprana de vasopresores en el shock séptico | Resúmenes Trials",
-    "description": "TRICYCLE: La renina plasmática descendió más rápido con la estrategia multimodal ( 2.61%/h frente a 1.67%/h ; p=0.015), sin diferencias significativas en…",
+    "description": "TRICYCLE: En 79 adultos (Eslovenia y Croacia) con shock séptico y noradrenalina ≥0.15 µg/kg/min, la renina bajó en 72 h 2.61%/h con angiotensina II…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -5424,11 +5424,11 @@
     ],
     "intent": {
       "question": "Evaluar si una estrategia temprana con angiotensina II, vasopresina y noradrenalina administradas simultáneamente acelera el descenso de la renina plasmática y mejora desenlaces fisiológicos y clínicos frente al manejo escalonado clásico en shock séptico.",
-      "answer": "La renina plasmática descendió más rápido con la estrategia multimodal ( 2.61%/h frente a 1.67%/h ; p=0.015), sin diferencias significativas en mortalidad.",
+      "answer": "En 79 adultos (Eslovenia y Croacia) con shock séptico y noradrenalina ≥0.15 µg/kg/min, la renina bajó en 72 h 2.61%/h con angiotensina II, vasopresina y noradrenalina juntas frente a 1.67%/h escalonadas (p=0.015; no significativa en un análisis de sensibilidad, p=0.342).",
       "population": "Población. Adultos con shock séptico que persistían con hipotensión pese a resucitación adecuada con volumen (20-30 ml/kg en 3 horas), que requerían al menos 0.15 µg/kg/min de noradrenalina base equivalente para mantener una presión arterial media ≥65 mmHg, con lactato sérico >2 mmol/l, acceso venoso central, línea arterial y catéter urinario, y un índice cardiaco >2.3 l/min/m², incluidos en las primeras 12 horas tras el…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-27"
   },
   "169": {
     "slug": "tric-i-hf-dzhk24-reparacion-transcateter-valvula-tricuspide-mas-tratamiento-medico-tratamiento",
@@ -5542,8 +5542,8 @@
     "url": "https://resumenestrials.com/trials/prodige-4-accord-11-folfirinox-gemcitabina-primera-linea-cancer-pancreas-metastasico/",
     "title": "PRODIGE 4-ACCORD 11: FOLFIRINOX frente a gemcitabina en el cáncer de páncreas metastásico",
     "relacionados": [
-      242,
-      172
+      172,
+      242
     ],
     "seo_title": "PRODIGE 4-ACCORD 11 trial: FOLFIRINOX frente a gemcitabina en el cáncer de páncreas metastásico | Resúmenes Trials",
     "description": "PRODIGE 4-ACCORD 11: FOLFIRINOX prolongó la mediana de supervivencia global: 11.1 meses frente a 6.8 con gemcitabina (hazard ratio [HR] para la muerte 0.57…",
@@ -6263,8 +6263,8 @@
     "title": "VASSPR: efecto del umbral de inicio de la vasopresina sobre la mortalidad en el shock séptico",
     "relacionados": [
       203,
-      188,
-      168
+      168,
+      188
     ],
     "seo_title": "VASSPR trial: efecto del umbral de inicio de la vasopresina sobre la mortalidad en el shock séptico | Resúmenes Trials",
     "description": "VASSPR: La mortalidad a 28 días fue del 31.8% con el umbral bajo frente al 33.0% con el umbral alto , con una razón de momios ajustada de 0.98 (IC 95%, 0.87 a…",
@@ -6803,7 +6803,7 @@
       224
     ],
     "seo_title": "CRYOSTAT-2 trial: crioprecipitado temprano y empírico a dosis altas para la hemorragia después de una lesión traumática | Resúmenes Trials",
-    "description": "CRYOSTAT-2: La mortalidad a 28 días fue del 25.3% con crioprecipitado frente al 26.1% con atención estándar (razón de momios 0.96; IC 95%, 0.75 a 1.23; p =…",
+    "description": "CRYOSTAT-2: A 28 días, en ≥16 años con trauma y hemorragia masiva, transfusión iniciada y ≤3 horas desde la lesión (1555 de 1604 en Reino Unido), murió el…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/cryostat-2-crioprecipitado-temprano-empirico-dosis-altas-hemorragia-despues-lesion-traumatica-16x9.jpg",
@@ -6812,11 +6812,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir crioprecipitado temprano, empírico y a dosis altas a la atención estándar reduce la mortalidad por cualquier causa a 28 días en pacientes con traumatismo y hemorragia que requieren activar el protocolo de hemorragia masiva.",
-      "answer": "La mortalidad a 28 días fue del 25.3% con crioprecipitado frente al 26.1% con atención estándar (razón de momios 0.96; IC 95%, 0.75 a 1.23; p = 0.74) , sin diferencia significativa ni en los eventos trombóticos.",
+      "answer": "A 28 días, en ≥16 años con trauma y hemorragia masiva, transfusión iniciada y ≤3 horas desde la lesión (1555 de 1604 en Reino Unido), murió el 25.3% con 3 pools tempranos de crioprecipitado frente al 26.1% con atención estándar (razón de momios 0.96; IC 95%, 0.75 a 1.23) , sin diferencia significativa; trombosis: 12.7% con…",
       "population": "La población fueron pacientes de 16 años o más con un traumatismo grave y una hemorragia activa que obligó a activar el protocolo local de hemorragia masiva, y que ya habían empezado a recibir al menos 1 unidad de algún componente sanguíneo. En todos los centros, uno de los criterios de activación era una presión sistólica menor de 90 mm Hg en algún momento. Se atendieron en 25 centros de trauma mayor del Reino Unido y 1 de…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "218": {
     "slug": "procoag-eficacia-seguridad-administracion-temprana-concentrado-complejo-protrombinico-4-factores",
@@ -7413,7 +7413,7 @@
       171
     ],
     "seo_title": "REST trial: efecto de la ventilación con volumen corriente más bajo facilitada por extracción extracorpórea de dióxido de carbono frente a la ventilación estándar sobre la mortalidad a 90 días en pacientes con insuficiencia respiratoria hipoxémica aguda | Resúmenes Trials",
-    "description": "REST: La mortalidad a 90 días fue del 41.5% con extracción extracorpórea de dióxido de carbono (ECCO2R) frente al 39.5% con ventilación estándar , sin…",
+    "description": "REST: En ventilados con PaO2/FiO2 menor de 150 mmHg y aptos para heparina (Reino Unido), la mortalidad a 90 días fue del 41.5% con extracción extracorpórea de…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -7433,11 +7433,11 @@
     ],
     "intent": {
       "question": "Determinar si la ventilación con volumen corriente más bajo facilitada por extracción extracorpórea de dióxido de carbono reduce la mortalidad a 90 días frente a la ventilación protectora convencional en adultos con insuficiencia respiratoria hipoxémica aguda.",
-      "answer": "La mortalidad a 90 días fue del 41.5% con extracción extracorpórea de dióxido de carbono (ECCO2R) frente al 39.5% con ventilación estándar , sin diferencia significativa (riesgo relativo 1.05; IC 95%, 0.83 a 1.33; p = 0.68), con más eventos adversos graves en el grupo del dispositivo (30.7% frente a 8.6%, sin prueba estadística…",
-      "population": "La población fueron pacientes de 16 años o más ingresados en UCI con insuficiencia respiratoria hipoxémica aguda moderada a grave de causa potencialmente reversible, con ventilación mecánica invasiva y una presión positiva al final de la espiración (PEEP) de al menos 5 cmH2O, dentro de las 48 horas siguientes al inicio de una hipoxemia definida por una PaO2/FiO2 menor de 150 mmHg. Participaron 51 UCI generales del Servicio…"
+      "answer": "En ventilados con PaO2/FiO2 menor de 150 mmHg y aptos para heparina (Reino Unido), la mortalidad a 90 días fue del 41.5% con extracción extracorpórea de CO2 (ECCO2R) frente al 39.5% con ventilación estándar , sin diferencia significativa (riesgo relativo 1.05; IC 95%, 0.83 a 1.33).",
+      "population": "La población fueron pacientes de 16 años o más ingresados en UCI con insuficiencia respiratoria hipoxémica aguda moderada a grave de causa potencialmente reversible, con ventilación mecánica invasiva y una presión positiva al final de la espiración (PEEP) de al menos 5 cmH2O, dentro de las 48 horas siguientes al inicio de una hipoxemia definida por una PaO2/FiO2 menor de 150 mmHg; el protocolo exigía confirmarla en dos…"
     },
     "datePublished": "2026-10-21",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-27"
   },
   "233": {
     "slug": "ovation-objetivos-presion-arterial-mas-altos-mas-bajos-tratamiento-vasopresor",
@@ -7839,7 +7839,7 @@
       112
     ],
     "seo_title": "DeLLphi-305 trial: mantenimiento con tarlatamab-durvalumab en el cáncer de pulmón de células pequeñas en estadio extendido | Resúmenes Trials",
-    "description": "DeLLphi-305: En un análisis interino preespecificado, sumar tarlatamab al mantenimiento con durvalumab prolongó la supervivencia global, con una mediana de…",
+    "description": "DeLLphi-305: En cáncer de pulmón de células pequeñas extendido, ECOG 0 o 1 y sin progresión tras quimioinmunoterapia, sumar tarlatamab al durvalumab prolongó…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/dellphi-305-mantenimiento-tarlatamab-durvalumab-cancer-pulmon-celulas-pequenas-estadio-extendido-16x9.jpg",
@@ -7848,11 +7848,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir tarlatamab al mantenimiento con durvalumab prolonga la supervivencia global frente al durvalumab solo en pacientes con cáncer de pulmón de células pequeñas en estadio extendido sin progresión tras la quimioinmunoterapia de primera línea.",
-      "answer": "En un análisis interino preespecificado, sumar tarlatamab al mantenimiento con durvalumab prolongó la supervivencia global, con una mediana de 21.1 meses con tarlatamab-durvalumab frente a 12.7 meses con durvalumab solo (hazard ratio [HR] de muerte 0.42; IC 95%, 0.32 a 0.54; P<0.001) , a costa de un síndrome de liberación de…",
+      "answer": "En cáncer de pulmón de células pequeñas extendido, ECOG 0 o 1 y sin progresión tras quimioinmunoterapia, sumar tarlatamab al durvalumab prolongó la supervivencia global: mediana de 21.1 meses frente a 12.7 con durvalumab (hazard ratio de muerte 0.42; IC 95%, 0.32 a 0.54) , en análisis interino.",
       "population": "La población fueron adultos con cáncer de pulmón de células pequeñas en estadio extendido, confirmado por histología o citología, sin progresión tras la quimioinmunoterapia de primera línea: cuatro ciclos de platino con etopósido, al menos tres de ellos junto con durvalumab. Debían tener un estado funcional según la escala del Eastern Cooperative Oncology Group (ECOG) de 0 o 1, y se admitieron metástasis cerebrales…"
     },
     "datePublished": "2026-10-28",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-27"
   },
   "244": {
     "slug": "hemotion-estrategia-transfusion-liberal-restrictiva-pacientes-traumatismo-craneoencefalico",
@@ -8788,10 +8788,10 @@
     "relacionados": [
       276,
       99,
-      316
+      94
     ],
     "seo_title": "TARGET-FIRST trial: suspensión temprana de la aspirina tras la ICP en el infarto agudo de miocardio de bajo riesgo | Resúmenes Trials",
-    "description": "TARGET-FIRST: El compuesto primario ocurrió en el 2.1% frente al 2.2% (diferencia de menos 0.09 puntos; IC 95% menos 1.39 a 1.20; P = 0.02 para no…",
+    "description": "TARGET-FIRST: Ensayo europeo abierto en infarto de bajo riesgo isquémico y hemorrágico, revascularización completa y un mes sin eventos: seguir con inhibidor…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -8805,12 +8805,12 @@
       "https://resumenestrials.com/images/trials/target-first-suspension-temprana-aspirina-tras-icp-infarto-agudo-miocardio-riesgo-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si suspender la aspirina un mes después de un infarto agudo de miocardio de bajo riesgo con revascularización completa, y continuar con un inhibidor P2Y12 en monoterapia, es no inferior a mantener la doble antiagregación durante 11 meses más.",
-      "answer": "El compuesto primario ocurrió en el 2.1% frente al 2.2% (diferencia de menos 0.09 puntos; IC 95% menos 1.39 a 1.20; P = 0.02 para no inferioridad), con el límite superior del IC 95% (1.20) por debajo del margen de 1.25 puntos, aunque en el análisis por protocolo no se demostró la no inferioridad.",
+      "question": "Determinar si suspender el ácido acetilsalicílico (aspirina) un mes después de un infarto agudo de miocardio de bajo riesgo con revascularización completa, y continuar con un inhibidor P2Y12 en monoterapia, es no inferior a mantener la doble antiagregación durante 11 meses más.",
+      "answer": "Ensayo europeo abierto en infarto de bajo riesgo isquémico y hemorrágico, revascularización completa y un mes sin eventos: seguir con inhibidor P2Y12 sin ácido acetilsalicílico fue a 11 meses no inferior a mantener ambos en el compuesto de muerte, infarto, trombosis del stent, ictus o hemorragia mayor: 2.1% con uno y 2.2% con…",
       "population": "La población fueron adultos con un infarto agudo de miocardio, con o sin elevación del ST, con revascularización completa sin complicaciones mediante el stent Firehawk Liberty y que, tras un mes de doble antiagregación, seguían libres de eventos isquémicos y de hemorragias mayores. Eran pacientes de bajo riesgo hemorrágico e isquémico, de 40 centros de Austria, Francia, Italia, Países Bajos, Portugal y España. Raza y etnia: No…"
     },
     "datePublished": "2026-11-04",
-    "dateModified": "2026-11-05"
+    "dateModified": "2026-12-27"
   },
   "254": {
     "slug": "p4-angiografia-coronaria-tomografia-computarizada-ecografia-intravascular-como-guia-intervencion",
@@ -8823,7 +8823,7 @@
       469
     ],
     "seo_title": "P4 trial: angiografía coronaria por tomografía computarizada frente a ecografía intravascular como guía de la intervención coronaria percutánea | Resúmenes Trials",
-    "description": "P4: La estrategia guiada por angiografía coronaria por tomografía fue no inferior a la guiada por ecografía intravascular: el fallo del vaso diana a 12 meses…",
+    "description": "P4: En 70% y repercusión fisiológica, casi toda estable y sin tronco común, el compuesto de muerte cardiaca, infarto o revascularización del vaso diana a 12…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -8838,11 +8838,11 @@
     ],
     "intent": {
       "question": "Determinar si una intervención coronaria percutánea planificada y guiada con angiografía coronaria por tomografía computarizada no es inferior a la guiada por ecografía intravascular en el fallo del vaso diana a 12 meses.",
-      "answer": "La estrategia guiada por angiografía coronaria por tomografía fue no inferior a la guiada por ecografía intravascular: el fallo del vaso diana a 12 meses ocurrió en el 4.1% frente al 4.6% (diferencia de riesgo -0.42 puntos porcentuales; IC 95%, -2.82 a 1.99; p<0.001 para no inferioridad; p=0.73 para superioridad) , con un margen…",
+      "answer": "En 70% y repercusión fisiológica, casi toda estable y sin tronco común, el compuesto de muerte cardiaca, infarto o revascularización del vaso diana a 12 meses: 4.1% con intervención guiada por angio-TC y 4.6% por ecografía intravascular (diferencia -0.42; IC 95%, -2.82 a 1.99) : no inferior (margen 4.5), sin probar superioridad…",
       "population": "La población fueron adultos de 18 a 79 años con síndrome coronario crónico o síndrome coronario agudo sin elevación del ST ya estabilizado, con indicación de revascularización y una angiografía coronaria por tomografía computarizada (angio-TC) hecha como parte de la atención habitual. Todos tenían al menos una lesión epicárdica con estenosis mayor del 70% y una reserva de flujo fraccional derivada de la angio-TC (FFR-TC) de…"
     },
     "datePublished": "2026-11-05",
-    "dateModified": "2026-11-10"
+    "dateModified": "2026-12-27"
   },
   "270": {
     "slug": "oasis-4-semaglutida-oral-dosis-25-mg-adultos-sobrepeso-u-obesidad",
@@ -8851,11 +8851,11 @@
     "title": "OASIS 4: semaglutida oral a dosis de 25 mg en adultos con sobrepeso u obesidad",
     "relacionados": [
       335,
-      341,
-      106
+      106,
+      341
     ],
     "seo_title": "OASIS 4 trial: semaglutida oral a dosis de 25 mg en adultos con sobrepeso u obesidad | Resúmenes Trials",
-    "description": "OASIS 4: A la semana 64, el cambio medio estimado del peso fue de -13.6% con semaglutida oral frente a -2.2% con placebo (diferencia -11.4 puntos…",
+    "description": "OASIS 4: En adultos sin diabetes con obesidad, o con sobrepeso y complicaciones, el cambio medio estimado del peso a la semana 64 fue de -13.6% con…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -8870,11 +8870,11 @@
     ],
     "intent": {
       "question": "Evaluar la eficacia y la seguridad de la semaglutida oral de 25 mg una vez al día frente a placebo, sumada a intervención sobre el estilo de vida, para reducir el peso corporal en adultos con sobrepeso u obesidad sin diabetes.",
-      "answer": "A la semana 64, el cambio medio estimado del peso fue de -13.6% con semaglutida oral frente a -2.2% con placebo (diferencia -11.4 puntos porcentuales; IC 95% -13.9 a -9.0; P<0.001).",
+      "answer": "En adultos sin diabetes con obesidad, o con sobrepeso y complicaciones, el cambio medio estimado del peso a la semana 64 fue de -13.6% con semaglutida oral (objetivo 25 mg/día) frente a -2.2% con placebo (diferencia -11.4 puntos porcentuales; IC 95% -13.9 a -9.0; P<0.001).",
       "population": "La población fueron adultos de 18 años o más, sin diabetes, con un índice de masa corporal (IMC) de 30 o más, o de 27 o más con al menos una complicación relacionada con el peso: hipertensión, dislipidemia, apnea obstructiva del sueño o enfermedad cardiovascular. Todos debían referir al menos un intento fallido de bajar de peso con dieta. La raza la registró el investigador: el 91.5% eran personas blancas, procedentes de…"
     },
     "datePublished": "2026-11-05",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-27"
   },
   "275": {
     "slug": "aquatic-aspirina-pacientes-sindrome-coronario-cronico-reciben-anticoagulacion-oral",
@@ -9340,8 +9340,8 @@
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
       35,
-      58,
-      385
+      385,
+      58
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -9772,7 +9772,7 @@
       51
     ],
     "seo_title": "OPTIMAL-STROKE trial: control intensivo de la presión arterial en pacientes con ictus isquémico previo | Resúmenes Trials",
-    "description": "OPTIMAL-STROKE: Con una mediana de 3.9 años, el desenlace cardiovascular primario ocurrió en el 10.9% con el objetivo sistólico menor de 120 mm Hg y en el…",
+    "description": "OPTIMAL-STROKE: En adultos de Brasil estables, con ictus isquémico o AIT previos y sistólica de 130 a 180 mm Hg, el compuesto cardiovascular primario ocurrió…",
     "clusters": [
       {
         "name": "Neurología",
@@ -9787,11 +9787,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo de presión arterial sistólica menor de 120 mm Hg reduce los eventos cardiovasculares mayores frente a un objetivo menor de 140 mm Hg en pacientes con ictus isquémico o accidente isquémico transitorio previos.",
-      "answer": "Con una mediana de 3.9 años, el desenlace cardiovascular primario ocurrió en el 10.9% con el objetivo sistólico menor de 120 mm Hg y en el 13.5% con el objetivo menor de 140 mm Hg ( hazard ratio 0.79; IC 95% 0.67 a 0.94; P = 0.007 ).",
-      "population": "La población fueron adultos de Brasil con ictus isquémico o accidente isquémico transitorio (AIT) previos, estables en las 48 horas anteriores y con presión arterial sistólica (PAS) de 130 a 180 mm Hg. La raza se autodeclaró, en cada grupo: blancos, 56.7% y 56.9%; pardos, 29.5% y 30.0%, y negros, 12.3% y 12.0%."
+      "answer": "En adultos de Brasil estables, con ictus isquémico o AIT previos y sistólica de 130 a 180 mm Hg, el compuesto cardiovascular primario ocurrió (mediana, 3.9 años) en el 10.9% con objetivo menor de 120 mm Hg y en el 13.5% con menor de 140 ( hazard ratio 0.79; IC 95% 0.67 a 0.94; P = 0.007 ), sin diferencia significativa en muerte…",
+      "population": "La población fueron adultos de Brasil con ictus isquémico o accidente isquémico transitorio (AIT) previos, estables en las 48 horas anteriores y con presión arterial sistólica (PAS) de 130 a 180 mm Hg. La raza se autodeclaró; con el tratamiento intensivo y el estándar, respectivamente: blancos, 56.7% y 56.9%; pardos, 29.5% y 30.0%, y negros, 12.3% y 12.0%."
     },
     "datePublished": "2026-11-11",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "305": {
     "slug": "shasta-3-y-shasta-4-plozasiran-hipertrigliceridemia-grave-riesgo-pancreatitis",
@@ -10156,8 +10156,8 @@
     "title": "TRANSCEND: setmelanotida para el tratamiento de la obesidad hipotalámica adquirida",
     "relacionados": [
       341,
-      270,
-      319
+      319,
+      270
     ],
     "seo_title": "TRANSCEND trial: setmelanotida para el tratamiento de la obesidad hipotalámica adquirida | Resúmenes Trials",
     "description": "TRANSCEND: A las 52 semanas tras la escalada, el cambio medio estimado del IMC fue de -16.5% con setmelanotida frente a 3.3% con placebo (diferencia -19.8…",
@@ -10546,7 +10546,7 @@
       437
     ],
     "seo_title": "VAYHIT2 trial: ianalumab más eltrombopag en la trombocitopenia inmunitaria | Resúmenes Trials",
-    "description": "VAYHIT2: Frente a placebo más eltrombopag, el hazard ratio de fracaso del tratamiento fue de 0.55 (IC 95% 0.32 a 0.92; P=0.04) con ianalumab de 9 mg/kg y de…",
+    "description": "VAYHIT2: En 152 adultos con PTI primaria, menos de 30×10⁹/L plaquetas y neutrófilos ≥1000/mm3 tras fallar solo glucocorticoides, todos asignados a…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/vayhit2-ianalumab-mas-eltrombopag-trombocitopenia-inmunitaria-16x9.jpg",
@@ -10555,11 +10555,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir cuatro infusiones mensuales de ianalumab, a 9 o 3 mg/kg, al eltrombopag alarga el tiempo hasta el fracaso del tratamiento frente a placebo más eltrombopag en adultos con trombocitopenia inmunitaria primaria tras fallar los glucocorticoides.",
-      "answer": "Frente a placebo más eltrombopag, el hazard ratio de fracaso del tratamiento fue de 0.55 (IC 95% 0.32 a 0.92; P=0.04) con ianalumab de 9 mg/kg y de 0.58 (IC 95% 0.34 a 0.98; P=0.045) con 3 mg/kg; a los 12 meses seguía libre de fracaso el 54% con 9 mg, el 51% con 3 mg y el 30% con placebo.",
+      "answer": "En 152 adultos con PTI primaria, menos de 30×10⁹/L plaquetas y neutrófilos ≥1000/mm3 tras fallar solo glucocorticoides, todos asignados a eltrombopag, seguía sin fracaso (compuesto) a 12 meses 54% con ianalumab 9 mg/kg, 51% con 3 mg y 30% con placebo (hazard ratio 0.55 ; IC 95% 0.32 a 0.92, y 0.58; 0.34 a 0.98).",
       "population": "La población fueron adultos con trombocitopenia inmunitaria (PTI) primaria y respuesta insuficiente (no superar 30×10⁹ plaquetas por litro o necesitar glucocorticoides más de 8 semanas) o recaída tras glucocorticoides de primera línea, con menos de 30×10⁹/L en el cribado e indicación de eltrombopag. Procedían de 73 centros de 24 países; eran asiáticos el 44%, 47% y 49% y blancos el 50%, 51% y 43% en los grupos de 9 mg, 3 mg y…"
     },
     "datePublished": "2026-11-16",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-27"
   },
   "331": {
     "slug": "veritas-broncoscopia-navegacion-biopsia-transtoracica-aguja-nodulos-pulmonares",
@@ -10570,7 +10570,7 @@
       112
     ],
     "seo_title": "VERITAS trial: broncoscopia de navegación o biopsia transtorácica con aguja para los nódulos pulmonares | Resúmenes Trials",
-    "description": "VERITAS: La broncoscopia de navegación fue no inferior, con un margen de 10 puntos porcentuales, a la biopsia transtorácica con aguja guiada por TC: la…",
+    "description": "VERITAS: En adultos de EE. UU. con nódulo pulmonar periférico de 10 a 30 mm, probabilidad de cáncer ≥10% y accesible por ambas vías, la broncoscopia de…",
     "clusters": [
       {
         "name": "Neumología",
@@ -10585,11 +10585,11 @@
     ],
     "intent": {
       "question": "Determinar si, en adultos con un nódulo pulmonar periférico indeterminado de 10 a 30 mm y una probabilidad de cáncer de al menos el 10%, la broncoscopia de navegación electromagnética con tomosíntesis digital no es inferior a la biopsia transtorácica con aguja guiada por TC en la precisión diagnóstica confirmada durante 12 meses de seguimiento.",
-      "answer": "La broncoscopia de navegación fue no inferior, con un margen de 10 puntos porcentuales, a la biopsia transtorácica con aguja guiada por TC: la precisión diagnóstica, confirmada durante 12 meses de seguimiento, fue del 79.0% con broncoscopia frente al 73.6% con biopsia transtorácica (diferencia absoluta 5.4 puntos porcentuales…",
-      "population": "La población fueron adultos remitidos a biopsia de un único nódulo pulmonar periférico indeterminado de 10 a 30 mm, en el tercio medio o externo del pulmón, con una probabilidad de cáncer de al menos el 10% según el modelo de Brock o, si había tomografía por emisión de positrones (PET), el de Herder, y accesible por ambas técnicas según paneles centrales. Participaron siete centros académicos y comunitarios de Estados Unidos…"
+      "answer": "En adultos de EE.",
+      "population": "La población fueron adultos remitidos a biopsia de un único nódulo pulmonar periférico indeterminado de 10 a 30 mm, en el tercio medio o externo del pulmón, con una probabilidad de cáncer de al menos el 10% según el modelo de Brock o, si había tomografía por emisión de positrones (PET), el de Herder, y accesible por ambas técnicas según paneles centrales (se descartaban, entre otros motivos, los que no tenían una vía aérea a…"
     },
     "datePublished": "2026-11-16",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-27"
   },
   "332": {
     "slug": "fibroneer-ipf-nerandomilast-pacientes-fibrosis-pulmonar-idiopatica",
@@ -11485,10 +11485,10 @@
     "relacionados": [
       359,
       19,
-      382
+      237
     ],
     "seo_title": "ESCAPE-MeVO trial: tratamiento endovascular del ictus debido a oclusión de un vaso mediano | Resúmenes Trials",
-    "description": "ESCAPE-MeVO: El resultado funcional excelente (Rankin 0 o 1) a 90 días fue del 41.6% con trombectomía frente al 43.1% con atención habitual (razón de tasas…",
+    "description": "ESCAPE-MeVO: En adultos de Norteamérica y Europa con ictus incapacitante por oclusión de vaso mediano (≤12 horas, tejido rescatable), logró un Rankin 0-1 a 90…",
     "clusters": [
       {
         "name": "Neurología",
@@ -11503,11 +11503,11 @@
     ],
     "intent": {
       "question": "Determinar si la trombectomía endovascular sumada a la atención habitual es superior a la atención habitual sola en la escala de Rankin modificada a los 90 días (análisis ordinal planificado; finalmente informado como resultado funcional excelente, Rankin 0 o 1) en adultos con ictus isquémico agudo por oclusión de vaso mediano dentro de las 12 horas.",
-      "answer": "El resultado funcional excelente (Rankin 0 o 1) a 90 días fue del 41.6% con trombectomía frente al 43.1% con atención habitual (razón de tasas ajustada 0.95; IC 95% 0.79-1.15; P=0.61), sin diferencia significativa.",
+      "answer": "En adultos de Norteamérica y Europa con ictus incapacitante por oclusión de vaso mediano (≤12 horas, tejido rescatable), logró un Rankin 0-1 a 90 días el 41.6% con trombectomía frente al 43.1% con atención habitual (razón ajustada 0.95; IC 95% 0.79-1.15; P=0.61), sin diferencia significativa.",
       "population": "Se estudió a adultos de 18 años o más con ictus isquémico agudo por oclusión de vaso mediano, es decir, de los segmentos M2 o M3 de la arteria cerebral media, A2 o A3 de la cerebral anterior o P2 o P3 de la cerebral posterior, sin incluir A1 ni P1, aleatorizados dentro de las 12 horas desde la última vez que se les vio sanos. Debían puntuar más de 5 en la escala de ictus de los Institutos Nacionales de Salud (NIHSS, de 0 a 42…"
     },
     "datePublished": "2026-11-24",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "361": {
     "slug": "endtb-pautas-orales-tuberculosis-resistente-rifampicina-sensible-fluoroquinolonas",
@@ -11935,10 +11935,10 @@
     "relacionados": [
       258,
       164,
-      425
+      426
     ],
     "seo_title": "BHF SENIOR-RITA trial: estrategia de tratamiento invasivo en pacientes mayores con infarto de miocardio | Resúmenes Trials",
-    "description": "BHF SENIOR-RITA: Con una mediana de seguimiento de 4.1 años, la muerte cardiovascular o el infarto no mortal ocurrió en el 25.6% con la estrategia invasiva…",
+    "description": "BHF SENIOR-RITA: En 1518 pacientes ≥75 años del Reino Unido con infarto sin elevación del ST tipo 1, estrategia invasiva y conservadora, mediana de 4.1 años…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -11953,11 +11953,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia invasiva de angiografía coronaria y revascularización, añadida al mejor tratamiento médico, reduce la muerte cardiovascular o el infarto no mortal frente al tratamiento médico solo en pacientes de 75 años o más con infarto sin elevación del ST.",
-      "answer": "Con una mediana de seguimiento de 4.1 años, la muerte cardiovascular o el infarto no mortal ocurrió en el 25.6% con la estrategia invasiva frente al 26.3% con la conservadora (HR 0.94 ; IC 95% 0.77 a 1.14; P = 0.53), sin diferencia significativa, entre 1518 pacientes aleatorizados de 75 años o más.",
+      "answer": "En 1518 pacientes ≥75 años del Reino Unido con infarto sin elevación del ST tipo 1, estrategia invasiva y conservadora, mediana de 4.1 años: muerte cardiovascular o infarto no mortal, 25.6% y 26.3% (HR 0.94; IC 95% 0.77 a 1.14), sin diferencia significativa; muerte cardiovascular 15.8% y 14.2%; infarto 11.7% y 15.0%; sangrado…",
       "population": "La población fueron pacientes de 75 años o más, de hospitales del Servicio Nacional de Salud británico (NHS, por sus siglas en inglés) de Inglaterra y Escocia, con un infarto agudo de miocardio sin elevación del segmento ST (IAMSEST) de tipo 1, sin excluir a los frágiles, con muchas enfermedades o con deterioro cognitivo. Raza o etnia: No reportado; según los autores, la mayoría era de población caucásica."
     },
     "datePublished": "2026-11-26",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-27"
   },
   "375": {
     "slug": "oceanic-af-asundexian-apixaban-pacientes-fibrilacion-auricular",
@@ -12165,7 +12165,7 @@
       236
     ],
     "seo_title": "RAISE trial: reteplasa frente a alteplasa en el ictus isquémico agudo | Resúmenes Trials",
-    "description": "RAISE: El Rankin modificado de 0 o 1 a los 90 días se alcanzó en el 79.5% con reteplasa frente al 70.4% con alteplasa (RR 1.13; IC 95% 1.05 a 1.21; P<0.001…",
+    "description": "RAISE: Ensayo abierto en chinos de 18-80 años y 45-120 kg con Rankin previo 0-1, ictus isquémico discapacitante de ≤4.5 horas, NIHSS 4-25, sin trombectomía…",
     "clusters": [
       {
         "name": "Neurología",
@@ -12180,11 +12180,11 @@
     ],
     "intent": {
       "question": "Evaluar si la reteplasa intravenosa en dos bolos de 18 mg no es inferior a la alteplasa para lograr un resultado funcional excelente a los 90 días en el ictus isquémico agudo tratado en las primeras 4.5 horas.",
-      "answer": "El Rankin modificado de 0 o 1 a los 90 días se alcanzó en el 79.5% con reteplasa frente al 70.4% con alteplasa (RR 1.13; IC 95% 1.05 a 1.21; P<0.001 para no inferioridad y P=0.002 para superioridad) ; la hemorragia intracraneal sintomática fue del 2.4% con reteplasa frente al 2.0% con alteplasa, sin diferencia significativa (RR…",
+      "answer": "Ensayo abierto en chinos de 18-80 años y 45-120 kg con Rankin previo 0-1, ictus isquémico discapacitante de ≤4.5 horas, NIHSS 4-25, sin trombectomía prevista ni hemorragia intracraneal previa, Rankin 0 o 1 a 90 días: 79.5% con reteplasa y 70.4% con alteplasa (RR 1.13; IC 95% 1.05 a 1.21) : no inferior y superior.",
       "population": "La población fueron adultos de 18 a 80 años con un ictus isquémico agudo discapacitante, con 4 a 25 puntos en la escala de ictus de los Institutos Nacionales de Salud (NIHSS), que va de 0 a 42 y aumenta con la gravedad, tratables con trombólisis intravenosa en las 4.5 horas siguientes a la última vez que se les vio bien y con una puntuación previa de 1 o menos en la escala de Rankin modificada, que va de 0 (sin síntomas) a 6…"
     },
     "datePublished": "2026-11-30",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "383": {
     "slug": "trace-iii-tenecteplasa-ictus-isquemico-4-5-24-horas-trombectomia",
@@ -12654,7 +12654,7 @@
       395
     ],
     "seo_title": "LIXIPARK trial: ensayo de lixisenatida en la enfermedad de Parkinson temprana | Resúmenes Trials",
-    "description": "LIXIPARK: A los 12 meses, el cambio medio de la puntuación motora fue de -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86…",
+    "description": "LIXIPARK: En 156 personas de 40-75 años con Parkinson de menos de 3 años, Hoehn-Yahr <3, tratado, sin fluctuaciones motoras, deterioro cognitivo, diabetes ni…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/lixipark-ensayo-lixisenatida-enfermedad-parkinson-temprana-16x9.jpg",
@@ -12663,11 +12663,11 @@
     ],
     "intent": {
       "question": "Evaluar si la lixisenatida subcutánea diaria durante 12 meses, añadida al tratamiento dopaminérgico, frena la progresión de la discapacidad motora frente a placebo en personas con enfermedad de Parkinson temprana.",
-      "answer": "A los 12 meses, el cambio medio de la puntuación motora fue de -0.04 puntos con lixisenatida frente a 3.04 con placebo (diferencia 3.08; IC 95% 0.86 a 5.30; P=0.007).",
+      "answer": "En 156 personas de 40-75 años con Parkinson de menos de 3 años, Hoehn-Yahr <3, tratado, sin fluctuaciones motoras, deterioro cognitivo, diabetes ni gastroparesia (fase 2, Francia), la MDS-UPDRS III motora (0-132; más es peor), con su medicación, cambió a 12 meses -0.04 puntos con lixisenatida frente a 3.04 con placebo…",
       "population": "La población fueron personas de 40 a 75 años con enfermedad de Parkinson diagnosticada en los 3 años previos, sin fluctuaciones motoras ni discinesias, con al menos un mes de tratamiento dopaminérgico estable (levodopa, agonista dopaminérgico, inhibidor de la monoaminooxidasa B o una combinación). Raza o etnia: No reportado por normativa, porque la ley francesa prohíbe recoger ese dato sin una justificación específica."
     },
     "datePublished": "2026-12-01",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "397": {
     "slug": "certain-1-cefepima-taniborbactam-infeccion-complicada-tracto-urinario",
@@ -12745,7 +12745,7 @@
     "relacionados": [
       383,
       119,
-      237
+      360
     ],
     "seo_title": "TIMELESS trial: tenecteplasa para el ictus entre 4.5 y 24 horas con selección mediante imagen de perfusión | Resúmenes Trials",
     "description": "TIMELESS: Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45)…",
@@ -13917,8 +13917,8 @@
     "url": "https://resumenestrials.com/trials/pacer-transfusion-plaquetas-antes-colocacion-cateter-venoso-central-pacientes-trombocitopenia/",
     "title": "PACER: transfusión de plaquetas antes de la colocación de un catéter venoso central en pacientes con trombocitopenia",
     "relacionados": [
-      221,
-      330
+      330,
+      221
     ],
     "seo_title": "PACER trial: transfusión de plaquetas antes de la colocación de un catéter venoso central en pacientes con trombocitopenia | Resúmenes Trials",
     "description": "PACER: En pacientes de hematología o de cuidados intensivos con 10,000 a 50,000 plaquetas por mm3, omitir la transfusión antes de un catéter venoso central no…",
@@ -13966,8 +13966,8 @@
     "title": "ELAN: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular",
     "relacionados": [
       29,
-      36,
-      471
+      167,
+      36
     ],
     "seo_title": "ELAN trial: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular | Resúmenes Trials",
     "description": "ELAN: En adultos con ictus isquémico agudo y fibrilación auricular se comparó empezar el anticoagulante oral directo temprano (primeras 48 horas desde el…",
@@ -14527,8 +14527,7 @@
     "title": "TEAM: movilización activa temprana durante la ventilación mecánica en la UCI",
     "relacionados": [
       249,
-      47,
-      2
+      47
     ],
     "seo_title": "TEAM trial: movilización activa temprana durante la ventilación mecánica en la UCI | Resúmenes Trials",
     "description": "TEAM: En 750 adultos aleatorizados con ventilación mecánica invasiva, estables para movilizarse, independientes antes del ingreso y sin lesión cerebral aguda…",
@@ -14681,8 +14680,8 @@
     "url": "https://resumenestrials.com/trials/waterfall-reanimacion-liquidos-agresiva-moderada-pancreatitis-aguda/",
     "title": "WATERFALL: reanimación con líquidos agresiva o moderada en la pancreatitis aguda",
     "relacionados": [
-      305,
-      210
+      210,
+      305
     ],
     "seo_title": "WATERFALL trial: reanimación con líquidos agresiva o moderada en la pancreatitis aguda | Resúmenes Trials",
     "description": "WATERFALL: En un ensayo abierto con 249 pacientes aleatorizados y analizados por intención de tratar, adultos con pancreatitis aguda, hasta 24 horas de dolor…",
