@@ -50,10 +50,10 @@
    "conflictos": "No: los autores declaran no tener conflictos; el autor de correspondencia fue primer autor del artículo que desarrolló y validó el puntaje evaluado."
   },
   "9": {
-   "de": "cd42a807b573",
-   "pago": "Siriraj Research Fund de la Universidad Mahidol, fuente académica.",
-   "papel": "El artículo no menciona financiación ni otra participación de Jafron Biomedical, fabricante del cartucho HA-330.",
-   "conflictos": "No: el artículo indica que no se comunicaron conflictos relacionados con este trabajo (no se dispone de los formularios individuales)."
+   "de": "61a09f6c151b",
+   "pago": "Siriraj Research Fund, Facultad de Medicina del Hospital Siriraj, Universidad Mahidol (fuente académica). La universidad pagó también el acceso abierto. No se indica quién aportó los cartuchos HA-330.",
+   "papel": "El financiador no participó en diseño, análisis ni evaluación de desenlaces; los investigadores y el patrocinador decidieron terminarlo. No se menciona financiación ni participación de Jafron Biomedical, fabricante del cartucho.",
+   "conflictos": "El artículo indica que no se comunicaron conflictos de interés relacionados con este trabajo; no se dispone de los formularios individuales."
   },
   "10": {
    "de": "844b55a2433a",
@@ -176,10 +176,10 @@
    "conflictos": "Sí: cinco coautores son empleados de Boston Scientific y 22 de los 28 autores no empleados con formulario declararon consultoría, becas u otros vínculos con Boston Scientific."
   },
   "30": {
-   "de": "745b85f69cd5",
-   "pago": "Una beca del Cardiovascular Research Center (Corea del Sur) para un estudio iniciado por los investigadores, con contrato con Yuhan.",
+   "de": "d53ed3ee7710",
+   "pago": "Una beca del Cardiovascular Research Center (Corea del Sur) para un estudio iniciado por los investigadores, con contrato con Yuhan. Los documentos no dicen quién pagó o suministró los fármacos.",
    "papel": "Los financiadores no participaron en el diseño, la recogida ni el análisis de los datos, la interpretación de los resultados ni la redacción del manuscrito.",
-   "conflictos": "Sí: B.-K. Kim y J.-S. Kim refirieron becas institucionales de Yuhan, el financiador; B.-K. Kim declaró además consultoría con Amgen, Dio Medical y Novartis."
+   "conflictos": "Sí: B.-K. Kim (autor correspondiente) y J.-S. Kim declaran becas institucionales de Yuhan, el financiador, y vínculos con otras empresas; J.-S. Kim, acciones de Raywatt. El primer autor, Y.-J. Lee, consultorías con otras empresas."
   },
   "31": {
    "de": "a4d27857d94e",
@@ -890,10 +890,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "149": {
-   "de": "aca9bac6eae2",
-   "pago": "Una beca del National Institute for Health Research (NIHR) Health Technology Assessment Programme del Reino Unido.",
-   "papel": "Edwards Lifesciences, fabricante de los monitores usados en el protocolo, prestó los equipos y ofreció formación y soporte técnico, sin ningún otro papel en el estudio.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "de": "2b5c28facb4e",
+   "pago": "Una beca del National Institute for Health Research (NIHR) del Reino Unido. Edwards Lifesciences prestó sin costo los monitores que fabrica; no consta quién pagó los catéteres, también de Edwards.",
+   "papel": "El patrocinador, ICNARC, gestionó el estudio. El NIHR constituyó los comités directivo y de vigilancia; no se describe su papel en diseño, análisis, redacción ni publicación. Edwards ofreció formación y soporte, sin otro papel.",
+   "conflictos": "Se tratan en el texto del resumen; seis de los 14 autores son del ICNARC, el patrocinador, entre ellos el primer autor, la investigadora principal y los dos estadísticos del ensayo."
   },
   "150": {
    "de": "de91df7deff5",
@@ -908,10 +908,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "152": {
-   "de": "f552f05d7ed5",
-   "pago": "Hospital Universitario de Oslo, Klinbeforsk, la Autoridad Regional de Salud del Sureste de Noruega y Odd Fellows, con una donación de Boehringer Ingelheim Norway, fabricante de la tenecteplasa.",
-   "papel": "Boehringer Ingelheim Norway cubrió el costo del fármaco; según el artículo, los patrocinadores no tuvieron papel en el diseño, los datos ni la redacción.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "de": "68ca3ad8f8da",
+   "pago": "Hospital Universitario de Oslo (promotor), Klinbeforsk, Autoridad Regional de Salud del Sureste de Noruega y Odd Fellows. Boehringer Ingelheim Norway, fabricante de la tenecteplasa, cubrió el costo del fármaco con una donación.",
+   "papel": "Según el artículo, Klinbeforsk, la Autoridad Regional y Odd Fellows no intervinieron en diseño, datos ni redacción. El hospital promotor sí: gestionó los datos, dirigió la monitorización y su personal hizo el análisis.",
+   "conflictos": "Se tratan en el texto del resumen. Un miembro del comité de seguridad, Olsen, trabajaba en la unidad de ensayos del hospital promotor y firma el artículo; el protocolo decía que ese comité no estaría afiliado al promotor."
   },
   "153": {
    "de": "f02bbb96188f",
@@ -926,15 +926,15 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "155": {
-   "de": "be869129e952",
-   "pago": "Los financiadores de cada ensayo incluido, entre ellos el Centro Nacional de Investigaciones Cardiovasculares Carlos III, la Fundación Danesa del Corazón y la Fundación Novo Nordisk.",
-   "papel": "Ninguna empresa figura entre los financiadores; los patrocinadores de los ensayos no tuvieron papel en el diseño, los datos, el análisis ni la redacción.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "de": "4ce876e01815",
+   "pago": "Los financiadores de cada ensayo incluido, entre ellos el Centro Nacional de Investigaciones Cardiovasculares Carlos III, el Consejo Sueco de Investigación, la Fundación Danesa del Corazón y la Fundación Novo Nordisk.",
+   "papel": "Según el artículo, los patrocinadores de los ensayos incluidos no intervinieron en el diseño, los datos, el análisis ni la redacción de este estudio; el suplemento solo excluye su papel en la interpretación y el manuscrito.",
+   "conflictos": "Se tratan en el texto del resumen. Varios autores son del Centro Nacional de Investigaciones Cardiovasculares Carlos III, financiador de REBOOT, entre ellos Rossello, que hizo los análisis; Fagerland los verificó."
   },
   "156": {
-   "de": "5c8dcbf7ae7a",
+   "de": "4dce05a1f50e",
    "pago": "Ionis Pharmaceuticals, la empresa que desarrolla el olezarsén.",
-   "papel": "Los ensayos se diseñaron en colaboración entre el TIMI Study Group y el patrocinador; todos los análisis los realizó el TIMI Study Group.",
+   "papel": "Ionis diseñó los ensayos con el TIMI Study Group, que hizo los análisis con datos mantenidos de forma independiente. Según el protocolo, Ionis aprobaba las enmiendas y recibía antes toda presentación o publicación para revisarla.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "157": {
@@ -944,28 +944,28 @@
    "conflictos": "Sí: varios autores son empleados de Bayer y otros 13 autores no empleados, entre ellos Heerspink y McGill, declaran vínculos con Bayer."
   },
   "158": {
-   "de": "82b0c587e26e",
-   "pago": "El Heart and Stroke Foundation of Canada, el Lawson Health Research Institute, el Peter Munk Cardiac Care Innovation Fund, la Kidney CARE Network International, un consejo de investigación de Australia y una donación privada.",
-   "papel": "La empresa DSM, fabricante de las cápsulas de aceite de pescado y de placebo, aportó ambos productos en especie.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "de": "59c8085e4b2d",
+   "pago": "Heart and Stroke Foundation of Canada, Lawson Health Research Institute, Peter Munk Cardiac Care Innovation Fund, Kidney CARE Network International, National Health and Medical Research Council (Australia) y una donación privada.",
+   "papel": "DSM, fabricante de las cápsulas de aceite de pescado y de placebo, las aportó en especie. El artículo no describe el papel de los financiadores; el protocolo dice que no intervinieron en el diseño, los datos ni el análisis.",
+   "conflictos": "Se tratan en el texto del resumen. La Dra. Lok recibió una beca personal del Heart and Stroke Foundation, uno de los financiadores."
   },
   "159": {
-   "de": "785ad6a3bb94",
+   "de": "0499066cf50a",
    "pago": "Canadian Institutes of Health Research, Health Sciences Centre Foundation, Gobierno de Manitoba e Innovation Fund del Ministerio de Salud de Ontario.",
-   "papel": "Ninguna empresa figura entre los financiadores; no tuvieron papel en el diseño, la recogida de datos, el análisis, la interpretación, la redacción ni la decisión de publicar.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "papel": "Los financiadores no tuvieron papel en el diseño, los datos, la gestión, el análisis, la interpretación, la redacción ni la decisión de publicar. El patrocinador regulatorio fue la Universidad de Manitoba.",
+   "conflictos": "Se tratan en el texto del resumen. El protocolo nombra como patrocinador a Ryan Zarychanski, de la Universidad de Manitoba, que es también investigador principal y autor del ensayo."
   },
   "160": {
-   "de": "228e26e35d33",
-   "pago": "National Heart, Lung, and Blood Institute (NIH), National Center for Advancing Translational Sciences y Canadian Institutes of Health Research: financiación pública.",
-   "papel": "Medi USA donó en especie las prendas de compresión.",
-   "conflictos": "Sí: numerosos coautores (no el primer autor) declaran vínculos con fabricantes de los stents usados (Medtronic, Boston Scientific, Cook Medical, Cordis, Becton Dickinson)."
+   "de": "4ddbdcf3f6e1",
+   "pago": "National Heart, Lung, and Blood Institute (NIH), National Center for Advancing Translational Sciences y Canadian Institutes of Health Research. Medi USA donó las prendas de compresión. No se indica quién pagó los stents.",
+   "papel": "El artículo nombra patrocinador a los NIH; el protocolo, a la Washington University. El National Heart, Lung, and Blood Institute aprobó protocolo y plan estadístico. No se describe un papel de los fabricantes de los stents.",
+   "conflictos": "Sí: numerosos coautores (no el primero), entre ellos el responsable de seguridad y tres del comité directivo, que diseñó el ensayo, declaran vínculos con fabricantes de los stents, como Medtronic; falta el formulario de Weinberg."
   },
   "161": {
-   "de": "24d57b8ac5ab",
-   "pago": "Subvenciones sin restricciones de Philips Image Guided Therapy Devices y Boston Scientific al European Cardiovascular Research Institute.",
-   "papel": "Boston Scientific y Philips Volcano fabrican los catéteres de ultrasonido intravascular previstos, y Boston Scientific fabrica además el stent usado en ambos grupos.",
-   "conflictos": "Sí: numerosos coautores declaran vínculos con una o ambas empresas."
+   "de": "1a7b01293189",
+   "pago": "Subvenciones sin restricciones de Philips Image Guided Therapy Devices y Boston Scientific al European Cardiovascular Research Institute. Los documentos no dicen quién pagó los stents.",
+   "papel": "Según el artículo, los financiadores no intervinieron en diseño, conducción, análisis ni manuscrito. Según el protocolo, colaboraron en iniciarlo, podían opinar del texto y decidían con el patrocinador si seguir más de 2 años.",
+   "conflictos": "Sí: numerosos coautores, entre ellos los cinco del comité directivo, declaran vínculos con una o ambas empresas. Boston Scientific y Philips Volcano fabrican los catéteres previstos, y Boston Scientific, el stent usado."
   },
   "162": {
    "de": "82e0efc306c5",
@@ -992,10 +992,10 @@
    "conflictos": "Sí: numerosos coautores son empleados de AstraZeneca."
   },
   "166": {
-   "de": "673ee67ec80b",
-   "pago": "National Health and Medical Research Council de Australia, Heart Foundation de Australia y Monash University.",
-   "papel": "El artículo declara que el ensayo no tuvo participación comercial ni de la industria.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "de": "9748b283c501",
+   "pago": "National Health and Medical Research Council y Heart Foundation, de Australia, y Monash University. Ramsay Healthcare suministró la medicación; no se dice quién la fabricó ni quién la pagó.",
+   "papel": "Según el artículo, no hubo participación de la industria y los financiadores no intervinieron en diseño, datos, análisis ni publicación. Los estadísticos que analizaron los datos son de Monash, financiadora y patrocinadora.",
+   "conflictos": "Se tratan en el texto del resumen. La primera autora es de Monash University. Autores del artículo presidían los comités que adjudicaron los componentes de los dos desenlaces primarios, sin conocer la asignación."
   },
   "167": {
    "de": "8dbc2ee5c971",
@@ -1160,10 +1160,10 @@
    "conflictos": "Sí: de los 45 autores, ocho refirieron vínculos con la industria, algunos con empresas de diálisis como Baxter, Fresenius y Vantive; 37 no declararon conflictos."
   },
   "194": {
-   "de": "23a96dd72c07",
-   "pago": "Los Institutos Canadienses de Investigación en Salud, el Gobierno de Ontario, la asociación de Sunnybrook y la Fundación de Ciencias de la Salud de London.",
-   "papel": "Ninguna empresa figura entre los financiadores; los financiadores no participaron en el diseño, el análisis ni la decisión de publicar.",
-   "conflictos": "Sí: Carrier declara una cátedra de la Fundación Héma-Québec-Bayer; Goligher y Wiener-Kronish declaran vínculos ajenos al trabajo."
+   "de": "fd3d0011f135",
+   "pago": "Los Institutos Canadienses de Investigación en Salud, el Gobierno de Ontario, la asociación del plan de financiamiento alternativo de los servicios médicos de Sunnybrook y la Fundación de Ciencias de la Salud de London.",
+   "papel": "Los financiadores no intervinieron en el diseño, el análisis ni la decisión de publicar. El promotor, Sunnybrook, monitorizaba el estudio, según el protocolo. No consta quién suministró o pagó el vaporizador (de Sedana Medical).",
+   "conflictos": "Sí, varios autores, como Goligher, que declara honorarios de varias empresas, entre ellas Drager, fabricante de un monitor de gases usado en el ensayo, y Carrier, con una cátedra de la Fundación Héma-Québec-Bayer."
   },
   "195": {
    "de": "22c70b950496",
@@ -1178,10 +1178,10 @@
    "conflictos": "Sí: varios autores, entre ellos el último autor, declararon honorarios de Daiichi Sankyo ajenos al trabajo."
   },
   "197": {
-   "de": "965f6d4bc818",
-   "pago": "Agencia de Salud de Defensa del Departamento de Guerra de Estados Unidos, con apoyo del Centro Nacional para el Avance de las Ciencias Traslacionales.",
-   "papel": "Los equipos se alquilaron al fabricante, O2matic, socio industrial según el protocolo, sin papel en el análisis ni en la decisión de publicar.",
-   "conflictos": "No: ningún autor declaró vínculos con el fabricante."
+   "de": "75234919bd32",
+   "pago": "Agencia de Salud de Defensa del Departamento de Guerra de Estados Unidos, con apoyo del Centro Nacional para el Avance de las Ciencias Traslacionales. Los equipos se alquilaron al fabricante, O2matic.",
+   "papel": "Según el artículo, financiadores y promotores no intervinieron en diseño, análisis ni publicación. Según el protocolo, IDTS Medical, promotor de la exención, juzgaba eventos adversos y, como el financiador, aprobaba los cambios.",
+   "conflictos": "Ningún autor declaró vínculos con O2matic, fabricante de los equipos y socio industrial según el protocolo, sin papel en el análisis ni en la decisión de publicar."
   },
   "198": {
    "de": "f3e9648a262a",
@@ -1478,10 +1478,10 @@
    "conflictos": "Sí: Nick Freemantle declara consultoría estadística para Allergan, AstraZeneca, Grifols Biologicals, Ipsen Biopharm, Novo Nordisk y Sanofi US Services; los otros 9 autores no declaran intereses."
   },
   "247": {
-   "de": "81474fe4ec22",
+   "de": "d5f84f02b9ab",
    "pago": "Ministerio de Salud de Francia (Programme de Recherche Médico-Economique) e Instituto de Salud Carlos III de España.",
-   "papel": "Según el artículo, no hubo apoyo de la industria ni papel del financiador o del patrocinador; según el protocolo, la AP-HP es la propietaria de los datos, aprueba las enmiendas sustanciales y puede detener el estudio.",
-   "conflictos": "Sí: nueve autores declaran conflictos; varios declaran honorarios, becas, apoyo no económico o acciones de compañías farmacéuticas y de dispositivos."
+   "papel": "Según el artículo, sin apoyo de la industria ni papel del financiador o del patrocinador (AP-HP). Según el protocolo, la AP-HP es dueña de los datos y tenía un representante en el comité que supervisaba los análisis.",
+   "conflictos": "Sí, nueve autores: Durand-Zaleski preside el comité científico del French Blood Establishment (servicio francés de sangre) y varios declaran honorarios, becas, apoyo no económico o acciones de farmacéuticas o de dispositivos."
   },
   "248": {
    "de": "029bad79611a",
@@ -1742,16 +1742,16 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "291": {
-   "de": "bb0dedfd8f6b",
-   "pago": "Bayer, patrocinador del ensayo.",
-   "papel": "Bayer pagó la redacción médica, decidió con los autores publicar y, según el protocolo, recibía los manuscritos antes de someterlos, gestionaba los datos y suministraba los fármacos y los placebos.",
-   "conflictos": "Sí: cinco autores son empleados de Bayer y los otros diez declaran vínculos con la empresa; nueve de ellos, también con Boehringer Ingelheim."
+   "de": "ea6eca7df7cb",
+   "pago": "Bayer, patrocinador del ensayo. Según el protocolo, Bayer o su designado suministraba la finerenona, la empagliflozina y los placebos. Bayer pagó además la redacción médica y las contribuciones de personal de Fortrea.",
+   "papel": "Bayer decidió con los autores publicar. Según el protocolo, Bayer o su designado gestionaba los datos y recibía los manuscritos antes de someterlos, para poder comentarlos y proteger información de su propiedad.",
+   "conflictos": "Sí: cinco autores son empleados de Bayer y los otros diez, todos del comité directivo, declaran vínculos con ella; nueve de ellos, también con Boehringer Ingelheim, que según una autora fabrica la empagliflozina."
   },
   "292": {
-   "de": "013cf1b6c611",
-   "pago": "Innovent Biologics, fabricante de la mazdutida.",
-   "papel": "Innovent diseñó y supervisó el ensayo con el primer autor, monitorizó los centros y compiló y analizó los datos, que recogieron los investigadores bajo acuerdos de confidencialidad.",
-   "conflictos": "Sí: siete de los 23 autores son empleados de Innovent; el primer autor declara consultoría para Innovent y para Eli Lilly, entre otras compañías, y otros 14 autores declaran vínculos con Innovent."
+   "de": "9532a789dd88",
+   "pago": "Innovent Biologics, fabricante de la mazdutida. Los investigadores recogieron los datos bajo acuerdos de confidencialidad con la empresa.",
+   "papel": "Innovent diseñó y supervisó el ensayo con el primer autor, monitorizó los centros y analizó los datos; ese autor y dos empleados escribieron el borrador. Según el protocolo, publicar datos exige permiso escrito de Innovent.",
+   "conflictos": "Sí: 7 de los 23 autores son empleados de Innovent, dos con acciones u opciones. El primer autor declara consultoría para Innovent y Eli Lilly, entre otras, y otros 14 declaran vínculos con Innovent como investigadores."
   },
   "293": {
    "de": "e0817233b611",
@@ -1868,10 +1868,10 @@
    "conflictos": "Sí: siete de los 11 autores tienen afiliación en Eli Lilly, con empleo, acciones o ambos, y los cuatro autores académicos declaran vínculos con Eli Lilly y con otras compañías del sector."
   },
   "312": {
-   "de": "5bc5d79c9092",
-   "pago": "European Bone and Joint Infection Society (EBJIS), National Institute for Health Research (NIHR) y una beca Kathleen Harper de la British Medical Association.",
-   "papel": "Ningún documento declara financiación de la industria, y el portador de antibiótico local quedó a criterio del cirujano.",
-   "conflictos": "Sí: McNally, Ferguson, Ramsden, Scarborough y Young declararon vínculos con BoneSupport, y otros ocho autores, con empresas como Zimmer Biomet, Heraeus Medical, Johnson and Johnson, Stryker o Smith and Nephew."
+   "de": "0f37649993a8",
+   "pago": "European Bone and Joint Infection Society (EBJIS), National Institute for Health Research (NIHR) y una beca Kathleen Harper de la British Medical Association. Promotor: Oxford University Hospitals NHS Foundation Trust.",
+   "papel": "No se describe el papel de los financiadores, no se declara financiación de la industria ni se indica quién fabricó o pagó los productos. Según el protocolo de 2019, el primer autor, M. McNally, presidía la EBJIS, financiadora.",
+   "conflictos": "Sí: McNally, Ferguson, Ramsden (acciones), Scarborough (investigador principal) y Young declararon vínculos con BoneSupport, y otros ocho autores, con otras empresas, como 3M, Zimmer Biomet, Heraeus Medical o Stryker."
   },
   "313": {
    "de": "aecd0029083c",
@@ -1970,10 +1970,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "329": {
-   "de": "8c601173cf6b",
-   "pago": "United Therapeutics, patrocinador del ensayo, que según el protocolo suministró el fármaco del estudio, los nebulizadores y los espirómetros.",
-   "papel": "Según el artículo, el patrocinador diseñó y supervisó el ensayo con el comité directivo, recogió, gestionó y analizó los datos, y autores afiliados a la compañía redactaron los borradores.",
-   "conflictos": "Sí: once de los 18 autores declaran vínculos con United Therapeutics: cinco son empleados y seis declaran consultoría, ponencias, consejo asesor o investigación, entre ellos los cuatro miembros del comité directivo."
+   "de": "cfcfd9135eb1",
+   "pago": "United Therapeutics, patrocinador del ensayo, que según el protocolo suministró el fármaco, los nebulizadores y los espirómetros. Los documentos no nombran a los fabricantes de estos dos equipos.",
+   "papel": "Según el artículo, el patrocinador diseñó y supervisó el ensayo con el comité directivo, recogió, gestionó y analizó los datos, y autores de la compañía redactaron los borradores con ese comité.",
+   "conflictos": "Sí: 11 de los 18 autores declaran vínculos con United Therapeutics. Cinco son empleados, dos de ellos con acciones; otros seis, incluidos los cuatro del comité directivo, declaran consultoría, ponencias u otros vínculos."
   },
   "330": {
    "de": "dafd20d66b70",
@@ -2042,10 +2042,10 @@
    "conflictos": "Sí: la mayoría de los autores declara vínculos con Mineralys (empleo, consultoría, comités, becas o contratos); Melgaard, Wolski, Sarraju y Bhikam declaran no tener intereses."
   },
   "341": {
-   "de": "1f6ef6eabd6e",
-   "pago": "Jiangsu Hengrui Pharmaceuticals Co, Ltd.",
-   "papel": "La empresa participó en el diseño y la conducción del estudio, en la recogida, el análisis y la interpretación de los datos, en el manuscrito y en la decisión de enviarlo a publicación.",
-   "conflictos": "Sí: 7 de los 27 autores figuran con afiliación en Jiangsu Hengrui, aunque la declaración de conflictos del artículo dice que no hay ninguno."
+   "de": "03492785460b",
+   "pago": "Jiangsu Hengrui Pharmaceuticals Co, Ltd, que desarrolló la ribupatida con su filial Fujian Shengdi, nombrada como patrocinadora en la portada del protocolo.",
+   "papel": "La empresa participó en el diseño, la conducción, el análisis, el manuscrito y la decisión de publicar, y una empleada, en la redacción. Según el protocolo, los resultados son suyos y publicarlos exigía su consentimiento.",
+   "conflictos": "Sí: 7 de los 27 autores figuran con afiliación en Jiangsu Hengrui, entre ellos Hong Chen, autor de correspondencia, aunque el artículo dice que no se declaró ningún conflicto."
   },
   "342": {
    "de": "7141ed042a4d",
@@ -2066,10 +2066,10 @@
    "conflictos": "Sí: seis de los 13 autores tienen afiliación en Amgen y otros cinco declaran vínculos con la compañía."
   },
   "345": {
-   "de": "9e3f6339fc1e",
-   "pago": "Fundación Nacional de Ciencias Naturales de China; el protocolo nombra como promotor y financiador al Second Affiliated Hospital de la Universidad de Zhejiang.",
-   "papel": "Ninguna empresa figura entre los financiadores; según el artículo, el financiador no participó en la conducción del ensayo.",
-   "conflictos": "Sí: Lansberg declara una consultoría con F. Hoffmann-La Roche y Liebeskind, con Genentech, Medtronic, Rapid Medical, Cerenovus y Stryker; 20 de los 23 autores declaran no tener intereses."
+   "de": "5c1b854972d1",
+   "pago": "Fundación Nacional de Ciencias Naturales de China, según el artículo; el protocolo nombra promotor y financiador al Second Affiliated Hospital de la Universidad de Zhejiang. No consta quién suministró la alteplasa.",
+   "papel": "Según el artículo, la Fundación no participó en la conducción del ensayo. El Second Affiliated Hospital, promotor y financiador según el protocolo, es el del primer y el último autor. No se nombra al fabricante de la alteplasa.",
+   "conflictos": "Sí: Lansberg (F. Hoffmann-La Roche) y Liebeskind (Genentech y otras), del comité directivo, y Jianbing Wang (empleo en la Universidad de Zhejiang); 20 de 23, ninguno; había autores en los comités de seguridad y de eventos."
   },
   "346": {
    "de": "233d33c11897",

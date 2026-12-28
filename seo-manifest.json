@@ -37,9 +37,9 @@
     "url": "https://resumenestrials.com/trials/arise-fluids-vasopresores-liquidos-shock-septico-temprano/",
     "title": "ARISE FLUIDS: vasopresores o líquidos en el shock séptico temprano",
     "relacionados": [
-      230,
       149,
-      9
+      230,
+      458
     ],
     "seo_title": "ARISE FLUIDS trial: vasopresores o líquidos en el shock séptico temprano | Resúmenes Trials",
     "description": "ARISE FLUIDS: En adultos con shock séptico temprano en urgencias, la mediana de días vivo y fuera del hospital a 90 días fue 76 con vasopresor precoz y menos…",
@@ -270,10 +270,10 @@
     "relacionados": [
       20,
       333,
-      181
+      168
     ],
     "seo_title": "CLEANSE trial: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina | Resúmenes Trials",
-    "description": "CLEANSE: La mortalidad a 28 días fue del 44% con hemoadsorción frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR]…",
+    "description": "CLEANSE: En 128 adultos aleatorizados en Tailandia, con shock séptico y noradrenalina a 0.2 mcg/kg/min o más por no más de 24 horas, la mortalidad a 28 días…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -298,11 +298,11 @@
     ],
     "intent": {
       "question": "Determinar si añadir dos sesiones de hemoadsorción con el cartucho HA-330 al tratamiento estándar reduce la mortalidad a 28 días en adultos con shock séptico que requieren dosis altas de vasopresores.",
-      "answer": "La mortalidad a 28 días fue del 44% con hemoadsorción frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR] 0.76; IC 95%, 0.54-1.07; p=0.16).",
+      "answer": "En 128 adultos aleatorizados en Tailandia, con shock séptico y noradrenalina a 0.2 mcg/kg/min o más por no más de 24 horas, la mortalidad a 28 días fue del 44% con hemoadsorción (HA-330) frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR] 0.76; IC 95%, 0.54-1.07; p=0.16).",
       "population": "La población fueron adultos, de 18 años o más, con shock séptico según los criterios Sepsis-3 que requerían dosis altas de vasopresores, definidas como noradrenalina a 0.2 mcg/kg/min o más, o una dosis equipotente de otro vasopresor. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-28"
   },
   "10": {
     "slug": "digisep-secuenciacion-metagenomica-anadida-microbiologia-estandar-sepsis-shock-septico",
@@ -943,12 +943,12 @@
     "url": "https://resumenestrials.com/trials/ez-pave-objetivo-intensivo-colesterol-ldl-menor-55-mg-dl-menor/",
     "title": "Ez-PAVE: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica",
     "relacionados": [
-      153,
       102,
+      153,
       103
     ],
     "seo_title": "Ez-PAVE trial: objetivo intensivo de colesterol LDL en la enfermedad cardiovascular aterosclerótica | Resúmenes Trials",
-    "description": "Ez-PAVE: El objetivo intensivo de colesterol LDL (menor de 55 mg/dl) fue superior al convencional (menor de 70 mg/dl): el compuesto primario ocurrió en 6.6%…",
+    "description": "Ez-PAVE: Ensayo abierto, 3048 surcoreanos con enfermedad aterosclerótica, salvo LDL sin estatina <70 mg/dl o hepatopatía activa: buscar LDL <55 redujo a 3…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -963,11 +963,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo de colesterol LDL menor de 55 mg/dl es superior a uno menor de 70 mg/dl para prevenir eventos cardiovasculares a 3 años en pacientes con enfermedad cardiovascular aterosclerótica.",
-      "answer": "El objetivo intensivo de colesterol LDL (menor de 55 mg/dl) fue superior al convencional (menor de 70 mg/dl): el compuesto primario ocurrió en 6.6% con el objetivo intensivo frente a 9.7% con el convencional (hazard ratio [HR] 0.67; IC 95%, 0.52 a 0.86; p=0.002) .",
+      "answer": "Ensayo abierto, 3048 surcoreanos con enfermedad aterosclerótica, salvo LDL sin estatina <70 mg/dl o hepatopatía activa: buscar LDL <55 redujo a 3 años el compuesto de infarto, revascularización, ictus, angina inestable o muerte cardiovascular frente a <70: 6.6% frente a 9.7% (hazard ratio 0.67; IC 95% 0.52-0.86); por separado…",
       "population": "La población fueron adultos de 19 a 80 años con enfermedad cardiovascular aterosclerótica documentada, definida por antecedente de síndrome coronario agudo, angina estable con estudios de imagen o funcionales, revascularización coronaria o arterial, ictus o accidente isquémico transitorio, o enfermedad arterial periférica. Entre los criterios de exclusión figuraban un colesterol LDL (de lipoproteínas de baja densidad) menor de…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-28"
   },
   "31": {
     "slug": "snap-cefazolina-penicilinas-antiestafilococicas-bacteriemia-staphylococcus-aureus-sensible",
@@ -1107,8 +1107,8 @@
     "title": "FIND-CKD: finerenona en personas con enfermedad renal crónica sin diabetes",
     "relacionados": [
       157,
-      58,
-      291
+      291,
+      58
     ],
     "seo_title": "FIND-CKD trial: finerenona en personas con enfermedad renal crónica sin diabetes | Resúmenes Trials",
     "description": "FIND-CKD: En adultos con enfermedad renal crónica con albuminuria, sin diabetes y tratados con un inhibidor del sistema renina-angiotensina, la finerenona…",
@@ -1332,7 +1332,9 @@
     "path": "/trials/penetracion-intrapulmonar-de-ceftolozano-tazobactam-y-ceftazidima-avibactam-en-infusion/",
     "url": "https://resumenestrials.com/trials/penetracion-intrapulmonar-de-ceftolozano-tazobactam-y-ceftazidima-avibactam-en-infusion/",
     "title": "Penetración intrapulmonar de ceftolozano/tazobactam y ceftazidima/avibactam administrados en infusión continua en pacientes en estado crítico con neumonía nosocomial: ensayo farmacocinético aleatorizado",
-    "relacionados": [],
+    "relacionados": [
+      44
+    ],
     "seo_title": "Penetración intrapulmonar de ceftolozano/tazobactam y ceftazidima/avibactam administrados en infusión continua en pacientes en estado crítico con neumonía nosocomial trial: ensayo farmacocinético aleatorizado | Resúmenes Trials",
     "description": "Penetración intrapulmonar de ceftolozano/tazobactam y ceftazidima/avibactam administrados en infusión continua en pacientes en estado crítico con neumonía…",
     "clusters": [
@@ -1376,7 +1378,8 @@
     "url": "https://resumenestrials.com/trials/microinhalo-gestion-automatizada-presion-neumotaponamiento-drenaje-secreciones-subgloticas/",
     "title": "MICROINHALO: manejo automático personalizado de la presión del neumotaponamiento traqueal y del drenaje de secreciones subglóticas para prevenir la neumonía en pacientes intubados en estado crítico",
     "relacionados": [
-      212
+      212,
+      43
     ],
     "seo_title": "MICROINHALO trial: manejo automático personalizado de la presión del neumotaponamiento traqueal y del drenaje de secreciones subglóticas para prevenir la neumonía en pacientes intubados en estado crítico | Resúmenes Trials",
     "description": "MICROINHALO: El manejo automático de la presión del neumotaponamiento y del drenaje subglótico no mostró diferencia significativa en la colonización traqueal…",
@@ -1443,8 +1446,7 @@
     "url": "https://resumenestrials.com/trials/titulacion-de-la-presion-ensayo-piloto-aleatorizado/",
     "title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: ensayo piloto controlado aleatorizado",
     "relacionados": [
-      414,
-      12
+      414
     ],
     "seo_title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis trial: ensayo piloto controlado aleatorizado | Resúmenes Trials",
     "description": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: En 127 adultos con sepsis de una UCI china…",
@@ -1854,8 +1856,8 @@
     "title": "FIGARO-DKD: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2",
     "relacionados": [
       35,
-      157,
-      291
+      291,
+      157
     ],
     "seo_title": "FIGARO-DKD trial: eventos cardiovasculares con finerenona en la enfermedad renal y la diabetes tipo 2 | Resúmenes Trials",
     "description": "FIGARO-DKD: En diabetes tipo 2 y enfermedad renal crónica con albuminuria, la finerenona redujo el compuesto cardiovascular ( 12.4% frente a 14.2% con placebo…",
@@ -3139,7 +3141,7 @@
     "relacionados": [
       95,
       75,
-      35
+      101
     ],
     "seo_title": "CREDENCE trial: canagliflozina y desenlaces renales en la diabetes tipo 2 con nefropatía | Resúmenes Trials",
     "description": "CREDENCE: La canagliflozina redujo el compuesto de enfermedad renal terminal, duplicación de la creatinina o muerte renal o cardiovascular frente a placebo (…",
@@ -3171,7 +3173,7 @@
     "relacionados": [
       454,
       102,
-      166
+      30
     ],
     "seo_title": "REDUCE-IT trial: reducción del riesgo cardiovascular con icosapento de etilo en la hipertrigliceridemia | Resúmenes Trials",
     "description": "REDUCE-IT: El icosapento de etilo redujo el compuesto de muerte cardiovascular, infarto no fatal, ictus no fatal, revascularización coronaria o angina…",
@@ -4192,7 +4194,7 @@
     "relacionados": [
       149,
       168,
-      9
+      188
     ],
     "seo_title": "ATHOS-3 trial: angiotensina II para el tratamiento del shock vasodilatador | Resúmenes Trials",
     "description": "ATHOS-3: La angiotensina II logró la respuesta objetivo de presión arterial media a las 3 horas en más pacientes que el placebo ( 69.9% frente a 23.4%; odds…",
@@ -4398,7 +4400,7 @@
     "relacionados": [
       193,
       234,
-      211
+      179
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -4487,8 +4489,8 @@
     "title": "LIBREXIA ACS: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo",
     "relacionados": [
       107,
-      276,
-      274
+      274,
+      276
     ],
     "seo_title": "LIBREXIA ACS trial: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo | Resúmenes Trials",
     "description": "LIBREXIA ACS: Milvexian no mostró diferencia significativa frente a placebo en el desenlace primario compuesto, 5.4% con milvexian frente a 5.1% con placebo…",
@@ -4818,11 +4820,11 @@
     "title": "ProMISe: ensayo de reanimación temprana dirigida por objetivos en el shock séptico",
     "relacionados": [
       2,
-      414,
-      129
+      230,
+      414
     ],
     "seo_title": "ProMISe trial: ensayo de reanimación temprana dirigida por objetivos en el shock séptico | Resúmenes Trials",
-    "description": "ProMISe: La mortalidad a 90 días fue similar, sin diferencia significativa entre los grupos, 29.5% con EGDT frente a 29.2% con tratamiento habitual (riesgo…",
+    "description": "ProMISe: Choque séptico temprano ya con antibióticos, Inglaterra. Terapia por objetivos (EGDT): mortalidad a 90 días sin diferencia significativa, 29.5% con…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -4837,11 +4839,11 @@
     ],
     "intent": {
       "question": "Determinar si la reanimación dirigida por objetivos hemodinámicos durante 6 horas (terapia temprana dirigida por objetivos, EGDT) reduce la mortalidad por cualquier causa a los 90 días en pacientes con choque séptico identificado tempranamente en el servicio de urgencias, en comparación con la reanimación habitual.",
-      "answer": "La mortalidad a 90 días fue similar, sin diferencia significativa entre los grupos, 29.5% con EGDT frente a 29.2% con tratamiento habitual (riesgo relativo, 1.01; IC 95%, 0.85 a 1.20; p=0.90) , pese a que el grupo EGDT recibió más líquidos intravenosos, fármacos vasoactivos y transfusiones, sin beneficio en ningún desenlace…",
+      "answer": "Choque séptico temprano ya con antibióticos, Inglaterra.",
       "population": "La población fueron adultos de 18 años o más que, dentro de las 6 horas posteriores a su presentación en el servicio de urgencias, tenían una infección conocida o presunta, dos o más criterios del síndrome de respuesta inflamatoria sistémica, y además hipotensión refractaria, presión arterial sistólica menor de 90 mmHg o presión arterial media menor de 65 mmHg pese a al menos 1 litro de líquidos intravenosos en 60 minutos, o…"
     },
     "datePublished": "2026-09-03",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-28"
   },
   "150": {
     "slug": "device-videolaringoscopia-laringoscopia-directa-intubacion-traqueal-adultos-criticos",
@@ -4881,8 +4883,8 @@
     "url": "https://resumenestrials.com/trials/surpass-cvot-tirzepatida-dulaglutida-desenlaces-cardiovasculares-diabetes-tipo-2/",
     "title": "SURPASS-CVOT: desenlaces cardiovasculares con tirzepatida frente a dulaglutida en la diabetes tipo 2",
     "relacionados": [
-      71,
       125,
+      71,
       61
     ],
     "seo_title": "SURPASS-CVOT trial: desenlaces cardiovasculares con tirzepatida frente a dulaglutida en la diabetes tipo 2 | Resúmenes Trials",
@@ -4928,7 +4930,7 @@
       399
     ],
     "seo_title": "TenCRAOS trial: ensayo aleatorizado de tenecteplasa en la oclusión aguda de la arteria central de la retina | Resúmenes Trials",
-    "description": "TenCRAOS: A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y ácido acetilsalicílico, respectivamente…",
+    "description": "TenCRAOS: En 78 adultos europeos con visión muy reducida por oclusión aguda no arterítica de la arteria central de la retina, sin anticoagulación ni alto…",
     "clusters": [
       {
         "name": "Neurología",
@@ -4943,11 +4945,11 @@
     ],
     "intent": {
       "question": "Determinar si la tenecteplasa intravenosa administrada dentro de las 4.5 horas tras el inicio de los síntomas logra mayor recuperación visual que el ácido acetilsalicílico oral en pacientes con oclusión aguda no arterítica de la arteria central de la retina.",
-      "answer": "A los 30 días, la recuperación visual ocurrió en el 20% frente al 24% de los pacientes con tenecteplasa y ácido acetilsalicílico, respectivamente (diferencia de riesgo, -3.7 puntos porcentuales; IC 95% -22.0 a 14.7; P=0.69).",
+      "answer": "En 78 adultos europeos con visión muy reducida por oclusión aguda no arterítica de la arteria central de la retina, sin anticoagulación ni alto riesgo hemorrágico, tratados antes de 4.5 h, recuperó visión a 30 días el 20% con tenecteplasa frente al 24% con ácido acetilsalicílico (diferencia -3.7 puntos; IC 95% -22.0 a 14.7…",
       "population": "La población fue de adultos de al menos 18 años, con oclusión aguda no arterítica de la arteria central de la retina diagnosticada por un oftalmólogo, con una agudeza visual corregida de 1.0 logMAR (logaritmo del mínimo ángulo de resolución; valores más altos indican peor visión) o peor en el ojo afectado (equivalente a una visión decimal de 0.1 o menor, o una fracción de 20/200 o peor) y con posibilidad de recibir tratamiento…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-28"
   },
   "153": {
     "slug": "coralreef-lipids-enlicitide-oral-placebo-reducir-colesterol-ldl",
@@ -5018,7 +5020,7 @@
       378
     ],
     "seo_title": "Betabloqueadores tras un infarto de miocardio con fracción de eyección normal | Resúmenes Trials",
-    "description": "Betabloqueadores tras un infarto de miocardio con fracción de eyección normal: El desenlace primario compuesto ocurrió en el 8.1% frente al 8.3% de los…",
+    "description": "Betabloqueadores tras un infarto de miocardio con fracción de eyección normal: Betabloqueador tras infarto reciente, fracción de eyección ≥50%, sin otra…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5033,11 +5035,11 @@
     ],
     "intent": {
       "question": "Determinar si el tratamiento con un betabloqueador reduce la muerte por cualquier causa, el infarto de miocardio o la insuficiencia cardiaca en pacientes con un infarto reciente y una fracción de eyección ventricular izquierda conservada, de al menos 50%, sin otra indicación para el fármaco.",
-      "answer": "El desenlace primario compuesto ocurrió en el 8.1% frente al 8.3% de los pacientes con betabloqueador y sin él, respectivamente (hazard ratio, 0.97; IC 95%, 0.87 a 1.07; P=0.54).",
+      "answer": "Betabloqueador tras infarto reciente, fracción de eyección ≥50%, sin otra indicación ni contraindicación: 5 ensayos abiertos, 17,801 pacientes, sobre todo europeos y japoneses.",
       "population": "La población fueron adultos con un infarto de miocardio reciente, dentro de los 14 días previos a la aleatorización aunque el límite varió entre 7 y 14 días según el ensayo, y una fracción de eyección ventricular izquierda conservada, de al menos 50%, sin ninguna otra indicación para recibir un betabloqueador. Los pacientes procedían de España, Suecia, Noruega, Dinamarca, Italia, Japón, Estonia y Nueva Zelanda; no se recogió…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "156": {
     "slug": "core-timi-72a-y-core2-timi-olezarsen-hipertrigliceridemia-grave-riesgo-pancreatitis",
@@ -5046,10 +5048,11 @@
     "title": "CORE-TIMI 72a y CORE2-TIMI 72b: olezarsén para el manejo de la hipertrigliceridemia grave y del riesgo de pancreatitis",
     "relacionados": [
       305,
-      394
+      394,
+      454
     ],
     "seo_title": "CORE-TIMI 72a y CORE2-TIMI 72b trial: olezarsén para el manejo de la hipertrigliceridemia grave y del riesgo de pancreatitis | Resúmenes Trials",
-    "description": "CORE-TIMI 72a y CORE2-TIMI 72b: El olezarsén redujo los triglicéridos a los 6 meses 72.2 puntos porcentuales más que el placebo (IC 95%, -81.4 a -63.1…",
+    "description": "CORE-TIMI 72a y CORE2-TIMI 72b: En 2 ensayos con triglicéridos ≥500 mg/dl, sin quilomicronemia familiar, olezarsén los bajó a 6 meses 72.2 y 54.5 puntos…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/core-timi-72a-y-core2-timi-olezarsen-hipertrigliceridemia-grave-riesgo-pancreatitis-16x9.jpg",
@@ -5058,11 +5061,11 @@
     ],
     "intent": {
       "question": "Evaluar si el olezarsén, en dosis de 50 mg u 80 mg mensuales, reduce más que el placebo los triglicéridos a los 6 meses y la incidencia de pancreatitis aguda en personas con hipertrigliceridemia grave.",
-      "answer": "El olezarsén redujo los triglicéridos a los 6 meses 72.2 puntos porcentuales más que el placebo (IC 95%, -81.4 a -63.1; P<0.001) con la dosis de 80 mg en el ensayo CORE-TIMI 72a, y también de forma significativa con 50 mg en ese ensayo (-62.9 puntos porcentuales) y con 50 mg y 80 mg en CORE2-TIMI 72b (-49.2 y -54.5 puntos…",
-      "population": "Población: adultos de al menos 18 años con hipertrigliceridemia grave, definida como un triglicérido en ayunas de 500 mg/dl (5.65 mmol/l) o más, confirmado en dos visitas mientras recibían tratamiento hipolipemiante estable según el estándar local de atención. Fueron mayoritariamente de raza blanca (88.4%), con un 5.4% de raza asiática y un 2.1% de raza negra, y un 12.3% se identificó como hispano o latino, datos…"
+      "answer": "En 2 ensayos con triglicéridos ≥500 mg/dl, sin quilomicronemia familiar, olezarsén los bajó a 6 meses 72.2 y 54.5 puntos porcentuales más que placebo con 80 mg (50 mg: 62.9 y 49.2).",
+      "population": "Población: adultos de al menos 18 años con hipertrigliceridemia grave, es decir, triglicéridos en ayunas de 500 mg/dl (5.65 mmol/l) o más, confirmados en dos visitas con tratamiento hipolipemiante estable según el estándar local. Si en una visita el valor estaba entre 350 y 500 mg/dl, se permitían hasta 2 pruebas más y contaba el promedio. El 88.4% era de raza blanca, el 5.4% asiática y el 2.1% negra, y el 12.3% se identificó…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-28"
   },
   "157": {
     "slug": "fine-one-finerenona-diabetes-tipo-1-enfermedad-renal-cronica",
@@ -5101,9 +5104,11 @@
     "path": "/trials/pisces-aceite-pescado-eventos-cardiovasculares-pacientes-hemodialisis/",
     "url": "https://resumenestrials.com/trials/pisces-aceite-pescado-eventos-cardiovasculares-pacientes-hemodialisis/",
     "title": "PISCES: suplementación con aceite de pescado y eventos cardiovasculares en pacientes en hemodiálisis",
-    "relacionados": [],
+    "relacionados": [
+      97
+    ],
     "seo_title": "PISCES trial: suplementación con aceite de pescado y eventos cardiovasculares en pacientes en hemodiálisis | Resúmenes Trials",
-    "description": "PISCES: La tasa de eventos cardiovasculares graves fue 0.31 frente a 0.61 por 1000 días-paciente (hazard ratio [HR] 0.57; IC 95%, 0.47-0.70; P<0.001) con…",
+    "description": "PISCES: En adultos estables en hemodiálisis de Canadá y Australia, sin sangrado reciente, 4 g diarios de aceite de pescado hasta 3.5 años redujeron la tasa…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5118,11 +5123,11 @@
     ],
     "intent": {
       "question": "Determinar si la suplementación oral diaria con aceite de pescado reduce la tasa de eventos cardiovasculares graves frente a placebo en pacientes con enfermedad renal terminal en hemodiálisis de mantenimiento.",
-      "answer": "La tasa de eventos cardiovasculares graves fue 0.31 frente a 0.61 por 1000 días-paciente (hazard ratio [HR] 0.57; IC 95%, 0.47-0.70; P<0.001) con aceite de pescado frente a placebo.",
+      "answer": "En adultos estables en hemodiálisis de Canadá y Australia, sin sangrado reciente, 4 g diarios de aceite de pescado hasta 3.5 años redujeron la tasa del compuesto de muerte cardiaca, infarto, ictus y amputación: 0.31 por 1000 días-paciente frente a 0.61 con placebo (hazard ratio [HR] 0.57; IC 95%, 0.47-0.70; P<0.001) .",
       "population": "El estudio incluyó a adultos de 18 años o más con enfermedad renal terminal en hemodiálisis de mantenimiento, tres o cuatro veces por semana, clínicamente estables al momento de la inclusión, reclutados en 16 centros principales y 10 satélites de Canadá y Australia. La composición racial y étnica, declarada por los propios participantes, tuvo como grupo más numeroso a las personas blancas (40.0% en el grupo de aceite de…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-29"
+    "dateModified": "2026-12-28"
   },
   "159": {
     "slug": "traction-politica-hospitalaria-acido-tranexamico-reducir-transfusion-cirugia-mayor-no",
@@ -5132,10 +5137,10 @@
     "relacionados": [
       483,
       243,
-      222
+      163
     ],
     "seo_title": "TRACTION trial: política hospitalaria de ácido tranexámico para reducir la transfusión en cirugía mayor no cardiaca | Resúmenes Trials",
-    "description": "TRACTION: Menos transfusión con ácido tranexámico ( 7.4% con ácido tranexámico frente a 9.8% con placebo ; riesgo relativo 0.73; intervalo de confianza del…",
+    "description": "TRACTION: En 10 hospitales canadienses, en cirugía mayor no cardiaca (salvo prótesis de cadera o rodilla) con riesgo de transfusión ≥5% y sin tromboembolia…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/traction-politica-hospitalaria-acido-tranexamico-reducir-transfusion-cirugia-mayor-no-16x9.jpg",
@@ -5144,20 +5149,22 @@
     ],
     "intent": {
       "question": "Determinar si una política hospitalaria de administración de ácido tranexámico durante la cirugía mayor no cardiaca reduce la transfusión de glóbulos rojos sin aumentar de forma clínicamente importante el tromboembolismo venoso.",
-      "answer": "Menos transfusión con ácido tranexámico ( 7.4% con ácido tranexámico frente a 9.8% con placebo ; riesgo relativo 0.73; intervalo de confianza del 95%, 0.61 a 0.86; número necesario a tratar 42 calculado desde los eventos de cada brazo; 37 según el artículo), con tromboembolismo venoso no inferior al placebo (2.1% con ácido…",
-      "population": "Población. Pacientes adultos, de 18 años o más, sometidos a cirugía mayor no cardiaca, definida como cirugía con hospitalización y un riesgo estimado de transfusión de glóbulos rojos del 5% o más, que incluía en general cirugías abiertas o laparoscópicas con una duración prevista de al menos 3 horas. Reclutados en 10 hospitales canadienses; el estudio no reporta la distribución por raza o etnia de los pacientes. Intervención…"
+      "answer": "En 10 hospitales canadienses, en cirugía mayor no cardiaca (salvo prótesis de cadera o rodilla) con riesgo de transfusión ≥5% y sin tromboembolia activa, hubo menos transfusión hospitalaria ( 7.4% con ácido tranexámico frente a 9.8% con placebo ; riesgo relativo [RR] 0.73; IC 95%, 0.61 a 0.86).",
+      "population": "Población. Pacientes adultos, de 18 años o más, sometidos a cirugía mayor no cardiaca, definida como cirugía con hospitalización y un riesgo estimado de transfusión de glóbulos rojos del 5% o más, que incluía en general cirugías abiertas o laparoscópicas con una duración prevista de al menos 3 horas. Reclutados en 10 hospitales canadienses que hacían al menos 100 cirugías no cardiacas al mes y cuyos responsables de anestesia…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-28"
   },
   "160": {
     "slug": "c-tract-terapia-endovascular-sindrome-postrombotico",
     "path": "/trials/c-tract-terapia-endovascular-sindrome-postrombotico/",
     "url": "https://resumenestrials.com/trials/c-tract-terapia-endovascular-sindrome-postrombotico/",
     "title": "C-TRACT: tratamiento endovascular del síndrome postrombótico",
-    "relacionados": [],
+    "relacionados": [
+      219
+    ],
     "seo_title": "C-TRACT trial: tratamiento endovascular del síndrome postrombótico | Resúmenes Trials",
-    "description": "C-TRACT: Menor gravedad del síndrome postrombótico con terapia endovascular (escala de gravedad clínica venosa, VCSS: 8.1 con terapia endovascular vs 10.0 con…",
+    "description": "C-TRACT: Terapia endovascular (stent más antitrombóticos) añadida al cuidado estándar en 225 adultos aleatorizados de EE. UU. con síndrome postrombótico…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/c-tract-terapia-endovascular-sindrome-postrombotico-16x9.jpg",
@@ -5166,11 +5173,11 @@
     ],
     "intent": {
       "question": "Determinar si la terapia endovascular con colocación de stent en la vena ilíaca, sumada al cuidado estándar, reduce la gravedad del síndrome postrombótico a los 6 meses en pacientes con obstrucción ilíaca confirmada por imagen.",
-      "answer": "Menor gravedad del síndrome postrombótico con terapia endovascular (escala de gravedad clínica venosa, VCSS: 8.1 con terapia endovascular vs 10.0 con cuidado estándar ; diferencia −2.0; p=0.001) y mejor calidad de vida, pero con más sangrado (11.6% con terapia endovascular vs 3.6% con cuidado estándar; riesgo relativo 3.22).",
-      "population": "Población. Adultos con síndrome postrombótico moderado o severo, definido por una puntuación de 8 o más en la escala de gravedad clínica venosa (VCSS, Venous Clinical Severity Score), de 10 o más en la escala de Villalta, o la presencia de una úlcera venosa abierta, y con obstrucción de la vena ilíaca confirmada por imagen, oclusión o estenosis del 50% o más. Reclutados en 29 centros de Estados Unidos; el 65.2 a 69.6% eran de…"
+      "answer": "Terapia endovascular (stent más antitrombóticos) añadida al cuidado estándar en 225 adultos aleatorizados de EE.",
+      "population": "Población. Adultos con síndrome postrombótico moderado o severo, es decir, con limitación sustancial de las actividades diarias o de la capacidad de trabajo por síntomas venosos que diera una puntuación de 8 o más en la escala de gravedad clínica venosa (VCSS, Venous Clinical Severity Score) o de 10 o más en la escala de Villalta, o con una úlcera venosa abierta, y con obstrucción de la vena ilíaca confirmada por imagen…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "161": {
     "slug": "optimal-ultrasonido-intravascular-angiografia-guiar-intervencion-tronco-coronario-izquierdo",
@@ -5178,17 +5185,22 @@
     "url": "https://resumenestrials.com/trials/optimal-ultrasonido-intravascular-angiografia-guiar-intervencion-tronco-coronario-izquierdo/",
     "title": "OPTIMAL: intervención coronaria percutánea guiada por ultrasonido intravascular frente a guiada por angiografía en la enfermedad del tronco coronario izquierdo no protegido",
     "relacionados": [
-      164,
       327,
+      164,
       254
     ],
     "seo_title": "OPTIMAL trial: intervención coronaria percutánea guiada por ultrasonido intravascular frente a guiada por angiografía en la enfermedad del tronco coronario izquierdo no protegido | Resúmenes Trials",
-    "description": "OPTIMAL: Sin diferencia significativa en el compuesto primario ( 33.7% con ultrasonido vs 30.9% con angiografía ; hazard ratio [HR] 1.11; IC 95% 0.87 a 1.42…",
+    "description": "OPTIMAL: En intervención percutánea del tronco coronario izquierdo no protegido (sin choque, infarto reciente con ST elevado ni ultrasonido obligado), guiar…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
         "path": "/medicina-interna/cardiovascular/",
         "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
       }
     ],
     "images": [
@@ -5198,11 +5210,11 @@
     ],
     "intent": {
       "question": "Determinar si la guía con ultrasonido intravascular durante la intervención coronaria percutánea reduce, frente a la guía angiográfica sola, un compuesto de accidente cerebrovascular, infarto de miocardio, revascularización o muerte en pacientes con enfermedad de tronco coronario izquierdo no protegido.",
-      "answer": "Sin diferencia significativa en el compuesto primario ( 33.7% con ultrasonido vs 30.9% con angiografía ; hazard ratio [HR] 1.11; IC 95% 0.87 a 1.42; p=0.40).",
-      "population": "Población. Adultos de 18 años o más con enfermedad de tronco coronario izquierdo no protegido, es decir, sin un puente coronario previo y permeable hacia la descendente anterior o la circunfleja, con una estenosis de al menos 50% considerada apta para intervención percutánea, y con isquemia moderada o severa demostrada por pruebas no invasivas o síntomas pese a tratamiento médico óptimo. Reclutados en 28 centros europeos de…"
+      "answer": "En intervención percutánea del tronco coronario izquierdo no protegido (sin choque, infarto reciente con ST elevado ni ultrasonido obligado), guiar con ultrasonido por expertos europeos no redujo significativamente el compuesto de ictus, infarto, revascularización o muerte frente a angiografía (33.7% frente a 30.9%; mediana 2.9…",
+      "population": "Población. Adultos de 18 años o más con enfermedad de tronco coronario izquierdo no protegido, es decir, sin un puente coronario previo y permeable hacia la descendente anterior o la circunfleja, con una estenosis de al menos 50% considerada apta para intervención percutánea, incluidas las lesiones del origen de la descendente anterior, de la circunfleja o de ambas, y con isquemia moderada o severa demostrada por pruebas no…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-28"
   },
   "162": {
     "slug": "majesty-obinutuzumab-tacrolimus-nefropatia-membranosa-primaria",
@@ -5237,6 +5249,7 @@
     "title": "EPCAT III: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla",
     "relacionados": [
       308,
+      159,
       219
     ],
     "seo_title": "EPCAT III trial: rivaroxabán seguido de aspirina frente a aspirina sola tras artroplastia total de cadera o de rodilla | Resúmenes Trials",
@@ -5269,7 +5282,7 @@
     "relacionados": [
       391,
       426,
-      161
+      26
     ],
     "seo_title": "AIR-STEMI trial: revascularización completa guiada por angiografía coronaria funcional en el infarto con elevación del ST | Resúmenes Trials",
     "description": "AIR-STEMI: Menor incidencia del compuesto primario ( 8.9% con guía funcional frente a 13.7% con guía angiográfica ; hazard ratio [HR] 0.62; p<0.001; NNT 21) y…",
@@ -5332,10 +5345,10 @@
     "relacionados": [
       430,
       300,
-      97
+      444
     ],
     "seo_title": "STAREE trial: atorvastatina, eventos cardiovasculares y supervivencia libre de discapacidad en adultos mayores | Resúmenes Trials",
-    "description": "STAREE: Menos eventos cardiovasculares mayores con atorvastatina ( 10.9 con atorvastatina frente a 15.5 con placebo por 1000 personas-año ; hazard ratio (HR)…",
+    "description": "STAREE: Australianos independientes ≥70 años, sin enfermedad cardiovascular, diabetes ni demencia: atorvastatina redujo eventos cardiovasculares mayores (…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -5350,11 +5363,11 @@
     ],
     "intent": {
       "question": "Determinar si atorvastatina reduce los eventos cardiovasculares mayores y prolonga la supervivencia libre de discapacidad en adultos mayores sin enfermedad cardiovascular conocida.",
-      "answer": "Menos eventos cardiovasculares mayores con atorvastatina ( 10.9 con atorvastatina frente a 15.5 con placebo por 1000 personas-año ; hazard ratio (HR) 0.70; IC 95%, 0.61 a 0.82; p<0.001; número necesario a tratar de 37 a una mediana de 5.9 años, según el artículo), sin diferencia significativa en la supervivencia libre de…",
-      "population": "Población. Adultos de 70 años o más que vivían de forma independiente en la comunidad, sin antecedente de enfermedad cardiovascular, diabetes ni demencia. Reclutados en consultorios médicos generales de toda Australia; el 98.3% de los participantes fue clasificado como de raza blanca. Intervención. Atorvastatina oral, 40 mg una vez al día tras un periodo de ajuste de dosis de 4 semanas que inició en 20 mg. Comparador. Placebo…"
+      "answer": "Australianos independientes ≥70 años, sin enfermedad cardiovascular, diabetes ni demencia: atorvastatina redujo eventos cardiovasculares mayores ( 10.9 con atorvastatina frente a 15.5 con placebo por 1000 personas-año ; hazard ratio [HR] 0.70; IC 95%, 0.61 a 0.82), sin diferencia significativa en supervivencia libre de…",
+      "population": "Población. Adultos de 70 años o más que vivían de forma independiente en la comunidad, sin antecedente de enfermedad cardiovascular, diabetes ni demencia. Reclutados en consultorios médicos generales de toda Australia; el 98.3% de los participantes fue clasificado como de raza blanca. Intervención. Atorvastatina oral, 40 mg una vez al día tras un periodo de ajuste de dosis de 4 semanas que inició en 20 mg. Según el protocolo…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-28"
   },
   "167": {
     "slug": "single-af-anticoagulacion-oral-directa-fibrilacion-auricular-riesgo-intermedio-accidente",
@@ -5780,7 +5793,7 @@
     "relacionados": [
       188,
       186,
-      233
+      179
     ],
     "seo_title": "SEPSISPAM trial: objetivo de presión arterial alto frente a bajo en pacientes con shock séptico | Resúmenes Trials",
     "description": "SEPSISPAM: En 776 adultos con shock séptico de 29 centros de Francia, sin diferencia significativa en la mortalidad a 28 días: 36.6% con objetivo de presión…",
@@ -6235,7 +6248,7 @@
       1
     ],
     "seo_title": "SAVE-ICU trial: sedación inhalada con isoflurano en adultos con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica | Resúmenes Trials",
-    "description": "SAVE-ICU: La mortalidad hospitalaria fue del 42.5% con la sedación inhalada frente al 43.8% con la intravenosa , con un riesgo relativo de 0.98 (IC 95%, 0.84…",
+    "description": "SAVE-ICU: En adultos ventilados en Canadá (COVID-19 o PaO2/FiO2 <300), murió en el hospital el 42.5% con isoflurano, más intravenosos si hacía falta, y el…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -6250,11 +6263,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de sedación inhalada con isoflurano reduce la mortalidad hospitalaria frente a la sedación intravenosa habitual en adultos ventilados con insuficiencia respiratoria hipoxémica aguda.",
-      "answer": "La mortalidad hospitalaria fue del 42.5% con la sedación inhalada frente al 43.8% con la intravenosa , con un riesgo relativo de 0.98 (IC 95%, 0.84 a 1.14; p = 0.85) , sin diferencia significativa.",
+      "answer": "En adultos ventilados en Canadá (COVID-19 o PaO2/FiO2 <300), murió en el hospital el 42.5% con isoflurano, más intravenosos si hacía falta, y el 43.8% solo con intravenosos (riesgo relativo 0.98; IC 95%, 0.84 a 1.14), sin diferencia significativa.",
       "population": "La población fueron adultos de 18 años o más con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica invasiva, que llevaban menos de 72 horas con sedación intravenosa y en los que se esperaba que siguieran ventilados al menos hasta el final del día siguiente. Podían tener una insuficiencia respiratoria no relacionada con COVID-19 con una relación PaO2/FiO2 menor de 300 mmHg o bien COVID-19. Se aleatorizaron en…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-28"
   },
   "195": {
     "slug": "vasspr-umbral-umbral-alto-iniciar-vasopresina-shock-septico",
@@ -6299,10 +6312,12 @@
     "url": "https://resumenestrials.com/trials/save-o2-ai-titulacion-autonoma-oxigeno-titulacion-manual-adultos-hospitalizados/",
     "title": "SAVE-O2 AI: titulación autónoma del oxígeno para mantener la normoxemia en adultos con enfermedad aguda",
     "relacionados": [
-      263
+      409,
+      263,
+      1
     ],
     "seo_title": "SAVE-O2 AI trial: titulación autónoma del oxígeno para mantener la normoxemia en adultos con enfermedad aguda | Resúmenes Trials",
-    "description": "SAVE-O2 AI: Los pacientes con titulación autónoma pasaron una media del 85% del tiempo en normoxemia frente al 63% con titulación manual, una diferencia…",
+    "description": "SAVE-O2 AI: En adultos con enfermedad aguda o lesión y 1 a 10 L/min de oxígeno en 4 hospitales de EE.UU., la titulación autónoma, hasta 72 h, logró 85% del…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -6317,11 +6332,11 @@
     ],
     "intent": {
       "question": "Determinar si un sistema que titula el oxígeno de forma autónoma aumenta el tiempo en normoxemia frente a la titulación manual en adultos hospitalizados con oxígeno suplementario.",
-      "answer": "Los pacientes con titulación autónoma pasaron una media del 85% del tiempo en normoxemia frente al 63% con titulación manual, una diferencia ajustada de 21 puntos porcentuales (IC 95%, 18 a 25; p < 0.001) , y menos tiempo en hipoxemia en el secundario clave, sin ajuste por multiplicidad.",
-      "population": "La población fueron adultos hospitalizados en 4 hospitales terciarios de distintas regiones de Estados Unidos por una enfermedad respiratoria aguda, un traumatismo, quemaduras o cirugía urgente, que recibían entre 1 y 10 L/min de oxígeno suplementario. La raza y la etnia fueron autodeclaradas: el 74% y el 71% eran blancos no hispanos, el 17% y el 19% negros no hispanos y el 6% y el 7% hispanos. La pigmentación de la piel se…"
+      "answer": "En adultos con enfermedad aguda o lesión y 1 a 10 L/min de oxígeno en 4 hospitales de EE.UU., la titulación autónoma, hasta 72 h, logró 85% del tiempo en normoxemia (90 a 96%) frente al 63% con la manual: 21 puntos más (IC 95%, 18 a 25; p<0.001); 28 con el oxímetro del equipo y 14 con el del hospital.",
+      "population": "La población fueron adultos hospitalizados en 4 hospitales terciarios de distintas regiones de Estados Unidos por una enfermedad respiratoria aguda, un traumatismo, quemaduras o cirugía urgente, que recibían entre 1 y 10 L/min de oxígeno suplementario. La raza y la etnia fueron autodeclaradas: con titulación autónoma y con titulación manual, en ese orden, el 74% y el 71% eran blancos no hispanos, el 17% y el 19% negros no…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-28"
   },
   "198": {
     "slug": "65-hipotension-permisiva-atencion-habitual-mayores-65-anos-hipotension-vasodilatadora",
@@ -7808,8 +7823,8 @@
     "url": "https://resumenestrials.com/trials/anh-ensayo-aleatorizado-hemodilucion-normovolemica-aguda-cirugia-cardiaca/",
     "title": "ANH: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca",
     "relacionados": [
-      159,
       211,
+      159,
       224
     ],
     "seo_title": "ANH trial: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca | Resúmenes Trials",
@@ -7966,7 +7981,7 @@
       365
     ],
     "seo_title": "REALITY trial: efecto de una estrategia de transfusión sanguínea restrictiva frente a una liberal sobre los eventos cardiovasculares mayores en pacientes con infarto agudo de miocardio y anemia | Resúmenes Trials",
-    "description": "REALITY: Según los autores, la estrategia restrictiva cumplió el criterio de no inferioridad para los eventos cardiovasculares mayores a 30 días en la…",
+    "description": "REALITY: En infarto (Francia/España) con hemoglobina 7-10 g/dl, sin shock ni sangrado masivo, transfundir con ≤8 fue, según los autores, no inferior a ≤10 en…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -7981,11 +7996,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia de transfusión restrictiva, con transfusión solo ante hemoglobina de 8 g/dl o menos, es no inferior a una liberal, con transfusión ante hemoglobina de 10 g/dl o menos, en cuanto a eventos cardiovasculares mayores a 30 días en pacientes hospitalizados por infarto agudo de miocardio con hemoglobina entre 7 y 10 g/dl.",
-      "answer": "Según los autores, la estrategia restrictiva cumplió el criterio de no inferioridad para los eventos cardiovasculares mayores a 30 días en la población según tratamiento: 8.9% con la estrategia restrictiva frente a 11.3% con la liberal (riesgo relativo 0.79; IC unilateral 97.5%, 0 a 1.25; margen 1.25) .",
+      "answer": "En infarto (Francia/España) con hemoglobina 7-10 g/dl, sin shock ni sangrado masivo, transfundir con ≤8 fue, según los autores, no inferior a ≤10 en muerte, ictus, reinfarto o revascularización urgente a 30 días.",
       "population": "Se estudió a adultos hospitalizados por un infarto agudo de miocardio, con o sin elevación del segmento ST, que en algún momento del ingreso tuvieron una hemoglobina entre 7 y 10 g/dl, en hospitales de Francia y España. La raza se registró por autodeclaración: entre quienes tenían el dato, en el grupo restrictivo y en el liberal se declararon blancos el 88.7% y el 82.6%, y norteafricanos el 8.6% y el 11.2%."
     },
     "datePublished": "2026-10-28",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-28"
   },
   "248": {
     "slug": "annexa-i-andexanet-hemorragia-intracerebral-aguda-asociada-inhibidores-factor-xa",
@@ -8485,7 +8500,7 @@
     "relacionados": [
       432,
       354,
-      310
+      462
     ],
     "seo_title": "QWINT-2 trial: insulina efsitora frente a degludec en la diabetes tipo 2 sin tratamiento previo con insulina | Resúmenes Trials",
     "description": "QWINT-2: La efsitora semanal fue no inferior a la degludec diaria: la HbA1c media bajó 1.26 frente a 1.17 puntos, con una diferencia de -0.09 puntos…",
@@ -8777,7 +8792,7 @@
       "population": "La población fueron adultos de 18 años o más con un síndrome coronario agudo, infarto con o sin elevación del ST o angina inestable, en las 6 semanas previas a una primera cirugía de revascularización coronaria aislada, que dieron su consentimiento entre 3 y 14 días después de operarse. Procedían de Dinamarca, Finlandia, Islandia, Noruega y Suecia. Raza y etnia: No reportado, porque no se recogieron."
     },
     "datePublished": "2026-11-04",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "277": {
     "slug": "target-first-suspension-temprana-aspirina-tras-icp-infarto-agudo-miocardio-riesgo",
@@ -9095,9 +9110,7 @@
     "path": "/trials/galflu-vacuna-dosis-alta-influenza-reducir-hospitalizaciones/",
     "url": "https://resumenestrials.com/trials/galflu-vacuna-dosis-alta-influenza-reducir-hospitalizaciones/",
     "title": "GALFLU: vacuna de dosis alta contra la influenza para reducir las hospitalizaciones",
-    "relacionados": [
-      339
-    ],
+    "relacionados": [],
     "seo_title": "GALFLU trial: vacuna de dosis alta contra la influenza para reducir las hospitalizaciones | Resúmenes Trials",
     "description": "GALFLU: Hospitalización por influenza o neumonía en el 0.26% con dosis alta frente al 0.34% con dosis estándar (174 de 67,093 frente a 227 de 66,789…",
     "clusters": [
@@ -9339,11 +9352,11 @@
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
       35,
-      385,
-      58
+      58,
+      385
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
-    "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
+    "description": "CONFIDENCE: En diabetes tipo 2, filtrado renal 30-90, albuminuria 100-5000 mg/g, potasio ≤4.8 y bloqueo renina-angiotensina, iniciar finerenona y…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -9358,11 +9371,11 @@
     ],
     "intent": {
       "question": "Evaluar si iniciar a la vez finerenona y empagliflozina reduce el cociente albúmina/creatinina en orina a los 180 días más que cada fármaco por separado en adultos con enfermedad renal crónica con albuminuria y diabetes tipo 2.",
-      "answer": "A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola (cociente de medias de mínimos cuadrados 0.71 ; IC 95% 0.61 a 0.82; P<0.001) y un 32% más que la empagliflozina sola ( 0.68 ; IC 95% 0.59 a 0.79; P<0.001).",
+      "answer": "En diabetes tipo 2, filtrado renal 30-90, albuminuria 100-5000 mg/g, potasio ≤4.8 y bloqueo renina-angiotensina, iniciar finerenona y empagliflozina bajó la albuminuria a 180 días 29% más que finerenona (0.71; IC 95% 0.61-0.82) y 32% que empagliflozina (0.68; 0.59-0.79).",
       "population": "La población fueron adultos con diabetes tipo 2 y enfermedad renal crónica con albuminuria: hemoglobina glucosilada menor de 11%, tasa de filtración glomerular estimada (TFGe) entre 30 y 90 ml/min/1.73 m² y cociente albúmina/creatinina en orina (CACu) entre 100 y 5000 mg/g. Se exigía tomar desde hacía más de 1 mes un inhibidor de la enzima convertidora de angiotensina (IECA) o un antagonista del receptor de angiotensina II…"
     },
     "datePublished": "2026-11-08",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-28"
   },
   "292": {
     "slug": "glory-1-mazdutida-vez-semana-adultos-chinos-obesidad-sobrepeso",
@@ -9375,7 +9388,7 @@
       319
     ],
     "seo_title": "GLORY-1 trial: mazdutida una vez por semana en adultos chinos con obesidad o sobrepeso | Resúmenes Trials",
-    "description": "GLORY-1: A la semana 32, el peso cambió −10.09% con 4 mg, −12.55% con 6 mg y 0.45% con placebo: diferencias de −10.54 puntos porcentuales (IC 95% −11.83 a…",
+    "description": "GLORY-1: En adultos chinos sin diabetes, con obesidad o con sobrepeso y comorbilidad, el peso cambió a la semana 32 −10.09% con mazdutida 4 mg, −12.55% con 6…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -9390,11 +9403,11 @@
     ],
     "intent": {
       "question": "Evaluar si la mazdutida subcutánea una vez por semana, a 4 o 6 mg, reduce el peso corporal a la semana 32 frente a placebo en adultos chinos con obesidad o con sobrepeso y al menos una enfermedad relacionada con el peso.",
-      "answer": "A la semana 32, el peso cambió −10.09% con 4 mg, −12.55% con 6 mg y 0.45% con placebo: diferencias de −10.54 puntos porcentuales (IC 95% −11.83 a −9.26) con 4 mg y −13.00 puntos porcentuales (IC 95% −14.31 a −11.70) con 6 mg frente a placebo, con P<0.001 en ambas; perdieron al menos 5% del peso el 73.9% con 4 mg, el 82.0% con 6…",
-      "population": "La población fueron adultos chinos de 18 a 75 años con obesidad, definida según los criterios chinos como un índice de masa corporal (IMC) de 28 o más, o con sobrepeso, un IMC de 24 a menos de 28, más al menos una enfermedad relacionada con el peso, como prediabetes, hipertensión, dislipidemia, enfermedad hepática grasa asociada a disfunción metabólica (MAFLD) o apnea obstructiva del sueño. Procedían de 23 hospitales de 11…"
+      "answer": "En adultos chinos sin diabetes, con obesidad o con sobrepeso y comorbilidad, el peso cambió a la semana 32 −10.09% con mazdutida 4 mg, −12.55% con 6 mg y 0.45% con placebo: diferencias de −10.54 (IC 95% −11.83 a −9.26) con 4 mg y −13.00 puntos porcentuales (IC 95% −14.31 a −11.70) con 6 mg.",
+      "population": "La población fueron adultos chinos de 18 a 75 años con obesidad (índice de masa corporal, IMC, de 28 o más, según los criterios chinos) o sobrepeso (IMC de 24 a menos de 28) con al menos una enfermedad relacionada con el peso, como prediabetes, hipertensión, dislipidemia, enfermedad hepática grasa asociada a disfunción metabólica (MAFLD) o apnea obstructiva del sueño. Procedían de 23 hospitales de 11 provincias de China, y el…"
     },
     "datePublished": "2026-11-08",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-28"
   },
   "293": {
     "slug": "bridge-tnk-tenecteplasa-intravenosa-antes-trombectomia-ictus",
@@ -10007,7 +10020,7 @@
       366
     ],
     "seo_title": "SOLARIO trial: pautas de antibiótico cortas o largas en ortopedia | Resúmenes Trials",
-    "description": "SOLARIO: La pauta corta de antibiótico sistémico no fue inferior a la larga: en el análisis primario de la población elegible, el fracaso definitivo en los 12…",
+    "description": "SOLARIO: En adultos de centros europeos operados con intención curativa de infección ortopédica, sin retener el implante, con portador de antibiótico local…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -10022,11 +10035,11 @@
     ],
     "intent": {
       "question": "Determinar si, en adultos operados con intención curativa de una infección ortopédica a los que se implantó un portador de antibiótico local, 7 días o menos de antibiótico sistémico posoperatorio no son inferiores a 4 semanas o más en el fracaso definitivo del tratamiento en los 12 meses siguientes a la cirugía.",
-      "answer": "La pauta corta de antibiótico sistémico no fue inferior a la larga: en el análisis primario de la población elegible, el fracaso definitivo en los 12 meses siguientes a la cirugía ocurrió en el 11.1% frente al 14.1% (diferencia de riesgo -3.0 puntos porcentuales; IC 95%, -9.0 a 3.0; sin valor p informado) , dentro del margen…",
+      "answer": "En adultos de centros europeos operados con intención curativa de infección ortopédica, sin retener el implante, con portador de antibiótico local, sin bacterias totalmente resistentes a él ni otra infección que exija más días, el sistémico corto (≤7 días) no fue inferior al largo (≥4 semanas): fracaso definitivo a 12 meses…",
       "population": "La población fueron adultos de 18 años o más que iban a someterse a una cirugía definitiva, con intención curativa, por una infección ortopédica confirmada y que de ordinario habrían recibido al menos 4 semanas de antibiótico sistémico. No se recogió la raza ni la etnia; según datos generales de los centros, alrededor del 80% de sus pacientes eran blancos europeos. El 71% eran hombres. Participaron 25 centros de Reino Unido…"
     },
     "datePublished": "2026-11-12",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-28"
   },
   "313": {
     "slug": "epos-ii-intervalos-colonoscopia-incidencia-cancer-colorrectal-tras-extirpacion-adenomas",
@@ -10037,7 +10050,7 @@
       176
     ],
     "seo_title": "EPoS II trial: intervalos de colonoscopia e incidencia de cáncer colorrectal tras la extirpación de adenomas | Resúmenes Trials",
-    "description": "EPoS II: En este análisis interino a 5.5 años, la incidencia acumulada de cáncer colorrectal fue del 0.77% con la primera colonoscopia a los 5 años frente al…",
+    "description": "EPoS II: Tras extirpar adenomas de alto riesgo, sin otros previos, con colonoscopia de calidad, cáncer colorrectal a 5.5 años: 0.77% con primera vigilancia a…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/epos-ii-intervalos-colonoscopia-incidencia-cancer-colorrectal-tras-extirpacion-adenomas-16x9.jpg",
@@ -10046,11 +10059,11 @@
     ],
     "intent": {
       "question": "Determinar si, tras extirpar adenomas de alto riesgo, empezar la vigilancia con colonoscopia a los 5 años no es inferior a empezarla a los 3 años en la incidencia acumulada de cáncer colorrectal.",
-      "answer": "En este análisis interino a 5.5 años, la incidencia acumulada de cáncer colorrectal fue del 0.77% con la primera colonoscopia a los 5 años frente al 0.82% a los 3 años (diferencia de menos 0.05 puntos porcentuales; límite superior del intervalo de confianza unilateral del 99.12%, 0.68 puntos, por debajo del margen de no…",
+      "answer": "Tras extirpar adenomas de alto riesgo, sin otros previos, con colonoscopia de calidad, cáncer colorrectal a 5.5 años: 0.77% con primera vigilancia a los 5 años frente a 0.82% a los 3: no inferior por poco (límite superior 0.68 puntos; margen 0.7).",
       "population": "La población fueron hombres y mujeres de 40 a 74 años, sin cáncer ni adenomas previos, a quienes se les había extirpado por completo en una colonoscopia de calidad al menos un adenoma de alto riesgo: un adenoma de 10 mm o más, con displasia de alto grado o con componente velloso, o de 3 a 10 adenomas de cualquier tipo. Procedían de 49 centros de endoscopia de ocho países europeos. Raza y etnia: No reportado, porque el ensayo…"
     },
     "datePublished": "2026-11-12",
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-28"
   },
   "314": {
     "slug": "attain-osa-orforglipron-apnea-obstructiva-sueno-resultados-2-ensayos-clinicos-aleatorizados",
@@ -10063,7 +10076,7 @@
       272
     ],
     "seo_title": "ATTAIN-OSA trial: orforglipron para la apnea obstructiva del sueño, resultados de 2 ensayos clínicos aleatorizados | Resúmenes Trials",
-    "description": "ATTAIN-OSA: En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y…",
+    "description": "ATTAIN-OSA: Adultos con apnea obstructiva del sueño moderada a grave e IMC ≥27, sin diabetes; a 52 semanas, con orforglipron frente a placebo, el índice…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -10078,11 +10091,11 @@
     ],
     "intent": {
       "question": "Evaluar el efecto del orforglipron oral una vez al día frente a placebo sobre la apnea obstructiva del sueño moderada a grave en adultos con obesidad o sobrepeso, en pacientes sin presión positiva en la vía aérea (ensayo 1) y con ella (ensayo 2).",
-      "answer": "En el ensayo 1 (sin presión positiva en la vía aérea), el índice de apnea-hipopnea bajó en media 17.8 frente a 4.5 eventos/h con orforglipron y placebo (diferencia −13.2; IC 95%, −17.7 a −8.7; P < .001); en el ensayo 2 (usuarios de presión positiva, con el IAH medido tras 7 días sin ella), 17.3 frente a 5.3 eventos/h (diferencia…",
-      "population": "Se estudió a adultos con apnea obstructiva del sueño (AOS) moderada a grave, es decir, un índice de apnea-hipopnea (IAH) de 15 eventos por hora o más en polisomnografía de lectura central, y un índice de masa corporal (IMC) de 27 o más. El ensayo 1 incluyó a quienes no podían o no querían usar presión positiva en la vía aérea (PAP); el ensayo 2, a usuarios de PAP desde hacía 3 meses o más. Se excluyó, entre otros, la diabetes…"
+      "answer": "Adultos con apnea obstructiva del sueño moderada a grave e IMC ≥27, sin diabetes; a 52 semanas, con orforglipron frente a placebo, el índice apnea-hipopnea bajó 17.8 frente a 4.5 eventos/h sin presión positiva y 17.3 frente a 5.3 en sus usuarios (7 días sin ella), sin mejora significativa del deterioro diurno.",
+      "population": "Se estudió a adultos con apnea obstructiva del sueño (AOS) moderada a grave, es decir, un índice de apnea-hipopnea (IAH) de 15 eventos por hora o más en polisomnografía de lectura central, y un índice de masa corporal (IMC) de 27 o más. El ensayo 1 incluyó a quienes no podían o no querían usar presión positiva en la vía aérea (PAP); el ensayo 2, a usuarios de PAP desde hacía 3 meses o más, salvo aquellos para quienes no era…"
     },
     "datePublished": "2026-11-13",
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-28"
   },
   "315": {
     "slug": "acacia-hcm-aficamten-miocardiopatia-hipertrofica-no-obstructiva-sintomatica",
@@ -10154,9 +10167,9 @@
     "url": "https://resumenestrials.com/trials/transcend-setmelanotida-tratamiento-obesidad-hipotalamica-adquirida/",
     "title": "TRANSCEND: setmelanotida para el tratamiento de la obesidad hipotalámica adquirida",
     "relacionados": [
-      341,
       319,
-      270
+      270,
+      341
     ],
     "seo_title": "TRANSCEND trial: setmelanotida para el tratamiento de la obesidad hipotalámica adquirida | Resúmenes Trials",
     "description": "TRANSCEND: A las 52 semanas tras la escalada, el cambio medio estimado del IMC fue de -16.5% con setmelanotida frente a 3.3% con placebo (diferencia -19.8…",
@@ -10514,7 +10527,7 @@
       294
     ],
     "seo_title": "TETON-2 trial: treprostinil inhalado para la fibrosis pulmonar idiopática | Resúmenes Trials",
-    "description": "TETON-2: A las 52 semanas, la mediana estimada del cambio de la capacidad vital forzada (FVC) fue de −49.9 ml con treprostinil inhalado y −136.4 ml con…",
+    "description": "TETON-2: En fibrosis pulmonar idiopática con capacidad vital forzada (FVC) ≥45% del predicho, sin obstrucción aérea, fracaso ni intolerancia a prostaciclinas…",
     "clusters": [
       {
         "name": "Neumología",
@@ -10529,11 +10542,11 @@
     ],
     "intent": {
       "question": "Evaluar si el treprostinil inhalado, frente a placebo, reduce la caída de la capacidad vital forzada a las 52 semanas en pacientes con fibrosis pulmonar idiopática.",
-      "answer": "A las 52 semanas, la mediana estimada del cambio de la capacidad vital forzada (FVC) fue de −49.9 ml con treprostinil inhalado y −136.4 ml con placebo (diferencia de Hodges-Lehmann 95.6 ml ; IC 95% 52.2 a 139.0; P<0.001).",
-      "population": "Se incluyó a adultos de 40 años o más con fibrosis pulmonar idiopática (FPI) diagnosticada según la guía internacional de 2018, con revisión central de la tomografía de alta resolución y, si la había, de la biopsia quirúrgica, y con una capacidad vital forzada (FVC, por su sigla en inglés) de al menos el 45% del predicho. Procedían de 107 centros de 16 países de Latinoamérica, Europa y Asia-Pacífico, fuera de Estados Unidos y…"
+      "answer": "En fibrosis pulmonar idiopática con capacidad vital forzada (FVC) ≥45% del predicho, sin obstrucción aérea, fracaso ni intolerancia a prostaciclinas, fuera de EE.",
+      "population": "Se incluyó a adultos de 40 años o más con fibrosis pulmonar idiopática (FPI) diagnosticada según la guía internacional de 2018, con revisión central de la tomografía de alta resolución y, si la había, de la biopsia quirúrgica, y con una capacidad vital forzada (FVC, por su sigla en inglés) de al menos el 45% del predicho. Procedían de 107 centros de 16 países de Latinoamérica, Europa, Israel y Asia-Pacífico, fuera de Estados…"
     },
     "datePublished": "2026-11-16",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-28"
   },
   "330": {
     "slug": "vayhit2-ianalumab-mas-eltrombopag-trombocitopenia-inmunitaria",
@@ -10834,9 +10847,7 @@
     "path": "/trials/centerstone-eficacia-tratamiento-baloxavir-prevenir-transmision-influenza/",
     "url": "https://resumenestrials.com/trials/centerstone-eficacia-tratamiento-baloxavir-prevenir-transmision-influenza/",
     "title": "CENTERSTONE: eficacia del tratamiento con baloxavir para prevenir la transmisión de la influenza",
-    "relacionados": [
-      283
-    ],
+    "relacionados": [],
     "seo_title": "CENTERSTONE trial: eficacia del tratamiento con baloxavir para prevenir la transmisión de la influenza | Resúmenes Trials",
     "description": "CENTERSTONE: Hasta el día 5, la transmisión de influenza confirmada por PCR a los convivientes fue de 9.5% con baloxavir frente a 13.4% con placebo…",
     "clusters": [
@@ -10865,11 +10876,10 @@
     "url": "https://resumenestrials.com/trials/advance-htn-eficacia-seguridad-lorundrostat-pacientes-hipertension-no-controlada/",
     "title": "Advance-HTN: eficacia y seguridad del lorundrostat en pacientes con hipertensión no controlada",
     "relacionados": [
-      281,
-      291
+      281
     ],
     "seo_title": "Advance-HTN trial: eficacia y seguridad del lorundrostat en pacientes con hipertensión no controlada | Resúmenes Trials",
-    "description": "Advance-HTN: A las 12 semanas, la diferencia de medias de mínimos cuadrados frente a placebo en el cambio de la presión sistólica media de 24 horas fue de…",
+    "description": "Advance-HTN: Adultos de Estados Unidos con hipertensión no controlada con 2 o 3 fármacos, filtración ≥45 ml/min, sin potasio alto ni sodio bajo: a 12 semanas…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/advance-htn-eficacia-seguridad-lorundrostat-pacientes-hipertension-no-controlada-16x9.jpg",
@@ -10878,11 +10888,11 @@
     ],
     "intent": {
       "question": "Evaluar la eficacia y la seguridad del lorundrostat a dosis estable de 50 mg o con ajuste a 100 mg frente a placebo, sumado a un régimen antihipertensivo estandarizado, para reducir la presión sistólica media de 24 horas en adultos con hipertensión no controlada o resistente.",
-      "answer": "A las 12 semanas, la diferencia de medias de mínimos cuadrados frente a placebo en el cambio de la presión sistólica media de 24 horas fue de -7.9 mm Hg con 50 mg estables (IC 97.5% -13.3 a -2.6; P=0.001) y de -6.5 mm Hg con ajuste a 100 mg (IC 97.5% -11.8 a -1.2; P=0.006) .",
+      "answer": "Adultos de Estados Unidos con hipertensión no controlada con 2 o 3 fármacos, filtración ≥45 ml/min, sin potasio alto ni sodio bajo: a 12 semanas, la sistólica de 24 h bajó 7.9 mm Hg más que placebo con lorundrostat 50 mg (IC 97.5% 2.6 a 13.3) y 6.5 con ajuste (19 de 94 subieron a 100 mg; IC 1.2 a 11.8); con placebo bajó 7.4.",
       "population": "La población fueron adultos que tomaban de dos a cinco antihipertensivos y tenían en consulta una sistólica de 140 a 180 mm Hg con diastólica de 65 a 110 mm Hg, o una diastólica de 90 a 110 mm Hg. Dejaban su tratamiento y pasaban 3 semanas con un régimen estandarizado: olmesartán 40 mg diarios más indapamida 2.5 mg o hidroclorotiazida 25 mg, con amlodipino 10 mg si tomaban de tres a cinco fármacos, y placebo en simple ciego…"
     },
     "datePublished": "2026-11-17",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-28"
   },
   "341": {
     "slug": "gemini-1-ribupatida-vez-semana-perder-peso-adultos-china-sobrepeso-u",
@@ -10895,7 +10905,7 @@
       270
     ],
     "seo_title": "GEMINI-1 trial: ribupatida una vez por semana para perder peso en adultos de China con sobrepeso u obesidad | Resúmenes Trials",
-    "description": "GEMINI-1: A la semana 48, el cambio medio estimado del peso fue de -10.7%, -16.4% y -17.7% con ribupatida 2, 4 y 6 mg, frente a -1.4% con placebo (diferencias…",
+    "description": "GEMINI-1: En 567 adultos de China sin diabetes, con IMC ≥28, o ≥24 y comorbilidad, sin haber dejado agonistas de GLP-1 por seguridad o intolerancia, el peso…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -10910,11 +10920,11 @@
     ],
     "intent": {
       "question": "Evaluar la eficacia y la seguridad de la ribupatida subcutánea una vez por semana (dosis objetivo de 2, 4 o 6 mg) frente a placebo, sumada a modificación del estilo de vida, para reducir el peso corporal en adultos de China con sobrepeso u obesidad sin diabetes.",
-      "answer": "A la semana 48, el cambio medio estimado del peso fue de -10.7%, -16.4% y -17.7% con ribupatida 2, 4 y 6 mg, frente a -1.4% con placebo (diferencias de -9.3 [IC 95% -11.4 a -7.3], -15.0 [IC 95% -17.1 a -12.9] y -16.3 [IC 95% -18.4 a -14.2] puntos porcentuales; P<0.001 para todas).",
+      "answer": "En 567 adultos de China sin diabetes, con IMC ≥28, o ≥24 y comorbilidad, sin haber dejado agonistas de GLP-1 por seguridad o intolerancia, el peso cambió a 48 semanas -10.7%, -16.4% y -17.7% con ribupatida 2, 4 y 6 mg, frente a -1.4% con placebo (diferencia con 6 mg, -16.3 puntos porcentuales; IC 95% -18.4 a -14.2; P<0.001).",
       "population": "Población: adultos de China, de 18 años o más y sin diabetes, con un índice de masa corporal (IMC) de 28 o más, o de 24 o más con al menos una comorbilidad ligada al peso, como prediabetes o hipertensión, según los umbrales chinos de obesidad y sobrepeso. Entre el 92.2% y el 97.9% de cada grupo se declaró de etnia han. Intervención: ribupatida (HRS9531), un agonista dual de los receptores del polipéptido insulinotrópico…"
     },
     "datePublished": "2026-11-18",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-28"
   },
   "342": {
     "slug": "gemini-1-y-gemini-2-tolebrutinib-teriflunomida-esclerosis-multiple-recurrente",
@@ -11010,7 +11020,7 @@
       405
     ],
     "seo_title": "EXPECTS trial: alteplasa para el ictus isquémico de la circulación posterior entre las 4.5 y las 24 horas | Resúmenes Trials",
-    "description": "EXPECTS: La independencia funcional a 90 días (Rankin de 0 a 2) se logró en el 89.6% con alteplasa frente al 72.6% con tratamiento estándar (riesgo relativo…",
+    "description": "EXPECTS: En chinos con ictus posterior mayormente leve y Rankin previo 0-1, sin hipodensidad precoz extensa, trombectomía planeada ni contraindicaciones, la…",
     "clusters": [
       {
         "name": "Neurología",
@@ -11025,11 +11035,11 @@
     ],
     "intent": {
       "question": "Determinar si la alteplasa intravenosa administrada entre las 4.5 y las 24 horas tras el inicio aumenta la independencia funcional a 90 días, frente al tratamiento médico estándar, en adultos con ictus isquémico de la circulación posterior sin hipodensidad precoz extensa en la tomografía y sin trombectomía planeada.",
-      "answer": "La independencia funcional a 90 días (Rankin de 0 a 2) se logró en el 89.6% con alteplasa frente al 72.6% con tratamiento estándar (riesgo relativo ajustado 1.16 ; IC 95% 1.03 a 1.30; p=0.01).",
+      "answer": "En chinos con ictus posterior mayormente leve y Rankin previo 0-1, sin hipodensidad precoz extensa, trombectomía planeada ni contraindicaciones, la alteplasa a 4.5-24 h dio más independencia funcional a 90 días: 89.6% frente a 72.6% con terapia estándar (riesgo relativo [RR] ajustado 1.16; IC 95% 1.03 a 1.30).",
       "population": "La población fueron adultos con ictus isquémico agudo de la circulación posterior, atendidos entre 4.5 y 24 horas después del inicio y sin trombectomía planeada; el artículo pide 18 años o más, y el protocolo, más de 18. En el ictus del despertar o sin testigos, el inicio era el punto medio entre la última vez que se vio bien al paciente y el hallazgo de los síntomas. El diagnóstico se confirmaba con resonancia magnética (RM)…"
     },
     "datePublished": "2026-11-18",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-28"
   },
   "346": {
     "slug": "select-gca-ensayo-fase-3-upadacitinib-arteritis-celulas-gigantes",
@@ -12259,8 +12269,8 @@
     "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
     "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
     "relacionados": [
-      291,
       353,
+      291,
       395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
@@ -12649,8 +12659,7 @@
     "title": "LIXIPARK: ensayo de lixisenatida en la enfermedad de Parkinson temprana",
     "relacionados": [
       317,
-      395,
-      353
+      395
     ],
     "seo_title": "LIXIPARK trial: ensayo de lixisenatida en la enfermedad de Parkinson temprana | Resúmenes Trials",
     "description": "LIXIPARK: En 156 personas de 40-75 años con Parkinson de menos de 3 años, Hoehn-Yahr <3, tratado, sin fluctuaciones motoras, deterioro cognitivo, diabetes ni…",
@@ -12932,7 +12941,7 @@
     "relacionados": [
       404,
       293,
-      345
+      91
     ],
     "seo_title": "CHILL-ART trial: solución salina enfriada intraarterial durante la trombectomía endovascular para el ictus isquémico agudo | Resúmenes Trials",
     "description": "CHILL-ART: En un ensayo abierto hecho solo en China, con 262 adultos aleatorizados por ictus isquémico agudo con oclusión de la carótida interna o del…",
@@ -13705,8 +13714,8 @@
     "title": "REPRIEVE: pitavastatina para prevenir la enfermedad cardiovascular en la infección por VIH",
     "relacionados": [
       444,
-      166,
-      30
+      30,
+      166
     ],
     "seo_title": "REPRIEVE trial: pitavastatina para prevenir la enfermedad cardiovascular en la infección por VIH | Resúmenes Trials",
     "description": "REPRIEVE: La pitavastatina redujo los eventos cardiovasculares mayores frente al placebo: 4.81 frente a 7.32 por 1000 personas-año (hazard ratio 0.65 ; IC 95%…",
@@ -13803,7 +13812,7 @@
     "relacionados": [
       272,
       289,
-      314
+      456
     ],
     "seo_title": "GZGI trial: agonista oral diario del receptor de GLP-1 orforglipron en adultos con obesidad | Resúmenes Trials",
     "description": "GZGI: En adultos sin diabetes, con obesidad, o con sobrepeso y alguna enfermedad asociada, el peso bajó a las 26 semanas entre un 8.6% con 12 mg y un 12.6%…",
@@ -13965,8 +13974,8 @@
     "title": "ELAN: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular",
     "relacionados": [
       29,
-      167,
-      36
+      36,
+      167
     ],
     "seo_title": "ELAN trial: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular | Resúmenes Trials",
     "description": "ELAN: En adultos con ictus isquémico agudo y fibrilación auricular se comparó empezar el anticoagulante oral directo temprano (primeras 48 horas desde el…",
@@ -14062,8 +14071,8 @@
     "title": "iTADS: efecto del sexo del donante sobre la mortalidad del receptor en la transfusión",
     "relacionados": [
       247,
-      365,
-      224
+      224,
+      365
     ],
     "seo_title": "iTADS trial: efecto del sexo del donante sobre la mortalidad del receptor en la transfusión | Resúmenes Trials",
     "description": "iTADS: En este ensayo aleatorizado, con pacientes que recibieron hematíes en tres centros académicos canadienses, la supervivencia no mostró diferencia…",
@@ -14526,7 +14535,8 @@
     "title": "TEAM: movilización activa temprana durante la ventilación mecánica en la UCI",
     "relacionados": [
       249,
-      47
+      47,
+      2
     ],
     "seo_title": "TEAM trial: movilización activa temprana durante la ventilación mecánica en la UCI | Resúmenes Trials",
     "description": "TEAM: En 750 adultos aleatorizados con ventilación mecánica invasiva, estables para movilizarse, independientes antes del ingreso y sin lesión cerebral aguda…",
@@ -14734,7 +14744,7 @@
     "relacionados": [
       258,
       473,
-      425
+      426
     ],
     "seo_title": "POST-PCI trial: prueba funcional sistemática o atención habitual en pacientes de alto riesgo después de una intervención coronaria percutánea | Resúmenes Trials",
     "description": "POST-PCI: En un ensayo abierto con 1706 pacientes con rasgos de alto riesgo tratados con una intervención coronaria percutánea, aleatorizados y analizados por…",
@@ -15016,8 +15026,8 @@
     "url": "https://resumenestrials.com/trials/secure-estrategia-polipildora-prevencion-cardiovascular-secundaria/",
     "title": "SECURE: estrategia con polipíldora en la prevención cardiovascular secundaria",
     "relacionados": [
-      444,
       30,
+      444,
       454
     ],
     "seo_title": "SECURE trial: estrategia con polipíldora en la prevención cardiovascular secundaria | Resúmenes Trials",
@@ -15054,7 +15064,7 @@
     "relacionados": [
       459,
       448,
-      237
+      388
     ],
     "seo_title": "BAOCHE trial: ensayo de la trombectomía de 6 a 24 horas después de un ictus por oclusión de la arteria basilar | Resúmenes Trials",
     "description": "BAOCHE: En un ensayo abierto con 217 pacientes chinos de 18 a 80 años analizados por intención de tratar, con un ictus por oclusión de la arteria basilar, o…",
