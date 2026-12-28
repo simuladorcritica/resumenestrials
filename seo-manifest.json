@@ -625,8 +625,8 @@
     "title": "Tigris: hemoadsorción con polimixina B en el shock séptico endotóxico",
     "relacionados": [
       9,
-      168,
-      2
+      2,
+      168
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
     "description": "Tigris: En shock séptico endotóxico murió a 28 días el 39% con polimixina B frente al 45% con control . Con datos del ensayo previo EUPHRATES, razón de momios…",
@@ -7537,8 +7537,8 @@
     "title": "MILD-MT: ensayo de terapia endovascular en el ictus leve por oclusión de un gran vaso",
     "relacionados": [
       237,
-      447,
-      383
+      491,
+      447
     ],
     "seo_title": "MILD-MT trial: ensayo de terapia endovascular en el ictus leve por oclusión de un gran vaso | Resúmenes Trials",
     "description": "MILD-MT: Una escala de Rankin de 0 o 1 a los 90 días se alcanzó en el 69.4% con trombectomía frente al 50.0% con tratamiento médico solo (razón de momios…",
@@ -12355,9 +12355,9 @@
     "url": "https://resumenestrials.com/trials/laste-trombectomia-ictus-infarto-extenso-tamano-no-restringido/",
     "title": "LASTE: trombectomía para el ictus con un infarto extenso de tamaño no restringido",
     "relacionados": [
+      491,
       448,
-      447,
-      237
+      447
     ],
     "seo_title": "LASTE trial: trombectomía para el ictus con un infarto extenso de tamaño no restringido | Resúmenes Trials",
     "description": "LASTE: A los 90 días, la mediana de la escala de Rankin modificada fue de 4 con trombectomía frente a 6 con tratamiento médico solo ( razón de momios…",
@@ -14211,8 +14211,8 @@
     "title": "ANGEL-ASPECT: ensayo de tratamiento endovascular para el ictus isquémico agudo con infarto extenso",
     "relacionados": [
       448,
-      388,
-      236
+      491,
+      388
     ],
     "seo_title": "ANGEL-ASPECT trial: ensayo de tratamiento endovascular para el ictus isquémico agudo con infarto extenso | Resúmenes Trials",
     "description": "ANGEL-ASPECT: El ensayo incluyó en China a pacientes de 18 a 80 años con ictus isquémico de menos de 24 horas, oclusión de un vaso grande de la circulación…",
@@ -14340,8 +14340,8 @@
     "title": "SELECT2: ensayo de la trombectomía endovascular en los ictus isquémicos extensos",
     "relacionados": [
       447,
-      388,
-      459
+      491,
+      388
     ],
     "seo_title": "SELECT2 trial: ensayo de la trombectomía endovascular en los ictus isquémicos extensos | Resúmenes Trials",
     "description": "SELECT2: En 352 pacientes aleatorizados, de 18 a 85 años, con ictus isquémico de menos de 24 horas, sin discapacidad previa, con infarto extenso en la imagen…",
@@ -15056,7 +15056,7 @@
     "relacionados": [
       459,
       448,
-      388
+      237
     ],
     "seo_title": "BAOCHE trial: ensayo de la trombectomía de 6 a 24 horas después de un ictus por oclusión de la arteria basilar | Resúmenes Trials",
     "description": "BAOCHE: En un ensayo abierto con 217 pacientes chinos de 18 a 80 años analizados por intención de tratar, con un ictus por oclusión de la arteria basilar, o…",
@@ -15531,6 +15531,42 @@
       "question": "Evaluar si, en pacientes en coma tras una parada cardiaca con patrones rítmicos o periódicos en el electroencefalograma, suprimirlos con anticonvulsivos y sedantes además del tratamiento habitual reduce el mal resultado neurológico a 3 meses, frente al tratamiento habitual solo.",
       "answer": "En adultos en coma tras una parada cardiaca con patrones rítmicos o periódicos en un electroencefalograma continuo empezado en las primeras 24 horas, en su mayoría descargas periódicas generalizadas, intentar suprimirlos con anticonvulsivos y sedantes durante al menos 48 horas no dio una diferencia significativa en el mal…",
       "population": "La población fueron adultos en coma (8 puntos o menos en la escala de coma de Glasgow, de 3 a 15, peor cuanto más baja) reanimados de una parada cardiaca, con monitorización continua del electroencefalograma (EEG) empezada en las primeras 24 horas y actividad rítmica o periódica en el trazado. Son descargas u ondas que se repiten a 0.5 por segundo o más y que pueden reflejar crisis epilépticas o, sin más, un daño cerebral…"
+    },
+    "datePublished": "2026-12-28"
+  },
+  "491": {
+    "slug": "rescue-japan-limit-tratamiento-endovascular-ictus-agudo-region-isquemica-extensa",
+    "path": "/trials/rescue-japan-limit-tratamiento-endovascular-ictus-agudo-region-isquemica-extensa/",
+    "url": "https://resumenestrials.com/trials/rescue-japan-limit-tratamiento-endovascular-ictus-agudo-region-isquemica-extensa/",
+    "title": "RESCUE-Japan LIMIT: tratamiento endovascular para el ictus agudo con una región isquémica extensa",
+    "relacionados": [
+      447,
+      448,
+      388
+    ],
+    "seo_title": "RESCUE-Japan LIMIT trial: tratamiento endovascular para el ictus agudo con una región isquémica extensa | Resúmenes Trials",
+    "description": "RESCUE-Japan LIMIT: En Japón, en los 202 pacientes del análisis principal (los 203 aleatorizados menos uno, que retiró el consentimiento), sin discapacidad…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      },
+      {
+        "name": "Neurología",
+        "path": "/medicina-interna/neurologia/",
+        "url": "https://resumenestrials.com/medicina-interna/neurologia/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/rescue-japan-limit-tratamiento-endovascular-ictus-agudo-region-isquemica-extensa-16x9.jpg",
+      "https://resumenestrials.com/images/trials/rescue-japan-limit-tratamiento-endovascular-ictus-agudo-region-isquemica-extensa-4x3.jpg",
+      "https://resumenestrials.com/images/trials/rescue-japan-limit-tratamiento-endovascular-ictus-agudo-region-isquemica-extensa-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si añadir el tratamiento endovascular al tratamiento médico aumenta la proporción de pacientes con una puntuación de 0 a 3 en la escala de Rankin modificada a los 90 días, frente al tratamiento médico solo, en el ictus isquémico agudo por oclusión de un gran vaso con un infarto extenso (ASPECTS de 3 a 5).",
+      "answer": "En Japón, en los 202 pacientes del análisis principal (los 203 aleatorizados menos uno, que retiró el consentimiento), sin discapacidad previa relevante y con ictus isquémico agudo de al menos 6 puntos en la escala NIHSS (gravedad, de 0 a 42), por oclusión de la carótida interna o del segmento M1 de la cerebral media e infarto…",
+      "population": "La población fueron adultos con un ictus isquémico agudo por oclusión de la arteria carótida interna o del primer segmento (M1) de la arteria cerebral media y un infarto ya extenso en la imagen, tratados en 45 hospitales de Japón; todos eran de Asia oriental. La extensión se midió con la escala ASPECTS (puntuación precoz por tomografía del Programa de Ictus de Alberta), que va de 0 a 10 y resta puntos por cada zona dañada…"
     },
     "datePublished": "2026-12-28"
   }
