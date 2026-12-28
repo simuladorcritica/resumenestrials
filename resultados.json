@@ -1,5 +1,55 @@
 [
  {
+  "id": 492,
+  "tipo": "razon",
+  "desenlace": "Los dos primarios, con una mediana de seguimiento de 4 años: tofacitinib (grupos de 5 y de 10 mg dos veces al día, juntos) frente a un inhibidor del TNF",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menor riesgo con tofacitinib",
+   "Mayor riesgo con tofacitinib"
+  ],
+  "filas": [
+   {
+    "grupo": "Eventos cardiovasculares mayores",
+    "valor": "1.33",
+    "inferior": "0.91",
+    "superior": "1.94",
+    "cita": "hazard ratio 1.33; IC 95%, 0.91 a 1.94",
+    "pdf": {
+     "archivo": "ORAL Surveillance - Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis.pdf",
+     "pagina": 1,
+     "texto": "The hazard ratios were 1.33 (95% confidence interval [CI], 0.91 to 1.94"
+    }
+   },
+   {
+    "grupo": "Cáncer, salvo el de piel no melanoma",
+    "valor": "1.48",
+    "inferior": "1.04",
+    "superior": "2.09",
+    "cita": "hazard ratio 1.48; IC 95%, 1.04 a 2.09",
+    "pdf": {
+     "archivo": "ORAL Surveillance - Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis.pdf",
+     "pagina": 1,
+     "texto": "1.48 (95% CI, 1.04 to 2.09"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "ORAL Surveillance - Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis.pdf",
+   "pagina": 1,
+   "texto": "The coprimary end points were adjudicated MACE and cancers"
+  },
+  "margen": {
+   "valor": "1.8",
+   "cita": "el límite superior de cada intervalo debía quedar por debajo de 1.8",
+   "pdf": {
+    "archivo": "ORAL Surveillance - Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis.pdf",
+    "pagina": 1,
+    "texto": "upper boundary of the two-sided 95% confidence interval for the hazard ratio was less than 1.8"
+   }
+  }
+ },
+ {
   "id": 491,
   "tipo": "razon",
   "desenlace": "Puntuación de 0 a 3 en la escala de Rankin modificada a los 90 días (camina sin ayuda), tratamiento endovascular más médico frente a médico solo",

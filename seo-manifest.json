@@ -3642,8 +3642,7 @@
     "title": "NLST: reducción de la mortalidad por cáncer de pulmón con el cribado mediante tomografía computarizada de baja dosis",
     "relacionados": [
       176,
-      331,
-      242
+      331
     ],
     "seo_title": "NLST trial: reducción de la mortalidad por cáncer de pulmón con el cribado mediante tomografía computarizada de baja dosis | Resúmenes Trials",
     "description": "NLST: La mortalidad por cáncer de pulmón fue menor con la tomografía de baja dosis: 247 muertes por 100,000 personas-año frente a 309 con radiografía de…",
@@ -3765,7 +3764,7 @@
     "relacionados": [
       153,
       102,
-      30
+      444
     ],
     "seo_title": "BROADWAY trial: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular | Resúmenes Trials",
     "description": "BROADWAY: El obicetrapib redujo el colesterol LDL un 29.9% frente a un aumento de 2.7% con placebo (diferencia -32.6 puntos; IC95% -35.8 a -29.5; p<0.001)…",
@@ -7836,8 +7835,7 @@
     "title": "DeLLphi-305: mantenimiento con tarlatamab-durvalumab en el cáncer de pulmón de células pequeñas en estadio extendido",
     "relacionados": [
       173,
-      172,
-      112
+      172
     ],
     "seo_title": "DeLLphi-305 trial: mantenimiento con tarlatamab-durvalumab en el cáncer de pulmón de células pequeñas en estadio extendido | Resúmenes Trials",
     "description": "DeLLphi-305: En cáncer de pulmón de células pequeñas extendido, ECOG 0 o 1 y sin progresión tras quimioinmunoterapia, sumar tarlatamab al durvalumab prolongó…",
@@ -9886,7 +9884,7 @@
     "relacionados": [
       163,
       261,
-      282
+      219
     ],
     "seo_title": "PEPPER trial: prevención de la tromboembolia venosa tras el reemplazo total de cadera o de rodilla | Resúmenes Trials",
     "description": "PEPPER: En el análisis por protocolo, con un margen de 0.69 puntos porcentuales, el ácido acetilsalicílico no cumplió el criterio de no inferioridad en muerte…",
@@ -11039,8 +11037,7 @@
     "url": "https://resumenestrials.com/trials/select-gca-ensayo-fase-3-upadacitinib-arteritis-celulas-gigantes/",
     "title": "SELECT-GCA: ensayo de fase 3 de upadacitinib para la arteritis de células gigantes",
     "relacionados": [
-      402,
-      478
+      402
     ],
     "seo_title": "SELECT-GCA trial: ensayo de fase 3 de upadacitinib para la arteritis de células gigantes | Resúmenes Trials",
     "description": "SELECT-GCA: Con upadacitinib 15 mg y reducción de glucocorticoides en 26 semanas, la remisión sostenida en la semana 52 fue del 46.4% , frente al 29.0% con…",
@@ -12652,7 +12649,8 @@
     "title": "LIXIPARK: ensayo de lixisenatida en la enfermedad de Parkinson temprana",
     "relacionados": [
       317,
-      395
+      395,
+      353
     ],
     "seo_title": "LIXIPARK trial: ensayo de lixisenatida en la enfermedad de Parkinson temprana | Resúmenes Trials",
     "description": "LIXIPARK: En 156 personas de 40-75 años con Parkinson de menos de 3 años, Hoehn-Yahr <3, tratado, sin fluctuaciones motoras, deterioro cognitivo, diabetes ni…",
@@ -14681,8 +14679,8 @@
     "url": "https://resumenestrials.com/trials/waterfall-reanimacion-liquidos-agresiva-moderada-pancreatitis-aguda/",
     "title": "WATERFALL: reanimación con líquidos agresiva o moderada en la pancreatitis aguda",
     "relacionados": [
-      305,
-      210
+      210,
+      305
     ],
     "seo_title": "WATERFALL trial: reanimación con líquidos agresiva o moderada en la pancreatitis aguda | Resúmenes Trials",
     "description": "WATERFALL: En un ensayo abierto con 249 pacientes aleatorizados y analizados por intención de tratar, adultos con pancreatitis aguda, hasta 24 horas de dolor…",
@@ -15238,8 +15236,7 @@
     "title": "RECOVERY: baricitinib en pacientes hospitalizados con COVID-19 y metaanálisis actualizado",
     "relacionados": [
       64,
-      402,
-      346
+      402
     ],
     "seo_title": "RECOVERY trial: baricitinib en pacientes hospitalizados con COVID-19 y metaanálisis actualizado | Resúmenes Trials",
     "description": "RECOVERY: En un ensayo abierto de plataforma, en 159 hospitales del Reino Unido, se aleatorizó y analizó por intención de tratar a 8156 pacientes desde 2 años…",
@@ -15567,6 +15564,33 @@
       "question": "Evaluar si añadir el tratamiento endovascular al tratamiento médico aumenta la proporción de pacientes con una puntuación de 0 a 3 en la escala de Rankin modificada a los 90 días, frente al tratamiento médico solo, en el ictus isquémico agudo por oclusión de un gran vaso con un infarto extenso (ASPECTS de 3 a 5).",
       "answer": "En Japón, en los 202 pacientes del análisis principal (los 203 aleatorizados menos uno, que retiró el consentimiento), sin discapacidad previa relevante y con ictus isquémico agudo de al menos 6 puntos en la escala NIHSS (gravedad, de 0 a 42), por oclusión de la carótida interna o del segmento M1 de la cerebral media e infarto…",
       "population": "La población fueron adultos con un ictus isquémico agudo por oclusión de la arteria carótida interna o del primer segmento (M1) de la arteria cerebral media y un infarto ya extenso en la imagen, tratados en 45 hospitales de Japón; todos eran de Asia oriental. La extensión se midió con la escala ASPECTS (puntuación precoz por tomografía del Programa de Ictus de Alberta), que va de 0 a 10 y resta puntos por cada zona dañada…"
+    },
+    "datePublished": "2026-12-28"
+  },
+  "492": {
+    "slug": "oral-surveillance-riesgo-cardiovascular-cancer-tofacitinib-artritis-reumatoide",
+    "path": "/trials/oral-surveillance-riesgo-cardiovascular-cancer-tofacitinib-artritis-reumatoide/",
+    "url": "https://resumenestrials.com/trials/oral-surveillance-riesgo-cardiovascular-cancer-tofacitinib-artritis-reumatoide/",
+    "title": "ORAL Surveillance: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide",
+    "relacionados": [],
+    "seo_title": "ORAL Surveillance trial: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide | Resúmenes Trials",
+    "description": "ORAL Surveillance: En 4362 personas tratadas (análisis de seguridad), de 50 años o más, con artritis reumatoide activa pese al metotrexato, al menos un factor…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/oral-surveillance-riesgo-cardiovascular-cancer-tofacitinib-artritis-reumatoide-16x9.jpg",
+      "https://resumenestrials.com/images/trials/oral-surveillance-riesgo-cardiovascular-cancer-tofacitinib-artritis-reumatoide-4x3.jpg",
+      "https://resumenestrials.com/images/trials/oral-surveillance-riesgo-cardiovascular-cancer-tofacitinib-artritis-reumatoide-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Comprobar si tofacitinib, analizando juntos los grupos de 5 mg y de 10 mg dos veces al día, no es inferior a un inhibidor del factor de necrosis tumoral en eventos cardiovasculares adversos mayores y en cáncer, en personas de 50 años o más con artritis reumatoide activa pese al metotrexato y al menos un factor de riesgo cardiovascular.",
+      "answer": "En 4362 personas tratadas (análisis de seguridad), de 50 años o más, con artritis reumatoide activa pese al metotrexato, al menos un factor de riesgo cardiovascular y sin cáncer previo, tofacitinib no demostró ser no inferior a un inhibidor del factor de necrosis tumoral (TNF) en eventos cardiovasculares adversos mayores ni en…",
+      "population": "La población fueron personas de 50 años o más con artritis reumatoide activa, moderada o grave, pese al metotrexato, y al menos un factor de riesgo cardiovascular: tabaquismo actual, hipertensión, colesterol de las lipoproteínas de alta densidad por debajo de 40 mg/dl, diabetes, antecedentes familiares de enfermedad coronaria precoz, artritis con manifestaciones fuera de las articulaciones o enfermedad coronaria previa…"
     },
     "datePublished": "2026-12-28"
   }

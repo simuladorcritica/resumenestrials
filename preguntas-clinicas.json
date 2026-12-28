@@ -6207,6 +6207,49 @@
           "frase": "el protocolo amplió el plazo para aleatorizar, de 4.5 horas desde la última vez que se vio bien al paciente a 6 horas, o de 6 a 24 si la secuencia FLAIR de la resonancia (recuperación de la inversión con atenuación de líquido) no mostraba aún la lesión"
         }
       }
+    },
+    {
+      "id": 492,
+      "fecha": "2026-12-28",
+      "huella": "584f34a06fc3cd48",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "ORAL Surveillance: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "ORAL Surveillance: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "ORAL Surveillance: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "filtrado glomerular por debajo de 60 ml/min"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "insuficiencia cardiaca de clase III o IV"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "ORAL Surveillance: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "ORAL Surveillance: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "ORAL Surveillance: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "ORAL Surveillance: riesgo cardiovascular y de cáncer con tofacitinib en la artritis reumatoide"
+        }
+      }
     }
   ],
   "preguntas": [
