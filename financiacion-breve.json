@@ -14,10 +14,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "3": {
-   "de": "ccb7b622e7c8",
-   "pago": "Patient-Centered Outcomes Research Institute (PCORI) y NHLBI.",
+   "de": "01d93a388d60",
+   "pago": "PCORI y NHLBI, con apoyo complementario de otros institutos de los National Institutes of Health, la Agency for Healthcare Research and Quality y el Departamento de Defensa de Estados Unidos.",
    "papel": "Las instituciones financiadoras no participaron en el diseño, la conducción, el análisis ni la redacción.",
-   "conflictos": "Sí: algunos autores recibieron apoyo parcial de Octapharma, Sedana Medical, ABSS Solutions y Quantum Leap Healthcare Collaborative."
+   "conflictos": "Sí: algunos autores, apoyo parcial de Octapharma, Sedana Medical, ABSS Solutions o Quantum Leap; otros, más vínculos con la industria. Ninguno, con los fabricantes de ketamina o etomidato que lista el suplemento."
   },
   "4": {
    "de": "65682a58922f",
@@ -26,10 +26,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "5": {
-   "de": "4f783a734100",
+   "de": "85cebd413f12",
    "pago": "NIHR Health Technology Assessment Programme y Belfast Health and Social Care Trust Charitable Trust Fund (Reino Unido): financiación pública y benéfica.",
-   "papel": "Los financiadores no participaron en el diseño, el análisis, la redacción ni el envío para publicación.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "papel": "Los financiadores no participaron en el diseño, el análisis ni la redacción. El promotor, el Belfast Health and Social Care Trust, al que están afiliados cuatro autores, tampoco en la recogida o el análisis, según el protocolo.",
+   "conflictos": "Sí: McAuley, último autor, es director científico de programas del NIHR, financiador del ensayo, y declara consultorías con farmacéuticas. Ninguno declara vínculos con fabricantes de los fármacos evaluados."
   },
   "6": {
    "de": "1f7608671f7c",
@@ -38,10 +38,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "7": {
-   "de": "3206e0571f3e",
+   "de": "4111fd7a03a0",
    "pago": "Fondos públicos: Consejo Nacional de Salud e Investigación Médica de Australia e Institutos Canadienses de Investigación en Salud.",
-   "papel": "Sin patrocinio comercial del producto estudiado.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "papel": "El George Institute, patrocinador principal y dueño de la propiedad intelectual de la formulación, gestionó el ensayo en Australia y allí se analizaron los datos; el artículo afirma que los patrocinadores no intervinieron.",
+   "conflictos": "Sí: varios autores, entre ellos el último, trabajan en el George Institute, dueño de la propiedad intelectual de la formulación. Ninguno declara interés financiero en el fabricante, Verita Pharma; algunos, lazos con la industria."
   },
   "8": {
    "de": "ff2b1816148a",
@@ -68,10 +68,10 @@
    "conflictos": "No: los autores declaran no tener conflictos de interés; la autora de correspondencia tiene una beca de investigación del CNPq."
   },
   "12": {
-   "de": "47396abb497f",
+   "de": "45e616cbc81d",
    "pago": "Instituto Nacional de Diabetes y Enfermedades Digestivas y Renales (NIDDK) de los Institutos Nacionales de Salud de Estados Unidos, sin otra fuente declarada.",
    "papel": "El artículo no describe el papel del financiador.",
-   "conflictos": "Sí: el primer autor declara becas, financiación u honorarios de Vantive Healthcare, Novartis, Baxter y otras empresas; Kianoush Kashani y Paul Palevsky declaran vínculos con la industria. Los demás, ninguno."
+   "conflictos": "Sí: el primer autor tiene en trámite una patente de un algoritmo para retirar líquido en la terapia continua y vínculos con Vantive, Baxter, Novartis y otras; Kashani y Palevsky, también con la industria. Los demás, ninguno."
   },
   "13": {
    "de": "0cd842427b2f",
@@ -122,10 +122,10 @@
    "conflictos": "Sí: varios autores, incluido el último, John A. Kellum, son empleados actuales o antiguos de Spectral Medical y poseen acciones; el estadístico recibió honorarios de la empresa."
   },
   "21": {
-   "de": "92a5601b868a",
+   "de": "790a88b5e1e5",
    "pago": "Centro de Excelencia en Nefrología de Cuidados Críticos del King Chulalongkorn Memorial Hospital, en Bangkok, una fuente académica.",
-   "papel": "Ninguna empresa figura entre los financiadores; ningún autor recibió honorarios ni financiación de empresas relacionadas con tecnologías extracorpóreas o de reemplazo renal.",
-   "conflictos": "No: los autores declaran no tener conflictos de interés relevantes para este estudio."
+   "papel": "El artículo no describe el papel del financiador; cuatro de los seis autores pertenecen a ese centro y tres de ellos figuran en el análisis de los datos.",
+   "conflictos": "No: los autores declaran no tener conflictos de interés relevantes para este estudio, ni haber recibido durante el ensayo honorarios o financiación de empresas de tecnologías extracorpóreas o de reemplazo renal."
   },
   "22": {
    "de": "f8cdc7449511",
@@ -296,10 +296,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "50": {
-   "de": "bf095dcbfae9",
+   "de": "c9e5a3f9c368",
    "pago": "Las propias instituciones participantes, entre ellas el Hospital Italiano de Buenos Aires; no se recibió financiamiento externo.",
-   "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "papel": "Los autores asumen la plena responsabilidad del diseño y la conducción. El protocolo inicial preveía que la empresa INMUNOVA aportara logística y equipo para medir anticuerpos; no consta que llegara a participar.",
+   "conflictos": "Sin verificar: no se pudieron revisar los formularios de conflictos de interés. Dos autores pertenecen a la Fundación Instituto Leloir, donde se desarrolló la prueba COVIDAR, usada en el ensayo para medir anticuerpos."
   },
   "51": {
    "de": "8ebed6c032a5",
@@ -404,9 +404,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "68": {
-   "de": "c4d5e7136c09",
-   "pago": "Fondos públicos del National Heart, Lung, and Blood Institute (NHLBI), mediante trece subvenciones.",
-   "papel": "Ninguna empresa figura entre los financiadores; el artículo no reporta que el fabricante del cisatracurio haya donado el medicamento ni financiado el estudio.",
+   "de": "cc8c93d45003",
+   "pago": "Fondos públicos del National Heart, Lung, and Blood Institute (NHLBI), mediante trece subvenciones. El artículo no reporta que el fabricante del cisatracurio haya donado el medicamento ni financiado el estudio.",
+   "papel": "El NHLBI nombró el comité de datos y seguridad y respaldó detener el ensayo. Patrocinó el centro coordinador, en el Massachusetts General Hospital, institución de Hayden, Thompson y Ulysse, que recogió y analizó los datos.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "69": {
@@ -416,10 +416,10 @@
    "conflictos": "Sí: Douglas, Self y Semler declararon vínculos con Baxter Healthcare; el primer autor, consultoría y opciones sobre acciones de Diagnostic Robotics y Prenosis; otros, varias compañías."
   },
   "70": {
-   "de": "8e23df4fc85b",
-   "pago": "Financiación mixta, mayoritariamente pública (gobierno flamenco y Universidad Católica de Lovaina); Baxter Healthcare aportó una subvención sin restricciones que cubrió menos de un tercio de los costos totales del estudio.",
-   "papel": "Baxter no participó en el diseño, la recogida, el análisis o la interpretación de los datos, ni en el manuscrito ni en la decisión de enviarlo; fabricaba las principales fórmulas parenterales del ensayo y las vitaminas.",
-   "conflictos": "Sí: 16 de los 18 autores anotan la subvención de Baxter; el coautor Wilmer declaró consultoría y honorarios como conferencista de Baxter Corporation fuera del trabajo presentado."
+   "de": "170f1bcf3b6d",
+   "pago": "Mixta, mayoritariamente pública (gobierno flamenco, Fundación de Investigación de Flandes, Universidad Católica de Lovaina y sus hospitales); Baxter Healthcare aportó menos de un tercio, sin restricciones.",
+   "papel": "Baxter no participó en el diseño, los datos, el manuscrito ni la decisión de enviarlo; fabricaba las principales fórmulas parenterales del ensayo y las vitaminas.",
+   "conflictos": "Sí: 16 de los 18 autores anotan la subvención de Baxter; Wilmer, uno de los cuatro autores que diseñaron el estudio, declaró además consultoría y honorarios como conferencista de Baxter Corporation."
   },
   "71": {
    "de": "77d2d8cbad5c",

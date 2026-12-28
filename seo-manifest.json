@@ -79,7 +79,7 @@
       150
     ],
     "seo_title": "RSI trial: ketamina o etomidato para la intubación traqueal de adultos en estado crítico | Resúmenes Trials",
-    "description": "RSI: Mortalidad a 28 días sin diferencia significativa ( 28.1% vs 29.1% ; diferencia −0.8 puntos; IC 95%, −4.5 a 2.9; p=0.65) y colapso cardiovascular…",
+    "description": "RSI: En adultos críticos sin trauma, intubados de urgencia, la mortalidad intrahospitalaria a 28 días no difirió significativamente: 28.1% con ketamina frente…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -94,11 +94,11 @@
     ],
     "intent": {
       "question": "Determinar si la ketamina reduce la mortalidad frente al etomidato como inductor en la intubación de urgencia del paciente crítico.",
-      "answer": "Mortalidad a 28 días sin diferencia significativa ( 28.1% vs 29.1% ; diferencia −0.8 puntos; IC 95%, −4.5 a 2.9; p=0.65) y colapso cardiovascular aparentemente más frecuente con ketamina (22.1% vs 17.0%; secundario, IC no ajustado por multiplicidad).",
+      "answer": "En adultos críticos sin trauma, intubados de urgencia, la mortalidad intrahospitalaria a 28 días no difirió significativamente: 28.1% con ketamina frente a 29.1% con etomidato (diferencia ajustada −0.8 puntos; IC 95%, −4.5 a 2.9; p=0.65), sin descartar diferencias pequeñas.",
       "population": "Población. Adultos de 18 años o más, en estado crítico, sometidos a intubación traqueal de urgencia con un fármaco para inducir la anestesia, en un servicio de urgencias o una unidad de cuidados intensivos de Estados Unidos. La distribución por raza o grupo étnico fue de alrededor de 59% blancos no hispanos, 25% negros no hispanos, 11% hispanos y 5% de otros grupos. Intervención. Ketamina intravenosa para la inducción de la…"
     },
     "datePublished": "2026-08-15",
-    "dateModified": "2026-11-04"
+    "dateModified": "2026-12-27"
   },
   "4": {
     "slug": "logical-oxigeno-conservador-oxigeno-liberal-paciente-inconsciente-tras-paro-cardiaco",
@@ -106,8 +106,8 @@
     "url": "https://resumenestrials.com/trials/logical-oxigeno-conservador-oxigeno-liberal-paciente-inconsciente-tras-paro-cardiaco/",
     "title": "LOGICAL: oxígeno conservador en pacientes sin respuesta tras un paro cardiaco",
     "relacionados": [
-      170,
       60,
+      170,
       251
     ],
     "seo_title": "LOGICAL trial: oxígeno conservador en pacientes sin respuesta tras un paro cardiaco | Resúmenes Trials",
@@ -146,7 +146,7 @@
       269
     ],
     "seo_title": "MARCH trial: carbocisteína o solución salina hipertónica en la insuficiencia respiratoria aguda | Resúmenes Trials",
-    "description": "MARCH: Sin diferencia significativa en la duración de la ventilación mecánica, ni con carbocisteína (mediana 186.1 vs 172.7 h ; HR 0.96; IC 95%, 0.87 a 1.05…",
+    "description": "MARCH: En adultos ventilados con secreciones difíciles, mediana hasta respirar sin soporte o morir, sin diferencia significativa: 186.1 h con carbocisteína…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -161,11 +161,11 @@
     ],
     "intent": {
       "question": "Determinar si la carbocisteína o la solución salina hipertónica, añadidas al cuidado habitual, acortan la duración de la ventilación mecánica en el adulto crítico con insuficiencia respiratoria aguda y secreciones difíciles de aclarar.",
-      "answer": "Sin diferencia significativa en la duración de la ventilación mecánica, ni con carbocisteína (mediana 186.1 vs 172.7 h ; HR 0.96; IC 95%, 0.87 a 1.05; p=0.34) ni con solución salina (184.5 vs 174.3 h; HR 1.00; IC 95%, 0.91 a 1.10; p=0.98).",
+      "answer": "En adultos ventilados con secreciones difíciles, mediana hasta respirar sin soporte o morir, sin diferencia significativa: 186.1 h con carbocisteína frente a 172.7 sin ella (HR 0.96; IC 95%, 0.87-1.05) y 184.5 con salina hipertónica frente a 174.3 sin ella (HR 1.00; 0.91-1.10); HR <1: más ventilación.",
       "population": "Población. Adultos de 16 años o más, en estado crítico, que recibían ventilación mecánica invasiva por una insuficiencia respiratoria aguda y potencialmente reversible, y que presentaban secreciones difíciles de movilizar con el manejo habitual de la vía aérea, según el juicio del equipo tratante. La distribución por raza fue de alrededor de 86% blancos, 3% asiáticos y 2% negros, con cerca de un 8% de origen desconocido…"
     },
     "datePublished": "2026-08-15",
-    "dateModified": "2026-11-05"
+    "dateModified": "2026-12-27"
   },
   "6": {
     "slug": "soda-bic-bicarbonato-sodio-placebo-adulto-critico-acidosis-metabolica-shock",
@@ -202,11 +202,10 @@
     "title": "SuDDICU: descontaminación selectiva del tubo digestivo durante la ventilación en la UCI",
     "relacionados": [
       143,
-      212,
-      182
+      212
     ],
     "seo_title": "SuDDICU trial: descontaminación selectiva del tubo digestivo durante la ventilación en la UCI | Resúmenes Trials",
-    "description": "SuDDICU: La mortalidad intrahospitalaria a 90 días fue del 27.9% con descontaminación frente al 29.5% con cuidados habituales , sin diferencia significativa…",
+    "description": "SuDDICU: En adultos ventilados en cuidados intensivos, la mortalidad intrahospitalaria a 90 días no difirió significativamente: 27.9% con descontaminación…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -226,11 +225,11 @@
     ],
     "intent": {
       "question": "Determinar si la descontaminación selectiva del tubo digestivo reduce la mortalidad intrahospitalaria a 90 días frente a los cuidados habituales en adultos que reciben ventilación mecánica en cuidados intensivos.",
-      "answer": "La mortalidad intrahospitalaria a 90 días fue del 27.9% con descontaminación frente al 29.5% con cuidados habituales , sin diferencia significativa (razón de momios 0.94; IC 95%, 0.84 a 1.05), aunque el intervalo no descarta un efecto clínicamente importante.",
+      "answer": "En adultos ventilados en cuidados intensivos, la mortalidad intrahospitalaria a 90 días no difirió significativamente: 27.9% con descontaminación frente a 29.5% con cuidados habituales (razón de momios 0.94; IC 95%, 0.84 a 1.05; no descarta efecto importante).",
       "population": "La población fueron adultos ingresados en unidades de cuidados intensivos médico-quirúrgicas de Australia y Canadá que recibían ventilación mecánica invasiva a través de un tubo endotraqueal y en quienes se preveía que la necesitarían más allá del día siguiente a su ingreso o, si se intubaron ya en la unidad, más allá del día siguiente a la intubación; también se incluyó a quienes acabaron necesitando ventilación durante más…"
     },
     "datePublished": "2026-08-15",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "8": {
     "slug": "expres-puntaje-predictivo-extubacion-reducir-reintubacion-cuidados-intensivos",
@@ -368,14 +367,14 @@
     "slug": "relieve-aki-ultrafiltracion-neta-restrictiva-liberal-lesion-renal-aguda",
     "path": "/trials/relieve-aki-ultrafiltracion-neta-restrictiva-liberal-lesion-renal-aguda/",
     "url": "https://resumenestrials.com/trials/relieve-aki-ultrafiltracion-neta-restrictiva-liberal-lesion-renal-aguda/",
-    "title": "RELIEVE-AKI: estrategias alternativas de tasa de ultrafiltración neta en la lesión renal aguda: ensayo clínico aleatorizado de factibilidad",
+    "title": "RELIEVE-AKI: estrategias alternativas de tasa de ultrafiltración neta en la lesión renal aguda",
     "relacionados": [
       21,
-      135,
-      225
+      225,
+      228
     ],
-    "seo_title": "RELIEVE-AKI trial: estrategias alternativas de tasa de ultrafiltración neta en la lesión renal aguda: ensayo clínico aleatorizado de factibilidad | Resúmenes Trials",
-    "description": "RELIEVE-AKI: La separación en la tasa media de ultrafiltración administrada fue mínima, de 2.05 mL/kg/h en el grupo liberal frente a 1.81 en el restrictivo…",
+    "seo_title": "RELIEVE-AKI trial: estrategias alternativas de tasa de ultrafiltración neta en la lesión renal aguda | Resúmenes Trials",
+    "description": "RELIEVE-AKI: Ensayo de factibilidad en 97 adultos con lesión renal aguda en terapia renal continua: ultrafiltración neta media de 2.05 mL/kg/h en el grupo…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -390,11 +389,11 @@
     ],
     "intent": {
       "question": "Evaluar la factibilidad de mantener en la práctica clínica dos estrategias alternativas, restrictiva y liberal, de tasa de ultrafiltración neta durante la terapia de reemplazo renal continuo en adultos con lesión renal aguda.",
-      "answer": "La separación en la tasa media de ultrafiltración administrada fue mínima, de 2.05 mL/kg/h en el grupo liberal frente a 1.81 en el restrictivo (el artículo reporta una diferencia de 0.26, con un intervalo de confianza del 95% de −0.61 a 0.09 que no la contiene; P ajustada=0.4), sin diferencia significativa y por debajo del…",
-      "population": "La población fueron adultos con lesión renal aguda en estadio 3 que ya habían iniciado terapia de reemplazo renal continuo y en quienes se anticipaba la necesidad de retirar líquido durante al menos 48 horas. En cuanto a la etnia, el 90.7% era de raza blanca y el 6.2% de raza negra. Se excluyó, entre otros, a quienes tenían edema pulmonar que exigía retirada urgente de líquido, una infusión masiva de líquidos, diálisis crónica…"
+      "answer": "Ensayo de factibilidad en 97 adultos con lesión renal aguda en terapia renal continua: ultrafiltración neta media de 2.05 mL/kg/h en el grupo liberal frente a 1.81 en el restrictivo , sin diferencia significativa y bajo la meta de separación (0.53).",
+      "population": "La población fueron adultos con lesión renal aguda en estadio 3 que ya habían iniciado terapia de reemplazo renal continuo y en quienes se anticipaba la necesidad de retirar líquido durante al menos 48 horas. En cuanto a la etnia, el 90.7% era de raza blanca y el 6.2% de raza negra. Se excluyó, entre otros, a quienes tenían edema pulmonar que exigía retirada urgente de líquido (en el protocolo 1.8, solo si no estaban…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-27"
   },
   "13": {
     "slug": "swift-sangre-total-prehospitalaria-hemocomponentes-hemorragia-traumatica-grave",
@@ -430,10 +429,10 @@
     "relacionados": [
       13,
       142,
-      224
+      487
     ],
     "seo_title": "TOWAR trial: reanimación prehospitalaria con sangre total tipo O en el trauma y la hemorragia | Resúmenes Trials",
-    "description": "TOWAR: La mortalidad a 30 días fue del 25.9% con sangre total frente al 20.5% con hemocomponentes (odds ratio [OR] ajustado 1.24; intervalo de confianza [IC]…",
+    "description": "TOWAR: En 993 pacientes con trauma y riesgo de shock hemorrágico, la mortalidad a 30 días fue del 25.9% con sangre total frente al 20.5% con hemocomponentes…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/towar-sangre-total-tipo-prehospitalaria-hemocomponentes-trauma-hemorragia-16x9.jpg",
@@ -442,11 +441,11 @@
     ],
     "intent": {
       "question": "Determinar si la transfusión prehospitalaria de hasta 2 unidades de sangre total tipo O de título bajo reduce la mortalidad a 30 días frente a los hemocomponentes en pacientes con lesión traumática y riesgo de shock hemorrágico.",
-      "answer": "La mortalidad a 30 días fue del 25.9% con sangre total frente al 20.5% con hemocomponentes (odds ratio [OR] ajustado 1.24; intervalo de confianza [IC] del 95%, 0.87 a 1.76; P=0.24), sin diferencia significativa.",
-      "population": "La población fueron pacientes de 18 a 90 años con una lesión traumática que motivó una transfusión prehospitalaria por riesgo de shock hemorrágico, atendidos por bases médicas aéreas en Estados Unidos y Canadá. Para entrar debían haber tenido al menos un episodio de hipotensión, definida como una presión arterial sistólica de 90 mm Hg o menos, junto con taquicardia, definida como una frecuencia cardiaca de 108 latidos por…"
+      "answer": "En 993 pacientes con trauma y riesgo de shock hemorrágico, la mortalidad a 30 días fue del 25.9% con sangre total frente al 20.5% con hemocomponentes (odds ratio ajustado 1.24; IC 95%, 0.87 a 1.76; P=0.24), sin diferencia significativa; el intervalo no descarta ni confirma un aumento del riesgo.",
+      "population": "La población fueron pacientes de 18 a 90 años con una lesión traumática que motivó una transfusión prehospitalaria por riesgo de shock hemorrágico, atendidos por bases médicas aéreas en Estados Unidos y Canadá, que los trasladaban desde el lugar de la lesión o desde el servicio de urgencias de otro hospital (venía de otro hospital el 29.2% del total: 29.1% con sangre total y 29.5% con hemocomponentes). Para entrar debían haber…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "15": {
     "slug": "smart-decision-suspension-continuacion-betabloqueador-tras-infarto-miocardio",
@@ -523,17 +522,12 @@
       282
     ],
     "seo_title": "HI-PEITHO trial: fibrinólisis dirigida por catéter y facilitada por ultrasonido en la embolia pulmonar aguda | Resúmenes Trials",
-    "description": "HI-PEITHO: El desenlace combinado a 7 días ocurrió en el 4.0% con la intervención frente al 10.3% con anticoagulación sola (RR 0.39; IC 95% 0.20-0.77…",
+    "description": "HI-PEITHO: En embolia pulmonar de riesgo intermedio con distrés, el compuesto a 7 días (muerte por embolia, deterioro o recurrencia) fue del 4.0% con…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
         "path": "/medicina-critica/ventilacion-respiratoria/",
         "url": "https://resumenestrials.com/medicina-critica/ventilacion-respiratoria/"
-      },
-      {
-        "name": "Neurocríticos",
-        "path": "/medicina-critica/neurocriticos/",
-        "url": "https://resumenestrials.com/medicina-critica/neurocriticos/"
       },
       {
         "name": "Neumología",
@@ -548,11 +542,11 @@
     ],
     "intent": {
       "question": "Determinar si la fibrinólisis dirigida por catéter y facilitada por ultrasonido, sumada a anticoagulación, es superior a la anticoagulación sola para reducir un desenlace combinado de muerte relacionada con la embolia, deterioro o colapso cardiorrespiratorio o recurrencia sintomática a 7 días en la embolia pulmonar aguda de riesgo intermedio.",
-      "answer": "El desenlace combinado a 7 días ocurrió en el 4.0% con la intervención frente al 10.3% con anticoagulación sola (RR 0.39; IC 95% 0.20-0.77; P=0.005), impulsado por menos deterioro cardiorrespiratorio.",
+      "answer": "En embolia pulmonar de riesgo intermedio con distrés, el compuesto a 7 días (muerte por embolia, deterioro o recurrencia) fue del 4.0% con fibrinólisis por catéter y anticoagulación y del 10.3% con anticoagulación sola (RR 0.39; IC 95% 0.20-0.77; P=0.005), sobre todo por menos deterioro.",
       "population": "La población fueron adultos de 18 a 80 años con embolia pulmonar aguda de riesgo intermedio, confirmada por angiografía pulmonar por tomografía en al menos una arteria pulmonar principal o lobar proximal. El 15.8% se identificó con una raza distinta de la blanca. Para ingresar debían tener una relación entre el diámetro telediastólico del ventrículo derecho y el del izquierdo de 1.0 o mayor, troponina elevada y al menos dos…"
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-27"
   },
   "18": {
     "slug": "vesalius-cv-evolocumab-pacientes-infarto-miocardio-ni-ictus-previos",
@@ -630,8 +624,8 @@
     "title": "Tigris: hemoadsorción con polimixina B en el shock séptico endotóxico",
     "relacionados": [
       9,
-      2,
-      147
+      147,
+      2
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
     "description": "Tigris: La mortalidad a 28 días fue del 39% con polimixina B frente al 45% con el tratamiento estándar , con una probabilidad posterior de beneficio del…",
@@ -663,10 +657,10 @@
     "relacionados": [
       228,
       193,
-      226
+      12
     ],
     "seo_title": "E-CRRT trial: comparación de la duración del circuito entre los abordajes de integración y de separación en pacientes con oxigenación por membrana extracorpórea que requieren terapia de reemplazo renal continua: ensayo controlado aleatorizado | Resúmenes Trials",
-    "description": "E-CRRT: La duración mediana del circuito no difirió de forma significativa: 72 horas con integración frente a 71 con separación (p=0.52). Tampoco hubo…",
+    "description": "E-CRRT: En 80 adultos con oxigenación extracorpórea y depuración renal continua, la duración mediana del circuito no difirió de forma significativa: 72 horas…",
     "clusters": [
       {
         "name": "SDRA y ECMO",
@@ -686,11 +680,11 @@
     ],
     "intent": {
       "question": "Comparar la duración del circuito de terapia de reemplazo renal continuo entre las técnicas de integración y de separación en pacientes con oxigenación por membrana extracorpórea que requieren depuración renal continua.",
-      "answer": "La duración mediana del circuito no difirió de forma significativa: 72 horas con integración frente a 71 con separación (p=0.52).",
-      "population": "La población fueron adultos, de 18 años o más, ingresados en cuidados intensivos, que precisaban oxigenación por membrana extracorpórea y desarrollaban una lesión renal aguda que exigía terapia de reemplazo renal continuo. Se excluyeron el embarazo, la contraindicación a la heparina y las causas renales concretas como trombosis de ambas arterias renales, vasculitis, glomerulonefritis o causa obstructiva. La raza o etnia no se…"
+      "answer": "En 80 adultos con oxigenación extracorpórea y depuración renal continua, la duración mediana del circuito no difirió de forma significativa: 72 horas con integración frente a 71 con separación (p=0.52).",
+      "population": "La población fueron adultos, de 18 años o más, ingresados en cuidados intensivos, que precisaban oxigenación por membrana extracorpórea y desarrollaban una lesión renal aguda que exigía terapia de reemplazo renal continuo. Se excluyeron el embarazo, la contraindicación a la heparina y las causas renales concretas como trombosis de ambas arterias renales, vasculitis, glomerulonefritis o causa obstructiva. El diagrama de flujo…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-27"
   },
   "22": {
     "slug": "shosreb-remimazolam-besilato-propofol-sedacion-ligera-corta-duracion-uci",
@@ -1448,8 +1442,7 @@
     "url": "https://resumenestrials.com/trials/titulacion-de-la-presion-ensayo-piloto-aleatorizado/",
     "title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: ensayo piloto controlado aleatorizado",
     "relacionados": [
-      414,
-      12
+      414
     ],
     "seo_title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis trial: ensayo piloto controlado aleatorizado | Resúmenes Trials",
     "description": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: El protocolo de titulación de la presión…",
@@ -1573,11 +1566,11 @@
     "title": "PlasmAr: ensayo aleatorizado de plasma de convalecientes en la neumonía grave por Covid-19",
     "relacionados": [
       122,
-      408,
-      133
+      133,
+      408
     ],
     "seo_title": "PlasmAr trial: ensayo aleatorizado de plasma de convalecientes en la neumonía grave por Covid-19 | Resúmenes Trials",
-    "description": "PlasmAr: El plasma convaleciente no mostró diferencia significativa frente al placebo en el estado clínico a los 30 días (razón de momios 0,83 ; IC 95%, 0,52…",
+    "description": "PlasmAr: En adultos con neumonía grave por Covid-19 sin ventilación mecánica, el plasma convaleciente no mostró diferencia significativa frente al placebo en…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -1597,11 +1590,11 @@
     ],
     "intent": {
       "question": "Evaluar si una infusión de plasma convaleciente, añadida al tratamiento estándar, mejora el estado clínico a los 30 días en adultos hospitalizados con neumonía grave por Covid-19, en comparación con placebo.",
-      "answer": "El plasma convaleciente no mostró diferencia significativa frente al placebo en el estado clínico a los 30 días (razón de momios 0,83 ; IC 95%, 0,52 a 1,35 ; P= 0,46 ), y la mortalidad fue similar, sin diferencia significativa ( 10,96% con plasma frente a 11,43% con placebo).",
+      "answer": "En adultos con neumonía grave por Covid-19 sin ventilación mecánica, el plasma convaleciente no mostró diferencia significativa frente al placebo en el estado clínico a 30 días (razón de momios 0,83 ; IC 95%, 0,52 a 1,35 ; P=0,46; mayor de 1 favorecería al plasma) ni en la mortalidad ( 10,96% con plasma frente a 11,43% con…",
       "population": "El estudio se preguntó si, en adultos hospitalizados con neumonía grave por SARS-CoV-2, transfundir una dosis de plasma de pacientes recuperados de Covid-19 mejoraba el estado clínico a los 30 días frente a una infusión de solución salina. La población eran pacientes de 18 años o más, internados, con reacción en cadena de la polimerasa positiva para SARS-CoV-2, neumonía confirmada por imágenes y al menos un criterio de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "51": {
     "slug": "sprint-control-intensivo-versus-estandar-presion-arterial-sistolica",
@@ -2199,11 +2192,11 @@
     "title": "ROSE: bloqueo neuromuscular temprano en el síndrome de dificultad respiratoria aguda",
     "relacionados": [
       174,
-      78,
-      171
+      171,
+      78
     ],
     "seo_title": "ROSE trial: bloqueo neuromuscular temprano en el síndrome de dificultad respiratoria aguda | Resúmenes Trials",
-    "description": "ROSE: El bloqueo neuromuscular temprano no mostró diferencia significativa en la mortalidad hospitalaria a los 90 días frente a la atención habitual ( 42.5%…",
+    "description": "ROSE: En adultos con síndrome de dificultad respiratoria aguda moderado a grave y PEEP alto, el cisatracurio temprano durante 48 horas con sedación profunda…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -2228,11 +2221,11 @@
     ],
     "intent": {
       "question": "Determinar si la infusión temprana y continua de cisatracurio durante 48 horas, con sedación profunda concomitante, reduce la mortalidad hospitalaria a los 90 días en comparación con una estrategia habitual sin bloqueo neuromuscular sistemático y con sedación más ligera, en pacientes con síndrome de dificultad respiratoria aguda moderado a grave.",
-      "answer": "El bloqueo neuromuscular temprano no mostró diferencia significativa en la mortalidad hospitalaria a los 90 días frente a la atención habitual ( 42.5% con cisatracurio frente a 42.8% con atención habitual ; diferencia, -0.3 puntos porcentuales; IC 95%, -6.4 a 5.9; P=0.93), y se asoció con más eventos cardiovasculares graves ( 14…",
-      "population": "La población fueron adultos bajo ventilación mecánica invasiva, reclutados en 48 hospitales de Estados Unidos, con síndrome de dificultad respiratoria aguda moderado a grave, definido por una razón entre la presión parcial de oxígeno arterial y la fracción inspirada de oxígeno menor de 150 mmHg con una presión positiva al final de la espiración de al menos 8 cm de agua durante menos de 48 horas; el artículo reporta que el…"
+      "answer": "En adultos con síndrome de dificultad respiratoria aguda moderado a grave y PEEP alto, el cisatracurio temprano durante 48 horas con sedación profunda no mostró diferencia significativa en la muerte hospitalaria a 90 días frente a atención habitual con sedación más ligera ( 42.5% frente a 42.8% del control ; -0.3 puntos; IC 95%…",
+      "population": "La población fueron adultos bajo ventilación mecánica invasiva, reclutados en 48 hospitales de Estados Unidos, con síndrome de dificultad respiratoria aguda moderado a grave, definido por una razón entre la presión parcial de oxígeno arterial y la fracción inspirada de oxígeno (PaO2/FiO2) menor de 150 mmHg con una presión positiva al final de la espiración de al menos 8 cm de agua durante menos de 48 horas (sin gasometría…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "69": {
     "slug": "clovers-restringir-fluidos-priorizar-vasopresores-no-cambia-mortalidad-hipotension-septica",
@@ -2279,7 +2272,7 @@
       466
     ],
     "seo_title": "EPaNIC trial: nutrición parenteral temprana frente a tardía en adultos en estado crítico | Resúmenes Trials",
-    "description": "EPaNIC: Retrasar la nutrición parenteral hasta el octavo día acortó la estancia en cuidados intensivos (mediana de 3 frente a 4 días con inicio tardío frente…",
+    "description": "EPaNIC: En adultos críticos con riesgo nutricional sin desnutrición crónica, retrasar la nutrición parenteral al día 8 acortó la estancia en UCI (mediana, 3…",
     "clusters": [
       {
         "name": "Infecciones y antibióticos",
@@ -2294,11 +2287,11 @@
     ],
     "intent": {
       "question": "Determinar si iniciar la nutrición parenteral de forma tardía, a partir del octavo día de estancia en la unidad de cuidados intensivos, es clínicamente superior a iniciarla de forma temprana dentro de las primeras 48 horas, en adultos críticamente enfermos con riesgo nutricional que no cubren sus necesidades calóricas solo con nutrición enteral.",
-      "answer": "Retrasar la nutrición parenteral hasta el octavo día acortó la estancia en cuidados intensivos (mediana de 3 frente a 4 días con inicio tardío frente a temprano; hazard ratio ajustado para el alta con vida, 1.06; IC 95%, 1.00-1.13; P=0.04; un valor mayor de 1 indica alta más temprana) y se asoció a menos infecciones adquiridas…",
-      "population": "La población fueron adultos ingresados en siete unidades de cuidados intensivos de dos centros belgas, con riesgo nutricional significativo según el puntaje de tamizaje de riesgo nutricional, una escala de 1 a 7 en la que una puntuación de 3 o más indica riesgo nutricional relevante, y que no estaban crónicamente desnutridos, definido como un índice de masa corporal de al menos 17. La raza o el grupo étnico de los…"
+      "answer": "En adultos críticos con riesgo nutricional sin desnutrición crónica, retrasar la nutrición parenteral al día 8 acortó la estancia en UCI (mediana, 3 días frente a 4 con inicio temprano ; hazard ratio del alta con vida, 1.06; IC 95%, 1.00-1.13; P=0.04).",
+      "population": "La población fueron adultos ingresados en siete unidades de cuidados intensivos de dos centros belgas, con riesgo nutricional significativo según el puntaje de tamizaje de riesgo nutricional, una escala de 0 a 7 en la que una puntuación de 3 o más indica riesgo nutricional relevante, y que no estaban crónicamente desnutridos, definido como un índice de masa corporal de al menos 17. La raza o el grupo étnico de los…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-27"
   },
   "71": {
     "slug": "exscel-exenatide-semanal-es-seguro-nivel-cardiovascular-pero-no-reduce",
@@ -2552,7 +2545,7 @@
     "relacionados": [
       110,
       174,
-      68
+      171
     ],
     "seo_title": "EOLIA trial: oxigenación por membrana extracorpórea en el síndrome de dificultad respiratoria aguda grave | Resúmenes Trials",
     "description": "EOLIA: La mortalidad a 60 días no difirió significativamente entre ECMO temprano y tratamiento convencional ( 35% vs 46%; riesgo relativo 0.76; IC 95%, 0.55 a…",
@@ -3771,7 +3764,7 @@
     "relacionados": [
       153,
       102,
-      30
+      444
     ],
     "seo_title": "BROADWAY trial: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular | Resúmenes Trials",
     "description": "BROADWAY: El obicetrapib redujo el colesterol LDL un 29.9% frente a un aumento de 2.7% con placebo (diferencia -32.6 puntos; IC95% -35.8 a -29.5; p<0.001)…",
@@ -4403,8 +4396,8 @@
     "url": "https://resumenestrials.com/trials/akiki-momento-inicio-terapia-reemplazo-renal-cuidados-intensivos/",
     "title": "AKIKI: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos",
     "relacionados": [
-      234,
       193,
+      234,
       211
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
@@ -5822,9 +5815,7 @@
     "path": "/trials/bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes/",
     "url": "https://resumenestrials.com/trials/bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes/",
     "title": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital",
-    "relacionados": [
-      7
-    ],
+    "relacionados": [],
     "seo_title": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital | Resúmenes Trials",
     "description": "Efecto del baño diario con clorhexidina sobre la infección adquirida en el hospital: Menor adquisición de gérmenes multirresistentes ( 5.10 frente a 6.60…",
     "clusters": [
@@ -6677,8 +6668,8 @@
     "title": "PROTECTION: ensayo aleatorizado de aminoácidos intravenosos para la protección renal",
     "relacionados": [
       243,
-      146,
-      179
+      179,
+      146
     ],
     "seo_title": "PROTECTION trial: ensayo aleatorizado de aminoácidos intravenosos para la protección renal | Resúmenes Trials",
     "description": "PROTECTION: La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002)…",
@@ -7032,8 +7023,8 @@
     "url": "https://resumenestrials.com/trials/convint-efecto-terapia-reemplazo-renal-continua-intermitente-desenlace-pacientes-estado/",
     "title": "CONVINT: efecto de la terapia de reemplazo renal continua frente a la intermitente sobre el desenlace de pacientes en estado crítico con insuficiencia renal aguda",
     "relacionados": [
-      193,
       226,
+      193,
       228
     ],
     "seo_title": "CONVINT trial: efecto de la terapia de reemplazo renal continua frente a la intermitente sobre el desenlace de pacientes en estado crítico con insuficiencia renal aguda | Resúmenes Trials",
@@ -7130,7 +7121,7 @@
     "relacionados": [
       227,
       221,
-      21
+      193
     ],
     "seo_title": "Cathedia trial: cateterización venosa femoral frente a yugular y riesgo de eventos nosocomiales en adultos que requieren terapia de reemplazo renal aguda | Resúmenes Trials",
     "description": "Cathedia: La colonización del catéter fue de 40.8 frente a 35.7 por 1000 días-catéter con femoral y yugular (HR 0.85; IC 95%, 0.62 a 1.16; p = 0.31) , sin…",
@@ -7787,8 +7778,8 @@
     "title": "ICONIC: objetivos de oxigenación conservadores frente a liberales en pacientes de la unidad de cuidados intensivos",
     "relacionados": [
       201,
-      191,
-      232
+      232,
+      191
     ],
     "seo_title": "ICONIC trial: objetivos de oxigenación conservadores frente a liberales en pacientes de la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "ICONIC: La mortalidad a 28 días fue del 38.5% con oxigenación conservadora frente al 34.7% con la liberal , sin diferencia significativa (riesgo relativo…",
@@ -8345,8 +8336,8 @@
     "title": "NONSEDA: ausencia de sedación o sedación ligera en pacientes críticos con ventilación mecánica",
     "relacionados": [
       22,
-      194,
-      65
+      68,
+      194
     ],
     "seo_title": "NONSEDA trial: ausencia de sedación o sedación ligera en pacientes críticos con ventilación mecánica | Resúmenes Trials",
     "description": "NONSEDA: La mortalidad a 90 días no difirió de forma significativa entre no sedar y la sedación ligera con interrupción diaria: 42.4% frente a 37.0%…",
