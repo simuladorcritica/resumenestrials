@@ -182,10 +182,10 @@
    "conflictos": "Sí: B.-K. Kim y J.-S. Kim refirieron becas institucionales de Yuhan, el financiador; B.-K. Kim declaró además consultoría con Amgen, Dio Medical y Novartis."
   },
   "31": {
-   "de": "37f8799b6671",
+   "de": "a4d27857d94e",
    "pago": "Fundaciones filantrópicas (Starship Foundation y Paterson Family Foundation) y organismos públicos y académicos de varios países, entre ellos el National Health and Medical Research Council de Australia.",
-   "papel": "Ninguna empresa figura entre los financiadores; según el artículo, los financiadores no tuvieron papel, aunque el protocolo designa a la Universidad de Melbourne como patrocinador general.",
-   "conflictos": "Sí: unos pocos autores declararon vínculos con farmacéuticas (entre ellas Pfizer, Merck, Gilead, Shionogi y Sandoz); Lewis y McGlothlin son empleados de Berry Consultants."
+   "papel": "Según el artículo, no participaron en el diseño, la conducción, el análisis ni la comunicación; varios autores recibieron fondos suyos. La Universidad de Melbourne, patrocinadora en el protocolo, dio la coordinación internacional.",
+   "conflictos": "Sí: la mayoría no declaró conflictos, pero Roberts, Paterson, Cheng y Tong (autor correspondiente), entre otros, sí, con farmacéuticas; Lewis y McGlothlin son empleados de Berry Consultants, que da el apoyo estadístico."
   },
   "32": {
    "de": "923e3271cc8d",
@@ -206,10 +206,10 @@
    "conflictos": "Sí: cuatro coautores refirieron vínculos con el fabricante del dispositivo (Abiomed/Johnson & Johnson) y otros ocho, con otras empresas; el primer autor y el coautor que contribuyó por igual no declararon conflictos."
   },
   "35": {
-   "de": "99ee5a376259",
+   "de": "c8692657822d",
    "pago": "Bayer, fabricante de la finerenona, el fármaco evaluado.",
-   "papel": "Bayer diseñó el ensayo junto con el comité directivo, analizó los datos y acordó con los autores enviar el manuscrito a publicación.",
-   "conflictos": "Sí: siete coautores son empleados de Bayer, tres con acciones, y dos declararon solicitudes de patente pendientes; otros autores declararon vínculos con Bayer."
+   "papel": "Bayer diseñó el ensayo con el comité directivo, acordó el envío con los autores y analizó los datos. Según el artículo, los confirmó el University Medical Center Groningen: dos coautores del mismo departamento que el primer autor.",
+   "conflictos": "Sí: siete coautores son empleados de Bayer; tres tienen acciones y dos declaran patentes en trámite a nombre de su institución. El primer autor, el último y los ocho del comité directivo, entre otros, declaran vínculos con Bayer."
   },
   "36": {
    "de": "76e4a83273f9",
@@ -224,16 +224,16 @@
    "conflictos": "Sí: el autor correspondiente, Verma, refirió una beca o contrato de Abbott para el propio ensayo. Healey y Sharma, consultores de Bayer, son del comité directivo; otros autores declararon vínculos con Bayer, Abbott o Biotronik."
   },
   "38": {
-   "de": "979bbc4a9626",
-   "pago": "Un acuerdo cooperativo de la U.S. Agency for International Development y los departamentos de salud nacional y provinciales de Eastern Cape y KwaZulu-Natal, en Sudáfrica, con apoyo en especie.",
-   "papel": "Ninguna empresa figura entre los financiadores.",
-   "conflictos": "Sí: cuatro autores declararon vínculos, entre ellos un coautor en un comité de Otsuka Pharmaceutical, fabricante del delamanid incluido en la pauta; la mayoría no refirió conflictos."
+   "de": "b4332bb6b65b",
+   "pago": "U.S. Agency for International Development, patrocinador en el protocolo, y departamentos de salud nacional y provinciales de Eastern Cape y KwaZulu-Natal (Sudáfrica), con apoyo en especie que incluyó los medicamentos.",
+   "papel": "El artículo no describe el papel de los financiadores. Según el protocolo, el comité directivo, con cuatro autores (uno, del Departamento Nacional de Salud), supervisaba en nombre de la investigadora principal y de la agencia.",
+   "conflictos": "Sí: cuatro autores. Meintjes, del comité directivo, está en un comité de datos de Otsuka, fabricante del delamanid de la pauta; Phillips, último autor y estadístico, fondos institucionales de LegoChem. La mayoría, sin conflictos."
   },
   "39": {
-   "de": "7cd20225bf52",
-   "pago": "El Instituto Nacional de Alergias y Enfermedades Infecciosas de los NIH, un organismo público, con apoyo de otros institutos; ViiV Healthcare y Johnson & Johnson donaron el producto estudiado.",
-   "papel": "ViiV Healthcare y Johnson & Johnson contribuyeron al diseño del ensayo y revisaron una versión previa del manuscrito, pero no participaron en el análisis de los datos.",
-   "conflictos": "Sí: varios coautores son empleados de los fabricantes y otros declararon consultorías o financiación de ViiV, Gilead o Merck; la primera autora no refirió conflictos."
+   "de": "60a04abde532",
+   "pago": "Instituto Nacional de Alergias y Enfermedades Infecciosas de Estados Unidos, público, con apoyo de otros tres institutos; los fabricantes, ViiV y Johnson & Johnson, donaron el producto estudiado y el tratamiento oral.",
+   "papel": "Un instituto financiador fue patrocinador regulatorio y monitorizó el ensayo; varios coautores trabajaban para esos institutos. ViiV y Johnson & Johnson participaron en el diseño, no en el análisis, y revisaron el manuscrito.",
+   "conflictos": "Sí: hay coautores empleados de ViiV o Johnson & Johnson; Castillo-Mancilla (ViiV) copresidió el ensayo hasta 2023. El autor senior, Landovitz, declaró consultorías para ViiV y Merck. La primera autora no refirió conflictos."
   },
   "40": {
    "de": "96eeed7e43c3",
@@ -254,9 +254,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "43": {
-   "de": "37bde32d760e",
-   "pago": "Fondo de Investigaciones Sanitarias del Instituto de Salud Carlos III, cofinanciado por la Unión Europea a través del Fondo Europeo de Desarrollo Regional (FEDER).",
-   "papel": "Ninguna empresa figura entre los financiadores.",
+   "de": "79c94897c41f",
+   "pago": "Fondo de Investigaciones Sanitarias del Instituto de Salud Carlos III, cofinanciado por la Unión Europea (FEDER); J. Gómez-Junyent recibió una beca de la Societat Catalana de Malalties Infeccioses i Microbiologia Clínica.",
+   "papel": "El artículo no describe qué papel tuvieron los financiadores en el diseño, los datos, el análisis o la redacción. Ninguna empresa figura entre ellos.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "44": {
@@ -338,10 +338,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "57": {
-   "de": "e0f2675094ac",
+   "de": "23b144ac0594",
    "pago": "Novo Nordisk Foundation y Danish Cardiovascular Academy, con una contribución del hospital universitario donde se realizó el ensayo.",
-   "papel": "Ninguna empresa figura entre los financiadores; los financiadores no tuvieron papel en el diseño, la interpretación ni la redacción.",
-   "conflictos": "Sí: Biering-Sørensen T y varios coautores declaran vínculos con AstraZeneca, fabricante de la dapagliflozina, y con otras compañías."
+   "papel": "Los financiadores no tuvieron papel en el diseño, la interpretación ni la redacción; la primera autora y otros coautores declaran becas o subvenciones de ellos. Ninguna empresa figura entre los financiadores.",
+   "conflictos": "Sí: el promotor y supervisor principal, Biering-Sørensen T, y otros autores declaran vínculos con AstraZeneca, fabricante de la dapagliflozina; el protocolo, en cambio, niega intereses económicos en el grupo del proyecto."
   },
   "58": {
    "de": "becdd6101bd9",
@@ -392,10 +392,10 @@
    "conflictos": "Sí: Ely EW declaró participaciones como conferenciante con Pfizer y con Orion Corporation y una subvención de BioXcel Therapeutics."
   },
   "66": {
-   "de": "50cf6cf69331",
-   "pago": "Fondos públicos: Ministerio Federal Alemán de Investigación, Tecnología y Espacio (BMFTR), con aportes de la Braukmann Wittenberg Heart Foundation y de la Fundación Alemana del Corazón.",
-   "papel": "El artículo no reporta financiamiento ni suministro del fármaco de estudio por parte de ninguna empresa farmacéutica.",
-   "conflictos": "Sí: el último autor y el primer autor declararon honorarios de múltiples compañías farmacéuticas y de dispositivos; ningún autor declaró vínculos con Merck, NextPharma ni TEVA."
+   "de": "b0bc25d66d08",
+   "pago": "Ministerio Federal Alemán de Investigación, Tecnología y Espacio, Braukmann Wittenberg Heart Foundation y Fundación Alemana del Corazón; el artículo no reporta fondos ni suministro del fármaco por parte de farmacéuticas.",
+   "papel": "El promotor fue la Facultad de Medicina de Hannover, institución del primer y del último autor. Según los autores, los financiadores no influyeron en el diseño, la conducción, los datos, la redacción ni el envío del manuscrito.",
+   "conflictos": "Sí: el primer y el último autor declararon honorarios de múltiples farmacéuticas y empresas de dispositivos; otros coautores, vínculos con la industria. En las declaraciones no figuran los nombres de Merck, NextPharma ni TEVA."
   },
   "67": {
    "de": "b94536eb9792",
@@ -1400,10 +1400,10 @@
    "conflictos": "No: ningún autor reportó conflictos de interés."
   },
   "234": {
-   "de": "70ad759f94cc",
-   "pago": "Programa de Estudios Cooperativos del Departamento de Asuntos de Veteranos e Instituto Nacional de Diabetes y Enfermedades Digestivas y Renales de Estados Unidos.",
+   "de": "512111bbf4a9",
+   "pago": "Departamento de Asuntos de Veteranos e Instituto Nacional de Diabetes y Enfermedades Digestivas y Renales de Estados Unidos; Gambro y Dialysis Solutions ofrecieron precios con descuento para sus soluciones de diálisis.",
    "papel": "Ningún fabricante de máquinas o insumos de diálisis participó en el diseño, la recogida de datos, el análisis ni la redacción del manuscrito.",
-   "conflictos": "Sí: cuatro miembros del comité de redacción declararon vínculos con la industria, empresas de diálisis y farmacéuticas."
+   "conflictos": "Sí: cuatro miembros del comité de redacción (Finkel, Kellum, Paganini y Vijayan) declararon vínculos con empresas de diálisis y farmacéuticas; Kellum, entre otros vínculos, honorarios, becas y consultorías de Gambro."
   },
   "235": {
    "de": "b54d8adb0de9",
@@ -1484,10 +1484,10 @@
    "conflictos": "Sí: nueve autores declaran conflictos; varios declaran honorarios, becas, apoyo no económico o acciones de compañías farmacéuticas y de dispositivos."
   },
   "248": {
-   "de": "6b5f441efc17",
+   "de": "029bad79611a",
    "pago": "Alexion AstraZeneca Rare Disease y AstraZeneca Biopharmaceuticals y, previamente, Portola y Alexion Pharmaceuticals; Portola y luego Alexion fueron el promotor y suministraron gratis el andexanet.",
-   "papel": "El diseño corrió sobre todo a cargo del primer autor y de dos empleados de Portola; hubo acuerdos de confidencialidad con los autores y un redactor médico pagado por Alexion ayudó con los métodos.",
-   "conflictos": "Sí: entre los autores hay empleados de AstraZeneca y de Alexion; el primer autor declara una beca de AstraZeneca a su instituto y consultorías, y el último, una beca y un consejo asesor de AstraZeneca."
+   "papel": "Diseño sobre todo del primer autor y de dos empleados de Portola; datos recogidos y analizados en el Population Health Research Institute. Hubo acuerdos de confidencialidad y un redactor pagado por Alexion ayudó con los métodos.",
+   "conflictos": "Sí: hay autores empleados de AstraZeneca y de Alexion. El primer autor y el último declaran becas de AstraZeneca; otros 17, vínculos con Portola, Alexion o AstraZeneca, entre ellos Veltkamp, que además adjudicó desenlaces."
   },
   "249": {
    "de": "44efd2d8f538",
@@ -1610,9 +1610,9 @@
    "conflictos": "Sí: nueve de los veintidós autores son empleados de Merck y los trece autores externos declaran vínculos con Merck; varios, también con Acceleron."
   },
   "269": {
-   "de": "8216f081d832",
-   "pago": "National Institute for Health and Care Research (NIHR), programa Health Technology Assessment, y fondos benéficos del Belfast Health and Social Care Trust, que supervisó el ensayo como promotor.",
-   "papel": "PARI Pharma aportó en especie equipos y consumibles; según el artículo, no participó en el diseño ni el análisis; según la documentación del ensayo, formó a los centros y recibió los datos de espirometría.",
+   "de": "d7b9a32f6b61",
+   "pago": "NIHR (programa Health Technology Assessment) y fondos benéficos del Belfast Health and Social Care Trust, promotor del ensayo; PARI Pharma, fabricante de la solución salina hipertónica y del nebulizador, los aportó en especie.",
+   "papel": "Según el artículo, PARI no participó en el diseño, la conducción ni el análisis, aunque se le enviaron los datos de espirometría. El NIHR aprobó reducir la muestra y el último cambio del criterio de exacerbaciones.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "270": {
@@ -1838,9 +1838,9 @@
    "conflictos": "Sí: dos coautores son empleados de Edwards y 30 de los 37 autores declaran vínculos con la empresa."
   },
   "307": {
-   "de": "a626b6286cd7",
+   "de": "418a35279976",
    "pago": "Vertex Pharmaceuticals; el protocolo nombra como promotor a Alpine Immune Sciences, una compañía de Vertex.",
-   "papel": "Vertex diseñó el ensayo en colaboración con el comité directivo, recogió y analizó los datos con los investigadores, y un redactor médico empleado por Vertex ayudó con el primer borrador.",
+   "papel": "Según el artículo, Vertex diseñó el ensayo con el comité directivo y recogió y analizó los datos con los investigadores, con acuerdos de confidencialidad con los centros; un redactor empleado por Vertex ayudó con el borrador.",
    "conflictos": "Sí: cinco autores tienen afiliación en Vertex y otros diez declaran vínculos con la empresa."
   },
   "308": {
@@ -1988,10 +1988,10 @@
    "conflictos": "Sí: siete autores declararon vínculos personales con Medtronic, y varios, con fabricantes de otras plataformas de broncoscopia (Intuitive Surgical, Noah Medical)."
   },
   "332": {
-   "de": "214ddaa5417e",
+   "de": "499a3b1b9411",
    "pago": "Boehringer Ingelheim, que desarrolla el nerandomilast.",
-   "papel": "El patrocinador diseñó el ensayo con el comité directivo, sus estadísticos analizaron los datos, pagó la asistencia de redacción y revisó el manuscrito; el comité directivo decidió enviarlo a publicación.",
-   "conflictos": "Sí: los 16 autores declaran vínculos con Boehringer Ingelheim y 7 son empleados de la compañía."
+   "papel": "El patrocinador diseñó el ensayo con el comité directivo, analizó los datos, tenía asignada su gestión en el protocolo, pagó la asistencia de redacción y revisó el manuscrito; el comité directivo decidió enviarlo a publicación.",
+   "conflictos": "Sí: los 16 autores declaran vínculos con Boehringer Ingelheim y 7 son empleados de la compañía; los nueve autores académicos declaran además vínculos con otras compañías farmacéuticas."
   },
   "333": {
    "de": "34fedea7a08c",
