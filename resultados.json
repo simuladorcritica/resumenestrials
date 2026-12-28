@@ -1,5 +1,33 @@
 [
  {
+  "id": 491,
+  "tipo": "razon",
+  "desenlace": "Puntuación de 0 a 3 en la escala de Rankin modificada a los 90 días (camina sin ayuda), tratamiento endovascular más médico frente a médico solo",
+  "medida": "Riesgo relativo",
+  "sentido": [
+   "Menos frecuente con tratamiento endovascular",
+   "Más frecuente con tratamiento endovascular"
+  ],
+  "filas": [
+   {
+    "valor": "2.43",
+    "inferior": "1.35",
+    "superior": "4.37",
+    "cita": "riesgo relativo 2.43; IC 95%, 1.35 a 4.37",
+    "pdf": {
+     "archivo": "RESCUE-Japan LIMIT - Endovascular Therapy for Acute Stroke with a Large Ischemic Region.pdf",
+     "pagina": 1,
+     "texto": "relative risk, 2.43; 95% confidence interval [CI], 1.35 to 4.37"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "RESCUE-Japan LIMIT - Endovascular Therapy for Acute Stroke with a Large Ischemic Region.pdf",
+   "pagina": 1,
+   "texto": "The primary outcome was a modified Rankin scale score of 0 to 3"
+  }
+ },
+ {
   "id": 488,
   "tipo": "razon",
   "desenlace": "Muerte cardiovascular, infarto no mortal o ictus no mortal, tomografía computarizada frente a coronariografía",
