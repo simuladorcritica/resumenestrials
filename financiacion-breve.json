@@ -776,15 +776,15 @@
    "conflictos": "Sí: el primer autor y otros autores recibieron subvenciones u honorarios de la empresa; varios son empleados o accionistas, y dos tienen patentes relacionadas con la angiotensina II."
   },
   "130": {
-   "de": "463d8f00251b",
-   "pago": "Becas sin restricciones del Netherlands Heart Institute, Biotronik y AstraZeneca.",
-   "papel": "Ninguno de los financiadores participó en el diseño ni en la supervisión del ensayo, el análisis de los datos, la redacción del manuscrito ni la decisión de enviarlo para su publicación.",
-   "conflictos": "Sí: el primer autor y el último declaran becas de los financiadores durante el estudio; el último, además, becas de Biotronik, Philips y Abbott y honorarios de Medtronic."
+   "de": "9d0a8c65db22",
+   "pago": "Becas sin restricciones del Netherlands Heart Institute, Biotronik y AstraZeneca. Los documentos no dicen la marca ni el fabricante de los stents usados, ni quién los pagó.",
+   "papel": "Ninguno de los financiadores participó en el diseño ni en la supervisión del ensayo, la recolección ni el análisis de los datos, la redacción del manuscrito ni la decisión de enviarlo para su publicación.",
+   "conflictos": "Sí: Lemkes (primer autor), becas de los financiadores durante el estudio; van Royen (último), una de AstraZeneca y, fuera del trabajo, becas de Biotronik, Philips y Abbott y honorarios de Medtronic; Vlachojannis, otras becas."
   },
   "131": {
-   "de": "d8ec58fc073a",
-   "pago": "Netherlands Organization for Health Research and Development y Maquet Cardiopulmonary (Getinge), cuyo sistema Cardiohelp se usó en el ensayo.",
-   "papel": "Ninguno de los dos patrocinadores participó en el diseño, la recolección y el análisis de los datos ni la redacción de los borradores, ni tuvo acceso a los datos.",
+   "de": "bf09552739e7",
+   "pago": "Netherlands Organization for Health Research and Development y Maquet Cardiopulmonary (Getinge). El sistema Cardiohelp y los sets usados son de Getinge; el artículo no dice quién los pagó o cedió.",
+   "papel": "Según el artículo, ninguno de los dos financiadores participó en el diseño, los datos, el análisis ni los borradores previos, ni accedió a los datos. El protocolo nombra promotor al hospital de Maastricht y no menciona a Maquet.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "132": {
@@ -800,9 +800,9 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "134": {
-   "de": "f1c3efb6b568",
-   "pago": "Programa de Evaluación de Tecnologías Sanitarias del National Institute for Health Research del Reino Unido y Sociedad Europea de Medicina Intensiva, que financió la fase piloto.",
-   "papel": "Ninguna empresa figura entre los financiadores.",
+   "de": "9b59a7e38bd0",
+   "pago": "Programa de Evaluación de Tecnologías Sanitarias del National Institute for Health Research del Reino Unido (fase principal) y Sociedad Europea de Medicina Intensiva (fase piloto).",
+   "papel": "No se describe el papel de los financiadores ni quién fabricó o pagó los equipos de enfriamiento. El promotor (Universidad de Edimburgo y NHS Lothian) y el comité directivo aceptaron la recomendación de detener el reclutamiento.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "135": {
@@ -938,10 +938,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "157": {
-   "de": "449482309a75",
+   "de": "1340f695f06a",
    "pago": "Bayer, fabricante de finerenona.",
-   "papel": "Bayer diseñó el ensayo junto con el comité directivo, analizó los datos, financió la asistencia de redacción médica y acordó con los autores enviarlo para publicación.",
-   "conflictos": "Sí: varios autores son empleados de Bayer y otros 13 autores no empleados, entre ellos Heerspink y McGill, declaran vínculos con Bayer."
+   "papel": "Bayer diseñó el ensayo con el comité directivo, gestionó (o su delegado) y analizó los datos, financió la asistencia de redacción y acordó el envío con los autores. Dos investigadores, uno coautor, confirmaron el análisis.",
+   "conflictos": "Sí: Lawatscheck (del comité directivo), Brinker, Scheerer, Schloemer y otros son o fueron empleados de Bayer; Brinker y Scheerer declaran acciones y una patente; Schloemer, dos patentes pendientes. Otros 13 declaran vínculos."
   },
   "158": {
    "de": "59c8085e4b2d",
@@ -1010,10 +1010,10 @@
    "conflictos": "Sí: dos coautores declaran honorarios de conferencista o consultoría de Medis, Paion y Viatris, no relacionados con el trabajo según los autores."
   },
   "169": {
-   "de": "16bb9f9d4fa7",
-   "pago": "Centro Alemán de Investigación Cardiovascular (DZHK), organismo público, y hospital de la Universidad Ludwig Maximilian de Múnich, con una beca sin restricciones de Edwards Lifesciences, fabricante de PASCAL y Cardioband.",
-   "papel": "Ensayo de iniciativa académica; los autores declaran que no hubo restricciones de publicación entre el promotor, los investigadores y el socio industrial.",
-   "conflictos": "Sí: el primer autor, el autor de correspondencia y el último declaran becas, honorarios o cofinanciación de Edwards; la mayoría de los coautores declara vínculos con Edwards o con Abbott."
+   "de": "7930944c1b4d",
+   "pago": "Centro Alemán de Investigación Cardiovascular (DZHK) y hospital de la Universidad Ludwig Maximilian de Múnich, con una beca sin restricciones de Edwards, fabricante de PASCAL y Cardioband. No consta quién pagó los dispositivos.",
+   "papel": "Según el protocolo, el investigador coordinador fue independiente en el diseño, la ejecución, el análisis y la publicación. Analizaron los datos V. Kehl, que no declara intereses, y Stocker, que declara honorarios de Edwards.",
+   "conflictos": "Sí: Hausleiter, Stocker y Massberg, que diseñaron el ensayo, becas, honorarios o cofinanciación de Edwards; otros, vínculos con Edwards o Abbott (TriClip), como Soliman (Abbott), del laboratorio que leyó las ecocardiografías."
   },
   "170": {
    "de": "7ecd00ec9bbe",
@@ -1028,10 +1028,10 @@
    "conflictos": "Sí: Granton y Slutsky declaran vínculos con empresas; Ferguson y Meade, el apoyo en especie de CareFusion."
   },
   "172": {
-   "de": "816d15803891",
+   "de": "f69b545d38fb",
    "pago": "Dutch Cancer Foundation (KWF Kankerbestrijding), una fundación sin ánimo de lucro.",
-   "papel": "Sin apoyo comercial: el carboplatino y el paclitaxel se compraron y ningún fabricante participó en el estudio.",
-   "conflictos": "Sí: solo tres coautores declararon relaciones ajenas a los fabricantes de estos fármacos; Wijnhoven, honorarios de Covidien por una conferencia."
+   "papel": "Sin apoyo comercial, según el artículo; los fármacos se compraron. El artículo no describe el papel de la fundación en el diseño, el análisis o la redacción; dice que nadie ajeno a los autores contribuyó al manuscrito.",
+   "conflictos": "Sí: solo tres coautores, relaciones ajenas a los fabricantes de estos fármacos: van Lanschot, apoyo de la fundación financiadora, regalías y viajes; Cuesta, consultoría y regalías; Wijnhoven, honorarios de Covidien y viajes."
   },
   "173": {
    "de": "21de07f73f6e",
@@ -1046,16 +1046,16 @@
    "conflictos": "Sí: el primer autor incluye a GlaxoSmithKline entre las fuentes de beca del trabajo y refiere honorarios de Covidien; los otros 16 autores no consignan ninguna entidad."
   },
   "175": {
-   "de": "3478cf6f5d94",
-   "pago": "Dexcom, fabricante del sensor Dexcom G7 evaluado.",
-   "papel": "Dexcom aportó los dispositivos y codiseñó el ensayo; no participó en la recogida ni en el análisis de los datos, que hizo el Jaeb Center for Health Research, ni tuvo autoridad para aprobar el envío del manuscrito.",
-   "conflictos": "Sí: cinco de los 28 autores son o fueron empleados de Dexcom; el autor de correspondencia y la primera autora declaran becas o financiación de Dexcom, y otros cinco, vínculos; 16 no declaran conflictos."
+   "de": "37f4ba68f14a",
+   "pago": "Dexcom, fabricante del sensor Dexcom G7 evaluado, que aportó los dispositivos.",
+   "papel": "Dexcom codiseñó el ensayo y su monitor médico decidía la causalidad de los eventos adversos. Dexcom no participó en la recogida ni en el análisis de los datos, que hizo el Jaeb Center, ni podía aprobar el envío del manuscrito.",
+   "conflictos": "Sí: cinco de los 28 autores son o fueron empleados de Dexcom (una, con acciones); el de correspondencia declara becas y consultoría de Dexcom a través del Jaeb Center; la primera autora, financiación; otros cinco, vínculos."
   },
   "176": {
-   "de": "1aa204d3f677",
-   "pago": "Grail, fabricante de la prueba Galleri.",
-   "papel": "Grail diseñó, condujo, verificó el análisis y participó en la redacción; según el artículo, el análisis lo hizo la Queen Mary University of London.",
-   "conflictos": "Sí: Kumar, Liang y Smittenaar son empleados de Grail con acciones; Neal, Swanton y Sasieni reciben pagos de Grail."
+   "de": "64b25950d692",
+   "pago": "Grail, fabricante de la prueba Galleri, que financió además puestos en el registro que asignó el estadio. NHS England, socio estratégico, asumía según el protocolo el coste de los estudios y tratamientos tras un positivo.",
+   "papel": "Grail diseñó y condujo el ensayo, generó la aleatorización, analizó las muestras, verificó el análisis y participó en la redacción. El análisis, independiente según el artículo, incluyó según el apéndice a un empleado de Grail.",
+   "conflictos": "Sí: Kumar, Liang y Smittenaar, empleados de Grail con acciones; Neal y Swanton (investigadores principales), pagos; Swanton y Sasieni (primer autor), su consejo asesor; Round, financiación indirecta. Swanton declara patentes."
   },
   "177": {
    "de": "7cdae9709520",
@@ -1064,9 +1064,9 @@
    "conflictos": "Sí: Reade declara honorarios antiguos de farmacéuticas como Pfizer, Orion y Hospira por otros ensayos; ninguno declara vínculos con el fabricante."
   },
   "178": {
-   "de": "2e1d8e611ebb",
-   "pago": "Innovation Fund del Alternative Funding Plan for the Academic Health Sciences Centres de Ontario.",
-   "papel": "Ninguna empresa figura entre los financiadores.",
+   "de": "60b54e87e62f",
+   "pago": "Innovation Fund del Alternative Funding Plan for the Academic Health Sciences Centres de Ontario. Los documentos no dicen quién fabricó o pagó los fármacos.",
+   "papel": "Los documentos no describen el papel del financiador. Entre los financiadores no hay fabricantes de milrinona ni de dobutamina.",
    "conflictos": "Sí: Kwadwo Kyeremanteng refirió una consultoría con Edwards Lifesciences; los otros 21 autores no declararon conflictos."
   },
   "179": {
@@ -1088,10 +1088,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "182": {
-   "de": "7f02c7219e22",
+   "de": "55868f4ed910",
    "pago": "Centers for Disease Control and Prevention y Sage Products, fabricante de las toallitas de clorhexidina y control.",
-   "papel": "Sage Products suministró los productos y apoyó la conducción del estudio.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "papel": "Sage Products suministró los productos y apoyó la conducción del estudio; según el artículo, no intervino en el diseño, el análisis de los datos ni la redacción.",
+   "conflictos": "Sí: Climo, Bolon, Herwaldt, Perl, Sepkowitz, Warren y Yokoe, beca de Sage a su institución; Bolon, además, dinero personal; Weinstein, consultoría no remunerada; Wong recibió toallitas. Jernigan, empleado del otro financiador."
   },
   "183": {
    "de": "d56c6dddc235",
@@ -2084,10 +2084,10 @@
    "conflictos": "Sí: los 22 autores declaran vínculos con Merck o MSD; 8 son empleados."
   },
   "348": {
-   "de": "326048d896d8",
-   "pago": "Inselspital (Hospital Universitario de Berna) y Hospital Universitario de Basilea, con una subvención no restringida de Boston Scientific, fabricante del catéter de campo pulsado evaluado.",
-   "papel": "Según el artículo, la subvención pagó los monitores cardiacos implantables y los financiadores no intervinieron en el diseño, la recogida, el análisis, la interpretación ni la comunicación de los datos.",
-   "conflictos": "Sí: varios autores declararon vínculos con Boston Scientific o Medtronic, entre ellos el primer autor, que declaró una beca de Boston Scientific para este ensayo."
+   "de": "a57fb6111ed1",
+   "pago": "Inselspital (promotor a través de Insel Gruppe AG) y Hospital Universitario de Basilea, con una subvención no restringida de Boston Scientific, fabricante del catéter de campo pulsado evaluado. No consta quién pagó los catéteres.",
+   "papel": "Según el artículo, la subvención pagó los monitores implantables y los financiadores no intervinieron en el diseño, los datos, el análisis ni su comunicación; el protocolo solo menciona fondos de los servicios de cardiología.",
+   "conflictos": "Sí: el primer autor declaró una beca de Boston Scientific para este ensayo (según el apéndice, trabajo ajeno al estudio); él, el último y otros, vínculos con Boston Scientific, Medtronic (crioballón) o ambas; once, con ninguno."
   },
   "349": {
    "de": "82809c6fc4b8",
@@ -2132,9 +2132,9 @@
    "conflictos": "Sí: Bradshaw declaró un contrato con Abbott Korea y Murray una subvención compartida con Metrodora Therapeutics; los otros 10 autores no declararon intereses."
   },
   "356": {
-   "de": "256bca0b0693",
+   "de": "37932e3872ae",
    "pago": "AstraZeneca y Amgen.",
-   "papel": "El protocolo nombra como promotores a AstraZeneca AB y AstraZeneca K.K., describe la jeringa precargada como producto combinado fabricado por el patrocinador y prevé que los análisis los hicieran AstraZeneca o sus representantes.",
+   "papel": "AstraZeneca es promotor y fabrica la jeringa precargada; según el protocolo, los análisis los harían ella o sus representantes. Redactor médico financiado por ambas compañías. El artículo no describe el papel de los financiadores.",
    "conflictos": "Sí: once de los 19 autores son empleados de AstraZeneca y una de Amgen; los siete autores académicos declaran vínculos con AstraZeneca."
   },
   "357": {
@@ -2426,10 +2426,10 @@
    "conflictos": "Sí: cuatro autores declaran vínculos con la industria: entre ellos, dos con honorarios de numerosas compañías, Hybernia en ambos casos, y uno del análisis estadístico, consultor de Medtronic fuera del trabajo."
   },
   "405": {
-   "de": "e921c56786ba",
-   "pago": "Fundación Nacional de Ciencias Naturales de China, un proyecto de investigación clínica y traslacional de la provincia de Anhui y la Oficina Municipal de Ciencia y Tecnología de Guangzhou.",
-   "papel": "Ninguna empresa figura entre los financiadores; según el artículo, los financiadores no tuvieron papel en el diseño, los datos, el manuscrito ni la decisión de publicar.",
-   "conflictos": "Sí: Nogueira, Anderson y Saver declaran vínculos con la industria, ninguno con los financiadores; entre ellos, honorarios de Hybernia (Nogueira y Saver) y fondos de Cerenovus y Stryker para ensayos de Nogueira."
+   "de": "5486d1f1a26a",
+   "pago": "Fundación Nacional de Ciencias Naturales de China, un proyecto de la provincia de Anhui y la Oficina Municipal de Ciencia y Tecnología de Guangzhou. No consta el fabricante de los dispositivos ni de la salina, ni quién los pagó.",
+   "papel": "Según el artículo, los financiadores no intervinieron en el diseño, la conducción, los datos, el manuscrito ni su envío; el protocolo nombra como patrocinadores a los hospitales de los dos investigadores principales.",
+   "conflictos": "Sí, tres autores, ninguno con los financiadores: Nogueira, honorarios, opciones sobre acciones, inversiones y ensayos con fondos de Cerenovus y Stryker; Saver, honorarios de Hybernia y otras; Anderson, de AstraZeneca y otras."
   },
   "406": {
    "de": "de13886001d4",
