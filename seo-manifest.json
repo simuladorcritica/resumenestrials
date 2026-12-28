@@ -269,8 +269,8 @@
     "title": "CLEANSE: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina",
     "relacionados": [
       20,
-      181,
-      333
+      333,
+      181
     ],
     "seo_title": "CLEANSE trial: hemoadsorción con HA-330 en el shock séptico que requiere dosis altas de noradrenalina | Resúmenes Trials",
     "description": "CLEANSE: La mortalidad a 28 días fue del 44% con hemoadsorción frente al 58% con tratamiento estándar , sin diferencia significativa (riesgo relativo [RR]…",
@@ -625,8 +625,8 @@
     "title": "Tigris: hemoadsorción con polimixina B en el shock séptico endotóxico",
     "relacionados": [
       9,
-      168,
-      2
+      2,
+      168
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
     "description": "Tigris: En shock séptico endotóxico murió a 28 días el 39% con polimixina B frente al 45% con control . Con datos del ensayo previo EUPHRATES, razón de momios…",
@@ -698,7 +698,7 @@
       194
     ],
     "seo_title": "SHOSREB trial: sedación ligera de corta duración con besilato de remimazolam frente a propofol en la UCI | Resúmenes Trials",
-    "description": "SHOSREB: La sedación exitosa fue del 97.5% en ambos grupos (diferencia de riesgo 0; IC 95%, -6.5% a 6.4%), con el límite inferior por encima del margen de no…",
+    "description": "SHOSREB: En adultos ventilados de China con remifentanilo de fondo, el remimazolam no fue inferior al propofol: la sedación ligera y breve exitosa fue del…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/shosreb-remimazolam-besilato-propofol-sedacion-ligera-corta-duracion-uci-16x9.jpg",
@@ -707,11 +707,11 @@
     ],
     "intent": {
       "question": "Evaluar si el besilato de remimazolam no es inferior al propofol para lograr una sedación ligera y de corta duración exitosa en pacientes de cuidados intensivos con ventilación mecánica.",
-      "answer": "La sedación exitosa fue del 97.5% en ambos grupos (diferencia de riesgo 0; IC 95%, -6.5% a 6.4%), con el límite inferior por encima del margen de no inferioridad del -8%.",
+      "answer": "En adultos ventilados de China con remifentanilo de fondo, el remimazolam no fue inferior al propofol: la sedación ligera y breve exitosa fue del 97.5% en ambos grupos (diferencia 0; IC 95%, -6.5% a 6.4%; margen, -8%).",
       "population": "La población fueron adultos de 18 a 80 años, con índice de masa corporal entre 18 y 30, intubados en las 48 horas previas, con expectativa de ventilación mecánica de al menos 6 horas y que necesitaban sedación ligera. Esa profundidad se definió con la escala de agitación y sedación de Richmond, que va de menos 5, sin respuesta, a más 4, combativo; el tramo de menos 2 a más 1 corresponde a una sedación ligera, con el paciente…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-11-23"
+    "dateModified": "2026-12-27"
   },
   "23": {
     "slug": "vitacca-vitamina-c-intravenosa-temprana-dosis-altas-tras-paro-cardiaco",
@@ -788,7 +788,7 @@
       48
     ],
     "seo_title": "VentSetFib trial: ajustes del ventilador para la fibrobroncoscopia durante la ventilación mecánica | Resúmenes Trials",
-    "description": "VentSetFib: Los ajustes optimizados casi eliminaron el evento adverso grave: ocurrió en 1 de 23 (4%) frente a 22 de 23 (96%) con los ajustes convencionales…",
+    "description": "VentSetFib: En 46 adultos intubados y sedados de un centro, el compuesto de eventos graves en la broncoscopia ocurrió en 1 de 23 (4%) con flujo y volumen…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -803,11 +803,11 @@
     ],
     "intent": {
       "question": "Determinar si unos ajustes del ventilador optimizados para la broncoscopia, con volumen controlado, flujo inspiratorio bajo y volumen corriente bajo, reducen los eventos adversos graves durante la broncoscopia flexible respecto a los ajustes convencionales en el paciente intubado.",
-      "answer": "Los ajustes optimizados casi eliminaron el evento adverso grave: ocurrió en 1 de 23 (4%) frente a 22 de 23 (96%) con los ajustes convencionales (riesgo relativo 0.05; IC 95%, 0.007 a 0.31; diferencia de riesgo -91.3%; p<0.001).",
+      "answer": "En 46 adultos intubados y sedados de un centro, el compuesto de eventos graves en la broncoscopia ocurrió en 1 de 23 (4%) con flujo y volumen bajos frente a 22 de 23 (96%) con ajustes convencionales (riesgo relativo 0.05; IC 95%, 0.007 a 0.31; diferencia -91.3%; p<0.001).",
       "population": "La población fueron adultos críticos, intubados, sedados y con ventilación mecánica por insuficiencia respiratoria aguda, que precisaban una broncoscopia flexible en la unidad de cuidados intensivos; el artículo no reportó la raza ni la etnia. Se excluyeron, entre otros, las contraindicaciones absolutas a la broncoscopia (como el síndrome de dificultad respiratoria aguda grave o el shock refractario), las asincronías graves o…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-27"
   },
   "26": {
     "slug": "imodern-revascularizacion-coronaria-inmediata-guiada-ifr-diferida-guiada-resonancia-estres",
@@ -980,7 +980,7 @@
       240
     ],
     "seo_title": "SNAP trial: cefazolina en la bacteriemia por Staphylococcus aureus sensible a meticilina | Resúmenes Trials",
-    "description": "SNAP: La cefazolina fue no inferior a la flucloxacilina o la cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada…",
+    "description": "SNAP: En adultos con bacteriemia por Staphylococcus aureus sensible a meticilina y resistente a penicilina, la cefazolina fue no inferior a flucloxacilina o…",
     "clusters": [
       {
         "name": "Infecciones y antibióticos",
@@ -1000,11 +1000,11 @@
     ],
     "intent": {
       "question": "Determinar si la cefazolina es no inferior a las penicilinas antiestafilocócicas (flucloxacilina o cloxacilina) para la mortalidad por cualquier causa a 90 días en la bacteriemia por Staphylococcus aureus sensible a meticilina.",
-      "answer": "La cefazolina fue no inferior a la flucloxacilina o la cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%; razón de probabilidades ajustada 0.81; intervalo de credibilidad del 95%, 0.59 a 1.12; probabilidad de no inferioridad 99.2% , respectivamente) y produjo menos daño renal agudo (13.9% frente a 19.6%…",
+      "answer": "En adultos con bacteriemia por Staphylococcus aureus sensible a meticilina y resistente a penicilina, la cefazolina fue no inferior a flucloxacilina o cloxacilina en mortalidad a 90 días ( 15.0% frente a 17.0%, respectivamente; razón de probabilidades ajustada 0.81; intervalo de credibilidad del 95%, 0.59 a 1.12; probabilidad de…",
       "population": "La población fueron adultos hospitalizados con bacteriemia por Staphylococcus aureus sensible a meticilina y resistente a penicilina, incluidos en las 72 horas siguientes al primer hemocultivo positivo. Se restringió a las cepas resistentes a penicilina, productoras de penicilinasa, precisamente para no favorecer de forma artificial la no inferioridad de la cefazolina a través del llamado efecto inóculo. Se excluyeron, entre…"
     },
     "datePublished": "2026-08-17",
-    "dateModified": "2026-12-22"
+    "dateModified": "2026-12-27"
   },
   "32": {
     "slug": "panoramic-y-cantreatcovid-nirmatrelvir-ritonavir-oral-pacientes-ambulatorios-vacunados-mayor",
@@ -1012,8 +1012,7 @@
     "url": "https://resumenestrials.com/trials/panoramic-y-cantreatcovid-nirmatrelvir-ritonavir-oral-pacientes-ambulatorios-vacunados-mayor/",
     "title": "PANORAMIC y CanTreatCOVID: nirmatrelvir-ritonavir oral para la Covid-19 en pacientes ambulatorios de mayor riesgo",
     "relacionados": [
-      84,
-      31
+      84
     ],
     "seo_title": "PANORAMIC y CanTreatCOVID trial: nirmatrelvir-ritonavir oral para la Covid-19 en pacientes ambulatorios de mayor riesgo | Resúmenes Trials",
     "description": "PANORAMIC y CanTreatCOVID: En adultos vacunados de mayor riesgo con Covid-19, sin diferencia significativa en hospitalización o muerte a 28 días con…",
@@ -1112,7 +1111,7 @@
       291
     ],
     "seo_title": "FIND-CKD trial: finerenona en personas con enfermedad renal crónica sin diabetes | Resúmenes Trials",
-    "description": "FIND-CKD: La finerenona frenó la caída: la pendiente total del filtrado fue de -3.3 frente a -4.0 ml/min/1.73 m2 al año con placebo (diferencia 0.7; IC 95%…",
+    "description": "FIND-CKD: En adultos con enfermedad renal crónica con albuminuria, sin diabetes y tratados con un inhibidor del sistema renina-angiotensina, la finerenona…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -1126,12 +1125,12 @@
       "https://resumenestrials.com/images/trials/find-ckd-finerenona-placebo-enfermedad-renal-cronica-diabetes-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si la finerenona, frente a placebo, frena la caída del filtrado glomerular a lo largo de 32 meses en adultos con enfermedad renal crónica sin diabetes.",
-      "answer": "La finerenona frenó la caída: la pendiente total del filtrado fue de -3.3 frente a -4.0 ml/min/1.73 m2 al año con placebo (diferencia 0.7; IC 95%, 0.3 a 1.1; p<0.001) , con más hiperpotasemia.",
-      "population": "La población fueron adultos sin diabetes con enfermedad renal crónica, definida por un filtrado glomerular estimado de 25 a menos de 60 ml/min/1.73 m2 con un cociente albúmina-creatinina de 200 a 500, o de 25 a menos de 90 con un cociente de 500 a 3500, que ya recibían un inhibidor del sistema renina-angiotensina. Según raza o etnia declarada, en torno al 55% eran asiáticos, el 41% blancos y menos del 3% negros."
+      "question": "Determinar si la finerenona, frente a placebo, enlentece la caída del filtrado glomerular a lo largo de 32 meses en adultos con enfermedad renal crónica sin diabetes.",
+      "answer": "En adultos con enfermedad renal crónica con albuminuria, sin diabetes y tratados con un inhibidor del sistema renina-angiotensina, la finerenona enlenteció la caída del filtrado glomerular, un desenlace subrogado: a 32 meses, la pendiente total fue de -3.3 frente a -4.0 ml/min/1.73 m2 al año con placebo (diferencia 0.7; IC 95%…",
+      "population": "La población fueron adultos sin diabetes con enfermedad renal crónica, definida por un filtrado glomerular estimado de 25 a menos de 60 ml/min/1.73 m2 con un cociente albúmina-creatinina de 200 a 500 mg/g (grupo que el protocolo preveía limitar a cerca del 10% de la muestra), o de 25 a menos de 90 con un cociente de 500 a 3500 mg/g, que ya recibían un inhibidor del sistema renina-angiotensina a la dosis máxima tolerada y…"
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-27"
   },
   "36": {
     "slug": "adapt-af-des-monoterapia-anticoagulante-anticoagulante-mas-clopidogrel-fibrilacion-auricular",
@@ -1208,7 +1207,7 @@
       446
     ],
     "seo_title": "BEAT Tuberculosis trial: ensayo pragmático de una estrategia de 6 meses en la tuberculosis resistente a rifampicina | Resúmenes Trials",
-    "description": "BEAT Tuberculosis: La estrategia de seis meses fue no inferior: el desenlace exitoso ocurrió en el 86.1% con la estrategia de seis meses frente al 86.0% con…",
+    "description": "BEAT Tuberculosis: En tuberculosis pulmonar resistente a rifampicina (Sudáfrica), seis meses de bedaquilina, linezolid, delamanid y levofloxacino y/o…",
     "clusters": [
       {
         "name": "Enfermedades infecciosas",
@@ -1223,11 +1222,11 @@
     ],
     "intent": {
       "question": "Determinar si, en la tuberculosis pulmonar resistente a rifampicina, una estrategia de tratamiento de seis meses no es inferior al tratamiento estándar de nueve meses en cuanto a la proporción de pacientes con un desenlace exitoso a las 76 semanas.",
-      "answer": "La estrategia de seis meses fue no inferior: el desenlace exitoso ocurrió en el 86.1% con la estrategia de seis meses frente al 86.0% con el estándar (diferencia de riesgo ajustada en el desenlace no exitoso -0.2 puntos porcentuales; IC 95%, -6.9 a 6.5; p=0.001 para no inferioridad) , con una seguridad similar.",
+      "answer": "En tuberculosis pulmonar resistente a rifampicina (Sudáfrica), seis meses de bedaquilina, linezolid, delamanid y levofloxacino y/o clofazimina fueron no inferiores (margen, 10 puntos); desenlace exitoso: 86.1% con seis meses frente al 86.0% con el estándar (diferencia ajustada en el desenlace no exitoso -0.2 puntos; IC 95%, -6.9…",
       "population": "La población fueron personas de 6 años o más con tuberculosis pulmonar resistente a rifampicina, con o sin resistencia añadida a isoniacida o a fluoroquinolonas, incluidas mujeres embarazadas o en lactancia, un grupo habitualmente excluido de los ensayos. La raza, declarada por los participantes, fue negra en el 76.9%, mixta en el 22.3% y blanca en el 0.7%."
     },
     "datePublished": "2026-08-19",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-27"
   },
   "39": {
     "slug": "latitude-cabotegravir-rilpivirina-inyectable-mensual-tratamiento-oral-personas-vih-dificultades",
@@ -1236,7 +1235,7 @@
     "title": "LATITUDE: cabotegravir más rilpivirina en personas con VIH y dificultades de adherencia",
     "relacionados": [],
     "seo_title": "LATITUDE trial: cabotegravir más rilpivirina en personas con VIH y dificultades de adherencia | Resúmenes Trials",
-    "description": "LATITUDE: El inyectable mensual fue superior: el fracaso del régimen a la semana 48 fue del 22.8% frente al 41.2% con el tratamiento oral (diferencia -18.4…",
+    "description": "LATITUDE: En personas con VIH y adherencia difícil que suprimieron la carga viral con apoyo, el fracaso del régimen (virológico o interrupción) a la semana 48…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/latitude-cabotegravir-rilpivirina-inyectable-mensual-tratamiento-oral-personas-vih-dificultades-16x9.jpg",
@@ -1245,11 +1244,11 @@
     ],
     "intent": {
       "question": "Determinar si cambiar a cabotegravir-rilpivirina inyectable mensual reduce el fracaso del régimen frente a continuar el tratamiento antirretroviral oral, en personas con VIH y dificultades de adherencia que ya habían logrado la supresión viral.",
-      "answer": "El inyectable mensual fue superior: el fracaso del régimen a la semana 48 fue del 22.8% frente al 41.2% con el tratamiento oral (diferencia -18.4 puntos porcentuales; IC 98.4%, -32.4 a -4.3; p=0.002) (primer evento: fracaso virológico en 5 con el inyectable frente a 32 con el oral, e interrupción permanente en 24 frente a 23).",
+      "answer": "En personas con VIH y adherencia difícil que suprimieron la carga viral con apoyo, el fracaso del régimen (virológico o interrupción) a la semana 48 fue 22.8% con cabotegravir-rilpivirina inyectable mensual y 41.2% con el oral (diferencia -18.4; IC 98.4%, -32.4 a -4.3) .",
       "population": "La población fueron adultos con VIH y antecedente de dificultades de adherencia, definidas por una respuesta virológica pobre o pérdida del seguimiento clínico durante al menos 6 meses consecutivos en los 18 meses previos, sin coinfección por hepatitis B y sin mutaciones de resistencia clínicamente relevantes a rilpivirina ni a inhibidores de la integrasa. Se excluyó además, entre otros, a embarazadas o en lactancia y a…"
     },
     "datePublished": "2026-08-20",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "40": {
     "slug": "alimentacion-oro-esofagica-intermitente-frente-a-sonda-nasogastrica-para-acelerar-la",
@@ -1365,11 +1364,11 @@
     ],
     "intent": {
       "question": "Comparar la penetración en el líquido de revestimiento epitelial (ELF) y la probabilidad de alcanzar los objetivos farmacocinéticos/farmacodinámicos de ceftolozano/tazobactam frente a ceftazidima/avibactam, ambos administrados en infusión continua, en pacientes críticos con neumonía nosocomial.",
-      "answer": "Con infusión continua, la penetración pulmonar fue significativamente mayor para ceftolozano (66%) que para ceftazidima (41%) (p = 0.011), y las dosis estándar de ambas combinaciones alcanzaron los objetivos farmacocinéticos/farmacodinámicos pulmonares predefinidos con umbrales conservadores del inhibidor (2 mg/L para tazobactam…",
+      "answer": "En 30 pacientes críticos con neumonía nosocomial e infusión continua, la penetración pulmonar mediana fue mayor con ceftolozano (66%) que con ceftazidima (41%) (p = 0.011; 24-29 muestras según la fuente).",
       "population": "En pacientes adultos críticos con neumonía nosocomial (adquirida en el hospital o asociada a ventilación mecánica), ¿cómo se comparan la penetración pulmonar (líquido de revestimiento epitelial, ELF) y la probabilidad de alcanzar los objetivos farmacocinéticos/farmacodinámicos (PK/PD) de ceftolozano/tazobactam frente a ceftazidima/avibactam, ambos administrados en infusión continua?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-27"
   },
   "44": {
     "slug": "microinhalo-gestion-automatizada-presion-neumotaponamiento-drenaje-secreciones-subgloticas",
@@ -1495,11 +1494,11 @@
     ],
     "intent": {
       "question": "Evaluar la eficacia de un dispositivo robótico de rehabilitación de miembro inferior basado en suspensión (SS), añadido a la fisioterapia convencional, en la mejora del grosor muscular y la función del miembro inferior en pacientes con debilidad adquirida en la UCI (ICU-AW), comparando cada extremidad de intervención con la extremidad contralateral del mismo paciente como control.",
-      "answer": "A las dos semanas, el grosor muscular del miembro inferior fue significativamente mayor en la extremidad tratada con el dispositivo SS que en la extremidad control del mismo paciente (p < 0,01), con una reducción total desde el valor basal, según los autores, del 0,2% frente al 6,3% en la extremidad control, junto con una…",
+      "answer": "En 60 pacientes de un centro chino con debilidad adquirida en la UCI, a las 2 semanas el grosor muscular fue mayor en la extremidad tratada con el dispositivo de suspensión que en la contralateral, ambas con fisioterapia (0,41 mm; p < 0,01), sin ganancia en la tratada.",
       "population": "En pacientes críticos con debilidad adquirida en la UCI (ICU-acquired weakness, ICU-AW), ¿mejora la incorporación de un dispositivo robótico de rehabilitación de miembro inferior basado en suspensión (SS), añadido a la fisioterapia convencional, el grosor muscular y la función del miembro inferior, en comparación con la fisioterapia convencional aplicada al miembro contralateral del mismo paciente?"
     },
     "datePublished": "2026-08-24",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "48": {
     "slug": "impacto-de-la-broncoscopia-ensayo-clinico-aleatorizado",
@@ -1710,11 +1709,11 @@
     "title": "SALT-ED: cristaloides balanceados frente a solución salina en adultos que no están en estado crítico",
     "relacionados": [
       53,
-      253,
-      55
+      55,
+      253
     ],
     "seo_title": "SALT-ED trial: cristaloides balanceados frente a solución salina en adultos que no están en estado crítico | Resúmenes Trials",
-    "description": "SALT-ED: Los cristaloides balanceados no mostraron diferencia significativa en los días libres de hospital frente a la solución salina (mediana de 25 días en…",
+    "description": "SALT-ED: En adultos no críticos hospitalizados desde urgencias (un centro), tras 500 ml o más de cristaloides, sin diferencia significativa en días libres de…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -1729,11 +1728,11 @@
     ],
     "intent": {
       "question": "Comparar el efecto de los cristaloides balanceados frente a la solución salina sobre los días libres de hospital y sobre la incidencia de eventos adversos renales mayores en adultos no críticamente enfermos tratados con líquidos intravenosos en el servicio de urgencias.",
-      "answer": "Los cristaloides balanceados no mostraron diferencia significativa en los días libres de hospital frente a la solución salina (mediana de 25 días en ambos grupos; odds ratio ajustado 0.98 , IC 95% 0.92 a 1.04; P=0.41), pero sí redujeron la incidencia de eventos adversos renales mayores a 30 días, un desenlace secundario clave (…",
+      "answer": "En adultos no críticos hospitalizados desde urgencias (un centro), tras 500 ml o más de cristaloides, sin diferencia significativa en días libres de hospital (primario): mediana, 25 con balanceados y con salina (odds ratio 0.98; IC 95%, 0.92 a 1.04).",
       "population": "La población fueron adultos de 18 años o más, de raza blanca, negra u otra según fue registrada por el propio paciente o su representante en el expediente clínico, atendidos en el servicio de urgencias de un único hospital académico de Nashville, Estados Unidos."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "55": {
     "slug": "plus-solucion-multielectrolitica-balanceada-solucion-salina-adultos-criticamente-enfermos",
@@ -1775,10 +1774,10 @@
     "relacionados": [
       67,
       251,
-      128
+      90
     ],
     "seo_title": "BOX trial: objetivos de presión arterial en supervivientes comatosos de un paro cardiaco | Resúmenes Trials",
-    "description": "BOX: El objetivo de presión arterial media alto (77 mmHg) no mostró una diferencia significativa en la combinación de muerte o discapacidad neurológica grave…",
+    "description": "BOX: En 789 adultos comatosos tras un paro extrahospitalario de presunta causa cardiaca (Dinamarca), buscar una presión arterial media de 77 mmHg no mostró…",
     "clusters": [
       {
         "name": "SDRA y ECMO",
@@ -1807,12 +1806,12 @@
       "https://resumenestrials.com/images/trials/box-objetivos-presion-arterial-media-tras-paro-cardiaco-pacientes-comatosos-1x1.jpg"
     ],
     "intent": {
-      "question": "Determinar si, en adultos comatosos reanimados tras un paro cardiaco extrahospitalario de presunta causa cardiaca, un objetivo de presión arterial media de 77 mmHg o uno de 63 mmHg es superior para prevenir la muerte o la discapacidad neurológica grave a 90 días.",
-      "answer": "El objetivo de presión arterial media alto (77 mmHg) no mostró una diferencia significativa en la combinación de muerte o discapacidad neurológica grave frente al objetivo bajo (63 mmHg): el desenlace ocurrió en el 34% frente al 32% de los pacientes (hazard ratio 1.08 ; IC 95%: 0.84 a 1.37; p = 0.56).",
+      "question": "Determinar si, en adultos comatosos reanimados tras un paro cardiaco extrahospitalario de presunta causa cardiaca, un objetivo de presión arterial media de 77 mmHg o uno de 63 mmHg es superior para prevenir la muerte o el alta con discapacidad neurológica grave o coma en 90 días.",
+      "answer": "En 789 adultos comatosos tras un paro extrahospitalario de presunta causa cardiaca (Dinamarca), buscar una presión arterial media de 77 mmHg no mostró diferencia significativa frente a 63 mmHg en el compuesto de muerte o alta con discapacidad grave o coma en 90 días: 34% con 77 y 32% con 63 (hazard ratio 1.08; IC 95%: 0.84 a…",
       "population": "Se incluyeron adultos de 18 años o más que permanecían en coma tras un paro cardiaco extrahospitalario de presunta causa cardiaca, con retorno sostenido de la circulación espontánea, reclutados en Dinamarca. El dato de raza o etnia no se reportó: no formaba parte de la base de datos del ensayo ni del registro danés de paro cardiaco."
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "57": {
     "slug": "decode-ckd-dapagliflozina-reduce-masa-ventricular-izquierda-enfermedad-renal-cronica",
@@ -1825,7 +1824,7 @@
       35
     ],
     "seo_title": "DECODE-CKD trial: efectos cardiacos de la dapagliflozina en personas con enfermedad renal crónica | Resúmenes Trials",
-    "description": "DECODE-CKD: La dapagliflozina redujo el índice de masa ventricular izquierda frente a placebo (diferencia media estimada de −8.44 g/m² ; IC 95%, −11.83 a…",
+    "description": "DECODE-CKD: En adultos con enfermedad renal crónica de un centro danés, el índice de masa ventricular izquierda bajó 5.53 g/m² a los 6 meses con…",
     "clusters": [
       {
         "name": "Renal y metabolismo",
@@ -1840,11 +1839,11 @@
     ],
     "intent": {
       "question": "Determinar si la dapagliflozina, frente a placebo, reduce el índice de masa ventricular izquierda a los 6 meses en personas con enfermedad renal crónica de causas diversas.",
-      "answer": "La dapagliflozina redujo el índice de masa ventricular izquierda frente a placebo (diferencia media estimada de −8.44 g/m² ; IC 95%, −11.83 a −5.06; P<0.001), un efecto que pareció consistente en los subgrupos de un análisis post hoc; hubo eventos adversos graves en 5 pacientes (4.5%) con dapagliflozina frente a 2 (1.9%) con…",
+      "answer": "En adultos con enfermedad renal crónica de un centro danés, el índice de masa ventricular izquierda bajó 5.53 g/m² a los 6 meses con dapagliflozina y subió 4.35 con placebo (diferencia ajustada, −8.44 g/m² ; IC 95%, −11.83 a −5.06; P<0.001).",
       "population": "La población del estudio fueron adultos con enfermedad renal crónica reclutados en Dinamarca a partir de una cohorte observacional y de registros nacionales daneses; la muestra fue mayoritariamente de raza blanca, sin un desglose numérico exacto en el artículo, reflejo de la composición demográfica del país. Podían participar quienes tuvieran una tasa de filtración glomerular estimada de entre 20 y 59 ml/minuto/1.73 m2, o de…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-27"
   },
   "58": {
     "slug": "figaro-dkd-finerenona-reduce-eventos-cardiovasculares-diabetes-tipo-2-enfermedad-renal",
@@ -2123,7 +2122,7 @@
       73
     ],
     "seo_title": "DIGIT-HF trial: digitoxina en pacientes con insuficiencia cardiaca y fracción de eyección reducida | Resúmenes Trials",
-    "description": "DIGIT-HF: La digitoxina redujo el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca frente a placebo ( 39.5% con…",
+    "description": "DIGIT-HF: En insuficiencia cardiaca con fracción de eyección reducida (Europa; seguimiento mediano, 36 meses), la digitoxina redujo el compuesto de muerte u…",
     "clusters": [
       {
         "name": "Cardiología y prevención cardiovascular",
@@ -2138,11 +2137,11 @@
     ],
     "intent": {
       "question": "Evaluar si la digitoxina, añadida al tratamiento médico dirigido por guías, reduce el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca en pacientes con insuficiencia cardiaca crónica y fracción de eyección reducida, en comparación con placebo.",
-      "answer": "La digitoxina redujo el riesgo combinado de muerte por cualquier causa u hospitalización por insuficiencia cardiaca frente a placebo ( 39.5% con digitoxina frente a 44.1% con placebo ; hazard ratio [HR] 0.82; IC 95%, 0.69-0.98; P=0.03), sin diferencia significativa en la mortalidad aislada ( 27.2% con digitoxina frente a 29.5%…",
+      "answer": "En insuficiencia cardiaca con fracción de eyección reducida (Europa; seguimiento mediano, 36 meses), la digitoxina redujo el compuesto de muerte u hospitalización por esta enfermedad ( 39.5% frente a 44.1% con placebo ; hazard ratio 0.82; IC 95%, 0.69-0.98; P=0.03; IC, 0.71-1.01 en el peor caso de pérdidas), sin diferencia…",
       "population": "Se incluyeron adultos con insuficiencia cardiaca crónica sintomática y fracción de eyección del ventrículo izquierdo del 40% o menos con clase funcional III o IV de la New York Heart Association, o del 30% o menos con clase funcional II, que ya recibían tratamiento basado en evidencia para insuficiencia cardiaca durante al menos 6 meses, reclutados en 65 centros de Alemania, Austria y Serbia. El artículo no reporta la raza o…"
     },
     "datePublished": "2026-08-27",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-27"
   },
   "67": {
     "slug": "box-fiebre-prolongar-prevencion-fiebre-tras-paro-cardiaco-no-cambia-pronostico",
@@ -2644,8 +2643,8 @@
     "url": "https://resumenestrials.com/trials/aprocchss-hidrocortisona-mas-fludrocortisona-shock-septico/",
     "title": "APROCCHSS: hidrocortisona más fludrocortisona en adultos con shock séptico",
     "relacionados": [
-      181,
       203,
+      181,
       188
     ],
     "seo_title": "APROCCHSS trial: hidrocortisona más fludrocortisona en adultos con shock séptico | Resúmenes Trials",
@@ -3005,7 +3004,7 @@
     "relacionados": [
       101,
       59,
-      66
+      73
     ],
     "seo_title": "PARADIGM-HF trial: inhibición de la angiotensina y la neprilisina frente a enalapril en la insuficiencia cardiaca | Resúmenes Trials",
     "description": "PARADIGM-HF: LCZ696 redujo el compuesto de muerte cardiovascular u hospitalización por insuficiencia cardiaca frente a enalapril ( 21.8% con LCZ696 frente a…",
@@ -3138,7 +3137,7 @@
     "relacionados": [
       95,
       75,
-      35
+      101
     ],
     "seo_title": "CREDENCE trial: canagliflozina y desenlaces renales en la diabetes tipo 2 con nefropatía | Resúmenes Trials",
     "description": "CREDENCE: La canagliflozina redujo el compuesto de enfermedad renal terminal, duplicación de la creatinina o muerte renal o cardiovascular frente a placebo (…",
@@ -3263,8 +3262,8 @@
     "title": "DAPA-CKD: dapagliflozina en pacientes con enfermedad renal crónica",
     "relacionados": [
       101,
-      35,
-      57
+      57,
+      35
     ],
     "seo_title": "DAPA-CKD trial: dapagliflozina en pacientes con enfermedad renal crónica | Resúmenes Trials",
     "description": "DAPA-CKD: La dapagliflozina redujo el compuesto de descenso sostenido del 50% o más en la tasa de filtrado glomerular, enfermedad renal terminal, o muerte de…",
@@ -3668,7 +3667,7 @@
     "relacionados": [
       333,
       149,
-      181
+      230
     ],
     "seo_title": "CLASSIC trial: restricción de líquidos intravenosos en pacientes de UCI con shock séptico | Resúmenes Trials",
     "description": "CLASSIC: La mortalidad a los 90 días no mostró diferencia significativa entre los grupos: 42.3% en el grupo de restricción de fluidos frente a 42.1% en el…",
@@ -5304,7 +5303,7 @@
       338
     ],
     "seo_title": "OBERON y TITANIA trial: tozorakimab para prevenir las exacerbaciones de la EPOC | Resúmenes Trials",
-    "description": "OBERON y TITANIA: Menos exacerbaciones con tozorakimab en ambos ensayos ( razón de tasas 0.71 y 0.66 ; p=0.002 y p<0.001), sin beneficio significativo en la…",
+    "description": "OBERON y TITANIA: En exfumadores con EPOC, tozorakimab cada 4 semanas redujo las exacerbaciones moderadas o severas en 52 semanas frente a placebo ( razón de…",
     "clusters": [
       {
         "name": "Neumología",
@@ -5319,11 +5318,11 @@
     ],
     "intent": {
       "question": "Determinar si tozorakimab, añadido al tratamiento inhalado estándar, reduce la tasa anualizada de exacerbaciones moderadas o severas de EPOC frente a placebo, en dos ensayos réplica (OBERON y TITANIA).",
-      "answer": "Menos exacerbaciones con tozorakimab en ambos ensayos ( razón de tasas 0.71 y 0.66 ; p=0.002 y p<0.001), sin beneficio significativo en la calidad de vida (SGRQ) en exfumadores.",
+      "answer": "En exfumadores con EPOC, tozorakimab cada 4 semanas redujo las exacerbaciones moderadas o severas en 52 semanas frente a placebo ( razón de tasas 0.71 en OBERON y 0.66 en TITANIA ; p=0.002 y p<0.001), sin diferencia significativa en la calidad de vida.",
       "population": "Población. Adultos de 40 años o más con EPOC diagnosticada al menos 12 meses antes, fumadores activos o exfumadores con una historia de al menos 10 paquetes-año, que recibían tratamiento inhalado de mantenimiento estable, doble o triple, y que habían tenido al menos dos exacerbaciones moderadas o una severa en el año previo. No hubo criterio de inclusión relacionado con el recuento de eosinófilos en sangre. Reclutados en…"
     },
     "datePublished": "2026-09-14",
-    "dateModified": "2026-11-12"
+    "dateModified": "2026-12-27"
   },
   "166": {
     "slug": "staree-atorvastatina-eventos-cardiovasculares-supervivencia-libre-discapacidad-adultos-mayores",
@@ -5402,7 +5401,7 @@
     "relacionados": [
       188,
       195,
-      181
+      203
     ],
     "seo_title": "TRICYCLE trial: estrategia multimodal temprana de vasopresores en el shock séptico | Resúmenes Trials",
     "description": "TRICYCLE: La renina plasmática descendió más rápido con la estrategia multimodal ( 2.61%/h frente a 1.67%/h ; p=0.015), sin diferencias significativas en…",
@@ -5784,7 +5783,7 @@
       233
     ],
     "seo_title": "SEPSISPAM trial: objetivo de presión arterial alto frente a bajo en pacientes con shock séptico | Resúmenes Trials",
-    "description": "SEPSISPAM: Sin diferencia significativa en la mortalidad a 28 días ( 36.6% frente a 34.0% ; hazard ratio 1.07; IC 95%, 0.84 a 1.38; p = 0.57 ), con más…",
+    "description": "SEPSISPAM: En 776 adultos con shock séptico de 29 centros de Francia, sin diferencia significativa en la mortalidad a 28 días: 36.6% con objetivo de presión…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -5804,11 +5803,11 @@
     ],
     "intent": {
       "question": "Determinar si un objetivo de presión arterial media de 80 a 85 mm Hg, frente a 65 a 70 mm Hg, reduce la mortalidad a 28 días en el shock séptico.",
-      "answer": "Sin diferencia significativa en la mortalidad a 28 días ( 36.6% frente a 34.0% ; hazard ratio 1.07; IC 95%, 0.84 a 1.38; p = 0.57 ), con más fibrilación auricular nueva en el objetivo alto (6.7% frente a 2.8%).",
+      "answer": "En 776 adultos con shock séptico de 29 centros de Francia, sin diferencia significativa en la mortalidad a 28 días: 36.6% con objetivo de presión media de 80 a 85 mm Hg frente a 34.0% con 65 a 70 mm Hg (hazard ratio 1.07; IC 95%, 0.84 a 1.38; p = 0.57 ), con poder insuficiente.",
       "population": "Población. Adultos mayores de 18 años con shock séptico refractario a líquidos que requerían vasopresores, incluidos en las primeras 6 horas tras iniciarlos, en 29 centros de Francia. La raza y la etnia no se reportaron. Intervención. Ajustar los vasopresores para mantener una presión arterial media de 80 a 85 mm Hg, el objetivo alto. Se usó noradrenalina como vasopresor de primera línea, salvo en un centro que empleó…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-27"
   },
   "182": {
     "slug": "bano-diario-con-clorhexidina-para-prevenir-la-adquisicion-de-germenes-multirresistentes",
@@ -6233,7 +6232,7 @@
     "relacionados": [
       232,
       79,
-      88
+      1
     ],
     "seo_title": "SAVE-ICU trial: sedación inhalada con isoflurano en adultos con insuficiencia respiratoria hipoxémica aguda en ventilación mecánica | Resúmenes Trials",
     "description": "SAVE-ICU: La mortalidad hospitalaria fue del 42.5% con la sedación inhalada frente al 43.8% con la intravenosa , con un riesgo relativo de 0.98 (IC 95%, 0.84…",
@@ -6668,8 +6667,8 @@
     "title": "PROTECTION: ensayo aleatorizado de aminoácidos intravenosos para la protección renal",
     "relacionados": [
       243,
-      146,
-      179
+      179,
+      146
     ],
     "seo_title": "PROTECTION trial: ensayo aleatorizado de aminoácidos intravenosos para la protección renal | Resúmenes Trials",
     "description": "PROTECTION: La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002)…",
@@ -7057,7 +7056,7 @@
     "relacionados": [
       221,
       229,
-      193
+      225
     ],
     "seo_title": "Citrato de sodio frente a solución salina para el sellado de catéteres venosos centrales de hemodiálisis no tunelizados en adultos en estado crítico | Resúmenes Trials",
     "description": "Citrato de sodio frente a solución salina para el sellado de catéteres venosos centrales de hemodiálisis no tunelizados en adultos en estado crítico: La vida…",
@@ -7480,10 +7479,10 @@
     "relacionados": [
       228,
       226,
-      193
+      204
     ],
     "seo_title": "ATN trial: intensidad del soporte renal en pacientes en estado crítico con lesión renal aguda | Resúmenes Trials",
-    "description": "ATN: La mortalidad a 60 días fue del 53.6% con la estrategia intensiva frente al 51.5% con la menos intensiva , sin diferencia significativa (razón de momios…",
+    "description": "ATN: En adultos críticos con lesión renal aguda, a los 60 días murió el 53.6% con la estrategia intensiva de diálisis frente al 51.5% con la menos intensiva…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -7498,11 +7497,11 @@
     ],
     "intent": {
       "question": "Determinar si una estrategia intensiva de reemplazo renal reduce la mortalidad a 60 días frente a una estrategia menos intensiva en adultos en estado crítico con lesión renal aguda.",
-      "answer": "La mortalidad a 60 días fue del 53.6% con la estrategia intensiva frente al 51.5% con la menos intensiva , sin diferencia significativa (razón de momios 1.09; IC 95%, 0.86 a 1.40; p = 0.47), y la recuperación renal hasta el día 28 no difirió significativamente (p = 0.24).",
-      "population": "La población fueron adultos de 18 años o más, en estado crítico y atendidos en una unidad de cuidados críticos, con una lesión renal aguda compatible con necrosis tubular aguda en un contexto isquémico o nefrotóxico, para la que el equipo planeaba iniciar reemplazo renal, y con falla de al menos un órgano no renal, definida como una puntuación de la escala SOFA (evaluación secuencial de la falla orgánica) de 2 o más en ese…"
+      "answer": "En adultos críticos con lesión renal aguda, a los 60 días murió el 53.6% con la estrategia intensiva de diálisis frente al 51.5% con la menos intensiva , sin diferencia significativa (razón de momios 1.09; IC 95%, 0.86 a 1.40; p = 0.47), ni en recuperación renal hasta el día 28.",
+      "population": "La población fueron adultos de 18 años o más, en estado crítico y atendidos en una unidad de cuidados críticos, con una lesión renal aguda compatible con necrosis tubular aguda en un contexto isquémico o nefrotóxico, definida por una diuresis media de 20 ml por hora o menos durante más de 24 horas o por un aumento de la creatinina de al menos 2 mg/dl en varones o 1.5 mg/dl en mujeres en 4 días o menos, para la que el equipo…"
     },
     "datePublished": "2026-10-21",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-27"
   },
   "235": {
     "slug": "i-can-ravulizumab-nefropatia-iga-analisis-interino-ensayo-fase-3",
@@ -8000,7 +7999,7 @@
       218
     ],
     "seo_title": "ANNEXA-I trial: andexanet en la hemorragia intracerebral aguda asociada a inhibidores del factor Xa | Resúmenes Trials",
-    "description": "ANNEXA-I: La eficacia hemostática a las 12 horas se logró en el 67.0% con andexanet frente al 53.1% con atención habitual (diferencia ajustada 13.4 puntos…",
+    "description": "ANNEXA-I: En la hemorragia intracerebral con inhibidores del factor Xa, la eficacia hemostática a 12 horas (compuesto) fue del 67.0% con andexanet frente al…",
     "clusters": [
       {
         "name": "Neurocríticos",
@@ -8015,11 +8014,11 @@
     ],
     "intent": {
       "question": "Evaluar si el andexanet, frente a la atención habitual, mejora la eficacia hemostática a las 12 horas en pacientes con hemorragia intracerebral aguda que toman inhibidores del factor Xa.",
-      "answer": "La eficacia hemostática a las 12 horas se logró en el 67.0% con andexanet frente al 53.1% con atención habitual (diferencia ajustada 13.4 puntos porcentuales; IC 95% 4.6-22.2; P=0.003), pero los eventos trombóticos a 30 días fueron más frecuentes con andexanet, 10.3% frente a 5.6% (diferencia 4.6 puntos porcentuales; IC 95%…",
+      "answer": "En la hemorragia intracerebral con inhibidores del factor Xa, la eficacia hemostática a 12 horas (compuesto) fue del 67.0% con andexanet frente al 53.1% con atención habitual (diferencia ajustada 13.4 puntos; IC 95% 4.6-22.2; P=0.003) en un ensayo abierto detenido por eficacia.",
       "population": "La población fueron adultos de 18 años o más con hemorragia intracerebral aguda que tomaban apixabán, rivaroxabán o edoxabán (y 3 con enoxaparina en la población de seguridad, todos con atención habitual), con la última dosis en las 15 horas previas a la aleatorización. La raza la informaron los pacientes y la mayoría eran blancos, 202 de 224 con andexanet y 213 de 228 con atención habitual; casi todos se trataron en Europa y…"
     },
     "datePublished": "2026-11-01",
-    "dateModified": "2026-11-13"
+    "dateModified": "2026-12-27"
   },
   "249": {
     "slug": "stand-movilizacion-estructurada-pacientes-estado-critico-ensayo-pragmatico-aleatorizado",
@@ -8487,7 +8486,7 @@
     "relacionados": [
       432,
       354,
-      462
+      310
     ],
     "seo_title": "QWINT-2 trial: insulina efsitora frente a degludec en la diabetes tipo 2 sin tratamiento previo con insulina | Resúmenes Trials",
     "description": "QWINT-2: La efsitora semanal fue no inferior a la degludec diaria: la HbA1c media bajó 1.26 frente a 1.17 puntos, con una diferencia de -0.09 puntos…",
@@ -8643,7 +8642,7 @@
       338
     ],
     "seo_title": "CLEAR trial: solución salina hipertónica o carbocisteína en las bronquiectasias | Resúmenes Trials",
-    "description": "CLEAR: Sin diferencia significativa en las exacerbaciones plenamente calificadas a 52 semanas con solución salina hipertónica (diferencia ajustada de medias…",
+    "description": "CLEAR: En adultos del Reino Unido con exacerbaciones frecuentes y bronquiectasias sin fibrosis quística, sin diferencia significativa en exacerbaciones…",
     "clusters": [
       {
         "name": "Neumología",
@@ -8658,11 +8657,11 @@
     ],
     "intent": {
       "question": "Evaluar si añadir solución salina hipertónica, carbocisteína o ambas al cuidado estándar disminuye las exacerbaciones pulmonares en adultos con bronquiectasias.",
-      "answer": "Sin diferencia significativa en las exacerbaciones plenamente calificadas a 52 semanas con solución salina hipertónica (diferencia ajustada de medias −0.25; IC 95%, −0.57 a 0.07; p = 0.12 ) ni con carbocisteína ( −0.04; IC 95%, −0.36 a 0.28; p = 0.81 ); el intervalo de la solución salina no descarta la diferencia buscada de 0.4.",
+      "answer": "En adultos del Reino Unido con exacerbaciones frecuentes y bronquiectasias sin fibrosis quística, sin diferencia significativa en exacerbaciones plenamente calificadas a un año con salina hipertónica (diferencia ajustada −0.25; IC 95%, −0.57 a 0.07; p = 0.12 ; no descarta la reducción buscada de 0.4) ni con carbocisteína (−0.04…",
       "population": "Población. Adultos con bronquiectasias no debidas a fibrosis quística, confirmadas por tomografía, con exacerbaciones frecuentes y esputo diario, atendidos en 20 hospitales del Reino Unido. Raza o grupo étnico autodeclarado blanco: 97% con solución salina y 96% sin ella. Intervención. Dos mucoactivos de mecanismo distinto. La solución salina hipertónica es, según el artículo, un expectorante que favorece la expulsión del moco…"
     },
     "datePublished": "2026-11-04",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-27"
   },
   "271": {
     "slug": "pens-ensayo-aleatorizado-derivacion-hidrocefalia-normotensiva-idiopatica",
@@ -9340,9 +9339,9 @@
     "url": "https://resumenestrials.com/trials/confidence-finerenona-empagliflozina-enfermedad-renal-cronica-diabetes-tipo-2/",
     "title": "CONFIDENCE: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2",
     "relacionados": [
+      35,
       58,
-      385,
-      35
+      385
     ],
     "seo_title": "CONFIDENCE trial: finerenona con empagliflozina en la enfermedad renal crónica y la diabetes tipo 2 | Resúmenes Trials",
     "description": "CONFIDENCE: A los 180 días, la combinación de finerenona y empagliflozina redujo el cociente albúmina/creatinina en orina un 29% más que la finerenona sola…",
@@ -9863,7 +9862,7 @@
       309
     ],
     "seo_title": "RAINIER trial: análisis intermedio de un ensayo de fase 3 de povetacicept en la nefropatía por IgA | Resúmenes Trials",
-    "description": "RAINIER: En el análisis intermedio, con 199 participantes en la población del análisis primario, el cociente proteína/creatinina en orina de 24 horas bajó a…",
+    "description": "RAINIER: En 199 adultos con nefropatía por IgA (análisis intermedio), el cociente proteína/creatinina en orina de 24 h bajó a la semana 36 un 52.0% con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/rainier-analisis-intermedio-ensayo-fase-3-povetacicept-nefropatia-iga-16x9.jpg",
@@ -9872,11 +9871,11 @@
     ],
     "intent": {
       "question": "Evaluar, en un análisis intermedio preespecificado, si el povetacicept subcutáneo cada 4 semanas reduce la proteinuria a las 36 semanas frente a placebo en adultos con nefropatía por IgA y tratamiento de fondo estable.",
-      "answer": "En el análisis intermedio, con 199 participantes en la población del análisis primario, el cociente proteína/creatinina en orina de 24 horas bajó a la semana 36 un 52.0% con povetacicept y un 4.3% con placebo, en medias geométricas ( diferencia ajustada −49.8 puntos porcentuales; IC 95% −58.6 a −39.2; P<0.001 ).",
+      "answer": "En 199 adultos con nefropatía por IgA (análisis intermedio), el cociente proteína/creatinina en orina de 24 h bajó a la semana 36 un 52.0% con povetacicept y 4.3% con placebo ( reducción relativa ajustada frente a placebo, 49.8%; IC 95% 39.2 a 58.6%; P<0.001 ).",
       "population": "La población fueron adultos con nefropatía por IgA confirmada por biopsia, con proteinuria de al menos 1 g al día o cociente proteína/creatinina en orina de 24 horas de al menos 0.75 g/g, filtrado glomerular estimado de al menos 30 ml/min/1.73 m2 y bloqueo del sistema renina-angiotensina (inhibidor de la enzima convertidora de angiotensina o antagonista del receptor de angiotensina II) a la dosis máxima tolerada durante al…"
     },
     "datePublished": "2026-11-11",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-27"
   },
   "308": {
     "slug": "pepper-prevencion-tromboembolia-venosa-tras-reemplazo-total-cadera-rodilla",
@@ -10603,7 +10602,7 @@
       329
     ],
     "seo_title": "FIBRONEER-IPF trial: nerandomilast en pacientes con fibrosis pulmonar idiopática | Resúmenes Trials",
-    "description": "FIBRONEER-IPF: A las 52 semanas, la media ajustada del cambio de la FVC fue de −114.7 ml con nerandomilast 18 mg, −138.6 ml con 9 mg y −183.5 ml con placebo…",
+    "description": "FIBRONEER-IPF: En fibrosis pulmonar idiopática, la capacidad vital forzada cayó menos que con placebo en 52 semanas: diferencia de 68.8 ml (IC 95% 30.3 a…",
     "clusters": [
       {
         "name": "Neumología",
@@ -10618,11 +10617,11 @@
     ],
     "intent": {
       "question": "Evaluar si el nerandomilast a 18 o 9 mg dos veces al día, frente a placebo, reduce la caída de la capacidad vital forzada a las 52 semanas en pacientes con fibrosis pulmonar idiopática.",
-      "answer": "A las 52 semanas, la media ajustada del cambio de la FVC fue de −114.7 ml con nerandomilast 18 mg, −138.6 ml con 9 mg y −183.5 ml con placebo: diferencia ajustada frente a placebo de 68.8 ml con 18 mg (IC 95% 30.3 a 107.4; P<0.001) y de 44.9 ml con 9 mg (IC 95% 6.4 a 83.3; P = 0.02).",
+      "answer": "En fibrosis pulmonar idiopática, la capacidad vital forzada cayó menos que con placebo en 52 semanas: diferencia de 68.8 ml (IC 95% 30.3 a 107.4) con nerandomilast 18 mg y 44.9 ml (IC 95% 6.4 a 83.3) con 9 mg, dos veces al día.",
       "population": "La población fueron adultos de 40 años o más con fibrosis pulmonar idiopática (FPI), con una tomografía computarizada de alta resolución (TCAR) de no más de 12 meses y patrón de neumonía intersticial usual (NIU) o probable NIU confirmado centralmente; con otro patrón entraban si una biopsia previa confirmaba la FPI. Se exigía una capacidad vital forzada (FVC) de al menos el 45% del predicho y una capacidad de difusión de…"
     },
     "datePublished": "2026-11-16",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-27"
   },
   "333": {
     "slug": "un-paquete-de-reanimacion-de-1-hora-para-el-manejo-prehospitalario-del-shock-septico",
@@ -11516,9 +11515,9 @@
     "url": "https://resumenestrials.com/trials/endtb-pautas-orales-tuberculosis-resistente-rifampicina-sensible-fluoroquinolonas/",
     "title": "endTB: pautas orales para la tuberculosis resistente a rifampicina y sensible a fluoroquinolonas",
     "relacionados": [
-      449,
       38,
-      468
+      449,
+      446
     ],
     "seo_title": "endTB trial: pautas orales para la tuberculosis resistente a rifampicina y sensible a fluoroquinolonas | Resúmenes Trials",
     "description": "endTB: En la población por intención de tratar modificada, con un 80.7% de desenlaces favorables en la semana 73 con el tratamiento estándar, fueron no…",
@@ -11843,8 +11842,14 @@
       392
     ],
     "seo_title": "EARLY TAVR trial: reemplazo valvular aórtico transcatéter en la estenosis aórtica grave asintomática | Resúmenes Trials",
-    "description": "EARLY TAVR: El compuesto de muerte, ictus u hospitalización cardiovascular no planificada, contado desde la aleatorización, ocurrió en el 26.8% con TAVR…",
-    "clusters": [],
+    "description": "EARLY TAVR: En estenosis aórtica grave asintomática (901 de ≥65 años), hubo muerte, ictus u hospitalización cardiovascular no planificada en el 26.8% con TAVR…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
     "images": [
       "https://resumenestrials.com/images/trials/early-tavr-reemplazo-valvular-aortico-transcateter-estenosis-aortica-grave-asintomatica-16x9.jpg",
       "https://resumenestrials.com/images/trials/early-tavr-reemplazo-valvular-aortico-transcateter-estenosis-aortica-grave-asintomatica-4x3.jpg",
@@ -11852,11 +11857,11 @@
     ],
     "intent": {
       "question": "Determinar si el reemplazo valvular aórtico transcatéter temprano es superior a la vigilancia clínica para reducir un compuesto de muerte por cualquier causa, ictus u hospitalización no planificada por causa cardiovascular en pacientes de 65 años o más con estenosis aórtica grave asintomática.",
-      "answer": "El compuesto de muerte, ictus u hospitalización cardiovascular no planificada, contado desde la aleatorización, ocurrió en el 26.8% con TAVR temprano frente al 45.3% con vigilancia clínica (HR 0.50; IC 95% 0.40-0.63; P<0.001) con una mediana de seguimiento de 3.8 años.",
+      "answer": "En estenosis aórtica grave asintomática (901 de ≥65 años), hubo muerte, ictus u hospitalización cardiovascular no planificada en el 26.8% con TAVR temprano frente al 45.3% con vigilancia (HR 0.50; IC 95% 0.40-0.63), sobre todo por hospitalización (en vigilancia, 105 por reemplazo precoz; 87.0% con reemplazo).",
       "population": "La población fueron adultos de 65 años o más con estenosis aórtica grave asintomática, fracción de eyección del ventrículo izquierdo (FEVI) conservada y anatomía apta para un reemplazo valvular aórtico transcatéter (TAVR, por sus siglas en inglés) por vía transfemoral, en 75 centros de Estados Unidos y Canadá; se identificaron como blancos el 95.8% del grupo TAVR y el 94.6% del de vigilancia."
     },
     "datePublished": "2026-11-26",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-27"
   },
   "372": {
     "slug": "finearts-hf-finerenona-insuficiencia-cardiaca-fraccion-eyeccion-levemente-reducida-conservada",
@@ -11866,7 +11871,7 @@
     "relacionados": [
       62,
       291,
-      35
+      101
     ],
     "seo_title": "FINEARTS-HF trial: finerenona en la insuficiencia cardiaca con fracción de eyección levemente reducida o conservada | Resúmenes Trials",
     "description": "FINEARTS-HF: Con finerenona hubo 14.9 eventos por cada 100 pacientes-año frente a 17.7 con placebo en el compuesto de empeoramientos de la insuficiencia…",
@@ -12256,8 +12261,8 @@
     "url": "https://resumenestrials.com/trials/flow-efectos-semaglutida-enfermedad-renal-cronica-pacientes-diabetes-tipo-2/",
     "title": "FLOW: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2",
     "relacionados": [
-      353,
       291,
+      353,
       395
     ],
     "seo_title": "FLOW trial: efectos de la semaglutida sobre la enfermedad renal crónica en pacientes con diabetes tipo 2 | Resúmenes Trials",
@@ -12482,8 +12487,8 @@
     "title": "DEDICATE-DZHK6: tratamiento transcatéter o quirúrgico de la estenosis valvular aórtica",
     "relacionados": [
       124,
-      120,
-      371
+      371,
+      120
     ],
     "seo_title": "DEDICATE-DZHK6 trial: tratamiento transcatéter o quirúrgico de la estenosis valvular aórtica | Resúmenes Trials",
     "description": "DEDICATE-DZHK6: La muerte por cualquier causa o el ictus al año ocurrió en el 5.4% con TAVI frente al 10.0% con cirugía (hazard ratio 0.53; IC 95% 0.35 a…",
@@ -12740,7 +12745,7 @@
     "relacionados": [
       383,
       119,
-      359
+      237
     ],
     "seo_title": "TIMELESS trial: tenecteplasa para el ictus entre 4.5 y 24 horas con selección mediante imagen de perfusión | Resúmenes Trials",
     "description": "TIMELESS: Sin diferencia significativa en la escala de Rankin modificada a 90 días: la odds ratio común ajustada fue de 1.13 (IC 95% 0.82 a 1.57; p = 0.45)…",
@@ -15014,8 +15019,8 @@
     "title": "SECURE: estrategia con polipíldora en la prevención cardiovascular secundaria",
     "relacionados": [
       444,
-      454,
-      30
+      30,
+      454
     ],
     "seo_title": "SECURE trial: estrategia con polipíldora en la prevención cardiovascular secundaria | Resúmenes Trials",
     "description": "SECURE: En un ensayo abierto, con evaluación enmascarada de los eventos, se aleatorizó a 2499 personas con un infarto de tipo 1 en los 6 meses previos (8…",
