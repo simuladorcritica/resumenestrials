@@ -330,7 +330,7 @@
       "population": "La población fueron adultos, de 18 años o más, con sepsis o shock séptico según los criterios Sepsis-3 y con el diagnóstico establecido en las 24 horas previas. La raza o etnia no se reporta."
     },
     "datePublished": "2026-08-16",
-    "dateModified": "2026-12-27"
+    "dateModified": "2026-12-28"
   },
   "11": {
     "slug": "promine-propofol-ketamina-intubacion-secuencia-rapida-paciente-critico",
@@ -625,8 +625,8 @@
     "title": "Tigris: hemoadsorción con polimixina B en el shock séptico endotóxico",
     "relacionados": [
       9,
-      2,
-      168
+      168,
+      147
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
     "description": "Tigris: En shock séptico endotóxico murió a 28 días el 39% con polimixina B frente al 45% con control . Con datos del ensayo previo EUPHRATES, razón de momios…",
@@ -2516,7 +2516,8 @@
     "title": "ECLS-SHOCK: soporte vital extracorpóreo en el shock cardiogénico relacionado con infarto",
     "relacionados": [
       202,
-      141
+      141,
+      200
     ],
     "seo_title": "ECLS-SHOCK trial: soporte vital extracorpóreo en el shock cardiogénico relacionado con infarto | Resúmenes Trials",
     "description": "ECLS-SHOCK: La mortalidad a 30 días no mostró una diferencia significativa entre el ECLS y el tratamiento médico habitual ( 47.8% vs 49.0%; riesgo relativo…",
@@ -3335,7 +3336,7 @@
     "relacionados": [
       18,
       30,
-      444
+      153
     ],
     "seo_title": "FOURIER trial: evolocumab y desenlaces clínicos en pacientes con enfermedad cardiovascular | Resúmenes Trials",
     "description": "FOURIER: El evolocumab redujo el compuesto de muerte cardiovascular, infarto, ictus, hospitalización por angina inestable, o revascularización coronaria…",
@@ -4399,7 +4400,7 @@
     "relacionados": [
       193,
       234,
-      211
+      179
     ],
     "seo_title": "AKIKI trial: estrategias de inicio de la terapia de reemplazo renal en la unidad de cuidados intensivos | Resúmenes Trials",
     "description": "AKIKI: Sin diferencia significativa en la mortalidad a 60 días: 48.5% con inicio temprano frente a 49.7% con inicio tardío (hazard ratio 1.03; intervalo de…",
@@ -4430,8 +4431,8 @@
     "title": "REMAP-CAP: antagonistas del receptor de interleucina-6 en pacientes en estado crítico con Covid-19",
     "relacionados": [
       127,
-      145,
-      410
+      410,
+      145
     ],
     "seo_title": "REMAP-CAP trial: antagonistas del receptor de interleucina-6 en pacientes en estado crítico con Covid-19 | Resúmenes Trials",
     "description": "REMAP-CAP: Tanto tocilizumab como sarilumab aumentaron los días libres de soporte de órganos frente a la atención estándar (mediana de 10 días con tocilizumab…",
@@ -4722,9 +4723,9 @@
     "url": "https://resumenestrials.com/trials/starrt-aki-momento-inicio-terapia-reemplazo-renal-lesion-renal-aguda/",
     "title": "STARRT-AKI: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda",
     "relacionados": [
-      211,
       193,
-      228
+      228,
+      211
     ],
     "seo_title": "STARRT-AKI trial: momento de inicio de la terapia de reemplazo renal en la lesión renal aguda | Resúmenes Trials",
     "description": "STARRT-AKI: El inicio acelerado de la terapia de reemplazo renal, frente a una estrategia estándar, se asoció a una mortalidad a 90 días sin diferencia…",
@@ -5518,8 +5519,8 @@
     "title": "OSCILLATE: ventilación oscilatoria de alta frecuencia en el síndrome de dificultad respiratoria aguda temprano",
     "relacionados": [
       183,
-      205,
-      174
+      174,
+      205
     ],
     "seo_title": "OSCILLATE trial: ventilación oscilatoria de alta frecuencia en el síndrome de dificultad respiratoria aguda temprano | Resúmenes Trials",
     "description": "OSCILLATE: La mortalidad hospitalaria fue mayor con la oscilación temprana: 47% con oscilación frente a 35% con ventilación convencional (riesgo relativo…",
@@ -6023,8 +6024,8 @@
     "url": "https://resumenestrials.com/trials/vasst-vasopresina-noradrenalina-shock-septico/",
     "title": "VASST: infusión de vasopresina frente a noradrenalina en pacientes con shock séptico",
     "relacionados": [
-      181,
       203,
+      181,
       186
     ],
     "seo_title": "VASST trial: infusión de vasopresina frente a noradrenalina en pacientes con shock séptico | Resúmenes Trials",
@@ -6066,7 +6067,6 @@
     "title": "CORTICUS: tratamiento con hidrocortisona en pacientes con shock séptico",
     "relacionados": [
       188,
-      190,
       203
     ],
     "seo_title": "CORTICUS trial: tratamiento con hidrocortisona en pacientes con shock séptico | Resúmenes Trials",
@@ -6107,7 +6107,7 @@
       110
     ],
     "seo_title": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente | Resúmenes Trials",
-    "description": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente: Sin diferencia significativa en la mortalidad a 60…",
+    "description": "Eficacia y seguridad de los corticosteroides en el síndrome de dificultad respiratoria aguda persistente: En ventilados con síndrome de dificultad…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -6127,11 +6127,11 @@
     ],
     "intent": {
       "question": "Determinar si la metilprednisolona en dosis moderada, frente a placebo, reduce la mortalidad a 60 días en el síndrome de dificultad respiratoria aguda persistente.",
-      "answer": "Sin diferencia significativa en la mortalidad a 60 días ( 28.6% con placebo frente a 29.2% con metilprednisolona ; diferencia 0.6 puntos; IC 95%, −12.6 a 13.9; p = 1.0 ); la metilprednisolona pareció dar más días sin ventilación en el primer mes (media de 11.2 frente a 6.8 con placebo; p menor de 0.001, sin ajuste por…",
+      "answer": "En ventilados con síndrome de dificultad respiratoria aguda de 7 a 28 días (EE.",
       "population": "Población. Pacientes de 13 años o más, intubados y en ventilación mecánica con un síndrome de dificultad respiratoria aguda (SDRA) persistente, es decir, de 7 a 28 días de evolución, atendidos en 25 hospitales de la red, en ciudades de Estados Unidos como Seattle, Denver o Salt Lake City. Raza o etnia: No reportado. Intervención. Succinato sódico de metilprednisolona intravenoso, diluido en 50 ml de dextrosa al 5%. Se daba una…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-28"
   },
   "191": {
     "slug": "alveoli-peep-alta-peep-baja-sdra-ventilado-volumen-corriente",
@@ -6278,8 +6278,8 @@
     "title": "VASSPR: efecto del umbral de inicio de la vasopresina sobre la mortalidad en el shock séptico",
     "relacionados": [
       203,
-      188,
-      168
+      168,
+      188
     ],
     "seo_title": "VASSPR trial: efecto del umbral de inicio de la vasopresina sobre la mortalidad en el shock séptico | Resúmenes Trials",
     "description": "VASSPR: La mortalidad a 28 días fue del 31.8% con el umbral bajo frente al 33.0% con el umbral alto , con una razón de momios ajustada de 0.98 (IC 95%, 0.87 a…",
@@ -6382,7 +6382,7 @@
       201
     ],
     "seo_title": "EPVent-2 trial: efecto de la titulación de la PEEP con una estrategia guiada por presión esofágica frente a una estrategia empírica de PEEP alta-FiO2 sobre la muerte y los días libres de ventilación mecánica en pacientes con síndrome de dificultad respiratoria aguda | Resúmenes Trials",
-    "description": "EPVent-2: La probabilidad de un desenlace más favorable con la PEEP guiada por presión esofágica fue del 49.6% (IC 95%, 41.7% a 57.5%; p = 0.92) , sin…",
+    "description": "EPVent-2: En el síndrome de dificultad respiratoria aguda moderado o grave, en Estados Unidos y Canadá, fijar la presión positiva al final de la espiración…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -6402,11 +6402,11 @@
     ],
     "intent": {
       "question": "Determinar si ajustar la PEEP según la presión esofágica, frente a una tabla empírica de PEEP alta, mejora un desenlace compuesto de muerte y días libres de ventilación mecánica en el síndrome de dificultad respiratoria aguda moderado o grave.",
-      "answer": "La probabilidad de un desenlace más favorable con la PEEP guiada por presión esofágica fue del 49.6% (IC 95%, 41.7% a 57.5%; p = 0.92) , sin diferencia significativa frente a la tabla empírica; la mortalidad a 28 días fue del 32.4% con la PEEP guiada frente al 30.6% con la tabla empírica .",
+      "answer": "En el síndrome de dificultad respiratoria aguda moderado o grave, en Estados Unidos y Canadá, fijar la presión positiva al final de la espiración con la presión esofágica no mejoró de forma significativa el compuesto de muerte y días sin ventilador a 28 días frente a una tabla de presión alta: probabilidad de ir mejor, 49.6% (IC…",
       "population": "La población fueron pacientes de 16 años o más, con ventilación mecánica invasiva y síndrome de dificultad respiratoria aguda moderado o grave según la definición de Berlín, es decir, con un cociente entre la presión arterial de oxígeno y la fracción inspirada de oxígeno (PaO2:FIO2) de 200 mm Hg o menos, iniciado en las 36 horas previas. Procedían de 14 hospitales de Estados Unidos y Canadá. Raza o etnia: No reportado."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-28"
   },
   "203": {
     "slug": "vanish-vasopresina-temprana-norepinefrina-prevenir-insuficiencia-renal-shock-septico",
@@ -6419,7 +6419,7 @@
       195
     ],
     "seo_title": "VANISH trial: efecto de la vasopresina temprana frente a la noradrenalina sobre la insuficiencia renal en pacientes con shock séptico | Resúmenes Trials",
-    "description": "VANISH: Los días libres de insuficiencia renal no difirieron significativamente entre vasopresina y norepinefrina ( p = 0.88 ): de los pacientes sin…",
+    "description": "VANISH: En adultos con shock séptico (Reino Unido, doble ciego), los días sin insuficiencia renal a 28 días no difirieron significativamente entre vasopresina…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -6444,11 +6444,11 @@
     ],
     "intent": {
       "question": "Comparar el efecto de la vasopresina temprana frente a la norepinefrina sobre la insuficiencia renal en pacientes con shock séptico.",
-      "answer": "Los días libres de insuficiencia renal no difirieron significativamente entre vasopresina y norepinefrina ( p = 0.88 ): de los pacientes sin insuficiencia renal al inicio, sobrevivieron 28 días sin desarrollarla el 57.0% con vasopresina frente al 59.2% con norepinefrina (diferencia, −2.3%; IC 95%, −13.0% a 8.5%); el reemplazo…",
+      "answer": "En adultos con shock séptico (Reino Unido, doble ciego), los días sin insuficiencia renal a 28 días no difirieron significativamente entre vasopresina temprana y norepinefrina: de quienes no la tenían al inicio, sobrevivió sin ella el 57.0% con vasopresina frente al 59.2% con norepinefrina.",
       "population": "La población fueron adultos de 16 años o más con shock séptico, es decir, sepsis con al menos 2 de los 4 criterios de respuesta inflamatoria sistémica por una infección conocida o sospechada, que seguían necesitando vasopresores pese a una reanimación con líquidos adecuada, atendidos en 18 unidades de cuidados intensivos generales del Reino Unido. La etnia se tomó de la historia clínica: el 85% era de etnia blanca."
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-28"
   },
   "204": {
     "slug": "elain-inicio-temprano-diferido-terapia-reemplazo-renal-lesion-renal-aguda",
@@ -6513,11 +6513,11 @@
     ],
     "intent": {
       "question": "Comparar una estrategia de ventilación de pulmón abierto, con volumen corriente bajo, maniobras de reclutamiento y PEEP alta, frente a una estrategia establecida de volumen corriente bajo, para reducir la mortalidad hospitalaria en la lesión pulmonar aguda y el síndrome de dificultad respiratoria aguda.",
-      "answer": "La mortalidad hospitalaria fue del 36.4% con la ventilación de pulmón abierto frente al 40.4% con el volumen corriente bajo (riesgo relativo 0.90; IC 95%, 0.77 a 1.05; p = 0.19) , sin diferencia significativa; la hipoxemia refractaria, un desenlace secundario, fue menos frecuente, 4.6% con pulmón abierto frente a 10.2% con el…",
+      "answer": "De los ventilados con volumen corriente bajo por lesión pulmonar aguda (PaO2/FIO2 de 250 o menos; 85.0% con síndrome de dificultad respiratoria aguda) en Canadá, Australia y Arabia Saudita, murió en el hospital el 36.4% con reclutamiento y presión espiratoria final alta frente al 40.4% con presión convencional (riesgo relativo…",
       "population": "La población fueron pacientes con ventilación mecánica invasiva, con una edad media de alrededor de 55 años, y lesión pulmonar aguda, definida por síntomas respiratorios nuevos en los 28 días previos, opacidades bilaterales en la radiografía de tórax y un cociente entre la presión arterial de oxígeno y la fracción inspirada de oxígeno (PaO2/FIO2) de 250 o menos. El umbral incluía tanto la lesión pulmonar aguda como su forma…"
     },
     "datePublished": "2026-10-19",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-28"
   },
   "206": {
     "slug": "express-peep-alta-titulada-presion-meseta-peep-moderada-lesion-pulmonar",
@@ -6630,8 +6630,13 @@
     "title": "PELICAN: terapia hemodinámica individualizada guiada por el índice cardiaco en pacientes de alto riesgo sometidos a cirugía abdominal mayor electiva",
     "relacionados": [],
     "seo_title": "PELICAN trial: terapia hemodinámica individualizada guiada por el índice cardiaco en pacientes de alto riesgo sometidos a cirugía abdominal mayor electiva | Resúmenes Trials",
-    "description": "PELICAN: El compuesto de complicaciones a 7 días ocurrió en el 44.3% con la terapia individualizada frente al 46.9% con la habitual (riesgo relativo 0.94; IC…",
+    "description": "PELICAN: En adultos de alto riesgo con cirugía abdominal mayor electiva en Europa, hubo lesión renal o miocárdica, infección grave, paro o muerte a 7 días en…",
     "clusters": [
+      {
+        "name": "Renal y ácido-base",
+        "path": "/medicina-critica/renal-acido-base/",
+        "url": "https://resumenestrials.com/medicina-critica/renal-acido-base/"
+      },
       {
         "name": "Hemodinámica y cardiovascular",
         "path": "/medicina-critica/hemodinamica-cardiovascular/",
@@ -6645,11 +6650,11 @@
     ],
     "intent": {
       "question": "Evaluar si la terapia hemodinámica que mantiene el índice cardiaco intraoperatorio en el valor basal en reposo de cada paciente reduce las complicaciones a 7 días frente a la terapia hemodinámica habitual en la cirugía abdominal mayor electiva de alto riesgo.",
-      "answer": "El compuesto de complicaciones a 7 días ocurrió en el 44.3% con la terapia individualizada frente al 46.9% con la habitual (riesgo relativo 0.94; IC 95.1%, 0.83 a 1.08; p = 0.38) , sin diferencias en ninguno de sus componentes.",
-      "population": "La población fueron adultos de 45 años o más programados para cirugía abdominal mayor electiva sobre órganos viscerales, con anestesia general y una duración prevista de al menos 90 minutos, con al menos un criterio de alto riesgo: capacidad de ejercicio menor de 4 equivalentes metabólicos, insuficiencia renal (creatinina de 1.3 mg/dL o más, o filtrado glomerular estimado menor de 90 mL/min/1.73 m2), cardiopatía coronaria…"
+      "answer": "En adultos de alto riesgo con cirugía abdominal mayor electiva en Europa, hubo lesión renal o miocárdica, infección grave, paro o muerte a 7 días en el 44.3% con líquidos y dobutamina en quirófano según el índice cardiaco basal y 46.9% con terapia habitual (riesgo relativo 0.94; IC 95.1%, 0.83 a 1.08) , sin diferencia…",
+      "population": "La población fueron adultos de 45 años o más programados para cirugía abdominal mayor electiva sobre órganos viscerales, con anestesia general y una duración prevista de al menos 90 minutos (de la cirugía según el artículo, de la anestesia según el apéndice y el protocolo) y al menos un criterio de alto riesgo: capacidad de ejercicio menor de 4 equivalentes metabólicos, insuficiencia renal (creatinina de 1.3 mg/dL o más, o…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-28"
   },
   "210": {
     "slug": "fluid-ensayo-cruzado-solucion-ringer-lactato-solucion-salina-normal-todo",
@@ -6662,7 +6667,7 @@
       253
     ],
     "seo_title": "FLUID trial: ensayo cruzado de solución de Ringer lactato frente a solución salina normal en todo el hospital | Resúmenes Trials",
-    "description": "FLUID: La incidencia media por hospital de muerte o reingreso a 90 días fue del 20.3% con Ringer lactato frente al 21.4% con solución salina (diferencia…",
+    "description": "FLUID: En siete hospitales de Ontario, Canadá, que usaron cada líquido 12 semanas en orden aleatorio (43,626 pacientes ingresados), la incidencia media de…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/fluid-ensayo-cruzado-solucion-ringer-lactato-solucion-salina-normal-todo-16x9.jpg",
@@ -6671,11 +6676,11 @@
     ],
     "intent": {
       "question": "Determinar si una política hospitalaria de usar solución de Ringer lactato en lugar de solución salina normal reduce la muerte o el reingreso hospitalario a 90 días tras el ingreso índice.",
-      "answer": "La incidencia media por hospital de muerte o reingreso a 90 días fue del 20.3% con Ringer lactato frente al 21.4% con solución salina (diferencia ajustada −0.53 puntos; IC 95%, −1.85 a 0.79; p = 0.35) , con secundarios coherentes con ese resultado.",
+      "answer": "En siete hospitales de Ontario, Canadá, que usaron cada líquido 12 semanas en orden aleatorio (43,626 pacientes ingresados), la incidencia media de muerte o reingreso a 90 días fue del 20.3% con Ringer lactato frente al 21.4% con solución salina (diferencia ajustada −0.53 puntos; IC 95%, −1.85 a 0.79; p = 0.35) , sin diferencia…",
       "population": "La población fueron todos los pacientes ingresados en siete hospitales académicos y comunitarios de Ontario, en Canadá, durante los periodos del ensayo, siempre que se tratara de un ingreso índice, es decir, sin otra hospitalización en los 90 días previos. No se reclutó a nadie de forma individual: los datos clínicos se obtuvieron de las bases administrativas de salud de la provincia, y se aprobó una dispensa del…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-28"
   },
   "211": {
     "slug": "protection-ensayo-aleatorizado-aminoacidos-intravenosos-proteccion-renal",
@@ -6684,11 +6689,11 @@
     "title": "PROTECTION: ensayo aleatorizado de aminoácidos intravenosos para la protección renal",
     "relacionados": [
       243,
-      146,
-      179
+      179,
+      146
     ],
     "seo_title": "PROTECTION trial: ensayo aleatorizado de aminoácidos intravenosos para la protección renal | Resúmenes Trials",
-    "description": "PROTECTION: La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002)…",
+    "description": "PROTECTION: En 3511 adultos con cirugía cardiaca electiva con circulación extracorpórea, casi todos en Italia, sin enfermedad renal avanzada, hubo lesión…",
     "clusters": [
       {
         "name": "SDRA y ECMO",
@@ -6708,11 +6713,11 @@
     ],
     "intent": {
       "question": "Determinar si una infusión intravenosa de aminoácidos reduce la lesión renal aguda en la primera semana tras la cirugía cardiaca con circulación extracorpórea, frente a placebo.",
-      "answer": "La lesión renal aguda apareció en el 26.9% con aminoácidos frente al 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94; p = 0.002) , sin diferencia significativa en la terapia de reemplazo renal y con una mortalidad a 30 días similar, 2.8% en ambos grupos (riesgo relativo 1.02; IC 95%, 0.69 a 1.50).",
-      "population": "La población fueron adultos de 18 años o más programados para cirugía cardiaca electiva con circulación extracorpórea, con una estancia prevista en cuidados intensivos de al menos una noche y una creatinina basal disponible. Procedían de 22 centros de Italia, Singapur y Croacia, la gran mayoría italianos, y el 98.4% y el 98.1% de los pacientes se identificaron como blancos."
+      "answer": "En 3511 adultos con cirugía cardiaca electiva con circulación extracorpórea, casi todos en Italia, sin enfermedad renal avanzada, hubo lesión renal aguda en 7 días: 26.9% con aminoácidos intravenosos desde el quirófano hasta 3 días y 31.7% con placebo (riesgo relativo 0.85; IC 95%, 0.77 a 0.94) , sobre todo estadio 1.",
+      "population": "La población fueron adultos de 18 años o más programados para cirugía cardiaca electiva con circulación extracorpórea, con una estancia prevista en cuidados intensivos de al menos una noche y una creatinina basal disponible. Procedían de 22 centros de Italia (3492 pacientes), Singapur (13) y Croacia (6), y se identificaron como blancos el 98.4% de los pacientes con aminoácidos y el 98.1% de los del grupo placebo."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-04"
+    "dateModified": "2026-12-28"
   },
   "212": {
     "slug": "amikinhal-amikacina-inhalada-prevenir-neumonia-asociada-ventilacion-mecanica",
@@ -6725,7 +6730,7 @@
       194
     ],
     "seo_title": "AMIKINHAL trial: amikacina inhalada para prevenir la neumonía asociada a la ventilación mecánica | Resúmenes Trials",
-    "description": "AMIKINHAL: La neumonía asociada a la ventilación apareció en 62 pacientes (15%) con amikacina frente a 95 (22%) con placebo (diferencia en el tiempo medio…",
+    "description": "AMIKINHAL: En adultos con 72 a 96 horas de ventilación invasiva en 19 UCI de Francia, la amikacina nebulizada (20 mg/kg de peso ideal al día, 3 días) redujo…",
     "clusters": [
       {
         "name": "Ventilación e insuficiencia respiratoria",
@@ -6745,11 +6750,11 @@
     ],
     "intent": {
       "question": "Determinar si un ciclo de 3 días de amikacina inhalada, frente a placebo, reduce el primer episodio de neumonía asociada a la ventilación en los 28 días siguientes en adultos con al menos 72 horas de ventilación mecánica invasiva.",
-      "answer": "La neumonía asociada a la ventilación apareció en 62 pacientes (15%) con amikacina frente a 95 (22%) con placebo (diferencia en el tiempo medio restringido hasta la neumonía de 1.5 días; IC 95%, 0.6 a 2.5; p = 0.004) , sin reducción observada en la mortalidad ni en los días de ventilación, desenlaces para los que el ensayo no…",
+      "answer": "En adultos con 72 a 96 horas de ventilación invasiva en 19 UCI de Francia, la amikacina nebulizada (20 mg/kg de peso ideal al día, 3 días) redujo la neumonía asociada a la ventilación a 28 días: 62 pacientes (15%) con amikacina frente a 95 (22%) con placebo; diferencia en el tiempo medio restringido, 1.5 días (IC 95%, 0.6 a 2.5…",
       "population": "La población fueron adultos ingresados en 19 unidades de cuidados intensivos de Francia que llevaban al menos 72 horas, y no más de 96, con ventilación mecánica invasiva a través de un tubo endotraqueal. La raza o etnia no se reporta por normativa: la ley francesa prohíbe recoger ese dato."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-28"
   },
   "213": {
     "slug": "uk-reboa-oclusion-endovascular-aortica-balon-reanimacion-servicio-urgencias-pacientes",
@@ -6788,7 +6793,7 @@
       265
     ],
     "seo_title": "ASSET-IT trial: infusión temprana de tirofibán después de la trombólisis intravenosa en el ictus | Resúmenes Trials",
-    "description": "ASSET-IT: El resultado funcional excelente a los 90 días (Rankin modificado de 0 o 1) fue del 65.9% con tirofibán frente al 54.9% con placebo (razón de riesgo…",
+    "description": "ASSET-IT: En China, 832 adultos con ictus isquémico no cardioembólico, sobre todo leve o moderado, trombólisis en 4.5 h y sin trombectomía prevista se…",
     "clusters": [
       {
         "name": "Neurología",
@@ -6803,11 +6808,11 @@
     ],
     "intent": {
       "question": "Determinar si una infusión de tirofibán durante 24 horas iniciada tras la trombólisis intravenosa aumenta el resultado funcional excelente a los 90 días en el ictus isquémico agudo no cardioembólico sin indicación de trombectomía.",
-      "answer": "El resultado funcional excelente a los 90 días (Rankin modificado de 0 o 1) fue del 65.9% con tirofibán frente al 54.9% con placebo (razón de riesgo 1.20; IC 95%, 1.07 a 1.34; p = 0.001) ; la hemorragia intracraneal sintomática fue del 1.7% con tirofibán frente al 0% con placebo.",
+      "answer": "En China, 832 adultos con ictus isquémico no cardioembólico, sobre todo leve o moderado, trombólisis en 4.5 h y sin trombectomía prevista se asignaron a tirofibán intravenoso o placebo 24 h, iniciados en la hora siguiente.",
       "population": "La población fueron adultos con un ictus isquémico agudo no cardioembólico, tratados con trombólisis intravenosa, con alteplasa o tenecteplasa, en las primeras 4.5 horas desde el inicio de los síntomas o desde la última vez que se les vio bien, y que no eran candidatos a trombectomía. Se atendieron en 38 centros de China. Casi todos eran de etnia han: 830 pacientes, frente a 2 de etnia hui."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-28"
   },
   "217": {
     "slug": "cryostat-2-crioprecipitado-temprano-empirico-dosis-altas-hemorragia-despues-lesion-traumatica",
@@ -6868,7 +6873,7 @@
     "title": "PREVENT CLOT: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura",
     "relacionados": [
       351,
-      196,
+      308,
       145
     ],
     "seo_title": "PREVENT CLOT trial: aspirina o heparina de bajo peso molecular para la tromboprofilaxis después de una fractura | Resúmenes Trials",
@@ -6904,7 +6909,7 @@
       203
     ],
     "seo_title": "AVERT Shock trial: efecto de la suplementación con dosis bajas de arginina vasopresina sobre la necesidad de transfusiones de hemoderivados en pacientes con trauma y shock hemorrágico | Resúmenes Trials",
-    "description": "AVERT Shock: La mediana de hemoderivados en 48 horas fue de 1.7 L con vasopresina frente a 3.0 L con placebo (diferencia −1.00 L; IC 95%, −2.03 a 0.00; p =…",
+    "description": "AVERT Shock: En 100 pacientes de 18 a 65 años de un centro de Filadelfia, con trauma, shock hemorrágico y al menos 6 unidades transfundidas, la mediana de…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/avert-shock-efecto-suplementacion-dosis-bajas-arginina-vasopresina-necesidad-transfusiones-16x9.jpg",
@@ -6913,11 +6918,11 @@
     ],
     "intent": {
       "question": "Evaluar si la suplementación con dosis bajas de arginina vasopresina durante la reanimación reduce el volumen de hemoderivados transfundidos en 48 horas en pacientes con trauma y shock hemorrágico.",
-      "answer": "La mediana de hemoderivados en 48 horas fue de 1.7 L con vasopresina frente a 3.0 L con placebo (diferencia −1.00 L; IC 95%, −2.03 a 0.00; p = 0.03) en el análisis por intención de tratar, con una mortalidad similar ( 12% en ambos grupos; p = 0.94 ) en un estudio sin poder para ese desenlace.",
+      "answer": "En 100 pacientes de 18 a 65 años de un centro de Filadelfia, con trauma, shock hemorrágico y al menos 6 unidades transfundidas, la mediana de hemoderivados en 48 horas fue de 1.7 L con vasopresina (bolo de 4 U y ≤0.04 U/min 48 horas) frente a 3.0 L con placebo (diferencia −1.00 L; IC 95%, −2.03 a 0.00; p = 0.03) , sin diferencia…",
       "population": "La población fueron pacientes con trauma de 18 a 65 años en shock hemorrágico que habían recibido al menos 6 unidades de cualquier hemoderivado en las 12 horas siguientes a la lesión, atendidos en un único centro de trauma urbano de nivel 1 en Filadelfia, Estados Unidos. Se incluían en cuanto se terminaba de infundir la sexta unidad. La mayoría eran varones jóvenes negros con heridas penetrantes: el 86% del grupo de…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-28"
   },
   "214": {
     "slug": "crash-3-efectos-acido-tranexamico-muerte-discapacidad-eventos-vasculares-oclusivos-otras",
@@ -6930,7 +6935,7 @@
       177
     ],
     "seo_title": "CRASH-3 trial: efectos del ácido tranexámico sobre la muerte, la discapacidad, los eventos vasculares oclusivos y otras morbilidades en pacientes con traumatismo craneoencefálico agudo | Resúmenes Trials",
-    "description": "CRASH-3: La muerte por traumatismo craneal fue del 18.5% con ácido tranexámico frente al 19.8% con placebo (riesgo relativo 0.94; IC 95%, 0.86 a 1.02) , sin…",
+    "description": "CRASH-3: En adultos de 29 países con traumatismo craneal de menos de 3 h, Glasgow ≤12 o sangrado intracraneal, sin hemorragia extracraneal mayor, el ácido…",
     "clusters": [
       {
         "name": "Neurocríticos",
@@ -6945,11 +6950,11 @@
     ],
     "intent": {
       "question": "Determinar si el ácido tranexámico, frente a placebo, reduce la muerte relacionada con el traumatismo craneal en el hospital a 28 días en adultos con traumatismo craneoencefálico tratados dentro de las 3 horas de la lesión.",
-      "answer": "La muerte por traumatismo craneal fue del 18.5% con ácido tranexámico frente al 19.8% con placebo (riesgo relativo 0.94; IC 95%, 0.86 a 1.02) , sin diferencia significativa y sin valor p reportado; los eventos vasculares oclusivos fueron similares, 1.6% en ambos grupos considerando a todos los pacientes.",
+      "answer": "En adultos de 29 países con traumatismo craneal de menos de 3 h, Glasgow ≤12 o sangrado intracraneal, sin hemorragia extracraneal mayor, el ácido tranexámico intravenoso (1 g y otro en 8 horas) no redujo de forma significativa la muerte hospitalaria por traumatismo craneal a 28 días: 18.5% con ácido tranexámico frente a 19.8%…",
       "population": "La población fueron adultos con traumatismo craneoencefálico atendidos en 175 hospitales de 29 países, dentro de las 3 horas siguientes a la lesión, con una puntuación de 12 o menos en la escala de coma de Glasgow o cualquier sangrado intracraneal en la tomografía, y sin hemorragia extracraneal importante. Entre los países figuran Pakistán, el Reino Unido, Malasia, Georgia y España. El criterio fundamental fue que el médico…"
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-06"
+    "dateModified": "2026-12-28"
   },
   "222": {
     "slug": "woman-efecto-administracion-precoz-acido-tranexamico-mortalidad-histerectomia-otras-morbilidades",
@@ -6986,7 +6991,7 @@
       249
     ],
     "seo_title": "AVERT trial: eficacia y seguridad de la movilización muy precoz en las primeras 24 h tras el inicio del ictus | Resúmenes Trials",
-    "description": "AVERT: La movilización muy precoz redujo los resultados favorables a los 3 meses: 46% con movilización muy precoz frente a 50% con atención habitual, con una…",
+    "description": "AVERT: En 2104 adultos de cinco países con ictus, estables y sin discapacidad previa relevante, levantarlos antes de 24 horas, más veces y más tiempo que con…",
     "clusters": [
       {
         "name": "Neurología",
@@ -7001,11 +7006,11 @@
     ],
     "intent": {
       "question": "Comparar la movilización muy precoz, frecuente y de mayor dosis, iniciada en las primeras 24 horas tras el ictus, con la atención habitual en la unidad de ictus sobre el resultado funcional favorable a los 3 meses.",
-      "answer": "La movilización muy precoz redujo los resultados favorables a los 3 meses: 46% con movilización muy precoz frente a 50% con atención habitual, con una odds ratio ajustada de 0.73 (IC 95%, 0.59 a 0.90; p=0.004) .",
+      "answer": "En 2104 adultos de cinco países con ictus, estables y sin discapacidad previa relevante, levantarlos antes de 24 horas, más veces y más tiempo que con atención habitual (59% levantados en ese plazo), redujo los resultados favorables a 3 meses: 46% con movilización muy precoz y 50% con atención habitual, odds ratio ajustada de…",
       "population": "La población fueron adultos de 18 años o más con un ictus confirmado, primero o recurrente, isquémico o por hemorragia intracerebral, ingresados en una unidad de ictus en las primeras 24 horas tras el inicio de los síntomas, en Australia, Nueva Zelanda, Malasia, Singapur y el Reino Unido. Se permitió la trombólisis con activador tisular del plasminógeno recombinante. La raza o etnia no se reporta."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-28"
   },
   "224": {
     "slug": "proppr-transfusion-plasma-plaquetas-globulos-rojos-proporcion-1-1-1",
@@ -7018,7 +7023,7 @@
       215
     ],
     "seo_title": "PROPPR trial: transfusión de plasma, plaquetas y glóbulos rojos en una proporción 1:1:1 frente a 1:1:2 y mortalidad en pacientes con traumatismo grave | Resúmenes Trials",
-    "description": "PROPPR: La mortalidad no difirió de forma significativa ni a las 24 horas, 12.7% con 1:1:1 frente a 17.0% con 1:1:2 (diferencia −4.2 puntos; IC 95%, −9.6 a…",
+    "description": "PROPPR: En 680 pacientes de Norteamérica con trauma grave y transfusión masiva prevista, dar plasma, plaquetas y glóbulos rojos 1:1:1 en reanimación activa…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/proppr-transfusion-plasma-plaquetas-globulos-rojos-proporcion-1-1-1-16x9.jpg",
@@ -7027,11 +7032,11 @@
     ],
     "intent": {
       "question": "Determinar si transfundir plasma, plaquetas y glóbulos rojos en proporción 1:1:1, frente a 1:1:2, reduce la mortalidad a 24 horas y a 30 días en pacientes con traumatismo grave y sangrado mayor que se prevé que necesitarán una transfusión masiva.",
-      "answer": "La mortalidad no difirió de forma significativa ni a las 24 horas, 12.7% con 1:1:1 frente a 17.0% con 1:1:2 (diferencia −4.2 puntos; IC 95%, −9.6 a 1.1; p = 0.12) , ni a los 30 días, 22.4% con 1:1:1 frente a 26.1% con 1:1:2 (diferencia −3.7 puntos; IC 95%, −10.2 a 2.7; p = 0.26) , sin diferencias detectadas en las complicaciones…",
+      "answer": "En 680 pacientes de Norteamérica con trauma grave y transfusión masiva prevista, dar plasma, plaquetas y glóbulos rojos 1:1:1 en reanimación activa, frente a 1:1:2 (mitad de plasma y plaquetas), no redujo significativamente la mortalidad: a 24 horas, 12.7% con 1:1:1 frente a 17.0% con 1:1:2 (−4.2 puntos; IC 95%, −9.6 a 1.1; p =…",
       "population": "La población fueron pacientes de 15 años o más con un traumatismo grave y un sangrado mayor, llegados directamente desde la escena a uno de 12 centros de trauma de nivel I de Norteamérica, con la activación de trauma de máximo nivel y la previsión de que necesitarían una transfusión masiva. Eran blancos el 62.1% con 1:1:1 y el 65.5% con 1:1:2, negros el 27.8% y el 27.2%, e hispanos el 18.0% y el 17.3%, respectivamente."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-28"
   },
   "225": {
     "slug": "convint-efecto-terapia-reemplazo-renal-continua-intermitente-desenlace-pacientes-estado",
@@ -7039,12 +7044,12 @@
     "url": "https://resumenestrials.com/trials/convint-efecto-terapia-reemplazo-renal-continua-intermitente-desenlace-pacientes-estado/",
     "title": "CONVINT: efecto de la terapia de reemplazo renal continua frente a la intermitente sobre el desenlace de pacientes en estado crítico con insuficiencia renal aguda",
     "relacionados": [
-      226,
       193,
+      226,
       228
     ],
     "seo_title": "CONVINT trial: efecto de la terapia de reemplazo renal continua frente a la intermitente sobre el desenlace de pacientes en estado crítico con insuficiencia renal aguda | Resúmenes Trials",
-    "description": "CONVINT: La supervivencia a los 14 días del final de la terapia fue del 39.5% con hemodiálisis intermitente frente al 43.9% con hemofiltración continua (razón…",
+    "description": "CONVINT: En 252 pacientes críticos con insuficiencia renal aguda de un hospital de Berlín, la supervivencia 14 días tras la terapia fue 39.5% con hemodiálisis…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -7059,11 +7064,11 @@
     ],
     "intent": {
       "question": "Comparar la hemodiálisis intermitente diaria con la hemofiltración venovenosa continua en la supervivencia a los 14 días del final de la terapia de reemplazo renal en pacientes en estado crítico con insuficiencia renal aguda.",
-      "answer": "La supervivencia a los 14 días del final de la terapia fue del 39.5% con hemodiálisis intermitente frente al 43.9% con hemofiltración continua (razón de momios 0.84; IC 95%, 0.49 a 1.41; p = 0.50) , sin diferencias en la mortalidad a 30 días ni intrahospitalaria.",
+      "answer": "En 252 pacientes críticos con insuficiencia renal aguda de un hospital de Berlín, la supervivencia 14 días tras la terapia fue 39.5% con hemodiálisis intermitente diaria y 43.9% con hemofiltración continua (razón de momios 0.84; IC 95%, 0.49 a 1.41; p = 0.50) .",
       "population": "La población fueron adultos mayores de 18 años ingresados en las UCI médicas de un hospital universitario de Berlín, Alemania, con insuficiencia renal aguda que requería terapia de reemplazo renal. La raza o etnia no se reporta."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-28"
   },
   "227": {
     "slug": "citrato-de-sodio-frente-a-solucion-salina-para-el-sellado-de-cateteres-venosos-centrales",
@@ -7105,7 +7110,7 @@
     "relacionados": [
       204,
       234,
-      225
+      193
     ],
     "seo_title": "RENAL trial: intensidad de la terapia de reemplazo renal continua en pacientes en estado crítico | Resúmenes Trials",
     "description": "RENAL: La mortalidad a 90 días fue del 44.7% en ambos grupos (OR 1.00; IC 95%, 0.81 a 1.23; P = 0.99) , sin diferencias significativas en la dependencia de…",
@@ -7140,7 +7145,7 @@
       193
     ],
     "seo_title": "Cathedia trial: cateterización venosa femoral frente a yugular y riesgo de eventos nosocomiales en adultos que requieren terapia de reemplazo renal aguda | Resúmenes Trials",
-    "description": "Cathedia: La colonización del catéter fue de 40.8 frente a 35.7 por 1000 días-catéter con femoral y yugular (HR 0.85; IC 95%, 0.62 a 1.16; p = 0.31) , sin…",
+    "description": "Cathedia: En 750 adultos críticos encamados de Francia, sin coagulopatía, el primer catéter de diálisis aguda yugular no redujo de forma significativa la…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -7160,11 +7165,11 @@
     ],
     "intent": {
       "question": "Comparar la cateterización yugular frente a la femoral para la terapia de reemplazo renal aguda en la colonización del catéter al retirarlo en adultos críticos.",
-      "answer": "La colonización del catéter fue de 40.8 frente a 35.7 por 1000 días-catéter con femoral y yugular (HR 0.85; IC 95%, 0.62 a 1.16; p = 0.31) , sin diferencias en la bacteriemia relacionada con el catéter; la yugular tuvo más hematomas (3.6% frente a 1.1%; p = 0.03).",
-      "population": "La población fueron adultos de 18 años o más, críticamente enfermos y encamados, ingresados en UCI de 12 hospitales franceses, que iban a necesitar terapia de reemplazo renal aguda y recibían por primera vez un catéter venoso para ese fin. La raza o etnia no se reporta. La pregunta es de las que se plantean a diario junto a la cama: dónde colocar el catéter de diálisis temporal."
+      "answer": "En 750 adultos críticos encamados de Francia, sin coagulopatía, el primer catéter de diálisis aguda yugular no redujo de forma significativa la colonización al retirarlo frente al femoral (analizados: 324 femoral, 313 yugular): 40.8 con femoral frente a 35.7 con yugular por 1000 días-catéter (hazard ratio 0.85; IC 95%, 0.62 a…",
+      "population": "La población fueron adultos de 18 años o más, críticamente enfermos y encamados, ingresados en unidades de cuidados intensivos (UCI) de 12 hospitales franceses, que iban a necesitar terapia de reemplazo renal aguda y recibían por primera vez un catéter venoso para ese fin. La raza o etnia no se reporta. La pregunta es de las que se plantean a diario junto a la cama: dónde colocar el catéter de diálisis temporal."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-13"
+    "dateModified": "2026-12-28"
   },
   "196": {
     "slug": "hero-19-anticoagulacion-profilactica-terapeutica-pacientes-hospitalizados-covid-19",
@@ -7177,7 +7182,7 @@
       351
     ],
     "seo_title": "HERO-19 trial: anticoagulación profiláctica frente a terapéutica en pacientes hospitalizados con COVID-19 | Resúmenes Trials",
-    "description": "HERO-19: El desenlace primario ocurrió en el 21% con anticoagulación terapéutica frente al 29% con profiláctica , con un hazard ratio (HR) de 0.74 (IC 95%…",
+    "description": "HERO-19: En adultos ingresados con COVID-19, sin alto riesgo hemorrágico, en 10 hospitales de Alemania, murió o tuvo una tromboembolia a 42 días el 21% con…",
     "clusters": [],
     "images": [
       "https://resumenestrials.com/images/trials/hero-19-anticoagulacion-profilactica-terapeutica-pacientes-hospitalizados-covid-19-16x9.jpg",
@@ -7186,11 +7191,11 @@
     ],
     "intent": {
       "question": "Determinar si la anticoagulación a dosis terapéutica, frente a la profilaxis habitual, reduce la combinación de muerte y eventos tromboembólicos a 42 días en pacientes hospitalizados con COVID-19.",
-      "answer": "El desenlace primario ocurrió en el 21% con anticoagulación terapéutica frente al 29% con profiláctica , con un hazard ratio (HR) de 0.74 (IC 95%, 0.38 a 1.48; p = 0.40) , sin diferencia significativa; ninguno de sus componentes difirió de forma significativa entre grupos.",
+      "answer": "En adultos ingresados con COVID-19, sin alto riesgo hemorrágico, en 10 hospitales de Alemania, murió o tuvo una tromboembolia a 42 días el 21% con anticoagulación terapéutica (heparina o fondaparinux y, tras el alta, edoxabán) frente al 29% con profiláctica (y luego placebo) , sin diferencia significativa (hazard ratio, 0.74; IC…",
       "population": "La población fueron adultos con COVID-19 confirmada e ingresados en una unidad de cuidados intensivos o en una sala de hospitalización convencional de 10 hospitales universitarios de Alemania. La raza o etnia de los participantes no se reportó."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-28"
   },
   "200": {
     "slug": "optimacc-epinefrina-norepinefrina-shock-cardiogenico-tras-infarto-agudo-miocardio",
@@ -7203,7 +7208,7 @@
       203
     ],
     "seo_title": "OptimaCC trial: epinefrina frente a norepinefrina en el shock cardiogénico tras un infarto agudo de miocardio | Resúmenes Trials",
-    "description": "OptimaCC: La evolución del índice cardiaco no difirió de forma significativa entre epinefrina y norepinefrina ( p = 0.43 ; efecto e IC 95% no reportados)…",
+    "description": "OptimaCC: En 57 adultos con shock cardiogénico por infarto revascularizado (Francia, doble ciego), la evolución del índice cardiaco en 72 horas no difirió…",
     "clusters": [
       {
         "name": "Hemodinámica y cardiovascular",
@@ -7218,11 +7223,11 @@
     ],
     "intent": {
       "question": "Comparar la eficacia hemodinámica y la seguridad de la epinefrina y la norepinefrina en el shock cardiogénico por infarto agudo de miocardio revascularizado.",
-      "answer": "La evolución del índice cardiaco no difirió de forma significativa entre epinefrina y norepinefrina ( p = 0.43 ; efecto e IC 95% no reportados), pero el shock refractario fue más frecuente con epinefrina, 37% con epinefrina frente a 7% con norepinefrina (OR 8.24; IC 95%, 1.61 a 42.18).",
+      "answer": "En 57 adultos con shock cardiogénico por infarto revascularizado (Francia, doble ciego), la evolución del índice cardiaco en 72 horas no difirió significativamente entre epinefrina y norepinefrina (p = 0.43).",
       "population": "La población fueron adultos mayores de 18 años con shock cardiogénico por infarto agudo de miocardio ya revascularizado con éxito mediante intervención coronaria percutánea, atendidos en 9 unidades de cuidados intensivos de Francia. La raza o etnia: No reportado."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-28"
   },
   "201": {
     "slug": "art-efecto-reclutamiento-pulmonar-peep-titulada-peep-baja-mortalidad-pacientes",
@@ -7272,7 +7277,7 @@
       200
     ],
     "seo_title": "IMPRESS in Severe Shock trial: soporte circulatorio mecánico percutáneo frente a balón de contrapulsación intraaórtico en el shock cardiogénico tras un infarto agudo de miocardio | Resúmenes Trials",
-    "description": "IMPRESS in Severe Shock: La mortalidad a 30 días no difirió significativamente entre el Impella CP y el balón de contrapulsación, 46% frente a 50% (hazard…",
+    "description": "IMPRESS in Severe Shock: En 48 pacientes ventilados con shock cardiogénico grave por infarto con elevación del ST, 92% tras paro cardiaco (Países Bajos y…",
     "clusters": [
       {
         "name": "Hemodinámica y cardiovascular",
@@ -7287,11 +7292,11 @@
     ],
     "intent": {
       "question": "Determinar si el soporte circulatorio percutáneo con Impella CP reduce la mortalidad a 30 días frente al balón de contrapulsación intraaórtico en el shock cardiogénico grave por infarto agudo de miocardio.",
-      "answer": "La mortalidad a 30 días no difirió significativamente entre el Impella CP y el balón de contrapulsación, 46% frente a 50% (hazard ratio, HR, 0.96; intervalo de confianza, IC, del 95%, 0.42 a 2.18; p = 0.92 ), con un intervalo compatible con un beneficio o un daño importantes, y a los 6 meses fue del 50% en ambos grupos.",
+      "answer": "En 48 pacientes ventilados con shock cardiogénico grave por infarto con elevación del ST, 92% tras paro cardiaco (Países Bajos y Noruega, abierto), la mortalidad a 30 días no difirió significativamente: 46% con Impella CP frente a 50% con balón de contrapulsación (hazard ratio 0.96; IC 95%, 0.42 a 2.18; p = 0.92), sin descartar…",
       "population": "La población fueron pacientes con infarto agudo de miocardio con elevación del ST complicado con shock cardiogénico grave, atendidos con angioplastia primaria inmediata en dos hospitales universitarios: el Academic Medical Center de Ámsterdam, en Países Bajos, y el Haukeland University Hospital de Bergen, en Noruega. La raza o etnia: No reportado."
     },
     "datePublished": "2026-10-20",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-28"
   },
   "215": {
     "slug": "fiirst-2-factores-reanimacion-inicial-pacientes-traumatismo-grave",
@@ -7330,7 +7335,7 @@
       193
     ],
     "seo_title": "VERROU-REA trial: citrato trisódico al 4% frente a heparina como solución de sellado de catéteres de hemodiálisis no tunelizados en pacientes en estado crítico | Resúmenes Trials",
-    "description": "VERROU-REA: La supervivencia libre de eventos del primer catéter no difirió de forma significativa: mediana de 7 días con citrato frente a 5 días con heparina…",
+    "description": "VERROU-REA: En 396 adultos de nueve UCI francesas, con lesión renal aguda y aptos para anticoagulación, sellar el primer catéter de diálisis no tunelizado con…",
     "clusters": [
       {
         "name": "Renal y ácido-base",
@@ -7345,10 +7350,11 @@
     ],
     "intent": {
       "question": "Comparar el sellado con citrato trisódico al 4% frente a la heparina no fraccionada sobre la supervivencia libre de eventos del primer catéter de hemodiálisis no tunelizado en pacientes críticos con lesión renal aguda.",
-      "answer": "La supervivencia libre de eventos del primer catéter no difirió de forma significativa: mediana de 7 días con citrato frente a 5 días con heparina (p=0.51), sin intervalo de confianza reportado.",
+      "answer": "En 396 adultos de nueve UCI francesas, con lesión renal aguda y aptos para anticoagulación, sellar el primer catéter de diálisis no tunelizado con citrato al 4% en vez de heparina no prolongó de forma significativa su supervivencia sin eventos: mediana de 7 días con citrato frente a 5 días con heparina (p=0.51, sin intervalo de…",
       "population": "La población fueron adultos de 18 años o más, ingresados en cuidados intensivos en Francia, con lesión renal aguda que requería terapia de reemplazo renal y a quienes se iba a colocar un primer catéter de hemodiálisis no tunelizado por vía yugular o femoral. La raza o etnia no se reporta."
     },
-    "datePublished": "2026-10-20"
+    "datePublished": "2026-10-20",
+    "dateModified": "2026-12-28"
   },
   "226": {
     "slug": "rescue-dialisis-sostenida-baja-eficiencia-sistema-lote-paso-unico-lesion",
@@ -7390,10 +7396,10 @@
     "relacionados": [
       414,
       333,
-      2
+      149
     ],
     "seo_title": "ANDROMEDA-SHOCK-2 trial: reanimación hemodinámica personalizada dirigida al tiempo de llenado capilar en el shock séptico temprano | Resúmenes Trials",
-    "description": "ANDROMEDA-SHOCK-2: La reanimación personalizada guiada por el llenado capilar fue superior en el compuesto jerárquico a 28 días, con una razón de victorias de…",
+    "description": "ANDROMEDA-SHOCK-2: En adultos de 19 países en las primeras 4 horas de shock séptico, un protocolo de 6 horas que ajustó líquidos, noradrenalina y dobutamina…",
     "clusters": [
       {
         "name": "Sepsis y shock",
@@ -7413,11 +7419,11 @@
     ],
     "intent": {
       "question": "Determinar si un protocolo de reanimación hemodinámica personalizada dirigido a normalizar el tiempo de llenado capilar mejora un compuesto jerárquico de mortalidad, duración del soporte vital y estancia hospitalaria a 28 días frente a la atención habitual en el shock séptico temprano.",
-      "answer": "La reanimación personalizada guiada por el llenado capilar fue superior en el compuesto jerárquico a 28 días, con una razón de victorias de 1.16 (IC 95%, 1.02 a 1.33; p = 0.04) , sobre todo por menor duración del soporte vital; la mortalidad a 28 días no difirió, 26.5% en el grupo personalizado frente a 26.6% en la atención…",
+      "answer": "En adultos de 19 países en las primeras 4 horas de shock séptico, un protocolo de 6 horas que ajustó líquidos, noradrenalina y dobutamina al llenado capilar superó a la atención habitual en un compuesto jerárquico a 28 días de muerte, soporte vital y estancia: razón de victorias 1.16 (IC 95%, 1.02 a 1.33; p = 0.04) , sobre todo…",
       "population": "La población fueron adultos con shock séptico en sus primeras 4 horas, definido como infección sospechada o confirmada, lactato de 2.0 mmol/l o más y necesidad de noradrenalina para mantener una presión arterial media de al menos 65 mmHg tras recibir como mínimo 1000 ml de líquidos intravenosos. Participaron 86 unidades de cuidados intensivos de 19 países; de los aleatorizados, 816 procedían de América, 609 de Europa y 76 de…"
     },
     "datePublished": "2026-10-21",
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-28"
   },
   "232": {
     "slug": "rest-efecto-ventilacion-volumen-corriente-mas-facilitada-extraccion-extracorporea-dioxido",
@@ -7825,8 +7831,8 @@
     "url": "https://resumenestrials.com/trials/anh-ensayo-aleatorizado-hemodilucion-normovolemica-aguda-cirugia-cardiaca/",
     "title": "ANH: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca",
     "relacionados": [
-      159,
       211,
+      159,
       224
     ],
     "seo_title": "ANH trial: ensayo aleatorizado de hemodilución normovolémica aguda en cirugía cardiaca | Resúmenes Trials",
@@ -9545,8 +9551,8 @@
     "title": "RACE-CARS: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco",
     "relacionados": [
       128,
-      131,
-      453
+      453,
+      131
     ],
     "seo_title": "RACE-CARS trial: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco | Resúmenes Trials",
     "description": "RACE-CARS: Sin diferencia significativa en la supervivencia al alta con buena función neurológica ( 9.0% vs 9.4% , intervención frente a atención habitual; OR…",
@@ -12556,7 +12562,7 @@
     "relacionados": [
       363,
       487,
-      333
+      85
     ],
     "seo_title": "PITSTOP-Fluids trial: reanimación prehospitalaria con líquidos en pacientes con sospecha de sepsis (ensayo factorial) | Resúmenes Trials",
     "description": "PITSTOP-Fluids: La mortalidad hospitalaria fue del 18.0% con la estrategia liberal frente al 18.3% con la habitual (149/830 frente a 149/816; riesgo relativo…",
@@ -13645,7 +13651,7 @@
     "relacionados": [
       416,
       375,
-      373
+      29
     ],
     "seo_title": "NOAH-AFNET 6 trial: anticoagulación con edoxabán en pacientes con episodios auriculares de alta frecuencia | Resúmenes Trials",
     "description": "NOAH-AFNET 6: El compuesto de muerte cardiovascular, ictus o embolia sistémica ocurrió en el 3.2% por paciente-año con edoxabán y en el 4.0% con placebo, sin…",
@@ -13928,7 +13934,8 @@
     "title": "PACER: transfusión de plaquetas antes de la colocación de un catéter venoso central en pacientes con trombocitopenia",
     "relacionados": [
       330,
-      221
+      221,
+      229
     ],
     "seo_title": "PACER trial: transfusión de plaquetas antes de la colocación de un catéter venoso central en pacientes con trombocitopenia | Resúmenes Trials",
     "description": "PACER: En pacientes de hematología o de cuidados intensivos con 10,000 a 50,000 plaquetas por mm3, omitir la transfusión antes de un catéter venoso central no…",
@@ -13976,8 +13983,8 @@
     "title": "ELAN: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular",
     "relacionados": [
       29,
-      36,
-      167
+      167,
+      36
     ],
     "seo_title": "ELAN trial: anticoagulación temprana frente a más tardía para el ictus con fibrilación auricular | Resúmenes Trials",
     "description": "ELAN: En adultos con ictus isquémico agudo y fibrilación auricular se comparó empezar el anticoagulante oral directo temprano (primeras 48 horas desde el…",
@@ -14073,8 +14080,8 @@
     "title": "iTADS: efecto del sexo del donante sobre la mortalidad del receptor en la transfusión",
     "relacionados": [
       247,
-      224,
-      365
+      365,
+      224
     ],
     "seo_title": "iTADS trial: efecto del sexo del donante sobre la mortalidad del receptor en la transfusión | Resúmenes Trials",
     "description": "iTADS: En este ensayo aleatorizado, con pacientes que recibieron hematíes en tres centros académicos canadienses, la supervivencia no mostró diferencia…",
@@ -14690,8 +14697,8 @@
     "url": "https://resumenestrials.com/trials/waterfall-reanimacion-liquidos-agresiva-moderada-pancreatitis-aguda/",
     "title": "WATERFALL: reanimación con líquidos agresiva o moderada en la pancreatitis aguda",
     "relacionados": [
-      305,
-      210
+      210,
+      305
     ],
     "seo_title": "WATERFALL trial: reanimación con líquidos agresiva o moderada en la pancreatitis aguda | Resúmenes Trials",
     "description": "WATERFALL: En un ensayo abierto con 249 pacientes aleatorizados y analizados por intención de tratar, adultos con pancreatitis aguda, hasta 24 horas de dolor…",
@@ -15028,8 +15035,7 @@
     "title": "SECURE: estrategia con polipíldora en la prevención cardiovascular secundaria",
     "relacionados": [
       30,
-      444,
-      454
+      444
     ],
     "seo_title": "SECURE trial: estrategia con polipíldora en la prevención cardiovascular secundaria | Resúmenes Trials",
     "description": "SECURE: En un ensayo abierto, con evaluación enmascarada de los eventos, se aleatorizó a 2499 personas con un infarto de tipo 1 en los 6 meses previos (8…",
@@ -15403,7 +15409,7 @@
     "relacionados": [
       97,
       18,
-      475
+      444
     ],
     "seo_title": "PROMINENT trial: reducción de los triglicéridos con pemafibrato para disminuir el riesgo cardiovascular | Resúmenes Trials",
     "description": "PROMINENT: En adultos con diabetes tipo 2, triglicéridos de 200 a 499 mg/dl y colesterol unido a lipoproteínas de alta densidad (HDL) de 40 mg/dl o menos…",
