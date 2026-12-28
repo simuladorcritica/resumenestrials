@@ -104,10 +104,10 @@
    "conflictos": "Se tratan en el texto del resumen."
   },
   "18": {
-   "de": "ed77d8e09db7",
+   "de": "d7e8b191286e",
    "pago": "Amgen, fabricante del evolocumab evaluado.",
-   "papel": "Amgen compartió el diseño, recolectó los datos y debía revisar toda publicación; los análisis los realizó el TIMI Study Group con la base de datos cruda.",
-   "conflictos": "Sí: seis coautores son empleados y accionistas de Amgen, y todos los demás salvo Kiss tienen algún vínculo declarado con la empresa."
+   "papel": "Amgen compartió el diseño, recolectó los datos y debía revisar toda publicación. El TIMI Study Group, que recibe subvenciones de Amgen, realizó los análisis con la base de datos cruda.",
+   "conflictos": "Sí: seis coautores son empleados y accionistas de Amgen, y todos los demás salvo Kiss tienen algún vínculo declarado con la empresa, incluidos la primera autora, Bohula, y el autor sénior, Sabatine."
   },
   "19": {
    "de": "279ebdad0cb3",
@@ -116,10 +116,10 @@
    "conflictos": "Sí: el autor sénior, Nogueira, y también Saver, Qureshi y Nguyen declaran consultorías, acciones o becas de empresas (Medtronic, Stryker, Cerenovus, entre otras); el primer autor y otros 45 coautores, ninguno."
   },
   "20": {
-   "de": "c9c8d10b8f8a",
+   "de": "8a1af398066b",
    "pago": "Spectral Medical, la empresa que fabrica el ensayo de actividad de endotoxina con el que se seleccionan los pacientes y comercializa la terapia con polimixina B evaluada.",
-   "papel": "El financiador fue responsable del diseño, la conducción, la interpretación de los datos y la redacción; según el protocolo, el patrocinador o su delegada monitorizaba el estudio.",
-   "conflictos": "Sí: varios autores, incluido el último, John A. Kellum, son empleados actuales o antiguos de Spectral Medical y poseen acciones; el estadístico recibió honorarios de la empresa."
+   "papel": "Diseñó, condujo e interpretó el estudio y redactó el informe. Declara no haber analizado los datos, pero pagó al estadístico y cuatro empleados o exempleados constan en su adquisición, análisis o interpretación.",
+   "conflictos": "Sí: varios autores, incluido el último, Kellum, son empleados actuales o antiguos de Spectral Medical y poseen acciones; Tidswell y Davison declaran subvenciones u honorarios de la empresa."
   },
   "21": {
    "de": "790a88b5e1e5",
@@ -140,10 +140,10 @@
    "conflictos": "Sí: ocho autores declararon financiación de ZonMW para este ensayo; Angélique de Man recibió un honorario de Pascoe y Arthur van Zanten declaró honorarios de varias compañías."
   },
   "24": {
-   "de": "986eecfac8c6",
+   "de": "52cdbe07303c",
    "pago": "Fundación Noruega de Ambulancia Aérea.",
-   "papel": "Ninguna empresa figura entre los financiadores; el financiador no tuvo papel en el diseño, la recogida de datos, el análisis, la interpretación ni la redacción del manuscrito.",
-   "conflictos": "No: los autores declararon no tener conflictos, aunque varios, incluido el primer autor, están afiliados a la fundación financiadora."
+   "papel": "Según el artículo, ninguno en el diseño, la recogida de datos, el análisis, la interpretación ni la redacción; pero los tres autores que analizaron los datos figuran afiliados a la fundación financiadora.",
+   "conflictos": "No declararon conflictos. Cinco autores figuran afiliados a la fundación financiadora, entre ellos los tres que analizaron los datos: el primer autor, el estadístico del ensayo y Bjørn Hoftun Farbu."
   },
   "25": {
    "de": "0ba9b0463b8f",
@@ -152,10 +152,10 @@
    "conflictos": "No: los autores declararon no tener conflictos de interés."
   },
   "26": {
-   "de": "327a7da25477",
+   "de": "2966c16f8e31",
    "pago": "Becas no restringidas de Philips Volcano, fabricante de la guía de presión de iFR empleada en el brazo de intervención, y de Biotronik Scientific, con una ayuda del Ministerio de Asuntos Económicos de los Países Bajos.",
-   "papel": "Según el artículo, ninguno de los financiadores participó en el diseño, la conducción ni la comunicación del ensayo.",
-   "conflictos": "Sí: varios coautores declararon vínculos con Philips o Biotronik; el primer autor y el autor principal no refirieron relaciones con ellos."
+   "papel": "Según el artículo, los financiadores no participaron en el diseño ni la conducción. Cuatro de los 10 miembros del comité directivo, que diseñó el protocolo, declaran honorarios o consultoría de Philips.",
+   "conflictos": "Sí: varios coautores declararon vínculos con Philips o Biotronik; el primer autor, Nijveldt, y el autor principal, van Royen, no refirieron relaciones con esas empresas."
   },
   "27": {
    "de": "5fc819011042",
@@ -188,10 +188,10 @@
    "conflictos": "Sí: unos pocos autores declararon vínculos con farmacéuticas (entre ellas Pfizer, Merck, Gilead, Shionogi y Sandoz); Lewis y McGlothlin son empleados de Berry Consultants."
   },
   "32": {
-   "de": "a42c8bd3e2e5",
+   "de": "923e3271cc8d",
    "pago": "NIHR del Reino Unido para PANORAMIC, e Institutos Canadienses de Investigación en Salud con Health Canada para CanTreatCOVID; el antiviral de CanTreatCOVID lo aportó la Agencia de Salud Pública de Canadá.",
-   "papel": "Ninguna empresa figura entre los financiadores; los documentos no describen el papel de los financiadores ni del fabricante.",
-   "conflictos": "Sí: Nguyen-Van-Tam, Khoo y Standing declararon vínculos con Pfizer, y Berry Consultants, que cobró por el diseño estadístico de PANORAMIC, emplea a cuatro coautores."
+   "papel": "Ninguna empresa figura entre los financiadores. Los documentos consultados no describen el papel de los financiadores ni del fabricante, ni quién suministró el fármaco en PANORAMIC.",
+   "conflictos": "Sí: tres coautores (Nguyen-Van-Tam, Khoo y Standing) declararon vínculos con Pfizer. Berry Consultants, que cobró por el diseño estadístico de PANORAMIC, emplea a cuatro coautores."
   },
   "33": {
    "de": "6941b0fb71f0",
@@ -344,10 +344,10 @@
    "conflictos": "Sí: Biering-Sørensen T y varios coautores declaran vínculos con AstraZeneca, fabricante de la dapagliflozina, y con otras compañías."
   },
   "58": {
-   "de": "52c6644a38bd",
+   "de": "becdd6101bd9",
    "pago": "Bayer, fabricante de la finerenona.",
-   "papel": "Bayer actuó como patrocinador, diseñó y supervisó el ensayo junto con el comité ejecutivo y realizó los análisis.",
-   "conflictos": "Sí: cuatro de los once autores son empleados de Bayer y los demás, incluido el primer autor, Pitt B, declararon vínculos con Bayer."
+   "papel": "Bayer fue el patrocinador, diseñó y supervisó el ensayo junto con el comité ejecutivo, formado por seis autores con vínculos declarados con la empresa, y realizó los análisis.",
+   "conflictos": "Sí: Bayer empleaba a cuatro de los once autores, entre ellos un coinventor de la finerenona y el estadístico principal de la empresa; los demás declararon vínculos con Bayer."
   },
   "59": {
    "de": "436426dba5bf",
