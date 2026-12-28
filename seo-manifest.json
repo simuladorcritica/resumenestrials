@@ -1443,7 +1443,8 @@
     "url": "https://resumenestrials.com/trials/titulacion-de-la-presion-ensayo-piloto-aleatorizado/",
     "title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: ensayo piloto controlado aleatorizado",
     "relacionados": [
-      414
+      414,
+      12
     ],
     "seo_title": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis trial: ensayo piloto controlado aleatorizado | Resúmenes Trials",
     "description": "Impacto de la titulación de la presión venosa central guiada por ecografía Doppler de la vena renal en la sepsis: En 127 adultos con sepsis de una UCI china…",
@@ -3364,8 +3365,8 @@
     "title": "IMPROVE-IT: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos",
     "relacionados": [
       30,
-      276,
-      107
+      107,
+      276
     ],
     "seo_title": "IMPROVE-IT trial: ezetimiba añadida al tratamiento con estatinas tras síndromes coronarios agudos | Resúmenes Trials",
     "description": "IMPROVE-IT: El desenlace primario compuesto mejoró con la combinación: 32.7% con la combinación frente a 34.7% con simvastatina sola a los 7 años (hazard…",
@@ -4140,7 +4141,7 @@
     "relacionados": [
       131,
       297,
-      453
+      130
     ],
     "seo_title": "PARAMEDIC2 trial: ensayo aleatorizado de adrenalina en el paro cardiaco extrahospitalario | Resúmenes Trials",
     "description": "PARAMEDIC2: La adrenalina aumentó la supervivencia a 30 días ( 3.2% frente a 2.4% con placebo; odds ratio 1.39; IC95% 1.06 a 1.82; p=0.02 ), un beneficio…",
@@ -7899,7 +7900,7 @@
     "relacionados": [
       247,
       244,
-      365
+      413
     ],
     "seo_title": "MINT trial: estrategia de transfusión restrictiva o liberal en el infarto de miocardio y la anemia | Resúmenes Trials",
     "description": "MINT: La estrategia liberal no redujo de forma significativa el infarto o la muerte a 30 días: 16.9% con la restrictiva frente a 14.5% con la liberal (riesgo…",
@@ -9530,9 +9531,9 @@
     "url": "https://resumenestrials.com/trials/race-cars-intervenciones-comunitarias-servicios-emergencias-medicas-mejorar-supervivencia-paro/",
     "title": "RACE-CARS: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco",
     "relacionados": [
-      453,
       131,
-      128
+      128,
+      453
     ],
     "seo_title": "RACE-CARS trial: intervenciones comunitarias y de los servicios de emergencias médicas para mejorar la supervivencia en el paro cardiaco | Resúmenes Trials",
     "description": "RACE-CARS: Sin diferencia significativa en la supervivencia al alta con buena función neurológica ( 9.0% vs 9.4% , intervención frente a atención habitual; OR…",
@@ -14680,8 +14681,8 @@
     "url": "https://resumenestrials.com/trials/waterfall-reanimacion-liquidos-agresiva-moderada-pancreatitis-aguda/",
     "title": "WATERFALL: reanimación con líquidos agresiva o moderada en la pancreatitis aguda",
     "relacionados": [
-      210,
-      305
+      305,
+      210
     ],
     "seo_title": "WATERFALL trial: reanimación con líquidos agresiva o moderada en la pancreatitis aguda | Resúmenes Trials",
     "description": "WATERFALL: En un ensayo abierto con 249 pacientes aleatorizados y analizados por intención de tratar, adultos con pancreatitis aguda, hasta 24 horas de dolor…",
@@ -15500,5 +15501,37 @@
       "population": "La población fueron adultos de 18 años o más con un carcinoma diferenciado de tiroides de bajo riesgo de recurrencia (papilar, folicular u oncocítico, también llamado de células de Hürthle), operados de tiroidectomía total con resección completa. El tumor debía ser pT1b (más de 1 cm y hasta 2 cm) o pT1a multifocal (focos de hasta 1 cm cuya suma superara 1 cm sin pasar de 2 cm), sin extensión fuera del tiroides y con ganglios…"
     },
     "datePublished": "2026-12-27"
+  },
+  "490": {
+    "slug": "telstar-tratamiento-patrones-electroencefalograficos-ritmicos-periodicos-supervivientes-parada",
+    "path": "/trials/telstar-tratamiento-patrones-electroencefalograficos-ritmicos-periodicos-supervivientes-parada/",
+    "url": "https://resumenestrials.com/trials/telstar-tratamiento-patrones-electroencefalograficos-ritmicos-periodicos-supervivientes-parada/",
+    "title": "TELSTAR: tratamiento de los patrones electroencefalográficos rítmicos y periódicos en supervivientes de parada cardiaca en coma",
+    "relacionados": [],
+    "seo_title": "TELSTAR trial: tratamiento de los patrones electroencefalográficos rítmicos y periódicos en supervivientes de parada cardiaca en coma | Resúmenes Trials",
+    "description": "TELSTAR: En adultos en coma tras una parada cardiaca con patrones rítmicos o periódicos en un electroencefalograma continuo empezado en las primeras 24 horas…",
+    "clusters": [
+      {
+        "name": "SDRA y ECMO",
+        "path": "/medicina-critica/sdra-ecmo/",
+        "url": "https://resumenestrials.com/medicina-critica/sdra-ecmo/"
+      },
+      {
+        "name": "Neurocríticos",
+        "path": "/medicina-critica/neurocriticos/",
+        "url": "https://resumenestrials.com/medicina-critica/neurocriticos/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/telstar-tratamiento-patrones-electroencefalograficos-ritmicos-periodicos-supervivientes-parada-16x9.jpg",
+      "https://resumenestrials.com/images/trials/telstar-tratamiento-patrones-electroencefalograficos-ritmicos-periodicos-supervivientes-parada-4x3.jpg",
+      "https://resumenestrials.com/images/trials/telstar-tratamiento-patrones-electroencefalograficos-ritmicos-periodicos-supervivientes-parada-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si, en pacientes en coma tras una parada cardiaca con patrones rítmicos o periódicos en el electroencefalograma, suprimirlos con anticonvulsivos y sedantes además del tratamiento habitual reduce el mal resultado neurológico a 3 meses, frente al tratamiento habitual solo.",
+      "answer": "En adultos en coma tras una parada cardiaca con patrones rítmicos o periódicos en un electroencefalograma continuo empezado en las primeras 24 horas, en su mayoría descargas periódicas generalizadas, intentar suprimirlos con anticonvulsivos y sedantes durante al menos 48 horas no dio una diferencia significativa en el mal…",
+      "population": "La población fueron adultos en coma (8 puntos o menos en la escala de coma de Glasgow, de 3 a 15, peor cuanto más baja) reanimados de una parada cardiaca, con monitorización continua del electroencefalograma (EEG) empezada en las primeras 24 horas y actividad rítmica o periódica en el trazado. Son descargas u ondas que se repiten a 0.5 por segundo o más y que pueden reflejar crisis epilépticas o, sin más, un daño cerebral…"
+    },
+    "datePublished": "2026-12-28"
   }
 }

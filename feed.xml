@@ -4,8 +4,15 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>TELSTAR: tratamiento de los patrones electroencefalográficos rítmicos y periódicos en supervivientes de parada cardiaca en coma</title>
+    <id>https://resumenestrials.com/trials/telstar-tratamiento-patrones-electroencefalograficos-ritmicos-periodicos-supervivientes-parada/</id>
+    <link href="https://resumenestrials.com/trials/telstar-tratamiento-patrones-electroencefalograficos-ritmicos-periodicos-supervivientes-parada/"/>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <summary>Evaluar si, en pacientes en coma tras una parada cardiaca con patrones rítmicos o periódicos en el electroencefalograma, suprimirlos con anticonvulsivos y sedantes además del tratamiento habitual reduce el mal resultado neurológico a 3 meses, frente al tratamiento habitual solo.</summary>
+  </entry>
   <entry>
     <title>SOHO: oxígeno de alto flujo u oxígeno estándar en la insuficiencia respiratoria hipoxémica aguda</title>
     <id>https://resumenestrials.com/trials/soho-oxigeno-alto-flujo-oxigeno-estandar-insuficiencia-respiratoria-hipoxemica-aguda/</id>
@@ -348,12 +355,5 @@
     <link href="https://resumenestrials.com/trials/figaro-dkd-finerenona-reduce-eventos-cardiovasculares-diabetes-tipo-2-enfermedad-renal/"/>
     <updated>2026-12-27T00:00:00Z</updated>
     <summary>Determinar si la finerenona, en comparación con placebo, reduce el riesgo de eventos cardiovasculares mayores en pacientes con diabetes tipo 2 y enfermedad renal crónica en estadio 2 a 4 con albuminuria moderadamente elevada, o estadio 1 o 2 con albuminuria muy elevada.</summary>
-  </entry>
-  <entry>
-    <title>EMPEROR-Reduced: desenlaces cardiovasculares y renales con empagliflozina en la insuficiencia cardiaca</title>
-    <id>https://resumenestrials.com/trials/emperor-reduced-empagliflozina-reduce-hospitalizaciones-insuficiencia-cardiaca/</id>
-    <link href="https://resumenestrials.com/trials/emperor-reduced-empagliflozina-reduce-hospitalizaciones-insuficiencia-cardiaca/"/>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Determinar si la empagliflozina, añadida al tratamiento estándar, reduce el riesgo combinado de muerte cardiovascular u hospitalización por insuficiencia cardíaca, frente a placebo, en pacientes con insuficiencia cardíaca crónica y fracción de eyección del 40% o menos, con o sin diabetes.</summary>
   </entry>
 </feed>

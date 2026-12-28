@@ -108,7 +108,7 @@
     "category": "Medicina Crítica",
     "path": "/medicina-critica/sdra-ecmo/",
     "url": "https://resumenestrials.com/medicina-critica/sdra-ecmo/",
-    "count": 23,
+    "count": 24,
     "trial_ids": [
       "21",
       "56",
@@ -132,7 +132,8 @@
       "211",
       "201",
       "232",
-      "244"
+      "244",
+      "490"
     ]
   },
   "neurocriticos": {
@@ -140,7 +141,7 @@
     "category": "Medicina Crítica",
     "path": "/medicina-critica/neurocriticos/",
     "url": "https://resumenestrials.com/medicina-critica/neurocriticos/",
-    "count": 23,
+    "count": 24,
     "trial_ids": [
       "19",
       "40",
@@ -164,7 +165,8 @@
       "412",
       "413",
       "415",
-      "441"
+      "441",
+      "490"
     ]
   },
   "renal-acido-base": {
