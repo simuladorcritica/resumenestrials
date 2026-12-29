@@ -626,7 +626,7 @@
     "relacionados": [
       9,
       147,
-      168
+      333
     ],
     "seo_title": "Tigris trial: hemoadsorción con polimixina B en el shock séptico endotóxico | Resúmenes Trials",
     "description": "Tigris: En shock séptico endotóxico murió a 28 días el 39% con polimixina B frente al 45% con control . Con datos del ensayo previo EUPHRATES, razón de momios…",
@@ -9071,7 +9071,8 @@
     "url": "https://resumenestrials.com/trials/baxhtn-eficacia-seguridad-baxdrostat-hipertension-no-controlada-resistente/",
     "title": "BaxHTN: eficacia y seguridad del baxdrostat en la hipertensión no controlada y resistente",
     "relacionados": [
-      340
+      340,
+      494
     ],
     "seo_title": "BaxHTN trial: eficacia y seguridad del baxdrostat en la hipertensión no controlada y resistente | Resúmenes Trials",
     "description": "BaxHTN: En 794 adultos de varios países con hipertensión no controlada o resistente, filtrado ≥45 ml/min/1.73 m2 y potasio 5.5 mmol/l, 6.1%, 11.1% y 0.4%…",
@@ -10897,7 +10898,8 @@
     "url": "https://resumenestrials.com/trials/advance-htn-eficacia-seguridad-lorundrostat-pacientes-hipertension-no-controlada/",
     "title": "Advance-HTN: eficacia y seguridad del lorundrostat en pacientes con hipertensión no controlada",
     "relacionados": [
-      281
+      281,
+      494
     ],
     "seo_title": "Advance-HTN trial: eficacia y seguridad del lorundrostat en pacientes con hipertensión no controlada | Resúmenes Trials",
     "description": "Advance-HTN: Adultos de Estados Unidos con hipertensión no controlada con 2 o 3 fármacos, filtración ≥45 ml/min, sin potasio alto ni sodio bajo: a 12 semanas…",
@@ -14309,9 +14311,9 @@
     "url": "https://resumenestrials.com/trials/dcp-clortalidona-hidroclorotiazida-hipertension-eventos-cardiovasculares/",
     "title": "DCP: clortalidona frente a hidroclorotiazida para la hipertensión (eventos cardiovasculares)",
     "relacionados": [
+      494,
       444,
-      303,
-      51
+      303
     ],
     "seo_title": "DCP trial: clortalidona frente a hidroclorotiazida para la hipertensión (eventos cardiovasculares) | Resúmenes Trials",
     "description": "DCP: En un ensayo abierto se aleatorizó a 13,523 pacientes del sistema sanitario de veteranos de Estados Unidos, de 65 años o más (el 97% hombres), con…",
@@ -15020,8 +15022,8 @@
     "url": "https://resumenestrials.com/trials/advor-acetazolamida-insuficiencia-cardiaca-aguda-descompensada-sobrecarga-volumen/",
     "title": "ADVOR: acetazolamida en la insuficiencia cardiaca aguda descompensada con sobrecarga de volumen",
     "relacionados": [
-      380,
-      207
+      207,
+      380
     ],
     "seo_title": "ADVOR trial: acetazolamida en la insuficiencia cardiaca aguda descompensada con sobrecarga de volumen | Resúmenes Trials",
     "description": "ADVOR: En adultos ingresados por insuficiencia cardiaca aguda con sobrecarga de volumen, que ya tomaban diurético de asa y no gliflozinas (519 aleatorizados…",
@@ -15652,6 +15654,37 @@
       "question": "Evaluar si, en adultos negros y latinos con asma moderada a grave, añadir beclometasona inhalada cada vez que se usa el medicamento de rescate reduce las exacerbaciones graves, frente a seguir con el tratamiento habitual.",
       "answer": "En adultos negros y latinos (83.7% mujeres) con asma moderada a grave, corticoide inhalado diario y mal control o una exacerbación en el último año, añadir beclometasona inhalada cada vez que usaban el rescate redujo las exacerbaciones graves: 0.69 por persona y año con la intervención y 0.82 con el tratamiento habitual (hazard…",
       "population": "La población fueron adultos de 18 a 75 años de Estados Unidos y Puerto Rico que se identificaban como negros o latinos, con asma diagnosticada por un médico, tratamiento diario con corticoide inhalado, con o sin agonista beta-2 de acción prolongada (LABA), y asma mal controlada o al menos una exacerbación en el último año."
+    },
+    "datePublished": "2026-12-29"
+  },
+  "494": {
+    "slug": "click-clortalidona-hipertension-enfermedad-renal-cronica-avanzada",
+    "path": "/trials/click-clortalidona-hipertension-enfermedad-renal-cronica-avanzada/",
+    "url": "https://resumenestrials.com/trials/click-clortalidona-hipertension-enfermedad-renal-cronica-avanzada/",
+    "title": "CLICK: clortalidona para la hipertensión en la enfermedad renal crónica avanzada",
+    "relacionados": [
+      451,
+      340,
+      455
+    ],
+    "seo_title": "CLICK trial: clortalidona para la hipertensión en la enfermedad renal crónica avanzada | Resúmenes Trials",
+    "description": "CLICK: En 160 adultos aleatorizados, analizados por intención de tratar, con enfermedad renal crónica en estadio 4 y una presión ambulatoria de 130/80 mm Hg o…",
+    "clusters": [
+      {
+        "name": "Renal y metabolismo",
+        "path": "/medicina-interna/renal-metabolica/",
+        "url": "https://resumenestrials.com/medicina-interna/renal-metabolica/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/click-clortalidona-hipertension-enfermedad-renal-cronica-avanzada-16x9.jpg",
+      "https://resumenestrials.com/images/trials/click-clortalidona-hipertension-enfermedad-renal-cronica-avanzada-4x3.jpg",
+      "https://resumenestrials.com/images/trials/click-clortalidona-hipertension-enfermedad-renal-cronica-avanzada-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si la clortalidona, añadida al tratamiento antihipertensivo, reduce la presión sistólica ambulatoria de 24 horas a las 12 semanas más que el placebo en adultos con enfermedad renal crónica en estadio 4 e hipertensión mal controlada.",
+      "answer": "En 160 adultos aleatorizados, analizados por intención de tratar, con enfermedad renal crónica en estadio 4 y una presión ambulatoria de 130/80 mm Hg o más, pero por debajo de 160/100, pese al tratamiento, la presión sistólica de 24 horas cambió a las 12 semanas −11.0 mm Hg con clortalidona y −0.5 con placebo, añadidos a ese…",
+      "population": "La población fueron adultos con enfermedad renal crónica en estadio 4, es decir, con un filtrado glomerular estimado (FGe) de 15 a menos de 30 ml/min/1.73 m², e hipertensión mal controlada a pesar del tratamiento. Los atendían tres instituciones de Indianápolis, en Estados Unidos: un hospital de veteranos, uno que atiende a poblaciones desatendidas y uno universitario. El mal control se confirmaba con un monitor ambulatorio de…"
     },
     "datePublished": "2026-12-29"
   }
