@@ -78,6 +78,34 @@
   }
  },
  {
+  "id": 489,
+  "tipo": "razon",
+  "desenlace": "Exacerbaciones graves de asma por persona y año, en unos 15 meses de seguimiento",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menos con beclometasona a demanda",
+   "Más con beclometasona a demanda"
+  ],
+  "filas": [
+   {
+    "valor": "0.85",
+    "inferior": "0.72",
+    "superior": "0.999",
+    "cita": "hazard ratio 0.85; IC 95%, 0.72 a 0.999",
+    "pdf": {
+     "archivo": "PREPARE - Reliever-Triggered Inhaled Glucocorticoid in Black and Latinx Adults with Asthma.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, \n0.85; 95% CI, 0.72 to 0.999"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "PREPARE - Reliever-Triggered Inhaled Glucocorticoid in Black and Latinx Adults with Asthma.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was the annualized rate of \nsevere asthma exacerbations"
+  }
+ },
+ {
   "id": 488,
   "tipo": "razon",
   "desenlace": "Muerte cardiovascular, infarto no mortal o ictus no mortal, tomografía computarizada frente a coronariografía",
