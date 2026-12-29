@@ -2706,7 +2706,7 @@
   "medida": "Diferencia",
   "margen": {
    "valor": "0.69",
-   "cita": "con un margen de 0.69 puntos porcentuales",
+   "cita": "Con un margen de 0.69 puntos porcentuales",
    "pdf": {
     "archivo": "PEPPER - Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.pdf",
     "pagina": 1,
@@ -2723,7 +2723,7 @@
     "valor": "0.30",
     "inferior": "-0.20",
     "superior": "0.81",
-    "cita": "diferencia 0.30 puntos porcentuales; IC 95%, -0.20 a 0.81",
+    "cita": "diferencia de riesgo 0.30 puntos porcentuales; IC 95%, -0.20 a 0.81",
     "pdf": {
      "archivo": "PEPPER - Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.pdf",
      "pagina": 6,
@@ -2735,7 +2735,7 @@
     "valor": "0.23",
     "inferior": "-0.34",
     "superior": "0.81",
-    "cita": "diferencia 0.23; IC 95%, -0.34 a 0.81",
+    "cita": "diferencia 0.23 puntos; IC 95%, -0.34 a 0.81",
     "pdf": {
      "archivo": "PEPPER - Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.pdf",
      "pagina": 6,

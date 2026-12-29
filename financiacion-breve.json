@@ -1808,16 +1808,16 @@
    "conflictos": "Sí: cinco coautores son empleados de Novartis y la mayoría de los demás declara vínculos con la empresa."
   },
   "302": {
-   "de": "722acb207ea8",
-   "pago": "Novo Nordisk, que gestionó las operaciones del ensayo y, según el protocolo, suministró el ziltivekimab y el placebo.",
-   "papel": "El patrocinador hizo el análisis de los datos, verificado de forma independiente por programadores del Brigham and Women's Hospital; cuatro de los 11 miembros del comité directivo eran de la empresa.",
-   "conflictos": "Sí: siete coautores son empleados de Novo Nordisk, y 27 de los 33 autores declaran alguna relación con la empresa."
+   "de": "fffbd54862d3",
+   "pago": "Novo Nordisk, que gestionó las operaciones del ensayo y, según el protocolo, suministró el ziltivekimab y el placebo; cuatro de los 11 miembros del comité directivo eran de la empresa.",
+   "papel": "Novo Nordisk hizo el análisis, verificado de forma independiente por programadores del Brigham and Women's Hospital. Según el protocolo, posee la base de datos, decide quién accede y puede aplazar hasta 60 días la publicación.",
+   "conflictos": "Sí: siete coautores son empleados de Novo Nordisk y 27 de los 33 autores declaran alguna relación con la empresa; el primer autor declara la beca de Novo Nordisk al Brigham and Women's Hospital."
   },
   "303": {
-   "de": "9e762c22a150",
-   "pago": "Hospital Israelita Albert Einstein, con la aprobación y el apoyo del Ministerio de Salud de Brasil (programa PROADI-SUS).",
-   "papel": "Servier donó los antihipertensivos suministrados por el estudio y, según los autores, no tuvo otro papel ni acceso a los datos.",
-   "conflictos": "Se tratan en el texto del resumen."
+   "de": "8a42504b73db",
+   "pago": "Hospital Israelita Albert Einstein, con la aprobación y el apoyo del Ministerio de Salud de Brasil (programa PROADI-SUS). Servier donó los antihipertensivos suministrados por el estudio.",
+   "papel": "Según los autores, Servier no tuvo otro papel que la donación ni acceso a los datos. El hospital financiador coordinó la recogida de datos, y sus estadísticos, coautores del artículo, hicieron el análisis.",
+   "conflictos": "Varios autores, entre ellos la primera autora, tienen afiliación en el hospital financiador. Los conflictos de interés se tratan en el texto del resumen."
   },
   "304": {
    "de": "a8ae74f13dbf",
@@ -1826,15 +1826,15 @@
    "conflictos": "Sí: seis autores declararon vínculos con Servier. Diez de los 40 figuran adscritos al hospital financiador, entre ellos los tres estadísticos y la presidenta del comité que adjudicó los eventos; dos lo declararon como empleo."
   },
   "305": {
-   "de": "15d208fe9bb5",
-   "pago": "Arrowhead Pharmaceuticals, fabricante del plozasirán.",
+   "de": "47470f607826",
+   "pago": "Arrowhead Pharmaceuticals, fabricante del plozasirán. Según el protocolo, los resultados no se publican sin su consentimiento expreso.",
    "papel": "Según el artículo, representantes de la compañía participaron en el diseño y la conducción del ensayo, en la recogida, la gestión y el análisis de los datos, y en la redacción y revisión del manuscrito.",
    "conflictos": "Sí: cuatro de los 22 autores tienen afiliación en Arrowhead y otros nueve declaran vínculos con la empresa."
   },
   "306": {
-   "de": "6a77a5e9a1ad",
-   "pago": "Edwards Lifesciences, fabricante de las válvulas SAPIEN 3, SAPIEN 3 Ultra y SAPIEN 3 Ultra RESILIA.",
-   "papel": "El patrocinador elaboró el protocolo con los investigadores, financió todas las actividades del ensayo, participó en la selección de centros, supervisó la recogida de datos y la monitorización e hizo los análisis.",
+   "de": "503a32c7d300",
+   "pago": "Edwards Lifesciences, fabricante de las válvulas SAPIEN 3, SAPIEN 3 Ultra y SAPIEN 3 Ultra RESILIA, que financió todas las actividades del ensayo y participó en la selección de centros.",
+   "papel": "El patrocinador elaboró el protocolo con los investigadores y la Food and Drug Administration, supervisó la recogida de datos e hizo los análisis. El protocolo exigía su aprobación para publicar; el apéndice, solo su revisión.",
    "conflictos": "Sí: dos coautores son empleados de Edwards y 30 de los 37 autores declaran vínculos con la empresa."
   },
   "307": {
@@ -1862,9 +1862,9 @@
    "conflictos": "Sí: siete de los 31 autores tienen afiliación en la compañía y casi todos los demás declaran vínculos con ella, igual que los cinco miembros enumerados del comité ejecutivo."
   },
   "311": {
-   "de": "81ba9c5048f7",
+   "de": "a3b5be074ae5",
    "pago": "Eli Lilly, fabricante de la retatrutida.",
-   "papel": "Según el artículo, Eli Lilly hizo el monitoreo, la recogida y el análisis de los datos.",
+   "papel": "Según el artículo, Eli Lilly monitoreó, recogió y analizó los datos; según la nota de supervisión, los recogieron los centros. Redactores médicos de la empresa ayudaron con el manuscrito. No se dice quién diseñó el ensayo.",
    "conflictos": "Sí: siete de los 11 autores tienen afiliación en Eli Lilly, con empleo, acciones o ambos, y los cuatro autores académicos declaran vínculos con Eli Lilly y con otras compañías del sector."
   },
   "312": {
@@ -1892,16 +1892,16 @@
    "conflictos": "Sí: según los formularios, 32 de los 47 autores declaran vínculos con Cytokinetics: siete son empleados de la compañía y entre los demás están el primer autor y la última firmante, con becas y consultoría."
   },
   "316": {
-   "de": "65e649b59f43",
-   "pago": "Fundación Nacional de Ciencias Naturales de China, programa Tou-Yan de la provincia de Heilongjiang, Sociedad China de Cardiología y Lepu Medical Technology.",
-   "papel": "Lepu Pharmaceutical aportó el clopidogrel; según el protocolo no participaría en el diseño, la inclusión ni la publicación, aunque los fabricantes financiadores recibirían el manuscrito para revisión previa.",
-   "conflictos": "Sí: Gary S. Mintz y Gregg W. Stone declaran vínculos con varias empresas; ningún formulario menciona a Lepu y 28 de los 31 autores declaran no tener intereses."
+   "de": "9c7715c0d97f",
+   "pago": "Fundación Nacional de Ciencias Naturales de China, programa Tou-Yan, Sociedad China de Cardiología y Lepu Medical Technology. Lepu Pharmaceutical aportó el clopidogrel. Promotor: un hospital de la Universidad Médica de Harbin.",
+   "papel": "Según el protocolo, Lepu Pharmaceutical no participaría en el diseño, la inclusión ni la publicación. Los fabricantes revisarían el manuscrito, sin veto salvo lo confidencial. Uno de los dos analistas es del hospital promotor.",
+   "conflictos": "Sí: Bo Yu, presidente electo de la Sociedad China de Cardiología, declara una subvención de Tou-Yan; Mintz y Stone, vínculos con empresas. Ningún formulario menciona a Lepu; 28 de los 31 autores declaran no tener intereses."
   },
   "317": {
-   "de": "ab42449cd507",
+   "de": "8f6f3b43af96",
    "pago": "Rhythm Pharmaceuticals, que suministró la setmelanotida y el placebo.",
-   "papel": "Según el artículo, el patrocinador diseñó el ensayo, supervisó su conducción, verificó los datos, escribió el primer borrador y pagó la redacción médica.",
-   "conflictos": "Sí: según los 33 formularios, 24 autores declaran vínculos con Rhythm; dos son empleados con acciones y la primera autora declara fondos de Rhythm a su universidad. Nueve autores no declaran vínculos con Rhythm."
+   "papel": "Según el artículo, el patrocinador diseñó el ensayo, supervisó su conducción, verificó los datos, escribió el primer borrador y pagó la redacción médica; Kristoffer Myczek, de Rhythm, ayudó a redactar una versión anterior.",
+   "conflictos": "Sí: 24 autores declaran vínculos con Rhythm: dos son empleados con acciones; la primera autora declara fondos a su universidad, y el último autor, consejo asesor y fondos institucionales. Nueve no declaran vínculos con Rhythm."
   },
   "318": {
    "de": "2e30ae659989",
@@ -1910,22 +1910,22 @@
    "conflictos": "Sí: Torkildsen declara con Roche honorarios como ponente, consejos asesores y ensayos; Fredrik Piehl, honorarios personales de Roche, y Gro O. Nygaard, un consejo de Sandoz sin honorarios personales."
   },
   "319": {
-   "de": "e4a6ef6f8c27",
+   "de": "03dcaf669b33",
    "pago": "Boehringer Ingelheim, que tiene la licencia de la survodutida cedida por Zealand Pharma y es la única responsable de su desarrollo y comercialización.",
-   "papel": "Diseñó el ensayo y pagó al redactor médico; el artículo no dice quién hizo los análisis, pero el protocolo asigna la gestión de datos y la evaluación estadística a Boehringer Ingelheim.",
-   "conflictos": "Sí: seis de los 24 autores son empleados de Boehringer Ingelheim y 16 de los 18 restantes, incluido el primer autor, declaran vínculos con la empresa."
+   "papel": "Diseñó el ensayo, tuvo empleados en el comité ejecutivo y pagó al redactor médico. El artículo no dice quién hizo los análisis; el protocolo asigna a la empresa la gestión de datos y la evaluación estadística.",
+   "conflictos": "Sí: seis de los 24 autores son empleados de Boehringer Ingelheim y 16 de los 18 restantes, incluido el primer autor, declaran vínculos con ella; le Roux, Ard y Jastreboff, además, con Zealand Pharma."
   },
   "320": {
-   "de": "93e98288028a",
+   "de": "7e13a9f82be5",
    "pago": "GSK, que desarrolla el bepirovirsén.",
    "papel": "Según el artículo, GSK diseñó los ensayos y supervisó su conducción, la recogida de datos y el análisis; un redactor médico pagado por GSK escribió el primer borrador bajo la dirección de los autores.",
-   "conflictos": "Sí: de los 48 autores, 8 están afiliados a GSK y otros muchos, entre ellos el primer autor, declaran consultoría, comités asesores, conferencias o subvenciones de GSK; 22 no declaran vínculos con la empresa."
+   "conflictos": "Sí: de los 48 autores, 8 están afiliados a GSK, la mayoría con acciones u opciones, y Cremer y Theodore, con patentes sobre la hepatitis B; otros, entre ellos el primer autor, declaran vínculos con GSK, y 22 no los declaran."
   },
   "321": {
-   "de": "4e408ed19937",
-   "pago": "United Therapeutics, fabricante del treprostinil inhalado, que suministró el fármaco y el placebo.",
-   "papel": "Según el artículo, el patrocinador diseñó y supervisó el ensayo con el comité directivo, recogió, gestionó y analizó los datos, y autores afiliados a él redactaron los borradores.",
-   "conflictos": "Sí: siete de los 22 autores tienen afiliación en United Therapeutics y otros diez, entre ellos el primer autor, declaran vínculos con la compañía."
+   "de": "fa1ea9c78c76",
+   "pago": "United Therapeutics, fabricante del treprostinil inhalado, que suministró el fármaco, el placebo y el nebulizador TD-300, cuyo fabricante no se nombra.",
+   "papel": "Según el artículo, el patrocinador diseñó y supervisó el ensayo con el comité directivo, recogió, gestionó y analizó los datos, y autores afiliados a él redactaron los borradores con ese comité.",
+   "conflictos": "Sí: siete de los 22 autores tienen afiliación en United Therapeutics (seis se declaran empleados) y otros diez, entre ellos el primer autor y los demás miembros del comité directivo, declaran vínculos con la compañía."
   },
   "322": {
    "de": "049510c3cd5d",
@@ -1934,10 +1934,10 @@
    "conflictos": "Sí: cuatro de los 8 autores declaran empleo o cargos directivos y acciones de RemeGen; Jicheng Lv, Hong Zhang y Vlado Perkovic declaran subvenciones o consultorías con otras compañías, y Lijun Liu no declara intereses."
   },
   "323": {
-   "de": "d91e7ee7bfe0",
-   "pago": "Ministerio de Salud de Francia (Programme Hospitalier de Recherche Clinique) y Sociedad Francesa de Dermatología.",
-   "papel": "Ningún financiador fabrica los fármacos estudiados; el artículo no describe el papel de los financiadores ni del promotor.",
-   "conflictos": "Sí: de los 29 autores, 25 declaran no tener intereses; la primera autora declara ser empleada de Sanofi, y el autor de correspondencia, Samimi y Barbarot, vínculos con otras organizaciones o farmacéuticas."
+   "de": "9960ab7c7c7f",
+   "pago": "Ministerio de Salud de Francia (Programme Hospitalier de Recherche Clinique) y Sociedad Francesa de Dermatología, a cuyos grupos están afiliados siete autores. Promotor: Assistance Publique–Hôpitaux de Paris (AP-HP).",
+   "papel": "Ningún financiador fabrica los fármacos estudiados (MSD comercializa la ivermectina). El artículo no describe el papel de los financiadores ni del promotor; según el protocolo, la AP-HP es dueña de los datos y autoriza su uso.",
+   "conflictos": "Sí: la primera autora es empleada de Sanofi; Chosidow declara vínculos con Reig Jofre, entre otros; Samimi, con «Merck», sin precisar si es la matriz de MSD; Barbarot, con farmacéuticas. De 29, 25 declaran no tener intereses."
   },
   "324": {
    "de": "463491ef8933",
@@ -1946,15 +1946,15 @@
    "conflictos": "Sí: seis autores son de Boston Scientific y el primer autor declara ser consultor y ponente de la empresa; otros muchos declaran consultoría, asesoría u otros vínculos con ella. El último autor no declara intereses."
   },
   "325": {
-   "de": "fb903cb605cb",
-   "pago": "Bayer, que desarrolla el asundexián.",
-   "papel": "Representantes de Bayer elaboraron el protocolo con el primer y el último autor; el patrocinador generó la aleatorización, mantuvo la base de datos y pagó la asistencia editorial.",
-   "conflictos": "Sí: seis autores son o fueron empleados de Bayer; el primer y el último autor declaran becas o contratos de Bayer, y otros 28 autores, pagos o vínculos con Bayer."
+   "de": "b6cbc287e926",
+   "pago": "Bayer, que desarrolla el asundexián, mantuvo la base de datos y pagó la asistencia editorial; el protocolo pide enviarle los manuscritos antes de presentarlos.",
+   "papel": "Representantes de Bayer elaboraron el protocolo con el primer y el último autor y estuvieron en el comité directivo. Según el artículo, el análisis fue independiente, aunque entre los colaboradores hay estadísticos de Bayer.",
+   "conflictos": "Sí: seis autores son o fueron empleados de Bayer; el primero y el último declaran becas o contratos de Bayer, y el último, una patente cuyo titular es Bayer AG; Colorado, Keller y Veltkamp, acciones; otros 28, pagos o vínculos."
   },
   "326": {
-   "de": "718de140f9f0",
-   "pago": "National Heart, Lung, and Blood Institute de los Institutos Nacionales de Salud de Estados Unidos, con becas adicionales de otros institutos nacionales: financiación pública.",
-   "papel": "Sin fármaco ni dispositivo de un fabricante en estudio; el artículo no describe el papel de los NIH en el diseño, el análisis ni la decisión de publicar.",
+   "de": "3e718c77d43a",
+   "pago": "National Heart, Lung, and Blood Institute de los Institutos Nacionales de Salud de Estados Unidos, con becas adicionales de otros institutos nacionales: financiación pública, sin fármaco ni dispositivo de un fabricante en estudio.",
+   "papel": "El artículo no describe el papel de los NIH; según el protocolo, ayudaron a formar el comité de seguridad, con un miembro del instituto financiador y otro de Tulane, como la primera autora; si pedía parar algo, decidían los NIH.",
    "conflictos": "Se tratan en el texto del resumen."
   },
   "327": {
@@ -2006,16 +2006,16 @@
    "conflictos": "Sí: cuatro autores declararon vínculos con la industria, entre ellos la autora de correspondencia, con AstraZeneca, Boehringer Ingelheim, GlaxoSmithKline y otras empresas; los otros 19 no declararon conflictos."
   },
   "335": {
-   "de": "d1aa7fab16f4",
-   "pago": "Eli Lilly, fabricante de la tirzepatida; el comparador, la semaglutida, es de Novo Nordisk.",
-   "papel": "El patrocinador diseñó el ensayo con los dos primeros autores, suministró ambos fármacos, monitorizó los centros y reunió y analizó los datos; los análisis estadísticos los hicieron dos autores empleados de Lilly.",
-   "conflictos": "Sí: siete de los once autores son empleados de Lilly y los cuatro autores académicos declaran vínculos con Lilly y con Novo Nordisk."
+   "de": "bfd8e7a17e8d",
+   "pago": "Eli Lilly, fabricante de la tirzepatida, que según el protocolo suministró ambos fármacos; el comparador, la semaglutida, es de Novo Nordisk. Los investigadores estaban sujetos a acuerdos de confidencialidad con Eli Lilly.",
+   "papel": "El patrocinador diseñó el ensayo con los dos primeros autores, monitorizó los centros y reunió y analizó los datos; dos autores empleados de Lilly hicieron los análisis y un redactor médico de la empresa ayudó con la redacción.",
+   "conflictos": "Sí: siete de los once autores son empleados de Lilly, todos salvo Glass con acciones de la compañía, y los cuatro autores académicos declaran vínculos con Lilly y con Novo Nordisk."
   },
   "336": {
-   "de": "2daaec98a87f",
-   "pago": "GSK, fabricante del mepolizumab.",
-   "papel": "Supervisó el diseño y la conducción del ensayo, recogió y analizó los datos y revisó el manuscrito; no restringió el acceso a los datos ni el contenido del manuscrito.",
-   "conflictos": "Sí: cinco de los 17 autores declaran empleo en GSK y otros diez autores académicos declaran vínculos con GSK."
+   "de": "04373150316b",
+   "pago": "GSK, fabricante del mepolizumab, que pagó también a PPD y Veramed, que apoyaron la recogida y el análisis de datos, y a los redactores médicos de versiones previas.",
+   "papel": "Supervisó el diseño y la conducción, recogió y analizó los datos y revisó el manuscrito. No restringió el acceso a los datos ni el contenido, aunque los autores estaban sujetos a acuerdos de confidencialidad con GSK.",
+   "conflictos": "Sí: cinco de los 17 autores declaran empleo en GSK (uno, con acciones; otro, con unidades de acciones restringidas); una sexta, Mouneimne, figura como afiliada, pero no declara intereses; otros diez declaran vínculos con GSK."
   },
   "337": {
    "de": "a80d03f79b0d",
