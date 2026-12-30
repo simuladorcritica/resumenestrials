@@ -1,5 +1,55 @@
 [
  {
+  "id": 497,
+  "tipo": "razon",
+  "desenlace": "Eventos clínicos adversos netos (eficacia) y hemorragia mayor (seguridad), en una mediana de unos 18 meses",
+  "medida": "Hazard ratio",
+  "sentido": [
+   "Menos eventos con edoxabán",
+   "Más eventos con edoxabán"
+  ],
+  "filas": [
+   {
+    "grupo": "Eventos clínicos adversos netos",
+    "valor": "1.05",
+    "inferior": "0.85",
+    "superior": "1.31",
+    "cita": "hazard ratio 1.05; IC 95% 0.85 a 1.31",
+    "pdf": {
+     "archivo": "ENVISAGE-TAVI AF - Edoxaban versus Vitamin K Antagonist for Atrial Fibrillation after TAVR.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 1.05; 95% \nconfidence interval [CI], 0.85 to 1.31"
+    }
+   },
+   {
+    "grupo": "Hemorragia mayor",
+    "valor": "1.40",
+    "inferior": "1.03",
+    "superior": "1.91",
+    "cita": "hazard ratio 1.40; IC 95% 1.03 a 1.91",
+    "pdf": {
+     "archivo": "ENVISAGE-TAVI AF - Edoxaban versus Vitamin K Antagonist for Atrial Fibrillation after TAVR.pdf",
+     "pagina": 1,
+     "texto": "hazard ratio, 1.40; 95% CI, 1.03 to 1.91"
+    }
+   }
+  ],
+  "margen": {
+   "valor": "1.38",
+   "cita": "margen 1.38",
+   "pdf": {
+    "archivo": "ENVISAGE-TAVI AF - Edoxaban versus Vitamin K Antagonist for Atrial Fibrillation after TAVR.pdf",
+    "pagina": 1,
+    "texto": "interval for the hazard ratio did not exceed 1.38"
+   }
+  },
+  "desenlace_pdf": {
+   "archivo": "ENVISAGE-TAVI AF - Edoxaban versus Vitamin K Antagonist for Atrial Fibrillation after TAVR.pdf",
+   "pagina": 1,
+   "texto": "The primary efficacy outcome was a composite of adverse events"
+  }
+ },
+ {
   "id": 494,
   "tipo": "diferencia",
   "desenlace": "Cambio de la presión sistólica ambulatoria de 24 horas a las 12 semanas, en mm Hg",

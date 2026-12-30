@@ -11259,8 +11259,8 @@
     "title": "DapaTAVI: dapagliflozina en pacientes sometidos a implante transcatéter de válvula aórtica",
     "relacionados": [
       392,
-      349,
-      377
+      377,
+      349
     ],
     "seo_title": "DapaTAVI trial: dapagliflozina en pacientes sometidos a implante transcatéter de válvula aórtica | Resúmenes Trials",
     "description": "DapaTAVI: El compuesto de muerte por cualquier causa o empeoramiento de la insuficiencia cardiaca a 1 año ocurrió en el 15.0% con dapagliflozina frente al…",
@@ -11933,9 +11933,9 @@
     "url": "https://resumenestrials.com/trials/epic-cad-tratamiento-antitrombotico-edoxaban-fibrilacion-auricular-enfermedad-coronaria-estable/",
     "title": "EPIC-CAD: tratamiento antitrombótico con edoxabán en la fibrilación auricular y la enfermedad coronaria estable",
     "relacionados": [
+      497,
       275,
-      36,
-      428
+      36
     ],
     "seo_title": "EPIC-CAD trial: tratamiento antitrombótico con edoxabán en la fibrilación auricular y la enfermedad coronaria estable | Resúmenes Trials",
     "description": "EPIC-CAD: En 1040 adultos surcoreanos con fibrilación auricular y coronariopatía estable sin alto riesgo hemorrágico (ensayo abierto), el compuesto de muerte…",
@@ -13303,8 +13303,8 @@
     "title": "ARTESIA: apixabán para la prevención del ictus en la fibrilación auricular subclínica",
     "relacionados": [
       375,
-      428,
-      37
+      37,
+      428
     ],
     "seo_title": "ARTESIA trial: apixabán para la prevención del ictus en la fibrilación auricular subclínica | Resúmenes Trials",
     "description": "ARTESIA: El ictus o la embolia sistémica ocurrió en 55 de 2015 pacientes con apixabán (0.78% por paciente-año) y en 86 de 1997 con ácido acetilsalicílico…",
@@ -14988,8 +14988,8 @@
     "title": "INVICTUS: rivaroxabán en la fibrilación auricular asociada a cardiopatía reumática",
     "relacionados": [
       114,
-      362,
-      439
+      497,
+      362
     ],
     "seo_title": "INVICTUS trial: rivaroxabán en la fibrilación auricular asociada a cardiopatía reumática | Resúmenes Trials",
     "description": "INVICTUS: En pacientes con fibrilación auricular asociada a cardiopatía reumática y riesgo tromboembólico añadido (estenosis mitral moderada o grave, trombo o…",
@@ -15461,7 +15461,7 @@
     "relacionados": [
       14,
       220,
-      142
+      215
     ],
     "seo_title": "RePHILL trial: reanimación con hemoderivados en pacientes con shock hemorrágico por traumatismo que reciben atención prehospitalaria | Resúmenes Trials",
     "description": "RePHILL: Dar hematíes y plasma liofilizado antes de llegar al hospital no fue superior al suero salino en pacientes desde 16 años con shock hemorrágico por…",
@@ -15709,6 +15709,37 @@
       "question": "Evaluar si añadir eltrombopag a la inmunosupresión estándar (globulina antitimocítica de caballo y ciclosporina) aumenta la respuesta hematológica completa a los 3 meses en pacientes de 15 años o más con anemia aplásica adquirida grave o muy grave sin tratamiento previo.",
       "answer": "En 197 pacientes analizados por intención de tratar (tras excluir a 5 aleatorizados con un diagnóstico erróneo), de 15 años o más, con anemia aplásica adquirida grave o muy grave, sin tratamiento previo ni opción de un trasplante de un hermano en primera línea, añadir eltrombopag a la globulina antitimocítica de caballo y la…",
       "population": "La población fueron pacientes de 15 años o más con anemia aplásica adquirida grave o muy grave, recién diagnosticada, sin tratamiento previo y sin posibilidad de un trasplante de médula de un hermano como primera opción. Es una enfermedad en la que el sistema inmunitario destruye las células madre de la médula y caen a la vez los glóbulos rojos, los neutrófilos y las plaquetas. Participaron 24 centros de seis países europeos…"
+    },
+    "datePublished": "2026-12-30"
+  },
+  "497": {
+    "slug": "envisage-tavi-af-edoxaban-antagonista-vitamina-k-fibrilacion-auricular-despues-tavr",
+    "path": "/trials/envisage-tavi-af-edoxaban-antagonista-vitamina-k-fibrilacion-auricular-despues-tavr/",
+    "url": "https://resumenestrials.com/trials/envisage-tavi-af-edoxaban-antagonista-vitamina-k-fibrilacion-auricular-despues-tavr/",
+    "title": "ENVISAGE-TAVI AF: edoxabán frente a antagonista de la vitamina K para la fibrilación auricular después del TAVR",
+    "relacionados": [
+      373,
+      371,
+      377
+    ],
+    "seo_title": "ENVISAGE-TAVI AF trial: edoxabán frente a antagonista de la vitamina K para la fibrilación auricular después del TAVR | Resúmenes Trials",
+    "description": "ENVISAGE-TAVI AF: Se aleatorizó a 1426 pacientes (edad media, 82.1 años) con fibrilación auricular, casi siempre previa, y TAVR exitoso, sin enfermedades de…",
+    "clusters": [
+      {
+        "name": "Cardiología y prevención cardiovascular",
+        "path": "/medicina-interna/cardiovascular/",
+        "url": "https://resumenestrials.com/medicina-interna/cardiovascular/"
+      }
+    ],
+    "images": [
+      "https://resumenestrials.com/images/trials/envisage-tavi-af-edoxaban-antagonista-vitamina-k-fibrilacion-auricular-despues-tavr-16x9.jpg",
+      "https://resumenestrials.com/images/trials/envisage-tavi-af-edoxaban-antagonista-vitamina-k-fibrilacion-auricular-despues-tavr-4x3.jpg",
+      "https://resumenestrials.com/images/trials/envisage-tavi-af-edoxaban-antagonista-vitamina-k-fibrilacion-auricular-despues-tavr-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes con fibrilación auricular tras un reemplazo valvular aórtico transcatéter (TAVR) exitoso.",
+      "answer": "Se aleatorizó a 1426 pacientes (edad media, 82.1 años) con fibrilación auricular, casi siempre previa, y TAVR exitoso, sin enfermedades de alto riesgo hemorrágico, en un ensayo abierto pagado por el fabricante.",
+      "population": "La población fueron adultos con fibrilación auricular de más de 30 segundos, previa o nueva, como indicación de anticoagulación oral, después de un reemplazo valvular aórtico transcatéter (TAVR, por sus siglas en inglés) exitoso por estenosis aórtica grave. Se consideró exitoso un implante con una sola prótesis bien colocada, un gradiente medio menor de 20 mm Hg, una velocidad máxima menor de 3.0 m/s e insuficiencia aórtica de…"
     },
     "datePublished": "2026-12-30"
   }

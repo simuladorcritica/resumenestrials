@@ -6379,6 +6379,49 @@
           "frase": "La población fueron adultos con enfermedad renal crónica en estadio 4"
         }
       }
+    },
+    {
+      "id": 497,
+      "fecha": "2026-12-30",
+      "huella": "677275c792578ee8",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes"
+        }
+      }
     }
   ],
   "preguntas": [
