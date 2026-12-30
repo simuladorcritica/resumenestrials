@@ -1,5 +1,33 @@
 [
  {
+  "id": 499,
+  "tipo": "razon",
+  "desenlace": "Reoperación tricuspídea, progresión de la insuficiencia tricuspídea en dos grados o insuficiencia grave, o muerte a los 2 años",
+  "medida": "Riesgo relativo",
+  "sentido": [
+   "Menos con anuloplastia tricuspídea",
+   "Más con anuloplastia tricuspídea"
+  ],
+  "filas": [
+   {
+    "valor": "0.37",
+    "inferior": "0.16",
+    "superior": "0.86",
+    "cita": "riesgo relativo 0.37; IC 95% 0.16 a 0.86",
+    "pdf": {
+     "archivo": "Concomitant Tricuspid Repair in Patients with Degenerative Mitral Regurgitation.pdf",
+     "pagina": 4,
+     "texto": "relative risk, 0.37; 95% CI, 0.16 to 0.86"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "Concomitant Tricuspid Repair in Patients with Degenerative Mitral Regurgitation.pdf",
+   "pagina": 1,
+   "texto": "The primary 2-year end point was a composite of reoperation"
+  }
+ },
+ {
   "id": 497,
   "tipo": "razon",
   "desenlace": "Eventos clínicos adversos netos (eficacia) y hemorragia mayor (seguridad), en una mediana de unos 18 meses",

@@ -3767,7 +3767,7 @@
     "relacionados": [
       153,
       102,
-      301
+      444
     ],
     "seo_title": "BROADWAY trial: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular | Resúmenes Trials",
     "description": "BROADWAY: El obicetrapib redujo el colesterol LDL un 29.9% frente a un aumento de 2.7% con placebo (diferencia -32.6 puntos; IC95% -35.8 a -29.5; p<0.001)…",
@@ -4491,7 +4491,7 @@
     "relacionados": [
       107,
       274,
-      316
+      276
     ],
     "seo_title": "LIBREXIA ACS trial: milvexian con tratamiento antiplaquetario tras un síndrome coronario agudo | Resúmenes Trials",
     "description": "LIBREXIA ACS: Milvexian no mostró diferencia significativa frente a placebo en el desenlace primario compuesto, 5.4% con milvexian frente a 5.1% con placebo…",
@@ -5452,8 +5452,8 @@
     "title": "TRIC-I-HF-DZHK24: intervención sobre la válvula tricúspide en la insuficiencia cardiaca",
     "relacionados": [
       370,
-      427,
-      352
+      499,
+      427
     ],
     "seo_title": "TRIC-I-HF-DZHK24 trial: intervención sobre la válvula tricúspide en la insuficiencia cardiaca | Resúmenes Trials",
     "description": "TRIC-I-HF-DZHK24: En insuficiencia tricuspídea grave de alto riesgo (Alemania), añadir reparación por catéter mejoró al año un compuesto de muerte, ingreso…",
@@ -11838,8 +11838,8 @@
     "title": "TRISCEND II: reemplazo valvular transcatéter en la insuficiencia tricuspídea grave",
     "relacionados": [
       169,
-      371,
-      306
+      499,
+      371
     ],
     "seo_title": "TRISCEND II trial: reemplazo valvular transcatéter en la insuficiencia tricuspídea grave | Resúmenes Trials",
     "description": "TRISCEND II: El reemplazo valvular ganó en el desenlace jerárquico a 1 año, con un win ratio de 2.02 (IC 95% 1.56 a 2.62; P<0.001), sobre todo por los…",
@@ -15740,6 +15740,30 @@
       "question": "Evaluar si el edoxabán no es inferior a los antagonistas de la vitamina K en los eventos clínicos adversos netos y en la hemorragia mayor en pacientes con fibrilación auricular tras un reemplazo valvular aórtico transcatéter (TAVR) exitoso.",
       "answer": "Se aleatorizó a 1426 pacientes (edad media, 82.1 años) con fibrilación auricular, casi siempre previa, y TAVR exitoso, sin enfermedades de alto riesgo hemorrágico, en un ensayo abierto pagado por el fabricante.",
       "population": "La población fueron adultos con fibrilación auricular de más de 30 segundos, previa o nueva, como indicación de anticoagulación oral, después de un reemplazo valvular aórtico transcatéter (TAVR, por sus siglas en inglés) exitoso por estenosis aórtica grave. Se consideró exitoso un implante con una sola prótesis bien colocada, un gradiente medio menor de 20 mm Hg, una velocidad máxima menor de 3.0 m/s e insuficiencia aórtica de…"
+    },
+    "datePublished": "2026-12-30"
+  },
+  "499": {
+    "slug": "reparacion-tricuspidea-concomitante-en-pacientes-con-insuficiencia-mitral-degenerativa",
+    "path": "/trials/reparacion-tricuspidea-concomitante-en-pacientes-con-insuficiencia-mitral-degenerativa/",
+    "url": "https://resumenestrials.com/trials/reparacion-tricuspidea-concomitante-en-pacientes-con-insuficiencia-mitral-degenerativa/",
+    "title": "Reparación tricuspídea concomitante en pacientes con insuficiencia mitral degenerativa",
+    "relacionados": [
+      169,
+      370
+    ],
+    "seo_title": "Reparación tricuspídea concomitante en pacientes con insuficiencia mitral degenerativa | Resúmenes Trials",
+    "description": "Reparación tricuspídea concomitante en pacientes con insuficiencia mitral degenerativa: Se aleatorizó a 401 adultos operados por insuficiencia mitral…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/reparacion-tricuspidea-concomitante-en-pacientes-con-insuficiencia-mitral-degenerativa-16x9.jpg",
+      "https://resumenestrials.com/images/trials/reparacion-tricuspidea-concomitante-en-pacientes-con-insuficiencia-mitral-degenerativa-4x3.jpg",
+      "https://resumenestrials.com/images/trials/reparacion-tricuspidea-concomitante-en-pacientes-con-insuficiencia-mitral-degenerativa-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si añadir una anuloplastia tricuspídea a la cirugía mitral reduce a los 2 años el compuesto de reoperación por insuficiencia tricuspídea, progresión de esta o muerte en pacientes con insuficiencia mitral degenerativa e insuficiencia tricuspídea moderada, o menor con el anillo dilatado.",
+      "answer": "Se aleatorizó a 401 adultos operados por insuficiencia mitral degenerativa, con insuficiencia tricuspídea moderada, o menor con el anillo dilatado (no grave ni con marcapasos previo a través de la válvula), en un ensayo abierto con fondos públicos.",
+      "population": "La población fueron adultos que iban a operarse de la válvula mitral por insuficiencia mitral degenerativa y que tenían además una insuficiencia tricuspídea moderada, o bien ninguna, mínima o leve con el anillo tricuspídeo dilatado (40 mm o más, o 21 mm o más por metro cuadrado de superficie corporal). El 91.3% eran blancos, el 2.5% negros y el 2.0% asiáticos; el 1.5% eran hispanos. Se reclutó en Estados Unidos (236…"
     },
     "datePublished": "2026-12-30"
   }
