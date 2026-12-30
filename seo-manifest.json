@@ -3767,7 +3767,7 @@
     "relacionados": [
       153,
       102,
-      444
+      301
     ],
     "seo_title": "BROADWAY trial: seguridad y eficacia del obicetrapib en pacientes con alto riesgo cardiovascular | Resúmenes Trials",
     "description": "BROADWAY: El obicetrapib redujo el colesterol LDL un 29.9% frente a un aumento de 2.7% con placebo (diferencia -32.6 puntos; IC95% -35.8 a -29.5; p<0.001)…",
@@ -10576,6 +10576,7 @@
     "url": "https://resumenestrials.com/trials/vayhit2-ianalumab-mas-eltrombopag-trombocitopenia-inmunitaria/",
     "title": "VAYHIT2: ianalumab más eltrombopag en la trombocitopenia inmunitaria",
     "relacionados": [
+      493,
       344,
       437
     ],
@@ -11364,8 +11365,8 @@
     "title": "StepUp: tratamiento de la pareja masculina para prevenir la recurrencia de la vaginosis bacteriana",
     "relacionados": [
       401,
-      109,
-      443
+      443,
+      109
     ],
     "seo_title": "StepUp trial: tratamiento de la pareja masculina para prevenir la recurrencia de la vaginosis bacteriana | Resúmenes Trials",
     "description": "StepUp: Tratar también a la pareja masculina redujo la recurrencia de la vaginosis bacteriana en las 12 semanas: en el análisis por intención de tratar…",
@@ -13950,8 +13951,8 @@
     "url": "https://resumenestrials.com/trials/pacer-transfusion-plaquetas-antes-colocacion-cateter-venoso-central-pacientes-trombocitopenia/",
     "title": "PACER: transfusión de plaquetas antes de la colocación de un catéter venoso central en pacientes con trombocitopenia",
     "relacionados": [
-      330,
       221,
+      330,
       229
     ],
     "seo_title": "PACER trial: transfusión de plaquetas antes de la colocación de un catéter venoso central en pacientes con trombocitopenia | Resúmenes Trials",
@@ -15687,5 +15688,28 @@
       "population": "La población fueron adultos con enfermedad renal crónica en estadio 4, es decir, con un filtrado glomerular estimado (FGe) de 15 a menos de 30 ml/min/1.73 m², e hipertensión mal controlada a pesar del tratamiento. Los atendían tres instituciones de Indianápolis, en Estados Unidos: un hospital de veteranos, uno que atiende a poblaciones desatendidas y uno universitario. El mal control se confirmaba con un monitor ambulatorio de…"
     },
     "datePublished": "2026-12-29"
+  },
+  "493": {
+    "slug": "race-eltrombopag-anadido-inmunosupresion-anemia-aplasica-grave",
+    "path": "/trials/race-eltrombopag-anadido-inmunosupresion-anemia-aplasica-grave/",
+    "url": "https://resumenestrials.com/trials/race-eltrombopag-anadido-inmunosupresion-anemia-aplasica-grave/",
+    "title": "RACE: eltrombopag añadido a la inmunosupresión en la anemia aplásica grave",
+    "relacionados": [
+      330
+    ],
+    "seo_title": "RACE trial: eltrombopag añadido a la inmunosupresión en la anemia aplásica grave | Resúmenes Trials",
+    "description": "RACE: En 197 pacientes analizados por intención de tratar (tras excluir a 5 aleatorizados con un diagnóstico erróneo), de 15 años o más, con anemia aplásica…",
+    "clusters": [],
+    "images": [
+      "https://resumenestrials.com/images/trials/race-eltrombopag-anadido-inmunosupresion-anemia-aplasica-grave-16x9.jpg",
+      "https://resumenestrials.com/images/trials/race-eltrombopag-anadido-inmunosupresion-anemia-aplasica-grave-4x3.jpg",
+      "https://resumenestrials.com/images/trials/race-eltrombopag-anadido-inmunosupresion-anemia-aplasica-grave-1x1.jpg"
+    ],
+    "intent": {
+      "question": "Evaluar si añadir eltrombopag a la inmunosupresión estándar (globulina antitimocítica de caballo y ciclosporina) aumenta la respuesta hematológica completa a los 3 meses en pacientes de 15 años o más con anemia aplásica adquirida grave o muy grave sin tratamiento previo.",
+      "answer": "En 197 pacientes analizados por intención de tratar (tras excluir a 5 aleatorizados con un diagnóstico erróneo), de 15 años o más, con anemia aplásica adquirida grave o muy grave, sin tratamiento previo ni opción de un trasplante de un hermano en primera línea, añadir eltrombopag a la globulina antitimocítica de caballo y la…",
+      "population": "La población fueron pacientes de 15 años o más con anemia aplásica adquirida grave o muy grave, recién diagnosticada, sin tratamiento previo y sin posibilidad de un trasplante de médula de un hermano como primera opción. Es una enfermedad en la que el sistema inmunitario destruye las células madre de la médula y caen a la vez los glóbulos rojos, los neutrófilos y las plaquetas. Participaron 24 centros de seis países europeos…"
+    },
+    "datePublished": "2026-12-30"
   }
 }
