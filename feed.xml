@@ -4,8 +4,15 @@
   <id>https://resumenestrials.com/</id>
   <link href="https://resumenestrials.com/"/>
   <link rel="self" type="application/atom+xml" href="https://resumenestrials.com/feed.xml"/>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <subtitle>Resúmenes críticos en español de ensayos clínicos.</subtitle>
+  <entry>
+    <title>RACE: eltrombopag añadido a la inmunosupresión en la anemia aplásica grave</title>
+    <id>https://resumenestrials.com/trials/race-eltrombopag-anadido-inmunosupresion-anemia-aplasica-grave/</id>
+    <link href="https://resumenestrials.com/trials/race-eltrombopag-anadido-inmunosupresion-anemia-aplasica-grave/"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Evaluar si añadir eltrombopag a la inmunosupresión estándar (globulina antitimocítica de caballo y ciclosporina) aumenta la respuesta hematológica completa a los 3 meses en pacientes de 15 años o más con anemia aplásica adquirida grave o muy grave sin tratamiento previo.</summary>
+  </entry>
   <entry>
     <title>ESSENCE: ensayo de fase 3 de semaglutida en la esteatohepatitis asociada a disfunción metabólica</title>
     <id>https://resumenestrials.com/trials/essence-ensayo-fase-3-semaglutida-esteatohepatitis-asociada-disfuncion-metabolica/</id>
@@ -348,12 +355,5 @@
     <link href="https://resumenestrials.com/trials/ventilacion-de-pulmon-abierto-con-reclutamiento-y-peep-alta-frente-a-volumen-corriente/"/>
     <updated>2026-12-28T00:00:00Z</updated>
     <summary>Comparar una estrategia de ventilación de pulmón abierto, con volumen corriente bajo, maniobras de reclutamiento y PEEP alta, frente a una estrategia establecida de volumen corriente bajo, para reducir la mortalidad hospitalaria en la lesión pulmonar aguda y el síndrome de dificultad respiratoria…</summary>
-  </entry>
-  <entry>
-    <title>PELICAN: terapia hemodinámica individualizada guiada por el índice cardiaco en pacientes de alto riesgo sometidos a cirugía abdominal mayor electiva</title>
-    <id>https://resumenestrials.com/trials/pelican-terapia-hemodinamica-individualizada-guiada-indice-cardiaco-pacientes-alto-riesgo/</id>
-    <link href="https://resumenestrials.com/trials/pelican-terapia-hemodinamica-individualizada-guiada-indice-cardiaco-pacientes-alto-riesgo/"/>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <summary>Evaluar si la terapia hemodinámica que mantiene el índice cardiaco intraoperatorio en el valor basal en reposo de cada paciente reduce las complicaciones a 7 días frente a la terapia hemodinámica habitual en la cirugía abdominal mayor electiva de alto riesgo.</summary>
   </entry>
 </feed>

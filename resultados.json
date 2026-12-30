@@ -28,6 +28,34 @@
   }
  },
  {
+  "id": 493,
+  "tipo": "razon",
+  "desenlace": "Respuesta hematológica completa a los 3 meses",
+  "medida": "Odds ratio",
+  "sentido": [
+   "Menos respuestas completas con eltrombopag",
+   "Más respuestas completas con eltrombopag"
+  ],
+  "filas": [
+   {
+    "valor": "3.2",
+    "inferior": "1.3",
+    "superior": "7.8",
+    "cita": "odds ratio 3.2; IC 95%, 1.3 a 7.8",
+    "pdf": {
+     "archivo": "RACE - Eltrombopag Added to Immunosuppression in Severe Aplastic Anemia.pdf",
+     "pagina": 1,
+     "texto": "odds ratio, 3.2; 95% confidence interval [CI], 1.3 to \n7.8"
+    }
+   }
+  ],
+  "desenlace_pdf": {
+   "archivo": "RACE - Eltrombopag Added to Immunosuppression in Severe Aplastic Anemia.pdf",
+   "pagina": 1,
+   "texto": "The primary end point was a hematologic complete re -\nsponse at 3 months"
+  }
+ },
+ {
   "id": 492,
   "tipo": "razon",
   "desenlace": "Los dos primarios, con una mediana de seguimiento de 4 años: tofacitinib (grupos de 5 y de 10 mg dos veces al día, juntos) frente a un inhibidor del TNF",
