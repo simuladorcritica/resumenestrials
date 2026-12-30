@@ -6379,6 +6379,49 @@
           "frase": "La población fueron adultos con enfermedad renal crónica en estadio 4"
         }
       }
+    },
+    {
+      "id": 496,
+      "fecha": "2026-12-30",
+      "huella": "353f2dbc8dec7801",
+      "preguntas": {
+        "corticoides-choque-septico": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        },
+        "cristaloides-balanceados-solucion-salina-adultos-estado-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        },
+        "cuando-iniciar-terapia-reemplazo-renal-lesion-renal-aguda": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-enfermedad-renal-cronica": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        },
+        "inhibidores-cotransportador-sodio-glucosa-insuficiencia-cardiaca": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        },
+        "meta-oxigenacion-paciente-critico": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        },
+        "restriccion-liquidos-choque-septico-hipotension-sepsis": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        },
+        "soporte-circulatorio-mecanico-infarto-miocardio-choque-cardiogenico": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        },
+        "trombectomia-ventana-tardia-ictus-isquemico-oclusion-gran-vaso": {
+          "rol": "nada",
+          "frase": "Evaluar si el daprodustat oral no es inferior a la darbepoetina alfa subcutánea en el cambio de la hemoglobina hasta las semanas 28 a 52 y en los even"
+        }
+      }
     }
   ],
   "preguntas": [
